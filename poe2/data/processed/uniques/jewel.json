@@ -1,0 +1,259 @@
+[
+  {
+    "name": "The Adorned",
+    "base_type": "Diamond",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Trialmaster} in normal{The Trial of Chaos}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1}(0-100)% increased Effect of Jewel Socket Passive Skills",
+      "{variant:1}containing Corrupted Magic Jewels",
+      "{variant:2}(0-150)% increased Effect of Jewel Socket Passive Skills",
+      "{variant:2}containing Corrupted Magic Jewels"
+    ],
+    "tags": [],
+    "raw_text": "The Adorned\nDiamond\nSource: Drops from unique{Trialmaster} in normal{The Trial of Chaos}\nVariant: Pre 0.4.0\nVariant: Current\nLimited to: 1\n{variant:1}(0-100)% increased Effect of Jewel Socket Passive Skills\n{variant:1}containing Corrupted Magic Jewels\n{variant:2}(0-150)% increased Effect of Jewel Socket Passive Skills\n{variant:2}containing Corrupted Magic Jewels",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Controlled Metamorphosis",
+    "base_type": "Diamond",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Xesht, We That Are One} in normal{Twisted Domain}",
+    "requires_level": 0,
+    "variants": [
+      "Very Small Ring",
+      "Small Ring",
+      "Medium-Small Ring",
+      "Medium Ring",
+      "Medium-Large Ring",
+      "Large Ring",
+      "Very Large Ring",
+      "Massive Ring"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Version: Pre 0.4.0",
+      "Version: Current",
+      "Selected Variant: 4",
+      "Limited to: 1",
+      "Radius: Variable",
+      "{variant:1}Only affects Passives in Very Small Ring",
+      "{variant:2}Only affects Passives in Small Ring",
+      "{variant:3}Only affects Passives in Medium-Small Ring",
+      "{variant:4}Only affects Passives in Medium Ring",
+      "{variant:5}Only affects Passives in Medium-Large Ring",
+      "{variant:6}Only affects Passives in Large Ring",
+      "{variant:7}Only affects Passives in Very Large Ring",
+      "{variant:8}Only affects Passives in Massive Ring",
+      "Passives in Radius can be Allocated without being connected to your tree",
+      "{tags:fire,cold,lightning}-(20-5)% to all Elemental Resistances",
+      "{version:1}{tags:chaos}-(23-3)% to Chaos Resistance"
+    ],
+    "tags": [
+      "chaos",
+      "cold",
+      "fire",
+      "lightning"
+    ],
+    "raw_text": "Controlled Metamorphosis\nDiamond\nSource: Drops from unique{Xesht, We That Are One} in normal{Twisted Domain}\nVersion: Pre 0.4.0\nVersion: Current\nSelected Variant: 4\nVariant: Very Small Ring\nVariant: Small Ring\nVariant: Medium-Small Ring\nVariant: Medium Ring\nVariant: Medium-Large Ring\nVariant: Large Ring\nVariant: Very Large Ring\nVariant: Massive Ring\nLimited to: 1\nRadius: Variable\n{variant:1}Only affects Passives in Very Small Ring\n{variant:2}Only affects Passives in Small Ring\n{variant:3}Only affects Passives in Medium-Small Ring\n{variant:4}Only affects Passives in Medium Ring\n{variant:5}Only affects Passives in Medium-Large Ring\n{variant:6}Only affects Passives in Large Ring\n{variant:7}Only affects Passives in Very Large Ring\n{variant:8}Only affects Passives in Massive Ring\nPassives in Radius can be Allocated without being connected to your tree\n{tags:fire,cold,lightning}-(20-5)% to all Elemental Resistances\n{version:1}{tags:chaos}-(23-3)% to Chaos Resistance",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Grand Spectrum",
+    "base_type": "Ruby",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 3",
+      "{tags:life}2% increased Maximum Life per socketed Grand Spectrum"
+    ],
+    "tags": [
+      "life"
+    ],
+    "raw_text": "Grand Spectrum\nRuby\nLimited to: 3\n{tags:life}2% increased Maximum Life per socketed Grand Spectrum",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Grand Spectrum",
+    "base_type": "Emerald",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 3",
+      "2% increased Spirit per socketed Grand Spectrum"
+    ],
+    "tags": [],
+    "raw_text": "Grand Spectrum\nEmerald\nLimited to: 3\n2% increased Spirit per socketed Grand Spectrum",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Grand Spectrum",
+    "base_type": "Sapphire",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 3",
+      "{variant:1}{tags:fire,cold,lightning}+4% to all Elemental Resistances per socketed Grand Spectrum",
+      "{variant:2}{tags:fire,cold,lightning}+6% to all Elemental Resistances per socketed Grand Spectrum"
+    ],
+    "tags": [
+      "cold",
+      "fire",
+      "lightning"
+    ],
+    "raw_text": "Grand Spectrum\nSapphire\nVariant: Pre 0.4.0\nVariant: Current\nLimited to: 3\n{variant:1}{tags:fire,cold,lightning}+4% to all Elemental Resistances per socketed Grand Spectrum\n{variant:2}{tags:fire,cold,lightning}+6% to all Elemental Resistances per socketed Grand Spectrum",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Split Personality",
+    "base_type": "Ruby",
+    "slot": "jewel",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Mercenary",
+      "Ranger",
+      "Shadow",
+      "Sorceress",
+      "Templar",
+      "Warrior"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:2}Can Allocate Passive Skills from the Ranger's starting point",
+      "{variant:3}Can Allocate Passive Skills from the Shadow's starting point",
+      "{variant:4}Can Allocate Passive Skills from the Sorceress's starting point",
+      "{variant:6}Can Allocate Passive Skills from the Warrior's starting point",
+      "{variant:1}Can Allocate Passive Skills from the Mercenary's starting point",
+      "{variant:5}Can Allocate Passive Skills from the Templar's starting point",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Split Personality\nRuby\nVariant: Mercenary\nVariant: Ranger\nVariant: Shadow\nVariant: Sorceress\nVariant: Templar\nVariant: Warrior\nLeague: Runes of Aldur\nLimited to: 1\n{variant:2}Can Allocate Passive Skills from the Ranger's starting point\n{variant:3}Can Allocate Passive Skills from the Shadow's starting point\n{variant:4}Can Allocate Passive Skills from the Sorceress's starting point\n{variant:6}Can Allocate Passive Skills from the Warrior's starting point\n{variant:1}Can Allocate Passive Skills from the Mercenary's starting point\n{variant:5}Can Allocate Passive Skills from the Templar's starting point\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Voices",
+    "base_type": "Sapphire",
+    "slot": "jewel",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "2 Sinister Sockets",
+      "3 Sinister Sockets",
+      "4 Sinister Sockets"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1}Allocates 2 Sinister Jewel sockets",
+      "{variant:2}Allocates 3 Sinister Jewel sockets",
+      "{variant:3}Allocates 4 Sinister Jewel sockets",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Voices\nSapphire\nVariant: 2 Sinister Sockets\nVariant: 3 Sinister Sockets\nVariant: 4 Sinister Sockets\nLeague: Runes of Aldur\nLimited to: 1\n{variant:1}Allocates 2 Sinister Jewel sockets\n{variant:2}Allocates 3 Sinister Jewel sockets\n{variant:3}Allocates 4 Sinister Jewel sockets\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Heroic Tragedy",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Olroth, Origin of the Fall}",
+    "requires_level": 0,
+    "variants": [
+      "Vorana",
+      "Medved",
+      "Olroth"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Radius: Very Large",
+      "{variant:1}Remembrancing (100-8000) songworthy deeds by the line of Vorana",
+      "{variant:2}Remembrancing (100-8000) songworthy deeds by the line of Medved",
+      "{variant:3}Remembrancing (100-8000) songworthy deeds by the line of Olroth",
+      "Passives in radius are Conquered by the Kalguur",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Heroic Tragedy\nTimeless Jewel\nSource: Drops from unique{Olroth, Origin of the Fall}\nLimited to: 1 Historic\nVariant: Vorana\nVariant: Medved\nVariant: Olroth\nRadius: Very Large\n{variant:1}Remembrancing (100-8000) songworthy deeds by the line of Vorana\n{variant:2}Remembrancing (100-8000) songworthy deeds by the line of Medved\n{variant:3}Remembrancing (100-8000) songworthy deeds by the line of Olroth\nPassives in radius are Conquered by the Kalguur\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Undying Hate",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Vessel of Kulemak}",
+    "requires_level": 0,
+    "variants": [
+      "Amanamu",
+      "Kulemak",
+      "Kurgal",
+      "Tecrod",
+      "Ulaman"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Radius: Very Large",
+      "{variant:1}Glorifying the defilement of (100-8000) souls in tribute to Amanamu",
+      "{variant:2}Glorifying the defilement of (100-8000) souls in tribute to Kulemak",
+      "{variant:3}Glorifying the defilement of (100-8000) souls in tribute to Kurgal",
+      "{variant:4}Glorifying the defilement of (100-8000) souls in tribute to Tecrod",
+      "{variant:5}Glorifying the defilement of (100-8000) souls in tribute to Ulaman",
+      "Passives in radius are Conquered by the Abyssals",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Undying Hate\nTimeless Jewel\nSource: Drops from unique{Vessel of Kulemak}\nLimited to: 1 Historic\nVariant: Amanamu\nVariant: Kulemak\nVariant: Kurgal\nVariant: Tecrod\nVariant: Ulaman\nRadius: Very Large\n{variant:1}Glorifying the defilement of (100-8000) souls in tribute to Amanamu\n{variant:2}Glorifying the defilement of (100-8000) souls in tribute to Kulemak\n{variant:3}Glorifying the defilement of (100-8000) souls in tribute to Kurgal\n{variant:4}Glorifying the defilement of (100-8000) souls in tribute to Tecrod\n{variant:5}Glorifying the defilement of (100-8000) souls in tribute to Ulaman\nPassives in radius are Conquered by the Abyssals\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  }
+]

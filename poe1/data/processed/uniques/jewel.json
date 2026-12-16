@@ -1,0 +1,4464 @@
+[
+  {
+    "name": "Anatomical Knowledge",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "(6-8)% increased maximum Life",
+      "Adds 1 to Maximum Life per 3 Intelligence Allocated in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Anatomical Knowledge\nCobalt Jewel\nSource: No longer obtainable\nRadius: Large\n(6-8)% increased maximum Life\nAdds 1 to Maximum Life per 3 Intelligence Allocated in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Anima Stone",
+    "base_type": "Prismatic Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Vendor Recipe",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.23.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1}+1 to maximum number of Summoned Golems",
+      "+1 to maximum number of Summoned Golems if you have 3 Primordial Items Socketed or Equipped"
+    ],
+    "tags": [],
+    "raw_text": "The Anima Stone\nPrismatic Jewel\nVariant: Pre 3.23.0\nVariant: Current\nSource: Vendor Recipe\nLimited to: 1\n{variant:1}+1 to maximum number of Summoned Golems\n+1 to maximum number of Summoned Golems if you have 3 Primordial Items Socketed or Equipped",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Apex Mode",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "Drops from unique{The Unbreakable} in normal{Contract: Breaking the Unbreakable}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(20-25)% increased Spell Damage",
+      "Spells have 10% reduced Critical Strike Chance per Intensity",
+      "Spells which have gained Intensity Recently gain 1 Intensity every 0.5 Seconds"
+    ],
+    "tags": [],
+    "raw_text": "Apex Mode\nCobalt Jewel\nLeague: Heist\nSource: Drops from unique{The Unbreakable} in normal{Contract: Breaking the Unbreakable}\nLimited to: 1\n(20-25)% increased Spell Damage\nSpells have 10% reduced Critical Strike Chance per Intensity\nSpells which have gained Intensity Recently gain 1 Intensity every 0.5 Seconds",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Apparitions",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Minions have (5-10)% increased Movement Speed",
+      "Minions have +(2-5)% chance to Suppress Spell Damage"
+    ],
+    "tags": [],
+    "raw_text": "Apparitions\nViridian Jewel\nSource: No longer obtainable\nMinions have (5-10)% increased Movement Speed\nMinions have +(2-5)% chance to Suppress Spell Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Blue Dream",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Breach",
+    "source": "Drops in Chayula Breach or from unique{Chayula, Who Dreamt}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Upgrade: Upgrades to unique{The Blue Nightmare} using currency{Blessing of Chayula}",
+      "Radius: Large",
+      "{variant:1}Gain 5% of Lightning Damage as Extra Chaos Damage",
+      "{variant:2}Gain (6-10)% of Lightning Damage as Extra Chaos Damage",
+      "Passives granting Lightning Resistance or all Elemental Resistances in Radius",
+      "also grant an equal chance to gain a Power Charge on Kill"
+    ],
+    "tags": [],
+    "raw_text": "The Blue Dream\nCobalt Jewel\nVariant: Pre 3.21.0\nVariant: Current\nLeague: Breach\nSource: Drops in Chayula Breach or from unique{Chayula, Who Dreamt}\nUpgrade: Upgrades to unique{The Blue Nightmare} using currency{Blessing of Chayula}\nRadius: Large\n{variant:1}Gain 5% of Lightning Damage as Extra Chaos Damage\n{variant:2}Gain (6-10)% of Lightning Damage as Extra Chaos Damage\nPassives granting Lightning Resistance or all Elemental Resistances in Radius\nalso grant an equal chance to gain a Power Charge on Kill",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Blue Nightmare",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Breach",
+    "source": "Upgraded from unique{The Blue Dream} using currency{Blessing of Chayula}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Large",
+      "{variant:1}Gain 5% of Lightning Damage as Extra Chaos Damage",
+      "{variant:2}Gain (6-10)% of Lightning Damage as Extra Chaos Damage",
+      "{variant:1}Passives granting Lightning Resistance or all Elemental Resistances in Radius",
+      "{variant:1}also grant Chance to Block Spell Damage at 35% of its value",
+      "{variant:2}Passives granting Lightning Resistance or all Elemental Resistances in Radius",
+      "{variant:2}also grant Chance to Block Spell Damage at 50% of its value",
+      "{variant:1}Passives granting Lightning Resistance or all Elemental Resistances in Radius",
+      "{variant:1}also grant an equal chance to gain a Power Charge on Kill"
+    ],
+    "tags": [],
+    "raw_text": "The Blue Nightmare\nCobalt Jewel\nVariant: Pre 3.21.0\nVariant: Current\nLeague: Breach\nSource: Upgraded from unique{The Blue Dream} using currency{Blessing of Chayula}\nLimited to: 1\nRadius: Large\n{variant:1}Gain 5% of Lightning Damage as Extra Chaos Damage\n{variant:2}Gain (6-10)% of Lightning Damage as Extra Chaos Damage\n{variant:1}Passives granting Lightning Resistance or all Elemental Resistances in Radius\n{variant:1}also grant Chance to Block Spell Damage at 35% of its value\n{variant:2}Passives granting Lightning Resistance or all Elemental Resistances in Radius\n{variant:2}also grant Chance to Block Spell Damage at 50% of its value\n{variant:1}Passives granting Lightning Resistance or all Elemental Resistances in Radius\n{variant:1}also grant an equal chance to gain a Power Charge on Kill",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Brawn",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(4-6)% increased Strength",
+      "(4-6)% increased Dexterity",
+      "(10-15)% reduced Intelligence"
+    ],
+    "tags": [],
+    "raw_text": "Brawn\nCrimson Jewel\nSource: No longer obtainable\n(4-6)% increased Strength\n(4-6)% increased Dexterity\n(10-15)% reduced Intelligence",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Bloodnotch",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.28.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1}(40-60)% of Damage taken from Stunning Hits is Recovered as Life",
+      "{variant:2}(20-30)% of Damage taken from Stunning Hits is Recovered as Life"
+    ],
+    "tags": [],
+    "raw_text": "Bloodnotch\nCrimson Jewel\nVariant: Pre 3.28.0\nVariant: Current\nLimited to: 1\n{variant:1}(40-60)% of Damage taken from Stunning Hits is Recovered as Life\n{variant:2}(20-30)% of Damage taken from Stunning Hits is Recovered as Life",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Calamitous Visions",
+    "base_type": "Small Cluster Jewel",
+    "slot": "jewel",
+    "league": "Delirium",
+    "source": "Drops from unique Delirium bosses in maps",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Adds Lone Messenger"
+    ],
+    "tags": [],
+    "raw_text": "Calamitous Visions\nSmall Cluster Jewel\nLeague: Delirium\nSource: Drops from unique Delirium bosses in maps\nAdds Lone Messenger",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Cheap Construction",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "10% reduced Trap Duration",
+      "Can have up to 1 additional Trap placed at a time"
+    ],
+    "tags": [],
+    "raw_text": "Cheap Construction\nViridian Jewel\nSource: No longer obtainable\n10% reduced Trap Duration\nCan have up to 1 additional Trap placed at a time",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Cheap Construction",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(100-120)% increased Critical Strike Chance with Traps",
+      "Can have 5 fewer Traps placed at a time"
+    ],
+    "tags": [],
+    "raw_text": "Replica Cheap Construction\nViridian Jewel\nSource: No longer obtainable\nLeague: Heist\n(100-120)% increased Critical Strike Chance with Traps\nCan have 5 fewer Traps placed at a time",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Clear Mind",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(20-30)% increased Mana Regeneration Rate",
+      "(40-60)% increased Spell Damage while no Mana is Reserved"
+    ],
+    "tags": [],
+    "raw_text": "Clear Mind\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 1\n(20-30)% increased Mana Regeneration Rate\n(40-60)% increased Spell Damage while no Mana is Reserved",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Coated Shrapnel",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.8.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Small",
+      "{variant:1}Traps and Mines deal (3-5) to (10-15) additional Physical Damage",
+      "Traps and Mines have a 25% chance to Poison on Hit",
+      "{variant:2}Passive Skills in Radius also grant: Traps and Mines deal (2-3) to (4-6) added Physical Damage"
+    ],
+    "tags": [],
+    "raw_text": "Coated Shrapnel\nCrimson Jewel\nSource: No longer obtainable\nRadius: Small\nVariant: Pre 3.8.0\nVariant: Current\n{variant:1}Traps and Mines deal (3-5) to (10-15) additional Physical Damage\nTraps and Mines have a 25% chance to Poison on Hit\n{variant:2}Passive Skills in Radius also grant: Traps and Mines deal (2-3) to (4-6) added Physical Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Cold Steel",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "Increases and Reductions to Physical Damage in Radius are Transformed to apply to Cold Damage",
+      "Increases and Reductions to Cold Damage in Radius are Transformed to apply to Physical Damage"
+    ],
+    "tags": [],
+    "raw_text": "Cold Steel\nViridian Jewel\nSource: No longer obtainable\nRadius: Large\nIncreases and Reductions to Physical Damage in Radius are Transformed to apply to Cold Damage\nIncreases and Reductions to Cold Damage in Radius are Transformed to apply to Physical Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Dissolution of the Flesh",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{The Searing Exarch}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Removes all Energy Shield",
+      "Life that would be lost by taking Damage is instead Reserved",
+      "until you take no Damage to Life for 2 seconds",
+      "(20-30)% more Maximum Life"
+    ],
+    "tags": [],
+    "raw_text": "Dissolution of the Flesh\nCrimson Jewel\nSource: Drops from unique{The Searing Exarch}\nLimited to: 1\nRemoves all Energy Shield\nLife that would be lost by taking Damage is instead Reserved\nuntil you take no Damage to Life for 2 seconds\n(20-30)% more Maximum Life",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Divine Inferno",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "With at least 40 Strength in Radius, Combust is Disabled",
+      "With at least 40 Strength in Radius, Attacks Exerted by Infernal Cry deal (40-60)% more Damage with Ignite"
+    ],
+    "tags": [],
+    "raw_text": "Divine Inferno\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 1\nRadius: Medium\nWith at least 40 Strength in Radius, Combust is Disabled\nWith at least 40 Strength in Radius, Attacks Exerted by Infernal Cry deal (40-60)% more Damage with Ignite",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Eldritch Knowledge",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "5% increased Chaos Damage per 10 Intelligence from Allocated Passives in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Eldritch Knowledge\nCobalt Jewel\nSource: No longer obtainable\nRadius: Medium\n5% increased Chaos Damage per 10 Intelligence from Allocated Passives in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Endless Misery",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(7-10)% increased Elemental Damage",
+      "With at least 40 Intelligence in Radius, Discharge has 60% less Area of Effect",
+      "With at least 40 Intelligence in Radius, Discharge Cooldown is 250 ms",
+      "With at least 40 Intelligence in Radius, Discharge deals 60% less Damage"
+    ],
+    "tags": [],
+    "raw_text": "Endless Misery\nCobalt Jewel\nSource: No longer obtainable\nLeague: Heist\nLimited to: 1\nRadius: Medium\n(7-10)% increased Elemental Damage\nWith at least 40 Intelligence in Radius, Discharge has 60% less Area of Effect\nWith at least 40 Intelligence in Radius, Discharge Cooldown is 250 ms\nWith at least 40 Intelligence in Radius, Discharge deals 60% less Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Fireborn",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "Increases and Reductions to other Damage Types in Radius are Transformed to apply to Fire Damage"
+    ],
+    "tags": [],
+    "raw_text": "Fireborn\nCrimson Jewel\nSource: No longer obtainable\nRadius: Medium\nIncreases and Reductions to other Damage Types in Radius are Transformed to apply to Fire Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Fortified Legion",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Minions have (5-15)% increased maximum Life",
+      "Minions Recover 2% of their Life when they Block"
+    ],
+    "tags": [],
+    "raw_text": "Fortified Legion\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 1\nMinions have (5-15)% increased maximum Life\nMinions Recover 2% of their Life when they Block",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Fragile Bloom",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1}Regenerate 2% of Life per second",
+      "{variant:1}10% increased Damage taken",
+      "{variant:2}Maximum 10 Fragile Regrowth",
+      "{variant:2}0.7% of Life Regenerated per second per Fragile Regrowth",
+      "{variant:2}Lose all Fragile Regrowth when Hit",
+      "{variant:2}Gain 1 Fragile Regrowth each second"
+    ],
+    "tags": [],
+    "raw_text": "Fragile Bloom\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 1\nVariant: Pre 3.11.0\nVariant: Current\n{variant:1}Regenerate 2% of Life per second\n{variant:1}10% increased Damage taken\n{variant:2}Maximum 10 Fragile Regrowth\n{variant:2}0.7% of Life Regenerated per second per Fragile Regrowth\n{variant:2}Lose all Fragile Regrowth when Hit\n{variant:2}Gain 1 Fragile Regrowth each second",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Fragile Bloom",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Maximum 5 Fragile Regrowth",
+      "0.7% of Life Regenerated per second per Fragile Regrowth",
+      "Gain up to maximum Fragile Regrowth when Hit",
+      "Lose 1 Fragile Regrowth each second"
+    ],
+    "tags": [],
+    "raw_text": "Replica Fragile Bloom\nCrimson Jewel\nSource: No longer obtainable\nLeague: Heist\nLimited to: 1\nImplicits: 0\nMaximum 5 Fragile Regrowth\n0.7% of Life Regenerated per second per Fragile Regrowth\nGain up to maximum Fragile Regrowth when Hit\nLose 1 Fragile Regrowth each second",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "From Dust",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.8.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1}Summon 2 additional Skeletons with Summon Skeletons",
+      "{variant:2}Summon 4 additional Skeletons with Summon Skeletons",
+      "+1 second to Summon Skeleton Cooldown"
+    ],
+    "tags": [],
+    "raw_text": "From Dust\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 1\nVariant: Pre 3.8.0\nVariant: Current\nImplicits: 0\n{variant:1}Summon 2 additional Skeletons with Summon Skeletons\n{variant:2}Summon 4 additional Skeletons with Summon Skeletons\n+1 second to Summon Skeleton Cooldown",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Front Line",
+    "base_type": "Small Cluster Jewel",
+    "slot": "jewel",
+    "league": "Delirium",
+    "source": "Drops from unique Delirium bosses in maps",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Adds Veteran's Awareness"
+    ],
+    "tags": [],
+    "raw_text": "The Front Line\nSmall Cluster Jewel\nLeague: Delirium\nSource: Drops from unique Delirium bosses in maps\nAdds Veteran's Awareness",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Grand Spectrum",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops in The Lord's Labyrinth",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.10.0",
+      "Current - Crit Chance",
+      "Current - Minion Crit Multi",
+      "Current - Min Power Charge"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 3",
+      "{variant:1}Gain 15 Mana per Grand Spectrum",
+      "{variant:2}Gain 30 Mana per Grand Spectrum",
+      "{variant:3}25% increased Critical Strike Chance per Grand Spectrum",
+      "{variant:5}+1 to Minimum Power Charges per Grand Spectrum",
+      "{variant:4}Minions have +10% to Critical Strike Multiplier per Grand Spectrum"
+    ],
+    "tags": [],
+    "raw_text": "Grand Spectrum\nCobalt Jewel\nSource: Drops in The Lord's Labyrinth\nLimited to: 3\nVariant: Pre 3.0.0\nVariant: Pre 3.10.0\nVariant: Current - Crit Chance\nVariant: Current - Minion Crit Multi\nVariant: Current - Min Power Charge\n{variant:1}Gain 15 Mana per Grand Spectrum\n{variant:2}Gain 30 Mana per Grand Spectrum\n{variant:3}25% increased Critical Strike Chance per Grand Spectrum\n{variant:5}+1 to Minimum Power Charges per Grand Spectrum\n{variant:4}Minions have +10% to Critical Strike Multiplier per Grand Spectrum",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Grand Spectrum",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops in The Lord's Labyrinth",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.10.0",
+      "Current - Elemental Resistances",
+      "Current - Maximum Life",
+      "Current - Min Endurance Charge"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 3",
+      "{variant:1}Gain 75 Armour per Grand Spectrum",
+      "{variant:2}Gain 200 Armour per Grand Spectrum",
+      "{variant:3}+7% to all Elemental Resistances per Grand Spectrum",
+      "{variant:4}5% increased Maximum Life per Grand Spectrum",
+      "{variant:5}+1 to Minimum Endurance Charges per Grand Spectrum"
+    ],
+    "tags": [],
+    "raw_text": "Grand Spectrum\nCrimson Jewel\nSource: Drops in The Lord's Labyrinth\nLimited to: 3\nVariant: Pre 3.0.0\nVariant: Pre 3.10.0\nVariant: Current - Elemental Resistances\nVariant: Current - Maximum Life\nVariant: Current - Min Endurance Charge\n{variant:1}Gain 75 Armour per Grand Spectrum\n{variant:2}Gain 200 Armour per Grand Spectrum\n{variant:3}+7% to all Elemental Resistances per Grand Spectrum\n{variant:4}5% increased Maximum Life per Grand Spectrum\n{variant:5}+1 to Minimum Endurance Charges per Grand Spectrum",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Grand Spectrum",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops in The Lord's Labyrinth",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.5.0",
+      "Pre 3.0.0",
+      "Pre 3.10.0",
+      "Current - Elemental Damage",
+      "Current - Chance to avoid Ailments",
+      "Current - Min Frenzy Charge"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 3",
+      "{variant:5}12% chance to Avoid Elemental Ailments per Grand Spectrum",
+      "{variant:1}5% increased Elemental Damage per Grand Spectrum",
+      "{variant:2}4% increased Elemental Damage per Grand Spectrum",
+      "{variant:3}12% increased Elemental Damage per Grand Spectrum",
+      "{variant:4}15% increased Elemental Damage per Grand Spectrum",
+      "{variant:6}+1 to Minimum Frenzy Charges per Grand Spectrum"
+    ],
+    "tags": [],
+    "raw_text": "Grand Spectrum\nViridian Jewel\nSource: Drops in The Lord's Labyrinth\nLimited to: 3\nVariant: Pre 2.5.0\nVariant: Pre 3.0.0\nVariant: Pre 3.10.0\nVariant: Current - Elemental Damage\nVariant: Current - Chance to avoid Ailments\nVariant: Current - Min Frenzy Charge\n{variant:5}12% chance to Avoid Elemental Ailments per Grand Spectrum\n{variant:1}5% increased Elemental Damage per Grand Spectrum\n{variant:2}4% increased Elemental Damage per Grand Spectrum\n{variant:3}12% increased Elemental Damage per Grand Spectrum\n{variant:4}15% increased Elemental Damage per Grand Spectrum\n{variant:6}+1 to Minimum Frenzy Charges per Grand Spectrum",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Green Dream",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Breach",
+    "source": "Drops in Chayula Breach or from unique{Chayula, Who Dreamt}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Upgrade: Upgrades to unique{The Green Nightmare} using currency{Blessing of Chayula}",
+      "Radius: Large",
+      "{variant:1}Gain 5% of Cold Damage as Extra Chaos Damage",
+      "{variant:2}Gain (6-10)% of Cold Damage as Extra Chaos Damage",
+      "Passives granting Cold Resistance or all Elemental Resistances in Radius",
+      "also grant an equal chance to gain a Frenzy Charge on Kill"
+    ],
+    "tags": [],
+    "raw_text": "The Green Dream\nViridian Jewel\nVariant: Pre 3.21.0\nVariant: Current\nLeague: Breach\nSource: Drops in Chayula Breach or from unique{Chayula, Who Dreamt}\nUpgrade: Upgrades to unique{The Green Nightmare} using currency{Blessing of Chayula}\nRadius: Large\n{variant:1}Gain 5% of Cold Damage as Extra Chaos Damage\n{variant:2}Gain (6-10)% of Cold Damage as Extra Chaos Damage\nPassives granting Cold Resistance or all Elemental Resistances in Radius\nalso grant an equal chance to gain a Frenzy Charge on Kill",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Green Nightmare",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Breach",
+    "source": "Upgraded from unique{The Green Dream} using currency{Blessing of Chayula}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Large",
+      "{variant:1,2}Gain 5% of Cold Damage as Extra Chaos Damage",
+      "{variant:3}Gain (6-10)% of Cold Damage as Extra Chaos Damage",
+      "{variant:1,2}Passives granting Cold Resistance or all Elemental Resistances in Radius",
+      "{variant:1,2}also grant an equal chance to gain a Frenzy Charge on Kill",
+      "{variant:1}Passives granting Cold Resistance or all Elemental Resistances in Radius",
+      "{variant:1}also grant Chance to Suppress Spell Damage at 35% of its value",
+      "{variant:2}Passives granting Cold Resistance or all Elemental Resistances in Radius",
+      "{variant:2}also grant Chance to Suppress Spell Damage at 50% of its value",
+      "{variant:3}Passives granting Cold Resistance or all Elemental Resistances in Radius",
+      "{variant:3}also grant Chance to Suppress Spell Damage at 70% of its value"
+    ],
+    "tags": [],
+    "raw_text": "The Green Nightmare\nViridian Jewel\nVariant: Pre 3.16.0\nVariant: Pre 3.21.0\nVariant: Current\nLeague: Breach\nSource: Upgraded from unique{The Green Dream} using currency{Blessing of Chayula}\nLimited to: 1\nRadius: Large\n{variant:1,2}Gain 5% of Cold Damage as Extra Chaos Damage\n{variant:3}Gain (6-10)% of Cold Damage as Extra Chaos Damage\n{variant:1,2}Passives granting Cold Resistance or all Elemental Resistances in Radius\n{variant:1,2}also grant an equal chance to gain a Frenzy Charge on Kill\n{variant:1}Passives granting Cold Resistance or all Elemental Resistances in Radius\n{variant:1}also grant Chance to Suppress Spell Damage at 35% of its value\n{variant:2}Passives granting Cold Resistance or all Elemental Resistances in Radius\n{variant:2}also grant Chance to Suppress Spell Damage at 50% of its value\n{variant:3}Passives granting Cold Resistance or all Elemental Resistances in Radius\n{variant:3}also grant Chance to Suppress Spell Damage at 70% of its value",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Hair Trigger",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(15-25)% increased Trap Damage",
+      "{variant:1}(20-30)% increased Trap Trigger Area of Effect",
+      "{variant:2}(40-60)% increased Trap Trigger Area of Effect"
+    ],
+    "tags": [],
+    "raw_text": "Hair Trigger\nViridian Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Current\n(15-25)% increased Trap Damage\n{variant:1}(20-30)% increased Trap Trigger Area of Effect\n{variant:2}(40-60)% increased Trap Trigger Area of Effect",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Hotheaded",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1}(10-15)% increased Movement Speed while Ignited",
+      "{variant:2}(10-20)% increased Movement Speed while Ignited",
+      "{variant:2}(10-20)% increased Attack Speed while Ignited",
+      "{variant:2}(10-20)% increased Cast Speed while Ignited"
+    ],
+    "tags": [],
+    "raw_text": "Hotheaded\nViridian Jewel\nSource: No longer obtainable\nLimited to: 1\nVariant: Pre 3.11.0\nVariant: Current\n{variant:1}(10-15)% increased Movement Speed while Ignited\n{variant:2}(10-20)% increased Movement Speed while Ignited\n{variant:2}(10-20)% increased Attack Speed while Ignited\n{variant:2}(10-20)% increased Cast Speed while Ignited",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Hotheaded",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(10-20)% increased Attack Speed while Chilled",
+      "(10-20)% increased Cast Speed while Chilled",
+      "(10-20)% increased Movement Speed while Chilled"
+    ],
+    "tags": [],
+    "raw_text": "Replica Hotheaded\nViridian Jewel\nSource: No longer obtainable\nLeague: Heist\nLimited to: 1\n(10-20)% increased Attack Speed while Chilled\n(10-20)% increased Cast Speed while Chilled\n(10-20)% increased Movement Speed while Chilled",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Inspired Learning",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Small",
+      "With 4 Notables Allocated in Radius, When you Kill a Rare monster, you gain 1 of its Modifiers for 20 seconds"
+    ],
+    "tags": [],
+    "raw_text": "Inspired Learning\nCrimson Jewel\nRadius: Small\nWith 4 Notables Allocated in Radius, When you Kill a Rare monster, you gain 1 of its Modifiers for 20 seconds",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Interrogation",
+    "base_type": "Small Cluster Jewel",
+    "slot": "jewel",
+    "league": "Delirium",
+    "source": "Drops from unique Delirium bosses in maps",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Adds Secrets of Suffering"
+    ],
+    "tags": [],
+    "raw_text": "The Interrogation\nSmall Cluster Jewel\nLeague: Delirium\nSource: Drops from unique Delirium bosses in maps\nAdds Secrets of Suffering",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Intuitive Leap",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Small",
+      "Passive Skills in Radius can be Allocated without being connected to your tree",
+      "Passage"
+    ],
+    "tags": [],
+    "raw_text": "Intuitive Leap\nViridian Jewel\nRadius: Small\nPassive Skills in Radius can be Allocated without being connected to your tree\nPassage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Izaro's Turmoil",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(18-25)% increased Fire Damage",
+      "(18-25)% increased Cold Damage",
+      "2% chance to Ignite",
+      "2% chance to Freeze"
+    ],
+    "tags": [],
+    "raw_text": "Izaro's Turmoil\nCrimson Jewel\nSource: No longer obtainable\n(18-25)% increased Fire Damage\n(18-25)% increased Cold Damage\n2% chance to Ignite\n2% chance to Freeze",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Kitava's Teachings",
+    "base_type": "Small Cluster Jewel",
+    "slot": "jewel",
+    "league": "Delirium",
+    "source": "Drops from unique Delirium bosses in maps",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Adds Disciple of Kitava"
+    ],
+    "tags": [],
+    "raw_text": "Kitava's Teachings\nSmall Cluster Jewel\nLeague: Delirium\nSource: Drops from unique Delirium bosses in maps\nAdds Disciple of Kitava",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Light of Meaning",
+    "base_type": "Prismatic Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "King of The Mists",
+    "requires_level": 0,
+    "variants": [
+      "Life",
+      "Energy Shield",
+      "Mana",
+      "Armour",
+      "Evasion Rating",
+      "Attributes",
+      "Global Crit Chance",
+      "Physical Damage",
+      "Lightning Damage",
+      "Cold Damage",
+      "Fire Damage",
+      "Chaos Damage",
+      "Chaos Resistance"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Selected Variant: 1",
+      "Limited to: 1",
+      "Radius: Large",
+      "{variant:6}Passive Skills in Radius also grant +2 to all Attributes",
+      "{variant:13}Passive Skills in Radius also grant +4% to Chaos Resistance",
+      "{variant:1}Passive Skills in Radius also grant +5 to maximum Life",
+      "{variant:3}Passive Skills in Radius also grant +5 to maximum Mana",
+      "{variant:12}Passive Skills in Radius also grant 6% increased Chaos Damage",
+      "{variant:10}Passive Skills in Radius also grant 6% increased Cold Damage",
+      "{variant:7}Passive Skills in Radius also grant 5% increased Global Critical Strike Chance",
+      "{variant:5}Passive Skills in Radius also grant 7% increased Evasion Rating",
+      "{variant:11}Passive Skills in Radius also grant 6% increased Fire Damage",
+      "{variant:9}Passive Skills in Radius also grant 6% increased Lightning Damage",
+      "{variant:2}Passive Skills in Radius also grant 3% increased Energy Shield",
+      "{variant:8}Passive Skills in Radius also grant 6% increased Physical Damage",
+      "{variant:4}Passive Skills in Radius also grant 7% increased Armour"
+    ],
+    "tags": [],
+    "raw_text": "The Light of Meaning\nPrismatic Jewel\nVariant: Life\nVariant: Energy Shield\nVariant: Mana\nVariant: Armour\nVariant: Evasion Rating\nVariant: Attributes\nVariant: Global Crit Chance\nVariant: Physical Damage\nVariant: Lightning Damage\nVariant: Cold Damage\nVariant: Fire Damage\nVariant: Chaos Damage\nVariant: Chaos Resistance\nSelected Variant: 1\nSource: King of The Mists\nLimited to: 1\nRadius: Large\n{variant:6}Passive Skills in Radius also grant +2 to all Attributes\n{variant:13}Passive Skills in Radius also grant +4% to Chaos Resistance\n{variant:1}Passive Skills in Radius also grant +5 to maximum Life\n{variant:3}Passive Skills in Radius also grant +5 to maximum Mana\n{variant:12}Passive Skills in Radius also grant 6% increased Chaos Damage\n{variant:10}Passive Skills in Radius also grant 6% increased Cold Damage\n{variant:7}Passive Skills in Radius also grant 5% increased Global Critical Strike Chance\n{variant:5}Passive Skills in Radius also grant 7% increased Evasion Rating\n{variant:11}Passive Skills in Radius also grant 6% increased Fire Damage\n{variant:9}Passive Skills in Radius also grant 6% increased Lightning Damage\n{variant:2}Passive Skills in Radius also grant 3% increased Energy Shield\n{variant:8}Passive Skills in Radius also grant 6% increased Physical Damage\n{variant:4}Passive Skills in Radius also grant 7% increased Armour",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Lioneye's Fall",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "Melee and Melee Weapon Type modifiers in Radius are Transformed to Bow Modifiers"
+    ],
+    "tags": [],
+    "raw_text": "Lioneye's Fall\nViridian Jewel\nRadius: Medium\nMelee and Melee Weapon Type modifiers in Radius are Transformed to Bow Modifiers",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Lord of Steel",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Impale Chance (Pre 3.13.0)",
+      "Impale Overwhelm (Pre 3.13.0)",
+      "Impale Effect (Pre 3.13.0)",
+      "Impale Chance (Current)",
+      "Impale Overwhelm (Current)",
+      "Impale Effect (Current)"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:2,5}Impale Damage dealt to Enemies Impaled by you Overwhelms 10% Physical Damage Reduction",
+      "{variant:1,4}10% chance to Impale Enemies on Hit with Attacks",
+      "{variant:3,6}5% increased Impale Effect",
+      "{variant:1,3,4,6}Call of Steel deals Reflected Damage with (40-50)% increased Area of Effect",
+      "{variant:2,3,5,6}Call of Steel has (80-100)% increased Use Speed",
+      "{variant:1,2}Call of Steel causes (40-50)% increased Reflected Damage",
+      "{variant:4,5}Call of Steel causes (20-25)% increased Reflected Damage"
+    ],
+    "tags": [],
+    "raw_text": "Lord of Steel\nViridian Jewel\nSource: No longer obtainable\nLeague: Heist\nLimited to: 1\nVariant: Impale Chance (Pre 3.13.0)\nVariant: Impale Overwhelm (Pre 3.13.0)\nVariant: Impale Effect (Pre 3.13.0)\nVariant: Impale Chance (Current)\nVariant: Impale Overwhelm (Current)\nVariant: Impale Effect (Current)\n{variant:2,5}Impale Damage dealt to Enemies Impaled by you Overwhelms 10% Physical Damage Reduction\n{variant:1,4}10% chance to Impale Enemies on Hit with Attacks\n{variant:3,6}5% increased Impale Effect\n{variant:1,3,4,6}Call of Steel deals Reflected Damage with (40-50)% increased Area of Effect\n{variant:2,3,5,6}Call of Steel has (80-100)% increased Use Speed\n{variant:1,2}Call of Steel causes (40-50)% increased Reflected Damage\n{variant:4,5}Call of Steel causes (20-25)% increased Reflected Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Malicious Intent",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "5% chance to Gain Unholy Might for 4 seconds on Melee Kill"
+    ],
+    "tags": [],
+    "raw_text": "Malicious Intent\nCobalt Jewel\nSource: No longer obtainable\n5% chance to Gain Unholy Might for 4 seconds on Melee Kill",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Mantra of Flames",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Adds (3-5) to (8-12) Fire Attack Damage per Buff on you",
+      "Adds (2-3) to (5-8) Fire Spell Damage per Buff on you"
+    ],
+    "tags": [],
+    "raw_text": "Mantra of Flames\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 1\nAdds (3-5) to (8-12) Fire Attack Damage per Buff on you\nAdds (2-3) to (5-8) Fire Spell Damage per Buff on you",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Martial Artistry",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Small",
+      "{variant:1}(10-15)% increased Area of Effect while Unarmed",
+      "{variant:2}+(0.3-0.4) metres to Melee Strike Range with Unarmed Attacks",
+      "{variant:2}Passive Skills in Radius also grant: 1% increased Unarmed Attack Speed with Melee Skills"
+    ],
+    "tags": [],
+    "raw_text": "Martial Artistry\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 1\nVariant: Pre 3.11.0\nVariant: Current\nRadius: Small\n{variant:1}(10-15)% increased Area of Effect while Unarmed\n{variant:2}+(0.3-0.4) metres to Melee Strike Range with Unarmed Attacks\n{variant:2}Passive Skills in Radius also grant: 1% increased Unarmed Attack Speed with Melee Skills",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Melding of the Flesh",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{The Eater of Worlds}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "-(80-70)% to all Elemental Resistances",
+      "{variant:2}-(6-4)% to all maximum Elemental Resistances",
+      "Elemental Resistances are capped by your highest Maximum Elemental Resistance instead"
+    ],
+    "tags": [],
+    "raw_text": "Melding of the Flesh\nCobalt Jewel\nVariant: Pre 3.19.0\nVariant: Current\nSource: Drops from unique{The Eater of Worlds}\nLimited to: 1\n-(80-70)% to all Elemental Resistances\n{variant:2}-(6-4)% to all maximum Elemental Resistances\nElemental Resistances are capped by your highest Maximum Elemental Resistance instead",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Might in All Forms",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "Dexterity and Intelligence from passives in Radius count towards Strength Melee Damage bonus"
+    ],
+    "tags": [],
+    "raw_text": "Might in All Forms\nCrimson Jewel\nSource: No longer obtainable\nRadius: Medium\nDexterity and Intelligence from passives in Radius count towards Strength Melee Damage bonus",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Might of the Meek",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "50% increased Effect of non-Keystone Passive Skills in Radius",
+      "Notable Passive Skills in Radius grant nothing"
+    ],
+    "tags": [],
+    "raw_text": "Might of the Meek\nCrimson Jewel\nRadius: Large\n50% increased Effect of non-Keystone Passive Skills in Radius\nNotable Passive Skills in Radius grant nothing",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Immutable Force",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(500-1000)% increased Stun and Block Recovery"
+    ],
+    "tags": [],
+    "raw_text": "Immutable Force\nCrimson Jewel\nLimited to: 1\n(500-1000)% increased Stun and Block Recovery",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Firesong",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(10-15)% to Fire Resistance",
+      "Modifiers to Ignite Duration on you apply to all Elemental Ailments"
+    ],
+    "tags": [],
+    "raw_text": "Firesong\nCrimson Jewel\n+(10-15)% to Fire Resistance\nModifiers to Ignite Duration on you apply to all Elemental Ailments",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Stormshroud",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(10-15)% to Lightning Resistance",
+      "Modifiers to Chance to Avoid being Shocked apply to all Elemental Ailments"
+    ],
+    "tags": [],
+    "raw_text": "Stormshroud\nViridian Jewel\n+(10-15)% to Lightning Resistance\nModifiers to Chance to Avoid being Shocked apply to all Elemental Ailments",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Witchbane",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(5-15) to Intelligence",
+      "When you Kill an Enemy Cursed with a Non-Aura Hex, become Immune to",
+      "Curses for remaining Hex Duration"
+    ],
+    "tags": [],
+    "raw_text": "Witchbane\nCobalt Jewel\n+(5-15) to Intelligence\nWhen you Kill an Enemy Cursed with a Non-Aura Hex, become Immune to\nCurses for remaining Hex Duration",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Rational Doctrine",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Synthete Nightmare} in normal{The Cortex} (Uber)",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "You have Consecrated Ground around you while",
+      "stationary if Strength is your highest Attribute",
+      "25% chance to create Profane Ground on Critical",
+      "Strike if Intelligence is your highest Attribute",
+      "Effects of Consecrated Ground you create Linger for 4 seconds",
+      "Effects of Profane Ground you create Linger for 4 seconds"
+    ],
+    "tags": [],
+    "raw_text": "Rational Doctrine\nCobalt Jewel\nSource: Drops from unique{Synthete Nightmare} in normal{The Cortex} (Uber)\nYou have Consecrated Ground around you while\nstationary if Strength is your highest Attribute\n25% chance to create Profane Ground on Critical\nStrike if Intelligence is your highest Attribute\nEffects of Consecrated Ground you create Linger for 4 seconds\nEffects of Profane Ground you create Linger for 4 seconds",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Nadir Mode",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "Drops from unique{The Unbreakable} in normal{Contract: Breaking the Unbreakable}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.26",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Item Level: 82",
+      "(20-25)% increased Spell Damage",
+      "{variant:1}Spells have 30% increased Critical Strike Chance per Intensity",
+      "{variant:2}Spells have (30-50)% increased Critical Strike Chance per Intensity",
+      "Spells which have gained Intensity Recently lose 1 Intensity every 0.5 Seconds"
+    ],
+    "tags": [],
+    "raw_text": "Nadir Mode\nCobalt Jewel\nVariant: Pre 3.26\nVariant: Current\nLeague: Heist\nSource: Drops from unique{The Unbreakable} in normal{Contract: Breaking the Unbreakable}\nLimited to: 1\nItem Level: 82\n(20-25)% increased Spell Damage\n{variant:1}Spells have 30% increased Critical Strike Chance per Intensity\n{variant:2}Spells have (30-50)% increased Critical Strike Chance per Intensity\nSpells which have gained Intensity Recently lose 1 Intensity every 0.5 Seconds",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Natural Affinity",
+    "base_type": "Small Cluster Jewel",
+    "slot": "jewel",
+    "league": "Delirium",
+    "source": "Drops from unique Delirium bosses in maps",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Adds Nature's Patience"
+    ],
+    "tags": [],
+    "raw_text": "Natural Affinity\nSmall Cluster Jewel\nLeague: Delirium\nSource: Drops from unique Delirium bosses in maps\nAdds Nature's Patience",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "One With Nothing",
+    "base_type": "Small Cluster Jewel",
+    "slot": "jewel",
+    "league": "Delirium",
+    "source": "Drops from unique Delirium bosses in maps",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Adds Hollow Palm Technique"
+    ],
+    "tags": [],
+    "raw_text": "One With Nothing\nSmall Cluster Jewel\nLeague: Delirium\nSource: Drops from unique Delirium bosses in maps\nAdds Hollow Palm Technique",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Perandus Pact",
+    "base_type": "Prismatic Jewel",
+    "slot": "jewel",
+    "league": "Necropolis",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Life",
+      "Energy Shield",
+      "Mana",
+      "Armour",
+      "Evasion Rating",
+      "Attributes",
+      "Global Crit Chance",
+      "Physical Damage",
+      "Lightning Damage",
+      "Cold Damage",
+      "Fire Damage",
+      "Chaos Damage",
+      "Chaos Resistance"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Selected Variant: 1",
+      "Limited to: 1",
+      "Radius: Large",
+      "{variant:6}Passive Skills in Radius also grant +2 to all Attributes",
+      "{variant:13}Passive Skills in Radius also grant +4% to Chaos Resistance",
+      "{variant:1}Passive Skills in Radius also grant +5 to maximum Life",
+      "{variant:3}Passive Skills in Radius also grant +5 to maximum Mana",
+      "{variant:12}Passive Skills in Radius also grant 6% increased Chaos Damage",
+      "{variant:10}Passive Skills in Radius also grant 6% increased Cold Damage",
+      "{variant:7}Passive Skills in Radius also grant 5% increased Global Critical Strike Chance",
+      "{variant:5}Passive Skills in Radius also grant 7% increased Evasion Rating",
+      "{variant:11}Passive Skills in Radius also grant 6% increased Fire Damage",
+      "{variant:9}Passive Skills in Radius also grant 6% increased Lightning Damage",
+      "{variant:2}Passive Skills in Radius also grant 3% increased Energy Shield",
+      "{variant:8}Passive Skills in Radius also grant 6% increased Physical Damage",
+      "{variant:4}Passive Skills in Radius also grant 7% increased Armour"
+    ],
+    "tags": [],
+    "raw_text": "The Perandus Pact\nPrismatic Jewel\nVariant: Life\nVariant: Energy Shield\nVariant: Mana\nVariant: Armour\nVariant: Evasion Rating\nVariant: Attributes\nVariant: Global Crit Chance\nVariant: Physical Damage\nVariant: Lightning Damage\nVariant: Cold Damage\nVariant: Fire Damage\nVariant: Chaos Damage\nVariant: Chaos Resistance\nSelected Variant: 1\nLeague: Necropolis\nSource: No longer obtainable\nLimited to: 1\nRadius: Large\n{variant:6}Passive Skills in Radius also grant +2 to all Attributes\n{variant:13}Passive Skills in Radius also grant +4% to Chaos Resistance\n{variant:1}Passive Skills in Radius also grant +5 to maximum Life\n{variant:3}Passive Skills in Radius also grant +5 to maximum Mana\n{variant:12}Passive Skills in Radius also grant 6% increased Chaos Damage\n{variant:10}Passive Skills in Radius also grant 6% increased Cold Damage\n{variant:7}Passive Skills in Radius also grant 5% increased Global Critical Strike Chance\n{variant:5}Passive Skills in Radius also grant 7% increased Evasion Rating\n{variant:11}Passive Skills in Radius also grant 6% increased Fire Damage\n{variant:9}Passive Skills in Radius also grant 6% increased Lightning Damage\n{variant:2}Passive Skills in Radius also grant 3% increased Energy Shield\n{variant:8}Passive Skills in Radius also grant 6% increased Physical Damage\n{variant:4}Passive Skills in Radius also grant 7% increased Armour",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Primordial Eminence",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Golems have (16-20)% increased Attack and Cast Speed",
+      "30% increased Effect of Buffs granted by your Golems",
+      "Golems have +(800-1000) to Armour",
+      "Primordial"
+    ],
+    "tags": [],
+    "raw_text": "Primordial Eminence\nViridian Jewel\nGolems have (16-20)% increased Attack and Cast Speed\n30% increased Effect of Buffs granted by your Golems\nGolems have +(800-1000) to Armour\nPrimordial",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Primordial Harmony",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.3.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Golem Skills have (20-30)% increased Cooldown Recovery Rate",
+      "{variant:1}Summoned Golems have (10-15)% increased Cooldown Recovery Rate",
+      "{variant:2}Summoned Golems have (30-45)% increased Cooldown Recovery Rate",
+      "(16-20)% increased Golem Damage for each Type of Golem you have Summoned",
+      "Summoned Golems Regenerate 2% of their Life per second",
+      "Primordial"
+    ],
+    "tags": [],
+    "raw_text": "Primordial Harmony\nCobalt Jewel\nVariant: Pre 3.3.0\nVariant: Current\nGolem Skills have (20-30)% increased Cooldown Recovery Rate\n{variant:1}Summoned Golems have (10-15)% increased Cooldown Recovery Rate\n{variant:2}Summoned Golems have (30-45)% increased Cooldown Recovery Rate\n(16-20)% increased Golem Damage for each Type of Golem you have Summoned\nSummoned Golems Regenerate 2% of their Life per second\nPrimordial",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Primordial Might",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(25-30)% increased Damage if you Summoned a Golem in the past 8 seconds",
+      "Golems Summoned in the past 8 seconds deal (35-45)% increased Damage",
+      "Golems have (18-22)% increased Maximum Life",
+      "Primordial",
+      "Summoned Golems are Aggressive"
+    ],
+    "tags": [],
+    "raw_text": "Primordial Might\nCrimson Jewel\n(25-30)% increased Damage if you Summoned a Golem in the past 8 seconds\nGolems Summoned in the past 8 seconds deal (35-45)% increased Damage\nGolems have (18-22)% increased Maximum Life\nPrimordial\nSummoned Golems are Aggressive",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Primordial Might",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "-1 to maximum number of Summoned Golems",
+      "(25-30)% increased Damage if you Summoned a Golem in the past 8 seconds",
+      "Golems Summoned in the past 8 seconds deal (100-125)% increased Damage",
+      "Golems have (18-22)% increased Maximum Life",
+      "Primordial",
+      "Summoned Golems are Aggressive"
+    ],
+    "tags": [],
+    "raw_text": "Replica Primordial Might\nCrimson Jewel\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\n-1 to maximum number of Summoned Golems\n(25-30)% increased Damage if you Summoned a Golem in the past 8 seconds\nGolems Summoned in the past 8 seconds deal (100-125)% increased Damage\nGolems have (18-22)% increased Maximum Life\nPrimordial\nSummoned Golems are Aggressive",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Pugilist",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "1% increased Evasion Rating per 3 Dexterity Allocated in Radius",
+      "1% increased Claw Physical Damage per 3 Dexterity Allocated in Radius",
+      "1% increased Melee Physical Damage with Unarmed Attacks per 3 Dexterity Allocated in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Pugilist\nViridian Jewel\nSource: No longer obtainable\nRadius: Large\n1% increased Evasion Rating per 3 Dexterity Allocated in Radius\n1% increased Claw Physical Damage per 3 Dexterity Allocated in Radius\n1% increased Melee Physical Damage with Unarmed Attacks per 3 Dexterity Allocated in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Pure Talent",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "While your Passive Skill Tree connects to a class' starting location, you gain:",
+      "{variant:1}Marauder: Melee Skills have 15% increased Area of Effect",
+      "{variant:2}Marauder: Melee Skills have 25% increased Area of Effect",
+      "Duelist: 1% of Attack Damage Leeched as Life",
+      "Ranger: 7% increased Movement Speed",
+      "Shadow: +0.5% to Critical Strike Chance",
+      "Witch: 0.5% of Mana Regenerated per second",
+      "Templar: Damage Penetrates 5% Elemental Resistances",
+      "Scion: +25 to All Attributes"
+    ],
+    "tags": [],
+    "raw_text": "Pure Talent\nViridian Jewel\nVariant: Pre 3.20.0\nVariant: Current\nLimited to: 1\nWhile your Passive Skill Tree connects to a class' starting location, you gain:\n{variant:1}Marauder: Melee Skills have 15% increased Area of Effect\n{variant:2}Marauder: Melee Skills have 25% increased Area of Effect\nDuelist: 1% of Attack Damage Leeched as Life\nRanger: 7% increased Movement Speed\nShadow: +0.5% to Critical Strike Chance\nWitch: 0.5% of Mana Regenerated per second\nTemplar: Damage Penetrates 5% Elemental Resistances\nScion: +25 to All Attributes",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Pure Talent",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "While your Passive Skill Tree connects to a class' starting location, you gain:",
+      "Marauder: 1% of Life Regenerated per second",
+      "Duelist: +2 to Melee Strike Range",
+      "Ranger: 20% increased Flask Charges gained",
+      "Shadow: 12% increased Attack and Cast Speed",
+      "Witch: 20% increased Skill Effect Duration",
+      "Templar: +4% Chance to Block Attack and Spell Damage",
+      "Scion: 30% increased Damage"
+    ],
+    "tags": [],
+    "raw_text": "Replica Pure Talent\nViridian Jewel\nSource: No longer obtainable\nLeague: Heist\nLimited to: 1\nWhile your Passive Skill Tree connects to a class' starting location, you gain:\nMarauder: 1% of Life Regenerated per second\nDuelist: +2 to Melee Strike Range\nRanger: 20% increased Flask Charges gained\nShadow: 12% increased Attack and Cast Speed\nWitch: 20% increased Skill Effect Duration\nTemplar: +4% Chance to Block Attack and Spell Damage\nScion: 30% increased Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Reckless Defence",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}+(2-4)% Chance to Block Attack Damage",
+      "{variant:2}+(2-6)% Chance to Block Attack Damage",
+      "{variant:1}+(2-4)% Chance to Block Spell Damage",
+      "{variant:2}+(2-6)% Chance to Block Spell Damage",
+      "+10% chance to be Frozen, Shocked and Ignited"
+    ],
+    "tags": [],
+    "raw_text": "Replica Reckless Defence\nCobalt Jewel\nVariant: Pre 3.25.0\nVariant: Current\nLeague: Heist\n{variant:1}+(2-4)% Chance to Block Attack Damage\n{variant:2}+(2-6)% Chance to Block Attack Damage\n{variant:1}+(2-4)% Chance to Block Spell Damage\n{variant:2}+(2-6)% Chance to Block Spell Damage\n+10% chance to be Frozen, Shocked and Ignited",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Red Dream",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Breach",
+    "source": "Drops in Chayula Breach or from unique{Chayula, Who Dreamt}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Upgrade: Upgrades to unique{The Red Nightmare} using currency{Blessing of Chayula}",
+      "Radius: Large",
+      "{variant:1}Gain 5% of Fire Damage as Extra Chaos Damage",
+      "{variant:2}Gain (6-10)% of Fire Damage as Extra Chaos Damage",
+      "Passives granting Fire Resistance or all Elemental Resistances in Radius",
+      "also grant an equal chance to gain an Endurance Charge on Kill"
+    ],
+    "tags": [],
+    "raw_text": "The Red Dream\nCrimson Jewel\nLeague: Breach\nSource: Drops in Chayula Breach or from unique{Chayula, Who Dreamt}\nUpgrade: Upgrades to unique{The Red Nightmare} using currency{Blessing of Chayula}\nRadius: Large\nVariant: Pre 3.21.0\nVariant: Current\n{variant:1}Gain 5% of Fire Damage as Extra Chaos Damage\n{variant:2}Gain (6-10)% of Fire Damage as Extra Chaos Damage\nPassives granting Fire Resistance or all Elemental Resistances in Radius\nalso grant an equal chance to gain an Endurance Charge on Kill",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Red Nightmare",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Breach",
+    "source": "Upgraded from unique{The Red Dream} using currency{Blessing of Chayula}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Large",
+      "{variant:1}Gain 5% of Fire Damage as Extra Chaos Damage",
+      "{variant:2}Gain (6-10)% of Fire Damage as Extra Chaos Damage",
+      "{variant:1}Passives granting Fire Resistance or all Elemental Resistances in Radius",
+      "{variant:1}also grant Chance to Block Attack Damage at 35% of its value",
+      "{variant:2}Passives granting Fire Resistance or all Elemental Resistances in Radius",
+      "{variant:2}also grant Chance to Block Attack Damage at 50% of its value",
+      "{variant:1}Passives granting Fire Resistance or all Elemental Resistances in Radius",
+      "{variant:1}also grant an equal chance to gain an Endurance Charge on Kill"
+    ],
+    "tags": [],
+    "raw_text": "The Red Nightmare\nCrimson Jewel\nLeague: Breach\nSource: Upgraded from unique{The Red Dream} using currency{Blessing of Chayula}\nLimited to: 1\nRadius: Large\nVariant: Pre 3.21.0\nVariant: Current\n{variant:1}Gain 5% of Fire Damage as Extra Chaos Damage\n{variant:2}Gain (6-10)% of Fire Damage as Extra Chaos Damage\n{variant:1}Passives granting Fire Resistance or all Elemental Resistances in Radius\n{variant:1}also grant Chance to Block Attack Damage at 35% of its value\n{variant:2}Passives granting Fire Resistance or all Elemental Resistances in Radius\n{variant:2}also grant Chance to Block Attack Damage at 50% of its value\n{variant:1}Passives granting Fire Resistance or all Elemental Resistances in Radius\n{variant:1}also grant an equal chance to gain an Endurance Charge on Kill",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Siege",
+    "base_type": "Small Cluster Jewel",
+    "slot": "jewel",
+    "league": "Delirium",
+    "source": "Drops from unique Delirium bosses in maps",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Adds Kineticism"
+    ],
+    "tags": [],
+    "raw_text": "The Siege\nSmall Cluster Jewel\nLeague: Delirium\nSource: Drops from unique Delirium bosses in maps\nAdds Kineticism",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Spire of Stone",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Large",
+      "3% increased Totem Life per 10 Strength Allocated in Radius",
+      "Totems cannot be Stunned"
+    ],
+    "tags": [],
+    "raw_text": "Spire of Stone\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 1\nRadius: Large\n3% increased Totem Life per 10 Strength Allocated in Radius\nTotems cannot be Stunned",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Static Electricity",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "Adds 1 to 2 Lightning Damage to Attacks",
+      "Adds 1 maximum Lightning Damage to Attacks per 1 Dexterity Allocated in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Static Electricity\nViridian Jewel\nSource: No longer obtainable\nRadius: Large\nAdds 1 to 2 Lightning Damage to Attacks\nAdds 1 maximum Lightning Damage to Attacks per 1 Dexterity Allocated in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Tempered Flesh",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Incursion",
+    "source": "Drops from unique{The Vaal Omnitect}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.8.0",
+      "Pre 3.10.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Upgrade: Upgrades to unique{Transcendent Flesh} via currency{Vial of Transcendence}",
+      "Radius: Medium",
+      "-1 Strength per 1 Strength on Allocated Passives in Radius",
+      "{variant:1}+5% to Critical Strike Multiplier per 10 Strength on Unallocated Passives in Radius",
+      "{variant:2}+7% to Critical Strike Multiplier per 10 Strength on Unallocated Passives in Radius",
+      "{variant:3}2% increased Life Recovery Rate per 10 Strength on Allocated Passives in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Tempered Flesh\nCrimson Jewel\nLeague: Incursion\nSource: Drops from unique{The Vaal Omnitect}\nUpgrade: Upgrades to unique{Transcendent Flesh} via currency{Vial of Transcendence}\nVariant: Pre 3.8.0\nVariant: Pre 3.10.0\nVariant: Current\nRadius: Medium\n-1 Strength per 1 Strength on Allocated Passives in Radius\n{variant:1}+5% to Critical Strike Multiplier per 10 Strength on Unallocated Passives in Radius\n{variant:2}+7% to Critical Strike Multiplier per 10 Strength on Unallocated Passives in Radius\n{variant:3}2% increased Life Recovery Rate per 10 Strength on Allocated Passives in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Transcendent Flesh",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Incursion",
+    "source": "Upgraded from unique{Tempered Flesh} via currency{Vial of Transcendence}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.8.0",
+      "Pre 3.10.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "-1 Strength per 1 Strength on Allocated Passives in Radius",
+      "{variant:1,2}1% additional Physical Damage Reduction per 10 Strength on Allocated Passives in Radius",
+      "{variant:2,3}+7% to Critical Strike Multiplier per 10 Strength on Unallocated Passives in Radius",
+      "{variant:1}+5% to Critical Strike Multiplier per 10 Strength on Unallocated Passives in Radius",
+      "{variant:3}3% increased Life Recovery Rate per 10 Strength on Allocated Passives in Radius",
+      "{variant:3}2% reduced Life Recovery Rate per 10 Strength on Unallocated Passives in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Transcendent Flesh\nCrimson Jewel\nLeague: Incursion\nSource: Upgraded from unique{Tempered Flesh} via currency{Vial of Transcendence}\nVariant: Pre 3.8.0\nVariant: Pre 3.10.0\nVariant: Current\nRadius: Medium\n-1 Strength per 1 Strength on Allocated Passives in Radius\n{variant:1,2}1% additional Physical Damage Reduction per 10 Strength on Allocated Passives in Radius\n{variant:2,3}+7% to Critical Strike Multiplier per 10 Strength on Unallocated Passives in Radius\n{variant:1}+5% to Critical Strike Multiplier per 10 Strength on Unallocated Passives in Radius\n{variant:3}3% increased Life Recovery Rate per 10 Strength on Allocated Passives in Radius\n{variant:3}2% reduced Life Recovery Rate per 10 Strength on Unallocated Passives in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Tempered Mind",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Incursion",
+    "source": "Drops from unique{The Vaal Omnitect}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.8.0",
+      "Pre 3.10.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Upgrade: Upgrades to unique{Transcendent Mind} via currency{Vial of Transcendence}",
+      "Radius: Medium",
+      "-1 Intelligence per 1 Intelligence on Allocated Passives in Radius",
+      "{variant:1}+100 to Accuracy Rating per 10 Intelligence on Unallocated Passives in Radius",
+      "{variant:2}+125 to Accuracy Rating per 10 Intelligence on Unallocated Passives in Radius",
+      "{variant:3}2% increased Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Tempered Mind\nCobalt Jewel\nLeague: Incursion\nSource: Drops from unique{The Vaal Omnitect}\nUpgrade: Upgrades to unique{Transcendent Mind} via currency{Vial of Transcendence}\nVariant: Pre 3.8.0\nVariant: Pre 3.10.0\nVariant: Current\nRadius: Medium\n-1 Intelligence per 1 Intelligence on Allocated Passives in Radius\n{variant:1}+100 to Accuracy Rating per 10 Intelligence on Unallocated Passives in Radius\n{variant:2}+125 to Accuracy Rating per 10 Intelligence on Unallocated Passives in Radius\n{variant:3}2% increased Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Transcendent Mind",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Incursion",
+    "source": "Upgraded from unique{Tempered Mind} via currency{Vial of Transcendence}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.8.0",
+      "Pre 3.10.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "-1 Intelligence per 1 Intelligence on Allocated Passives in Radius",
+      "{variant:1,2}Regenerate 0.4% of Energy Shield per Second for",
+      "{variant:1,2}every 10 Intelligence on Allocated Passives in Radius",
+      "{variant:1}+100 to Accuracy Rating per 10 Intelligence on Unallocated Passives in Radius",
+      "{variant:2}+125 to Accuracy Rating per 10 Intelligence on Unallocated Passives in Radius",
+      "{variant:3}+3% to Damage over Time Multiplier per 10 Intelligence on Unallocated Passives in Radius",
+      "{variant:3}3% increased Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius",
+      "{variant:3}2% reduced Mana Recovery Rate per 10 Intelligence on Unallocated Passives in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Transcendent Mind\nCobalt Jewel\nLeague: Incursion\nSource: Upgraded from unique{Tempered Mind} via currency{Vial of Transcendence}\nVariant: Pre 3.8.0\nVariant: Pre 3.10.0\nVariant: Current\nRadius: Medium\n-1 Intelligence per 1 Intelligence on Allocated Passives in Radius\n{variant:1,2}Regenerate 0.4% of Energy Shield per Second for\n{variant:1,2}every 10 Intelligence on Allocated Passives in Radius\n{variant:1}+100 to Accuracy Rating per 10 Intelligence on Unallocated Passives in Radius\n{variant:2}+125 to Accuracy Rating per 10 Intelligence on Unallocated Passives in Radius\n{variant:3}+3% to Damage over Time Multiplier per 10 Intelligence on Unallocated Passives in Radius\n{variant:3}3% increased Mana Recovery Rate per 10 Intelligence on Allocated Passives in Radius\n{variant:3}2% reduced Mana Recovery Rate per 10 Intelligence on Unallocated Passives in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Tempered Spirit",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Incursion",
+    "source": "Drops from unique{The Vaal Omnitect}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.10.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Upgrade: Upgrades to unique{Transcendent Spirit} via currency{Vial of Transcendence}",
+      "Radius: Medium",
+      "-1 Dexterity per 1 Dexterity on Allocated Passives in Radius",
+      "{variant:2}2% increased Movement Speed per 10 Dexterity on Allocated Passives in Radius",
+      "{variant:1}+15 to Maximum Mana per 10 Dexterity on Unallocated Passives in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Tempered Spirit\nViridian Jewel\nLeague: Incursion\nSource: Drops from unique{The Vaal Omnitect}\nUpgrade: Upgrades to unique{Transcendent Spirit} via currency{Vial of Transcendence}\nVariant: Pre 3.10.0\nVariant: Current\nRadius: Medium\n-1 Dexterity per 1 Dexterity on Allocated Passives in Radius\n{variant:2}2% increased Movement Speed per 10 Dexterity on Allocated Passives in Radius\n{variant:1}+15 to Maximum Mana per 10 Dexterity on Unallocated Passives in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Transcendent Spirit",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Incursion",
+    "source": "Upgraded from unique{Tempered Spirit} via currency{Vial of Transcendence}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.10.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "-1 Dexterity per 1 Dexterity on Allocated Passives in Radius",
+      "{variant:1}2% increased Movement Speed per 10 Dexterity on Allocated Passives in Radius",
+      "{variant:2}3% increased Movement Speed per 10 Dexterity on Allocated Passives in Radius",
+      "{variant:1}+15 to Maximum Mana per 10 Dexterity on Unallocated Passives in Radius",
+      "{variant:2}+125 to Accuracy Rating per 10 Dexterity on Unallocated Passives in Radius",
+      "{variant:2}2% reduced Movement Speed per 10 Dexterity on Unallocated Passives in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Transcendent Spirit\nViridian Jewel\nLeague: Incursion\nSource: Upgraded from unique{Tempered Spirit} via currency{Vial of Transcendence}\nVariant: Pre 3.10.0\nVariant: Current\nRadius: Medium\n-1 Dexterity per 1 Dexterity on Allocated Passives in Radius\n{variant:1}2% increased Movement Speed per 10 Dexterity on Allocated Passives in Radius\n{variant:2}3% increased Movement Speed per 10 Dexterity on Allocated Passives in Radius\n{variant:1}+15 to Maximum Mana per 10 Dexterity on Unallocated Passives in Radius\n{variant:2}+125 to Accuracy Rating per 10 Dexterity on Unallocated Passives in Radius\n{variant:2}2% reduced Movement Speed per 10 Dexterity on Unallocated Passives in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Thread of Hope",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Sirus, Awakener of Worlds}",
+    "requires_level": 0,
+    "variants": [
+      "Small Ring",
+      "Medium Ring",
+      "Large Ring",
+      "Very Large Ring",
+      "Massive Ring (Uber)"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Variable",
+      "{variant:1}Only affects Passives in Small Ring",
+      "{variant:5}Only affects Passives in Massive Ring",
+      "Passive Skills in Radius can be Allocated without being connected to your tree",
+      "Passage",
+      "-(20-10)% to all Elemental Resistances",
+      "{variant:2}Only affects Passives in Medium Ring",
+      "{variant:3}Only affects Passives in Large Ring",
+      "{variant:4}Only affects Passives in Very Large Ring"
+    ],
+    "tags": [],
+    "raw_text": "Thread of Hope\nCrimson Jewel\nSource: Drops from unique{Sirus, Awakener of Worlds}\nVariant: Small Ring\nVariant: Medium Ring\nVariant: Large Ring\nVariant: Very Large Ring\nVariant: Massive Ring (Uber)\nRadius: Variable\nImplicits: 0\n{variant:1}Only affects Passives in Small Ring\n{variant:5}Only affects Passives in Massive Ring\nPassive Skills in Radius can be Allocated without being connected to your tree\nPassage\n-(20-10)% to all Elemental Resistances\n{variant:2}Only affects Passives in Medium Ring\n{variant:3}Only affects Passives in Large Ring\n{variant:4}Only affects Passives in Very Large Ring",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Unnatural Instinct",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Small",
+      "Allocated Small Passive Skills in Radius grant nothing",
+      "Grants all bonuses of Unallocated Small Passive Skills in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Unnatural Instinct\nViridian Jewel\nLimited to: 1\nRadius: Small\nAllocated Small Passive Skills in Radius grant nothing\nGrants all bonuses of Unallocated Small Passive Skills in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Unstable Payload",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(8-12)% Chance for Traps to Trigger an additional time"
+    ],
+    "tags": [],
+    "raw_text": "Unstable Payload\nCobalt Jewel\nSource: No longer obtainable\n(8-12)% Chance for Traps to Trigger an additional time",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Unstable Payload",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Recover (20-30) Life when your Trap is triggered by an Enemy"
+    ],
+    "tags": [],
+    "raw_text": "Replica Unstable Payload\nCobalt Jewel\nSource: No longer obtainable\nLeague: Heist\nImplicits: 0\nRecover (20-30) Life when your Trap is triggered by an Enemy",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Voices",
+    "base_type": "Large Cluster Jewel",
+    "slot": "jewel",
+    "league": "Delirium",
+    "source": "Drops from the Simulacrum Encounter",
+    "requires_level": 0,
+    "variants": [
+      "Adds 1 Small Passive Skill",
+      "Adds 3 Small Passive Skills",
+      "Adds 5 Small Passive Skills",
+      "Adds 7 Small Passive Skills"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Adds 3 Jewel Socket Passive Skills",
+      "{variant:1}Adds 1 Small Passive Skill which grants nothing",
+      "{variant:2}Adds 3 Small Passive Skills which grant nothing",
+      "{variant:3}Adds 5 Small Passive Skills which grant nothing",
+      "{variant:4}Adds 7 Small Passive Skills which grant nothing"
+    ],
+    "tags": [],
+    "raw_text": "Voices\nLarge Cluster Jewel\nLeague: Delirium\nSource: Drops from the Simulacrum Encounter\nVariant: Adds 1 Small Passive Skill\nVariant: Adds 3 Small Passive Skills\nVariant: Adds 5 Small Passive Skills\nVariant: Adds 7 Small Passive Skills\nAdds 3 Jewel Socket Passive Skills\n{variant:1}Adds 1 Small Passive Skill which grants nothing\n{variant:2}Adds 3 Small Passive Skills which grant nothing\n{variant:3}Adds 5 Small Passive Skills which grant nothing\n{variant:4}Adds 7 Small Passive Skills which grant nothing",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Split Personality",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Delirium",
+    "source": "Drops from the Simulacrum Encounter",
+    "requires_level": 0,
+    "variants": [
+      "Strength",
+      "Dexterity",
+      "Intelligence",
+      "Life",
+      "Mana",
+      "Energy Shield",
+      "Armour",
+      "Evasion Rating",
+      "Accuracy Rating"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Has Alt Variant: true",
+      "Limited to: 2",
+      "This Jewel's Socket has 25% increased effect per Allocated Passive Skill between",
+      "it and your Class' starting location",
+      "{variant:1}+5 to Strength",
+      "{variant:2}+5 to Dexterity",
+      "{variant:3}+5 to Intelligence",
+      "{variant:9}+40 to Accuracy Rating",
+      "{variant:7}+40 to Armour",
+      "{variant:8}+40 to Evasion Rating",
+      "{variant:6}+5 to maximum Energy Shield",
+      "{variant:4}+5 to maximum Life",
+      "{variant:5}+5 to maximum Mana",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Split Personality\nCrimson Jewel\nLeague: Delirium\nSource: Drops from the Simulacrum Encounter\nHas Alt Variant: true\nVariant: Strength\nVariant: Dexterity\nVariant: Intelligence\nVariant: Life\nVariant: Mana\nVariant: Energy Shield\nVariant: Armour\nVariant: Evasion Rating\nVariant: Accuracy Rating\nLimited to: 2\nThis Jewel's Socket has 25% increased effect per Allocated Passive Skill between\nit and your Class' starting location\n{variant:1}+5 to Strength\n{variant:2}+5 to Dexterity\n{variant:3}+5 to Intelligence\n{variant:9}+40 to Accuracy Rating\n{variant:7}+40 to Armour\n{variant:8}+40 to Evasion Rating\n{variant:6}+5 to maximum Energy Shield\n{variant:4}+5 to maximum Life\n{variant:5}+5 to maximum Mana\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Warrior's Tale",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Ancestor",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "100% increased effect of Tattoos in Radius"
+    ],
+    "tags": [],
+    "raw_text": "Warrior's Tale\nCrimson Jewel\nLeague: Ancestor\nSource: No longer obtainable\nLimited to: 1\nRadius: Medium\n100% increased effect of Tattoos in Radius",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Amanamu's Gaze",
+    "base_type": "Ghastly Eye Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Abyssal Liches} in normal{Abyssal Depths}",
+    "requires_level": 40,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(5-10) to all Attributes",
+      "Minions have +6% to Damage over Time Multiplier per",
+      "Ghastly Eye Jewel affecting you, up to a maximum of +30%"
+    ],
+    "tags": [],
+    "raw_text": "Amanamu's Gaze\nGhastly Eye Jewel\nSource: Drops from unique{Abyssal Liches} in normal{Abyssal Depths}\nRequires Level 40\n+(5-10) to all Attributes\nMinions have +6% to Damage over Time Multiplier per\nGhastly Eye Jewel affecting you, up to a maximum of +30%",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Kurgal's Gaze",
+    "base_type": "Hypnotic Eye Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Abyssal Liches} in normal{Abyssal Depths}",
+    "requires_level": 40,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(10-20) to Intelligence",
+      "8% increased Effect of Arcane Surge on you per",
+      "Hypnotic Eye Jewel affecting you, up to a maximum of 40%"
+    ],
+    "tags": [],
+    "raw_text": "Kurgal's Gaze\nHypnotic Eye Jewel\nSource: Drops from unique{Abyssal Liches} in normal{Abyssal Depths}\nRequires Level 40\n+(10-20) to Intelligence\n8% increased Effect of Arcane Surge on you per\nHypnotic Eye Jewel affecting you, up to a maximum of 40%",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Tecrod's Gaze",
+    "base_type": "Murderous Eye Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Abyssal Liches} in normal{Abyssal Depths}",
+    "requires_level": 40,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+(10-20) to Strength",
+      "{variant:1}20% increased Main Hand Critical Strike Chance per",
+      "{variant:1}Murderous Eye Jewel affecting you, up to a maximum of 200%",
+      "{variant:2}40% increased Main Hand Critical Strike Chance per",
+      "{variant:2}Murderous Eye Jewel affecting you, up to a maximum of 200%",
+      "{variant:1}+10% to Off Hand Critical Strike Multiplier per",
+      "{variant:1}Murderous Eye Jewel affecting you, up to a maximum of +100%",
+      "{variant:2}+20% to Off Hand Critical Strike Multiplier per",
+      "{variant:2}Murderous Eye Jewel affecting you, up to a maximum of +100%"
+    ],
+    "tags": [],
+    "raw_text": "Tecrod's Gaze\nMurderous Eye Jewel\nSource: Drops from unique{Abyssal Liches} in normal{Abyssal Depths}\nVariant: Pre 3.21.0\nVariant: Current\nRequires Level 40\n+(10-20) to Strength\n{variant:1}20% increased Main Hand Critical Strike Chance per\n{variant:1}Murderous Eye Jewel affecting you, up to a maximum of 200%\n{variant:2}40% increased Main Hand Critical Strike Chance per\n{variant:2}Murderous Eye Jewel affecting you, up to a maximum of 200%\n{variant:1}+10% to Off Hand Critical Strike Multiplier per\n{variant:1}Murderous Eye Jewel affecting you, up to a maximum of +100%\n{variant:2}+20% to Off Hand Critical Strike Multiplier per\n{variant:2}Murderous Eye Jewel affecting you, up to a maximum of +100%",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Ulaman's Gaze",
+    "base_type": "Searching Eye Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops from unique{Abyssal Liches} in normal{Abyssal Depths}",
+    "requires_level": 40,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(10-20) to Dexterity",
+      "Projectiles have 4% chance to be able to Chain when colliding with terrain per",
+      "Searching Eye Jewel affecting you, up to a maximum of 20%"
+    ],
+    "tags": [],
+    "raw_text": "Ulaman's Gaze\nSearching Eye Jewel\nSource: Drops from unique{Abyssal Liches} in normal{Abyssal Depths}\nRequires Level 40\n+(10-20) to Dexterity\nProjectiles have 4% chance to be able to Chain when colliding with terrain per\nSearching Eye Jewel affecting you, up to a maximum of 20%",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Combat Focus",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Vendor Recipe",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "{variant:2}(10-15)% increased Elemental Damage",
+      "{variant:1}(10-15)% increased Elemental Damage with Attack Skills",
+      "With 40 total Strength and Intelligence in Radius, Prismatic Skills deal 50% less Cold Damage",
+      "With 40 total Strength and Intelligence in Radius, Prismatic Skills cannot choose Cold"
+    ],
+    "tags": [],
+    "raw_text": "Combat Focus\nCrimson Jewel\nSource: Vendor Recipe\nLimited to: 2\nVariant: Pre 3.21.0\nVariant: Current\nRadius: Medium\n{variant:2}(10-15)% increased Elemental Damage\n{variant:1}(10-15)% increased Elemental Damage with Attack Skills\nWith 40 total Strength and Intelligence in Radius, Prismatic Skills deal 50% less Cold Damage\nWith 40 total Strength and Intelligence in Radius, Prismatic Skills cannot choose Cold",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Combat Focus",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Vendor Recipe",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "{variant:2}(10-15)% increased Elemental Damage",
+      "{variant:1}(10-15)% increased Elemental Damage with Attack Skills",
+      "With 40 total Intelligence and Dexterity in Radius, Prismatic Skills deal 50% less Fire Damage",
+      "With 40 total Intelligence and Dexterity in Radius, Prismatic Skills cannot choose Fire"
+    ],
+    "tags": [],
+    "raw_text": "Combat Focus\nCobalt Jewel\nSource: Vendor Recipe\nLimited to: 2\nVariant: Pre 3.21.0\nVariant: Current\nRadius: Medium\n{variant:2}(10-15)% increased Elemental Damage\n{variant:1}(10-15)% increased Elemental Damage with Attack Skills\nWith 40 total Intelligence and Dexterity in Radius, Prismatic Skills deal 50% less Fire Damage\nWith 40 total Intelligence and Dexterity in Radius, Prismatic Skills cannot choose Fire",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Combat Focus",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Vendor Recipe",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "{variant:2}(10-15)% increased Elemental Damage",
+      "{variant:1}(10-15)% increased Elemental Damage with Attack Skills",
+      "With 40 total Dexterity and Strength in Radius, Prismatic Skills deal 50% less Lightning Damage",
+      "With 40 total Dexterity and Strength in Radius, Prismatic Skills cannot choose Lightning"
+    ],
+    "tags": [],
+    "raw_text": "Combat Focus\nViridian Jewel\nSource: Vendor Recipe\nLimited to: 2\nVariant: Pre 3.21.0\nVariant: Current\nRadius: Medium\n{variant:2}(10-15)% increased Elemental Damage\n{variant:1}(10-15)% increased Elemental Damage with Attack Skills\nWith 40 total Dexterity and Strength in Radius, Prismatic Skills deal 50% less Lightning Damage\nWith 40 total Dexterity and Strength in Radius, Prismatic Skills cannot choose Lightning",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Collateral Damage",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "(10-15)% increased Global Physical Damage",
+      "With at least 40 Dexterity in Radius, Galvanic Arrow has 25% increased Area of Effect",
+      "With at least 40 Dexterity in Radius, Galvanic Arrow deals 50% increased Area Damage"
+    ],
+    "tags": [],
+    "raw_text": "Collateral Damage\nViridian Jewel\nSource: No longer obtainable\nLimited to: 2\nRadius: Medium\n(10-15)% increased Global Physical Damage\nWith at least 40 Dexterity in Radius, Galvanic Arrow has 25% increased Area of Effect\nWith at least 40 Dexterity in Radius, Galvanic Arrow deals 50% increased Area Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Dead Reckoning",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.8.0",
+      "Pre 3.23.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "{variant:1,2,3}Minions have +(7-10)% to all Elemental Resistances",
+      "{variant:1}With at least 40 Intelligence in Radius, Summon Skeletons can Summon up to 3 Skeleton Mages",
+      "{variant:2}With at least 40 Intelligence in Radius, Summon Skeletons can Summon up to 5 Skeleton Mages",
+      "{variant:3}With at least 40 Intelligence in Radius, Summon Skeletons can Summon up to 15 Skeleton Mages",
+      "{variant:4}Skeletons gain Added Chaos Damage equal to (20-30)% of Maximum Energy Shield on your Equipped Shield"
+    ],
+    "tags": [],
+    "raw_text": "Dead Reckoning\nCobalt Jewel\nLimited to: 1\nVariant: Pre 3.0.0\nVariant: Pre 3.8.0\nVariant: Pre 3.23.0\nVariant: Current\nRadius: Medium\n{variant:1,2,3}Minions have +(7-10)% to all Elemental Resistances\n{variant:1}With at least 40 Intelligence in Radius, Summon Skeletons can Summon up to 3 Skeleton Mages\n{variant:2}With at least 40 Intelligence in Radius, Summon Skeletons can Summon up to 5 Skeleton Mages\n{variant:3}With at least 40 Intelligence in Radius, Summon Skeletons can Summon up to 15 Skeleton Mages\n{variant:4}Skeletons gain Added Chaos Damage equal to (20-30)% of Maximum Energy Shield on your Equipped Shield",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Fight for Survival",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "(10-15)% increased Cold Damage",
+      "With at least 40 Dexterity in Radius, Melee Damage",
+      "dealt by Frost Blades Penetrates 15% Cold Resistance",
+      "With at least 40 Dexterity in Radius, Frost Blades has 25% increased Projectile Speed"
+    ],
+    "tags": [],
+    "raw_text": "Fight for Survival\nViridian Jewel\nSource: No longer obtainable\nLimited to: 2\nRadius: Medium\n(10-15)% increased Cold Damage\nWith at least 40 Dexterity in Radius, Melee Damage\ndealt by Frost Blades Penetrates 15% Cold Resistance\nWith at least 40 Dexterity in Radius, Frost Blades has 25% increased Projectile Speed",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "First Snow",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "(7-10)% increased Projectile Damage",
+      "With at least 40 Intelligence in Radius, Freezing Pulse fires 2 additional Projectiles",
+      "With at least 40 Intelligence in Radius, 25% increased Freezing Pulse Damage if",
+      "you've Shattered an Enemy Recently"
+    ],
+    "tags": [],
+    "raw_text": "First Snow\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 2\nRadius: Medium\n(7-10)% increased Projectile Damage\nWith at least 40 Intelligence in Radius, Freezing Pulse fires 2 additional Projectiles\nWith at least 40 Intelligence in Radius, 25% increased Freezing Pulse Damage if\nyou've Shattered an Enemy Recently",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Frozen Trail",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "(7-10)% increased Projectile Damage",
+      "With at least 40 Intelligence in Radius, Frostbolt fires 2 additional Projectiles",
+      "With at least 40 Intelligence in Radius, Frostbolt Projectiles gain 40% increased Projectile Speed per second"
+    ],
+    "tags": [],
+    "raw_text": "Frozen Trail\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 2\nRadius: Medium\n(7-10)% increased Projectile Damage\nWith at least 40 Intelligence in Radius, Frostbolt fires 2 additional Projectiles\nWith at least 40 Intelligence in Radius, Frostbolt Projectiles gain 40% increased Projectile Speed per second",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Growing Agony",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "{variant:1}(4-12)% increased Damage over Time",
+      "{variant:2}(8-12)% increased Damage over Time",
+      "With at least 40 Dexterity in Radius, Viper Strike deals 2% increased Damage with Hits and Poison for each Poison on the Enemy",
+      "{variant:2}With at least 40 Dexterity in Radius, Viper Strike has a 10% chance per Poison on Enemy to grant Unholy Might for 4 seconds on Hit"
+    ],
+    "tags": [],
+    "raw_text": "Growing Agony\nViridian Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n{variant:1}(4-12)% increased Damage over Time\n{variant:2}(8-12)% increased Damage over Time\nWith at least 40 Dexterity in Radius, Viper Strike deals 2% increased Damage with Hits and Poison for each Poison on the Enemy\n{variant:2}With at least 40 Dexterity in Radius, Viper Strike has a 10% chance per Poison on Enemy to grant Unholy Might for 4 seconds on Hit",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Hazardous Research",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(10-15)% increased Lightning Damage",
+      "{variant:1}With at least 40 Intelligence in Radius, 2 additional Spark Projectiles",
+      "With at least 40 Intelligence in Radius, Spark fires Projectiles in a circle",
+      "{variant:1}(20-15)% reduced Spark Duration"
+    ],
+    "tags": [],
+    "raw_text": "Hazardous Research\nCobalt Jewel\nSource: No longer obtainable\nVariant: Pre 3.17.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n(10-15)% increased Lightning Damage\n{variant:1}With at least 40 Intelligence in Radius, 2 additional Spark Projectiles\nWith at least 40 Intelligence in Radius, Spark fires Projectiles in a circle\n{variant:1}(20-15)% reduced Spark Duration",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Inevitability",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(10-15)% increased Fire Damage",
+      "{variant:2}With at least 40 Intelligence in Radius, Rolling Magma deals 50% less Damage",
+      "{variant:2}With at least 40 Intelligence in Radius, Rolling Magma deals 40% more Damage per Chain",
+      "{variant:2}With at least 40 Intelligence in Radius, Rolling Magma",
+      "{variant:2}has 10% increased Area of Effect per Chain",
+      "{variant:1}With at least 40 Intelligence in Radius, Rolling Magma fires an additional Projectile",
+      "{variant:1}With at least 40 Intelligence in Radius, Rolling Magma",
+      "{variant:1}has 10% increased Area of Effect per Chain"
+    ],
+    "tags": [],
+    "raw_text": "Inevitability\nCobalt Jewel\nSource: No longer obtainable\nVariant: Pre 3.11.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n(10-15)% increased Fire Damage\n{variant:2}With at least 40 Intelligence in Radius, Rolling Magma deals 50% less Damage\n{variant:2}With at least 40 Intelligence in Radius, Rolling Magma deals 40% more Damage per Chain\n{variant:2}With at least 40 Intelligence in Radius, Rolling Magma\n{variant:2}has 10% increased Area of Effect per Chain\n{variant:1}With at least 40 Intelligence in Radius, Rolling Magma fires an additional Projectile\n{variant:1}With at least 40 Intelligence in Radius, Rolling Magma\n{variant:1}has 10% increased Area of Effect per Chain",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Long Winter",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "(10-15)% increased Cold Damage",
+      "With 40 Intelligence in Radius, Glacial Cascade has an additional Burst",
+      "With 40 Intelligence in Radius, 20% of Glacial Cascade Physical Damage",
+      "Converted to Cold Damage"
+    ],
+    "tags": [],
+    "raw_text": "The Long Winter\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 2\nRadius: Medium\n(10-15)% increased Cold Damage\nWith 40 Intelligence in Radius, Glacial Cascade has an additional Burst\nWith 40 Intelligence in Radius, 20% of Glacial Cascade Physical Damage\nConverted to Cold Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Might and Influence",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.11.0",
+      "Axe",
+      "Claw",
+      "Dagger",
+      "Mace",
+      "Sword"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Has Alt Variant: true",
+      "Limited to: 1",
+      "Radius: Medium",
+      "{variant:2,3,4,5,6}(10-15)% increased Attack Damage",
+      "{variant:1}(10-15)% increased Global Physical Damage",
+      "{variant:6}With at least 40 Dexterity in Radius, Dual Strike has (20-30)% increased",
+      "{variant:6}Accuracy Rating while wielding a Sword",
+      "{variant:3}With at least 40 Dexterity in Radius, Dual Strike has (10-15)% increased Attack",
+      "{variant:3}Speed while wielding a Claw",
+      "{variant:4}With at least 40 Dexterity in Radius, Dual Strike has +(20-30)% to Critical Strike",
+      "{variant:4}Multiplier while wielding a Dagger",
+      "{variant:2}With at least 40 Dexterity in Radius, Dual Strike Hits Intimidate Enemies for",
+      "{variant:2}4 seconds while wielding an Axe",
+      "{variant:1}With at least 40 Dexterity in Radius, Dual Strike has a 20% chance",
+      "{variant:1}to deal Double Damage with the Main-Hand Weapon",
+      "{variant:1}With at least 40 Dexterity in Radius, Dual Strike deals Off Hand Splash Damage",
+      "{variant:1}to surrounding targets",
+      "{variant:5}With at least 40 Dexterity in Radius, Dual Strike deals Splash Damage",
+      "{variant:5}to surrounding targets while wielding a Mace"
+    ],
+    "tags": [],
+    "raw_text": "Might and Influence\nViridian Jewel\nSource: No longer obtainable\nHas Alt Variant: true\nVariant: Pre 3.11.0\nVariant: Axe\nVariant: Claw\nVariant: Dagger\nVariant: Mace\nVariant: Sword\nLimited to: 1\nRadius: Medium\n{variant:2,3,4,5,6}(10-15)% increased Attack Damage\n{variant:1}(10-15)% increased Global Physical Damage\n{variant:6}With at least 40 Dexterity in Radius, Dual Strike has (20-30)% increased\n{variant:6}Accuracy Rating while wielding a Sword\n{variant:3}With at least 40 Dexterity in Radius, Dual Strike has (10-15)% increased Attack\n{variant:3}Speed while wielding a Claw\n{variant:4}With at least 40 Dexterity in Radius, Dual Strike has +(20-30)% to Critical Strike\n{variant:4}Multiplier while wielding a Dagger\n{variant:2}With at least 40 Dexterity in Radius, Dual Strike Hits Intimidate Enemies for\n{variant:2}4 seconds while wielding an Axe\n{variant:1}With at least 40 Dexterity in Radius, Dual Strike has a 20% chance\n{variant:1}to deal Double Damage with the Main-Hand Weapon\n{variant:1}With at least 40 Dexterity in Radius, Dual Strike deals Off Hand Splash Damage\n{variant:1}to surrounding targets\n{variant:5}With at least 40 Dexterity in Radius, Dual Strike deals Splash Damage\n{variant:5}to surrounding targets while wielding a Mace",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Omen on the Winds",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.1.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "(15-20)% increased Damage with Hits against Chilled Enemies",
+      "{variant:1}With at least 40 Dexterity in Radius, Ice Shot has 25% increased Area of Effect",
+      "{variant:1}With at least 40 Dexterity in Radius, Ice Shot Pierces 5 additional Targets",
+      "{variant:2}With at least 40 Dexterity in Radius, Ice Shot has 25% increased Area of Effect",
+      "{variant:2}With at least 40 Dexterity in Radius, Ice Shot Pierces 3 additional Targets"
+    ],
+    "tags": [],
+    "raw_text": "Omen on the Winds\nViridian Jewel\nSource: No longer obtainable\nVariant: Pre 3.1.0\nVariant: Current\nLimited to: 2\nRadius: Medium\n(15-20)% increased Damage with Hits against Chilled Enemies\n{variant:1}With at least 40 Dexterity in Radius, Ice Shot has 25% increased Area of Effect\n{variant:1}With at least 40 Dexterity in Radius, Ice Shot Pierces 5 additional Targets\n{variant:2}With at least 40 Dexterity in Radius, Ice Shot has 25% increased Area of Effect\n{variant:2}With at least 40 Dexterity in Radius, Ice Shot Pierces 3 additional Targets",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Overwhelming Odds",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(10-15)% increased Global Physical Damage",
+      "With at least 40 Strength in Radius, Hits with Cleave Fortify",
+      "With at least 40 Strength in Radius, Cleave has +0.1 metres to Radius per",
+      "Enemy within 2 metres, up to a maximum of +1 metre"
+    ],
+    "tags": [],
+    "raw_text": "Overwhelming Odds\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 1\nRadius: Medium\n(10-15)% increased Global Physical Damage\nWith at least 40 Strength in Radius, Hits with Cleave Fortify\nWith at least 40 Strength in Radius, Cleave has +0.1 metres to Radius per\nEnemy within 2 metres, up to a maximum of +1 metre",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Pitch Darkness",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "+10% to Fire Damage over Time Multiplier",
+      "{variant:1}(5-15)% increased Fire Damage",
+      "{variant:2}(10-15)% increased Fire Damage"
+    ],
+    "tags": [],
+    "raw_text": "Pitch Darkness\nViridian Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Current\nRadius: Medium\n+10% to Fire Damage over Time Multiplier\n{variant:1}(5-15)% increased Fire Damage\n{variant:2}(10-15)% increased Fire Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Rapid Expansion",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.3.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "{variant:1}(4-12)% increased Global Physical Damage",
+      "{variant:2,3}(8-12)% increased Global Physical Damage",
+      "{variant:2}With at least 40 Strength in Radius, Ground Slam has a 25% chance",
+      "{variant:2}to grant an Endurance Charge when you Stun an Enemy",
+      "{variant:3}With at least 40 Strength in Radius, Ground Slam has a 35% chance",
+      "{variant:3}to grant an Endurance Charge when you Stun an Enemy",
+      "{variant:1}With at least 40 Strength in Radius, Ground Slam",
+      "{variant:1}has a 20% increased angle",
+      "{variant:2}With at least 40 Strength in Radius, Ground Slam",
+      "{variant:2}has a 35% increased angle",
+      "{variant:3}With at least 40 Strength in Radius, Ground Slam",
+      "{variant:3}has a 50% increased angle"
+    ],
+    "tags": [],
+    "raw_text": "Rapid Expansion\nCrimson Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Pre 3.3.0\nVariant: Current\nLimited to: 2\nRadius: Medium\n{variant:1}(4-12)% increased Global Physical Damage\n{variant:2,3}(8-12)% increased Global Physical Damage\n{variant:2}With at least 40 Strength in Radius, Ground Slam has a 25% chance\n{variant:2}to grant an Endurance Charge when you Stun an Enemy\n{variant:3}With at least 40 Strength in Radius, Ground Slam has a 35% chance\n{variant:3}to grant an Endurance Charge when you Stun an Enemy\n{variant:1}With at least 40 Strength in Radius, Ground Slam\n{variant:1}has a 20% increased angle\n{variant:2}With at least 40 Strength in Radius, Ground Slam\n{variant:2}has a 35% increased angle\n{variant:3}With at least 40 Strength in Radius, Ground Slam\n{variant:3}has a 50% increased angle",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Ring of Blades",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(10-15)% increased Global Physical Damage",
+      "With at least 40 Dexterity in Radius, Ethereal Knives fires Projectiles in a circle",
+      "{variant:1}With at least 40 Dexterity in Radius, Ethereal Knives fires 10 additional Projectiles",
+      "{variant:2}With at least 40 Dexterity in Radius, Ethereal Knives fires 5 additional Projectiles"
+    ],
+    "tags": [],
+    "raw_text": "Ring of Blades\nViridian Jewel\nSource: No longer obtainable\nVariant: Pre 3.0.0\nVariant: Pre 3.17.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n(10-15)% increased Global Physical Damage\nWith at least 40 Dexterity in Radius, Ethereal Knives fires Projectiles in a circle\n{variant:1}With at least 40 Dexterity in Radius, Ethereal Knives fires 10 additional Projectiles\n{variant:2}With at least 40 Dexterity in Radius, Ethereal Knives fires 5 additional Projectiles",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Rolling Flames",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "{variant:1}(5-15)% increased Fire Damage",
+      "{variant:2,3}(10-15)% increased Fire Damage",
+      "{variant:1}With at least 40 Intelligence in Radius, Fireball Projectiles gain Area as they travel farther, up to 50% increased Area of Effect",
+      "{variant:2}With at least 40 Intelligence in Radius, Projectiles gain radius as they travel farther, up to a maximum of +0.4 metres to radius",
+      "{variant:3}With at least 40 Intelligence in Radius, Fireball cannot ignite",
+      "{variant:3}With at least 40 Intelligence in Radius, Fireball has +(30-50)% chance to inflict scorch"
+    ],
+    "tags": [],
+    "raw_text": "Rolling Flames\nCobalt Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Pre 3.11.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n{variant:1}(5-15)% increased Fire Damage\n{variant:2,3}(10-15)% increased Fire Damage\n{variant:1}With at least 40 Intelligence in Radius, Fireball Projectiles gain Area as they travel farther, up to 50% increased Area of Effect\n{variant:2}With at least 40 Intelligence in Radius, Projectiles gain radius as they travel farther, up to a maximum of +0.4 metres to radius\n{variant:3}With at least 40 Intelligence in Radius, Fireball cannot ignite\n{variant:3}With at least 40 Intelligence in Radius, Fireball has +(30-50)% chance to inflict scorch",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Shattered Chains",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "{variant:1}(5-15)% increased Cold Damage",
+      "{variant:2}(10-15)% increased Cold Damage",
+      "With at least 40 Strength in Radius, +20% to Rarity of Items dropped by Enemies Shattered by Glacial Hammer"
+    ],
+    "tags": [],
+    "raw_text": "Shattered Chains\nCrimson Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Current\nRadius: Medium\n{variant:1}(5-15)% increased Cold Damage\n{variant:2}(10-15)% increased Cold Damage\nWith at least 40 Strength in Radius, +20% to Rarity of Items dropped by Enemies Shattered by Glacial Hammer",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Spirit Guards",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "Minions deal (8-12)% increased Damage",
+      "{variant:1}With at least 40 Dexterity in Radius, Animate Weapon can Animate up to 4 Ranged Weapons",
+      "{variant:2}With at least 40 Dexterity in Radius, Animate Weapon can Animate up to 12 Ranged Weapons",
+      "{variant:3}With at least 40 Dexterity in Radius, Animate Weapon can Animate up to 20 Ranged Weapons"
+    ],
+    "tags": [],
+    "raw_text": "Spirit Guards\nViridian Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Pre 3.20.0\nVariant: Current\nLimited to: 1\nRadius: Medium\nMinions deal (8-12)% increased Damage\n{variant:1}With at least 40 Dexterity in Radius, Animate Weapon can Animate up to 4 Ranged Weapons\n{variant:2}With at least 40 Dexterity in Radius, Animate Weapon can Animate up to 12 Ranged Weapons\n{variant:3}With at least 40 Dexterity in Radius, Animate Weapon can Animate up to 20 Ranged Weapons",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Spirited Response",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "{variant:1}(5-10)% increased maximum Mana",
+      "{variant:2}(7-10)% increased maximum Mana",
+      "With at least 40 Intelligence in Radius, 10% of Damage taken Recouped as Mana if you've Warcried Recently"
+    ],
+    "tags": [],
+    "raw_text": "Spirited Response\nCobalt Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n{variant:1}(5-10)% increased maximum Mana\n{variant:2}(7-10)% increased maximum Mana\nWith at least 40 Intelligence in Radius, 10% of Damage taken Recouped as Mana if you've Warcried Recently",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Spreading Rot",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(7-13)% increased Chaos Damage",
+      "{variant:1,2}With at least 40 Intelligence in Radius, Blight inflicts Withered for 2 seconds",
+      "{variant:1,2}With at least 40 Intelligence in Radius, Blight has 50% increased Hinder Duration"
+    ],
+    "tags": [],
+    "raw_text": "Spreading Rot\nCobalt Jewel\nSource: No longer obtainable\nVariant: Pre 3.17.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n(7-13)% increased Chaos Damage\n{variant:1,2}With at least 40 Intelligence in Radius, Blight inflicts Withered for 2 seconds\n{variant:1,2}With at least 40 Intelligence in Radius, Blight has 50% increased Hinder Duration",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Steel Spirit",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Medium",
+      "{variant:1}(6-10)% increased Projectile Damage",
+      "{variant:2}(7-10)% increased Projectile Damage",
+      "{variant:1}With at least 40 Dexterity in Radius, each Spectral Throw Projectile gains 4% increased Damage each time it Hits",
+      "{variant:2}With at least 40 Dexterity in Radius, each Spectral Throw Projectile gains 5% increased Damage each time it Hits"
+    ],
+    "tags": [],
+    "raw_text": "Steel Spirit\nViridian Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Current\nRadius: Medium\n{variant:1}(6-10)% increased Projectile Damage\n{variant:2}(7-10)% increased Projectile Damage\n{variant:1}With at least 40 Dexterity in Radius, each Spectral Throw Projectile gains 4% increased Damage each time it Hits\n{variant:2}With at least 40 Dexterity in Radius, each Spectral Throw Projectile gains 5% increased Damage each time it Hits",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Sudden Ignition",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(10-15)% increased Fire Damage",
+      "Ignited Enemies Killed by your Hits are destroyed"
+    ],
+    "tags": [],
+    "raw_text": "Sudden Ignition\nViridian Jewel\nSource: No longer obtainable\nLimited to: 1\nRadius: Medium\n(10-15)% increased Fire Damage\nIgnited Enemies Killed by your Hits are destroyed",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Unending Hunger",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "{variant:1}Minions have (5-8)% increased Area of Effect",
+      "{variant:2}Minions have (6-8)% increased Area of Effect",
+      "With at least 40 Intelligence in Radius, Raised Spectres have a 50% chance to gain Soul Eater for 20 seconds on Kill"
+    ],
+    "tags": [],
+    "raw_text": "Unending Hunger\nCobalt Jewel\nVariant: Pre 2.6.0\nVariant: Current\nLimited to: 2\nRadius: Medium\n{variant:1}Minions have (5-8)% increased Area of Effect\n{variant:2}Minions have (6-8)% increased Area of Effect\nWith at least 40 Intelligence in Radius, Raised Spectres have a 50% chance to gain Soul Eater for 20 seconds on Kill",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Vigil",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.14.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(8-15)% increased Armour",
+      "{variant:1}With at least 40 Strength in Radius, Hits with Vigilant Strike Fortify you and Allies within a 10 metre base radius for 3 seconds",
+      "{variant:2}With at least 40 Strength in Radius, Hits with Vigilant Strike Fortify you and Allies within a 10 metre base radius for 12 seconds",
+      "{variant:3}With at least 40 Strength in Radius, Hits with Vigilant Strike Fortify you and Allies within a 10 metre base radius for 8 seconds"
+    ],
+    "tags": [],
+    "raw_text": "The Vigil\nCrimson Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Pre 3.14.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n(8-15)% increased Armour\n{variant:1}With at least 40 Strength in Radius, Hits with Vigilant Strike Fortify you and Allies within a 10 metre base radius for 3 seconds\n{variant:2}With at least 40 Strength in Radius, Hits with Vigilant Strike Fortify you and Allies within a 10 metre base radius for 12 seconds\n{variant:3}With at least 40 Strength in Radius, Hits with Vigilant Strike Fortify you and Allies within a 10 metre base radius for 8 seconds",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Violent Dead",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "Minions deal (10-15)% increased Damage",
+      "With at least 40 Intelligence in Radius, Raised",
+      "Zombies' Slam Attack has 100% increased Cooldown Recovery Rate",
+      "With at least 40 Intelligence in Radius, Raised Zombies' Slam",
+      "Attack deals 30% increased Damage"
+    ],
+    "tags": [],
+    "raw_text": "Violent Dead\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 2\nRadius: Medium\nMinions deal (10-15)% increased Damage\nWith at least 40 Intelligence in Radius, Raised\nZombies' Slam Attack has 100% increased Cooldown Recovery Rate\nWith at least 40 Intelligence in Radius, Raised Zombies' Slam\nAttack deals 30% increased Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Volley Fire",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.9.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "{variant:1}(6-10)% increased Projectile Damage",
+      "{variant:2,3}(7-10)% increased Projectile Damage",
+      "{variant:1,2}With at least 40 Dexterity in Radius, Barrage fires an additional 2 projectiles simultaneously on the first and final attacks",
+      "{variant:3}With at least 40 Dexterity in Radius, Barrage fires an additional 6 projectiles simultaneously on the first and final attacks"
+    ],
+    "tags": [],
+    "raw_text": "Volley Fire\nViridian Jewel\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Pre 3.9.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n{variant:1}(6-10)% increased Projectile Damage\n{variant:2,3}(7-10)% increased Projectile Damage\n{variant:1,2}With at least 40 Dexterity in Radius, Barrage fires an additional 2 projectiles simultaneously on the first and final attacks\n{variant:3}With at least 40 Dexterity in Radius, Barrage fires an additional 6 projectiles simultaneously on the first and final attacks",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Weight of the Empire",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "(8-12)% increased Global Physical Damage",
+      "With at least 40 Strength in Radius, Heavy Strike has a",
+      "20% chance to deal Double Damage"
+    ],
+    "tags": [],
+    "raw_text": "Weight of the Empire\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 2\nRadius: Medium\n(8-12)% increased Global Physical Damage\nWith at least 40 Strength in Radius, Heavy Strike has a \n20% chance to deal Double Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Wildfire",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(10-15)% increased Fire Damage",
+      "{variant:2}With at least 40 Strength in Radius, Molten Strike Projectiles Chain on impacting ground",
+      "{variant:2}With at least 40 Strength in Radius, Molten Strike Projectiles Chain +1 time",
+      "{variant:2}With at least 40 Strength in Radius, Molten Strike fires 50% less Projectiles",
+      "{variant:1}With at least 40 Strength in Radius, Molten Strike fires 2 additional Projectiles",
+      "{variant:1}With at least 40 Strength in Radius, Molten Strike has 25% increased Area of Effect"
+    ],
+    "tags": [],
+    "raw_text": "Wildfire\nCrimson Jewel\nSource: No longer obtainable\nVariant: Pre 3.11.0\nVariant: Current\nLimited to: 1\nRadius: Medium\n(10-15)% increased Fire Damage\n{variant:2}With at least 40 Strength in Radius, Molten Strike Projectiles Chain on impacting ground\n{variant:2}With at least 40 Strength in Radius, Molten Strike Projectiles Chain +1 time\n{variant:2}With at least 40 Strength in Radius, Molten Strike fires 50% less Projectiles\n{variant:1}With at least 40 Strength in Radius, Molten Strike fires 2 additional Projectiles\n{variant:1}With at least 40 Strength in Radius, Molten Strike has 25% increased Area of Effect",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Winter Burial",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 2",
+      "Radius: Medium",
+      "(10-15)% increased Cold Damage",
+      "With at least 40 Strength in Radius, Glacial Hammer deals",
+      "Cold-only Splash Damage to surrounding targets",
+      "With at least 40 Strength in Radius, 25% of Glacial",
+      "Hammer Physical Damage Converted to Cold Damage"
+    ],
+    "tags": [],
+    "raw_text": "Winter Burial\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 2\nRadius: Medium\n(10-15)% increased Cold Damage\nWith at least 40 Strength in Radius, Glacial Hammer deals\nCold-only Splash Damage to surrounding targets\nWith at least 40 Strength in Radius, 25% of Glacial\nHammer Physical Damage Converted to Cold Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Winter's Bounty",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "(10-15)% increased Cold Damage",
+      "With at least 40 Intelligence in Radius, Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area",
+      "With at least 40 Intelligence in Radius, Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges"
+    ],
+    "tags": [],
+    "raw_text": "Winter's Bounty\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 1\nRadius: Medium\n(10-15)% increased Cold Damage\nWith at least 40 Intelligence in Radius, Cold Snap grants Power Charges instead of Frenzy Charges when Enemies die in its Area\nWith at least 40 Intelligence in Radius, Cold Snap's Cooldown can be bypassed by Power Charges instead of Frenzy Charges",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Ancestral Vision",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "+(5-10) to Dexterity",
+      "Modifiers to Chance to Suppress Spell Damage also apply to Chance to Avoid Elemental Ailments at 50% of their Value"
+    ],
+    "tags": [],
+    "raw_text": "Ancestral Vision\nViridian Jewel\nLimited to: 1\n+(5-10) to Dexterity\nModifiers to Chance to Suppress Spell Damage also apply to Chance to Avoid Elemental Ailments at 50% of their Value",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Ancient Waystones",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "60% reduced Cost of Aura Skills that summon Totems",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Ancient Waystones\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 1\n60% reduced Cost of Aura Skills that summon Totems\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Atziri's Reign",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Crimson Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.14.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1,2}Vaal Skills have (15-20)% increased Skill Effect Duration",
+      "{variant:2}Vaal Skills have (15-20)% chance to regain consumed Souls when used",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Atziri's Reign\nCrimson Jewel\nSource: Use currency{Vaal Orb} on normal{Crimson Jewel}\nVariant: Pre 3.14.0\nVariant: Current\nLimited to: 1\n{variant:1,2}Vaal Skills have (15-20)% increased Skill Effect Duration\n{variant:2}Vaal Skills have (15-20)% chance to regain consumed Souls when used\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Brute Force Solution",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Cobalt Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "+(16-24) to Intelligence",
+      "Strength from Passives in Radius is Transformed to Intelligence",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Brute Force Solution\nCobalt Jewel\nSource: Use currency{Vaal Orb} on normal{Cobalt Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nRadius: Large\n+(16-24) to Intelligence\nStrength from Passives in Radius is Transformed to Intelligence\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Blood Sacrifice",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Lose 1% of Life on Kill",
+      "Recover 1% of Mana on Kill",
+      "Lose 1% of Energy Shield on Kill",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Blood Sacrifice\nCrimson Jewel\nSource: No longer obtainable\nLose 1% of Life on Kill\nRecover 1% of Mana on Kill\nLose 1% of Energy Shield on Kill\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Blood Sacrifice",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Recover 1% of Life on Kill",
+      "Recover 1% of Energy Shield on Kill",
+      "Cannot Leech or Regenerate Mana"
+    ],
+    "tags": [],
+    "raw_text": "Replica Blood Sacrifice\nCrimson Jewel\nSource: No longer obtainable\nLeague: Heist\nImplicits: 0\nRecover 1% of Life on Kill\nRecover 1% of Energy Shield on Kill\nCannot Leech or Regenerate Mana",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Brittle Barrier",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "20% faster start of Energy Shield Recharge",
+      "10% increased Damage taken while on Full Energy Shield",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Brittle Barrier\nCobalt Jewel\nSource: No longer obtainable\n20% faster start of Energy Shield Recharge\n10% increased Damage taken while on Full Energy Shield\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Careful Planning",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Viridian Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "+(16-24) to Dexterity",
+      "Intelligence from Passives in Radius is Transformed to Dexterity",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Careful Planning\nViridian Jewel\nSource: Use currency{Vaal Orb} on normal{Viridian Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nRadius: Large\n+(16-24) to Dexterity\nIntelligence from Passives in Radius is Transformed to Dexterity\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Chill of Corruption",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Viridian Jewel}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "50% chance to gain an additional Vaal Soul per Enemy Shattered",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Chill of Corruption\nViridian Jewel\nSource: Use currency{Vaal Orb} on normal{Viridian Jewel}\nLimited to: 1\n50% chance to gain an additional Vaal Soul per Enemy Shattered\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Combustibles",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "10% reduced Quantity of Items found",
+      "(20-30)% increased Burning Damage",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Combustibles\nCrimson Jewel\nSource: No longer obtainable\n10% reduced Quantity of Items found\n(20-30)% increased Burning Damage\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Corrupted Energy",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "With 5 Corrupted Items Equipped: 50% of Chaos Damage taken does not bypass Energy Shield, and 50% of Physical Damage taken bypasses Energy Shield",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Corrupted Energy\nCobalt Jewel\nSource: No longer obtainable\nImplicits: 0\nWith 5 Corrupted Items Equipped: 50% of Chaos Damage taken does not bypass Energy Shield, and 50% of Physical Damage taken bypasses Energy Shield\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Efficient Training",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Crimson Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "+(16-24) to Strength",
+      "Intelligence from Passives in Radius is Transformed to Strength",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Efficient Training\nCrimson Jewel\nSource: Use currency{Vaal Orb} on normal{Crimson Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nRadius: Large\n+(16-24) to Strength\nIntelligence from Passives in Radius is Transformed to Strength\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Energised Armour",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Crimson Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "(15-20)% increased Armour",
+      "Increases and Reductions to Energy Shield in Radius are Transformed to apply to Armour at 200% of their value",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Energised Armour\nCrimson Jewel\nSource: Use currency{Vaal Orb} on normal{Crimson Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nRadius: Large\n(15-20)% increased Armour\nIncreases and Reductions to Energy Shield in Radius are Transformed to apply to Armour at 200% of their value\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Energy From Within",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Cobalt Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.5.0",
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "{variant:1}(8-12)% increased maximum Energy Shield",
+      "{variant:2,3}(3-6)% increased maximum Energy Shield",
+      "Increases and Reductions to Life in Radius are Transformed to apply to Energy Shield",
+      "{variant:3}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Energy From Within\nCobalt Jewel\nSource: Use currency{Vaal Orb} on normal{Cobalt Jewel}\nVariant: Pre 2.5.0\nVariant: Pre 3.20.0\nVariant: Current\nRadius: Large\n{variant:1}(8-12)% increased maximum Energy Shield\n{variant:2,3}(3-6)% increased maximum Energy Shield\nIncreases and Reductions to Life in Radius are Transformed to apply to Energy Shield\n{variant:3}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Fertile Mind",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Cobalt Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "+(16-24) to Intelligence",
+      "Dexterity from Passives in Radius is Transformed to Intelligence",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Fertile Mind\nCobalt Jewel\nSource: Use currency{Vaal Orb} on normal{Cobalt Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nRadius: Large\n+(16-24) to Intelligence\nDexterity from Passives in Radius is Transformed to Intelligence\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Fevered Mind",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Cobalt Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.10.0",
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Small",
+      "{variant:3}+(5-10) to Intelligence",
+      "{variant:1}(20-30)% increased Spell Damage",
+      "{variant:2}(30-40)% increased Spell Damage",
+      "{variant:1}100% increased Mana Cost of Skills",
+      "{variant:2}50% increased Mana Cost of Skills",
+      "{variant:3}Notable Passive Skills in Radius are Transformed to",
+      "{variant:3}instead grant: 10% increased Mana Cost of Skills and 20% increased Spell Damage",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Fevered Mind\nCobalt Jewel\nSource: Use currency{Vaal Orb} on normal{Cobalt Jewel}\nVariant: Pre 3.10.0\nVariant: Pre 3.11.0\nVariant: Current\nLimited to: 1\nRadius: Small\n{variant:3}+(5-10) to Intelligence\n{variant:1}(20-30)% increased Spell Damage\n{variant:2}(30-40)% increased Spell Damage\n{variant:1}100% increased Mana Cost of Skills\n{variant:2}50% increased Mana Cost of Skills\n{variant:3}Notable Passive Skills in Radius are Transformed to\n{variant:3}instead grant: 10% increased Mana Cost of Skills and 20% increased Spell Damage\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Fluid Motion",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Viridian Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "+(16-24) to Dexterity",
+      "Strength from Passives in Radius is Transformed to Dexterity",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Fluid Motion\nViridian Jewel\nSource: Use currency{Vaal Orb} on normal{Viridian Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nRadius: Large\n+(16-24) to Dexterity\nStrength from Passives in Radius is Transformed to Dexterity\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Fortress Covenant",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Cobalt Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "Minions deal (35-45)% increased Damage",
+      "Minions have +(10-12)% Chance to Block Attack Damage",
+      "Minions have +(10-12)% Chance to Block Spell Damage",
+      "Notable Passive Skills in Radius are Transformed to",
+      "instead grant: Minions take 20% increased Damage",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Fortress Covenant\nCobalt Jewel\nSource: Use currency{Vaal Orb} on normal{Cobalt Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nLimited to: 1\nRadius: Medium\nMinions deal (35-45)% increased Damage\nMinions have +(10-12)% Chance to Block Attack Damage\nMinions have +(10-12)% Chance to Block Spell Damage\nNotable Passive Skills in Radius are Transformed to\ninstead grant: Minions take 20% increased Damage\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Fragility",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Crimson Jewel}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "-1 to Maximum Endurance Charges",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Fragility\nCrimson Jewel\nSource: Use currency{Vaal Orb} on normal{Crimson Jewel}\n-1 to Maximum Endurance Charges\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Fragility",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Lose an Endurance Charge each second",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Replica Fragility\nCrimson Jewel\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nLose an Endurance Charge each second\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Healthy Mind",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Cobalt Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Large",
+      "(15-20)% increased maximum Mana",
+      "Increases and Reductions to Life in Radius are Transformed to apply to Mana at 200% of their value",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Healthy Mind\nCobalt Jewel\nSource: Use currency{Vaal Orb} on normal{Cobalt Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nLimited to: 1\nRadius: Large\n(15-20)% increased maximum Mana\nIncreases and Reductions to Life in Radius are Transformed to apply to Mana at 200% of their value\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Hidden Potential",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Viridian Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(20-25)% increased Damage for each Magic Item Equipped",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Hidden Potential\nViridian Jewel\nSource: Use currency{Vaal Orb} on normal{Viridian Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nLimited to: 1\n(20-25)% increased Damage for each Magic Item Equipped\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Hungry Abyss",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "With 5 Corrupted Items Equipped: Life Leech recovers based on your Chaos Damage instead",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Hungry Abyss\nViridian Jewel\nSource: No longer obtainable\nLimited to: 1\nWith 5 Corrupted Items Equipped: Life Leech recovers based on your Chaos Damage instead\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Inertia",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Crimson Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Radius: Large",
+      "+(16-24) to Strength",
+      "Dexterity from Passives in Radius is Transformed to Strength",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Inertia\nCrimson Jewel\nSource: Use currency{Vaal Orb} on normal{Crimson Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nRadius: Large\n+(16-24) to Strength\nDexterity from Passives in Radius is Transformed to Strength\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Mutated Growth",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "10% increased Experience Gain for Corrupted Gems",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Mutated Growth\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 1\n10% increased Experience Gain for Corrupted Gems\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Pacifism",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Viridian Jewel}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "-1 to Maximum Frenzy Charges",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Pacifism\nViridian Jewel\nSource: Use currency{Vaal Orb} on normal{Viridian Jewel}\n-1 to Maximum Frenzy Charges\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Pacifism",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Lose a Frenzy Charge each second",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Replica Pacifism\nViridian Jewel\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nLose a Frenzy Charge each second\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Powerlessness",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Cobalt Jewel}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "-1 to Maximum Power Charges",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Powerlessness\nCobalt Jewel\nSource: Use currency{Vaal Orb} on normal{Cobalt Jewel}\n-1 to Maximum Power Charges\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Powerlessness",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Lose a Power Charge each second",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Replica Powerlessness\nCobalt Jewel\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nLose a Power Charge each second\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Quickening Covenant",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Viridian Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Radius: Medium",
+      "Minions have (12-16)% increased Attack Speed",
+      "Minions have (12-16)% increased Cast Speed",
+      "Minions have +(20-24)% chance to Suppress Spell Damage",
+      "Notable Passive Skills in Radius are Transformed to",
+      "instead grant: Minions have 25% reduced Movement Speed",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Quickening Covenant\nViridian Jewel\nSource: Use currency{Vaal Orb} on normal{Viridian Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nLimited to: 1\nRadius: Medium\nMinions have (12-16)% increased Attack Speed\nMinions have (12-16)% increased Cast Speed\nMinions have +(20-24)% chance to Suppress Spell Damage\nNotable Passive Skills in Radius are Transformed to\ninstead grant: Minions have 25% reduced Movement Speed\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Rain of Splinters",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Crimson Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(30-50)% reduced Totem Damage",
+      "Totems fire 2 additional Projectiles",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Rain of Splinters\nCrimson Jewel\nSource: Use currency{Vaal Orb} on normal{Crimson Jewel}\nVariant: Pre 3.20.0\nVariant: Current\nLimited to: 1\n(30-50)% reduced Totem Damage\nTotems fire 2 additional Projectiles\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Reckless Defence",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Cobalt Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.4.0",
+      "Pre 3.20.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1,2,3}(2-4)% Chance to Block Attack Damage",
+      "{variant:4}+(2-6)% Chance to Block Attack Damage",
+      "{variant:1}+6% Chance to Block Spell Damage",
+      "{variant:2,3}+(2-4)% Chance to Block Spell Damage",
+      "{variant:4}+(2-6)% Chance to Block Spell Damage",
+      "Hits have (140-200)% increased Critical Strike Chance against you",
+      "{variant:3}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Reckless Defence\nCobalt Jewel\nSource: Use currency{Vaal Orb} on normal{Cobalt Jewel}\nVariant: Pre 3.4.0\nVariant: Pre 3.20.0\nVariant: Pre 3.25.0\nVariant: Current\n{variant:1,2,3}(2-4)% Chance to Block Attack Damage\n{variant:4}+(2-6)% Chance to Block Attack Damage\n{variant:1}+6% Chance to Block Spell Damage\n{variant:2,3}+(2-4)% Chance to Block Spell Damage\n{variant:4}+(2-6)% Chance to Block Spell Damage\nHits have (140-200)% increased Critical Strike Chance against you\n{variant:3}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Sacrificial Harvest",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(20-30)% chance to gain an additional Vaal Soul on Kill",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Sacrificial Harvest\nViridian Jewel\nSource: No longer obtainable\nLimited to: 1\n(20-30)% chance to gain an additional Vaal Soul on Kill\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Seething Fury",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "Legion",
+    "source": "Use currency{Vaal Orb} on normal{Viridian Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(10-15)% increased Attack Damage while holding a Shield",
+      "{variant:1}+0.2% to Off Hand Critical Strike Chance per 10 Maximum Energy Shield on Shield",
+      "{variant:2,3}+0.15% to Off Hand Critical Strike Chance per 10 Maximum Energy Shield on Shield",
+      "+4% to Off Hand Critical Strike Multiplier per 10 Maximum Energy Shield on Shield",
+      "{variant:3}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Seething Fury\nViridian Jewel\nSource: Use currency{Vaal Orb} on normal{Viridian Jewel}\nVariant: Pre 3.16.0\nVariant: Pre 3.20.0\nVariant: Current\nLeague: Legion\nLimited to: 1\n(10-15)% increased Attack Damage while holding a Shield\n{variant:1}+0.2% to Off Hand Critical Strike Chance per 10 Maximum Energy Shield on Shield\n{variant:2,3}+0.15% to Off Hand Critical Strike Chance per 10 Maximum Energy Shield on Shield\n+4% to Off Hand Critical Strike Multiplier per 10 Maximum Energy Shield on Shield\n{variant:3}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Self-Flagellation",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Viridian Jewel}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(10-20)% increased Damage per Curse on you",
+      "An additional Curse can be applied to you",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Self-Flagellation\nViridian Jewel\nSource: Use currency{Vaal Orb} on normal{Viridian Jewel}\nLimited to: 1\n(10-20)% increased Damage per Curse on you\nAn additional Curse can be applied to you\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Soul's Wick",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "+2 to maximum number of Spectres",
+      "(40-50)% reduced Mana Cost of Raise Spectre",
+      "Raised Spectres have (800-1000)% increased Critical Strike Chance",
+      "Raised Spectres have a Base Duration of 20 seconds",
+      "Spectres do not travel between Areas",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Soul's Wick\nCobalt Jewel\nSource: No longer obtainable\nVariant: Pre 3.20.0\nVariant: Current\nLimited to: 1\n+2 to maximum number of Spectres\n(40-50)% reduced Mana Cost of Raise Spectre\nRaised Spectres have (800-1000)% increased Critical Strike Chance\nRaised Spectres have a Base Duration of 20 seconds\nSpectres do not travel between Areas\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Golden Rule",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Viridian Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(30-40)% increased Armour while Bleeding",
+      "Bleeding you inflict is Reflected to you",
+      "+1% to Chaos Resistance per Poison on you",
+      "Poison you inflict is Reflected to you if you have fewer than 100 Poisons on you",
+      "{variant:2}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "The Golden Rule\nViridian Jewel\nSource: Use currency{Vaal Orb} on normal{Viridian Jewel}\nVariant: Pre 3.20.0\nVariant: Current\n(30-40)% increased Armour while Bleeding\nBleeding you inflict is Reflected to you\n+1% to Chaos Resistance per Poison on you\nPoison you inflict is Reflected to you if you have fewer than 100 Poisons on you\n{variant:2}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "To Dust",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Use currency{Vaal Orb} on normal{Cobalt Jewel}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.20.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(10-20)% reduced Skeleton Duration",
+      "Minions deal (8-12)% increased Damage",
+      "{variant:1}2% increased Skeleton Attack Speed",
+      "{variant:2,3}(7-10)% increased Skeleton Attack Speed",
+      "{variant:2,3}(7-10)% increased Skeleton Cast Speed",
+      "{variant:2,3}(3-5)% increased Skeleton Movement Speed",
+      "{variant:3}Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "To Dust\nCobalt Jewel\nSource: Use currency{Vaal Orb} on normal{Cobalt Jewel}\nVariant: Pre 3.0.0\nVariant: Pre 3.20.0\nVariant: Current\n(10-20)% reduced Skeleton Duration\nMinions deal (8-12)% increased Damage\n{variant:1}2% increased Skeleton Attack Speed\n{variant:2,3}(7-10)% increased Skeleton Attack Speed\n{variant:2,3}(7-10)% increased Skeleton Cast Speed\n{variant:2,3}(3-5)% increased Skeleton Movement Speed\n{variant:3}Corrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Vaal Sentencing",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(80-120)% increased Vaal Skill Critical Strike Chance",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Vaal Sentencing\nCobalt Jewel\nSource: No longer obtainable\n(80-120)% increased Vaal Skill Critical Strike Chance\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Weight of Sin",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(15-20)% increased Chaos Damage",
+      "15% reduced Movement Speed",
+      "Corrupted"
+    ],
+    "tags": [],
+    "raw_text": "Weight of Sin\nViridian Jewel\nSource: No longer obtainable\n(15-20)% increased Chaos Damage\n15% reduced Movement Speed\nCorrupted",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Assassin's Haste",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "10% increased Mana Regeneration Rate",
+      "4% increased Movement Speed",
+      "4% increased Attack and Cast Speed"
+    ],
+    "tags": [],
+    "raw_text": "Assassin's Haste\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 1\n10% increased Mana Regeneration Rate\n4% increased Movement Speed\n4% increased Attack and Cast Speed",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Conqueror's Efficiency",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "3% reduced Mana Cost of Skills",
+      "4% increased Skill Effect Duration",
+      "4% increased Mana Reservation Efficiency of Skills"
+    ],
+    "tags": [],
+    "raw_text": "Conqueror's Efficiency\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 1\n3% reduced Mana Cost of Skills\n4% increased Skill Effect Duration\n4% increased Mana Reservation Efficiency of Skills",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Replica Conqueror's Efficiency",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Heist",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "4% increased Skill Effect Duration",
+      "+5 to Maximum Rage",
+      "Non-Channelling Skills have -9 to Total Mana Cost"
+    ],
+    "tags": [],
+    "raw_text": "Replica Conqueror's Efficiency\nCrimson Jewel\nSource: No longer obtainable\nLeague: Heist\nLimited to: 1\n4% increased Skill Effect Duration\n+5 to Maximum Rage\nNon-Channelling Skills have -9 to Total Mana Cost",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Conqueror's Longevity",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1}+3% chance to Suppress Spell Damage",
+      "{variant:2}+5% chance to Suppress Spell Damage",
+      "{variant:1}3% chance to Avoid Elemental Ailments",
+      "{variant:2}10% chance to Avoid Elemental Ailments",
+      "{variant:1}8% increased Life Recovery from Flasks",
+      "{variant:2}10% increased Life Recovery from Flasks"
+    ],
+    "tags": [],
+    "raw_text": "Conqueror's Longevity\nViridian Jewel\nSource: No longer obtainable\nVariant: Pre 3.16.0\nVariant: Current\nLimited to: 1\n{variant:1}+3% chance to Suppress Spell Damage\n{variant:2}+5% chance to Suppress Spell Damage\n{variant:1}3% chance to Avoid Elemental Ailments\n{variant:2}10% chance to Avoid Elemental Ailments\n{variant:1}8% increased Life Recovery from Flasks\n{variant:2}10% increased Life Recovery from Flasks",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Conqueror's Potency",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "4% increased Effect of your Curses",
+      "Flasks applied to you have 8% increased Effect",
+      "3% increased effect of Non-Curse Auras from your Skills"
+    ],
+    "tags": [],
+    "raw_text": "Conqueror's Potency\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 1\n4% increased Effect of your Curses\nFlasks applied to you have 8% increased Effect\n3% increased effect of Non-Curse Auras from your Skills",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Poacher's Aim",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Projectiles Pierce an additional Target",
+      "10% increased Projectile Damage"
+    ],
+    "tags": [],
+    "raw_text": "Poacher's Aim\nViridian Jewel\nSource: No longer obtainable\nLimited to: 1\nProjectiles Pierce an additional Target\n10% increased Projectile Damage",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Survival Instincts",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Survival",
+      "{variant:1}+20 to Dexterity",
+      "{variant:1}+6% to all Elemental Resistances",
+      "{variant:2}20% reduced Flask Charges gained",
+      "{variant:2}50% increased Flask Effect Duration",
+      "Survival"
+    ],
+    "tags": [],
+    "raw_text": "Survival Instincts\nViridian Jewel\nSource: No longer obtainable\nLimited to: 1 Survival\nVariant: Pre 3.16.0\nVariant: Current\n{variant:1}+20 to Dexterity\n{variant:1}+6% to all Elemental Resistances\n{variant:2}20% reduced Flask Charges gained\n{variant:2}50% increased Flask Effect Duration\nSurvival",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Survival Secrets",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Survival",
+      "{variant:1}Regenerate 3 Mana per second",
+      "{variant:1}10% increased Elemental Damage",
+      "{variant:2}Flasks applied to you have 20% reduced Effect",
+      "{variant:2}Flasks gain 3 Charges every 3 seconds while they are inactive",
+      "Survival"
+    ],
+    "tags": [],
+    "raw_text": "Survival Secrets\nCobalt Jewel\nSource: No longer obtainable\nLimited to: 1 Survival\nVariant: Pre 3.16.0\nVariant: Current\n{variant:1}Regenerate 3 Mana per second\n{variant:1}10% increased Elemental Damage\n{variant:2}Flasks applied to you have 20% reduced Effect\n{variant:2}Flasks gain 3 Charges every 3 seconds while they are inactive\nSurvival",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Survival Skills",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Survival",
+      "{variant:1}10% increased Global Physical Damage",
+      "{variant:1}+50 to Armour",
+      "{variant:2}Flasks gain 2 Charges when you hit a Non-Unique Enemy, no more than once per second",
+      "{variant:2}80% less Flask Charges gained from Kills",
+      "Survival"
+    ],
+    "tags": [],
+    "raw_text": "Survival Skills\nCrimson Jewel\nSource: No longer obtainable\nLimited to: 1 Survival\nVariant: Pre 3.16.0\nVariant: Current\n{variant:1}10% increased Global Physical Damage\n{variant:1}+50 to Armour\n{variant:2}Flasks gain 2 Charges when you hit a Non-Unique Enemy, no more than once per second\n{variant:2}80% less Flask Charges gained from Kills\nSurvival",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Warlord's Reach",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "{variant:1}8% increased Attack Damage",
+      "{variant:2}10% increased Attack Damage",
+      "{variant:1}+0.1 metres to Melee Strike Range",
+      "{variant:2}+0.2 metres to Melee Strike Range"
+    ],
+    "tags": [],
+    "raw_text": "Warlord's Reach\nCrimson Jewel\nSource: No longer obtainable\nVariant: Pre 3.16.0\nVariant: Current\nLimited to: 1\n{variant:1}8% increased Attack Damage\n{variant:2}10% increased Attack Damage\n{variant:1}+0.1 metres to Melee Strike Range\n{variant:2}+0.2 metres to Melee Strike Range",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "The Adorned",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "Affliction",
+    "source": "Vaal Aspect Combination",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(50-150)% increased Effect of Jewel Socket Passive Skills containing Corrupted Magic Jewels",
+      "{variant:2}(0-100)% increased Effect of Jewel Socket Passive Skills containing Corrupted Magic Jewels"
+    ],
+    "tags": [],
+    "raw_text": "The Adorned\nCrimson Jewel\nVariant: Pre 3.25.0\nVariant: Current\nLeague: Affliction\nSource: Vaal Aspect Combination\n{variant:1}(50-150)% increased Effect of Jewel Socket Passive Skills containing Corrupted Magic Jewels\n{variant:2}(0-100)% increased Effect of Jewel Socket Passive Skills containing Corrupted Magic Jewels",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Emperor's Cunning",
+    "base_type": "Viridian Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops in The Eternal Labyrinth",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(4-6)% increased Dexterity",
+      "20% increased Global Accuracy Rating",
+      "3% increased Character Size"
+    ],
+    "tags": [],
+    "raw_text": "Emperor's Cunning\nViridian Jewel\nSource: Drops in The Eternal Labyrinth\nLimited to: 1\n(4-6)% increased Dexterity\n20% increased Global Accuracy Rating\n3% increased Character Size",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Emperor's Mastery",
+    "base_type": "Prismatic Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops in The Eternal Labyrinth",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(5-7)% increased Attributes",
+      "4% increased maximum Life",
+      "3% increased Character Size",
+      "5% increased Global Defences"
+    ],
+    "tags": [],
+    "raw_text": "Emperor's Mastery\nPrismatic Jewel\nSource: Drops in The Eternal Labyrinth\nLimited to: 1\n(5-7)% increased Attributes\n4% increased maximum Life\n3% increased Character Size\n5% increased Global Defences",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Emperor's Might",
+    "base_type": "Crimson Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops in The Eternal Labyrinth",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(4-6)% increased Strength",
+      "10% increased Damage",
+      "3% increased Character Size"
+    ],
+    "tags": [],
+    "raw_text": "Emperor's Might\nCrimson Jewel\nSource: Drops in The Eternal Labyrinth\nLimited to: 1\n(4-6)% increased Strength\n10% increased Damage\n3% increased Character Size",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Emperor's Wit",
+    "base_type": "Cobalt Jewel",
+    "slot": "jewel",
+    "league": "",
+    "source": "Drops in The Eternal Labyrinth",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "(4-6)% increased Intelligence",
+      "30% increased Global Critical Strike Chance",
+      "3% increased Character Size"
+    ],
+    "tags": [],
+    "raw_text": "Emperor's Wit\nCobalt Jewel\nSource: Drops in The Eternal Labyrinth\nLimited to: 1\n(4-6)% increased Intelligence\n30% increased Global Critical Strike Chance\n3% increased Character Size",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Brutal Restraint",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "Legion",
+    "source": "Drops from Maraketh Legion",
+    "requires_level": 0,
+    "variants": [
+      "Asenath (Dance with Death)",
+      "Deshret (Wind Dancer) (Pre 3.11.0)",
+      "Nasima (Second Sight)",
+      "Balbala (The Traitor)"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Radius: Large",
+      "{variant:1}Denoted service of (500-8000) dekhara in the akhara of Asenath",
+      "{variant:2}Denoted service of (500-8000) dekhara in the akhara of Deshret",
+      "{variant:3}Denoted service of (500-8000) dekhara in the akhara of Nasima",
+      "{variant:4}Denoted service of (500-8000) dekhara in the akhara of Balbala",
+      "Passives in radius are Conquered by the Maraketh",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Brutal Restraint\nTimeless Jewel\nLeague: Legion\nSource: Drops from Maraketh Legion\nLimited to: 1 Historic\nVariant: Asenath (Dance with Death)\nVariant: Deshret (Wind Dancer) (Pre 3.11.0)\nVariant: Nasima (Second Sight)\nVariant: Balbala (The Traitor)\nRadius: Large\nImplicits: 0\n{variant:1}Denoted service of (500-8000) dekhara in the akhara of Asenath\n{variant:2}Denoted service of (500-8000) dekhara in the akhara of Deshret\n{variant:3}Denoted service of (500-8000) dekhara in the akhara of Nasima\n{variant:4}Denoted service of (500-8000) dekhara in the akhara of Balbala\nPassives in radius are Conquered by the Maraketh\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Elegant Hubris",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "Legion",
+    "source": "Drops from Eternal Legion",
+    "requires_level": 0,
+    "variants": [
+      "Cadiro (Supreme Decadence)",
+      "Chitus (Supreme Ego) (Pre 3.11.0)",
+      "Victario (Supreme Grandstanding)",
+      "Caspiro (Supreme Ostentation)"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Radius: Large",
+      "{variant:1}Commissioned (2000-160000) coins to commemorate Cadiro",
+      "{variant:2}Commissioned (2000-160000) coins to commemorate Chitus",
+      "{variant:3}Commissioned (2000-160000) coins to commemorate Victario",
+      "{variant:4}Commissioned (2000-160000) coins to commemorate Caspiro",
+      "Passives in radius are Conquered by the Eternal Empire",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Elegant Hubris\nTimeless Jewel\nLeague: Legion\nSource: Drops from Eternal Legion\nLimited to: 1 Historic\nVariant: Cadiro (Supreme Decadence)\nVariant: Chitus (Supreme Ego) (Pre 3.11.0)\nVariant: Victario (Supreme Grandstanding)\nVariant: Caspiro (Supreme Ostentation)\nRadius: Large\nImplicits: 0\n{variant:1}Commissioned (2000-160000) coins to commemorate Cadiro\n{variant:2}Commissioned (2000-160000) coins to commemorate Chitus\n{variant:3}Commissioned (2000-160000) coins to commemorate Victario\n{variant:4}Commissioned (2000-160000) coins to commemorate Caspiro\nPassives in radius are Conquered by the Eternal Empire\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Glorious Vanity",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "Legion",
+    "source": "Drops from Vaal Legion",
+    "requires_level": 0,
+    "variants": [
+      "Doryani (Corrupted Soul)",
+      "Xibaqua (Divine Flesh)",
+      "Zerphi (Eternal Youth) (Pre 3.11.0)",
+      "Mazcotl (Immortal Ambition)"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Radius: Large",
+      "{variant:1}Bathed in the blood of (100-8000) sacrificed in the name of Doryani",
+      "{variant:2}Bathed in the blood of (100-8000) sacrificed in the name of Xibaqua",
+      "{variant:3}Bathed in the blood of (100-8000) sacrificed in the name of Zerphi",
+      "{variant:4}Bathed in the blood of (100-8000) sacrificed in the name of Mazcotl",
+      "Passives in radius are Conquered by the Vaal",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Glorious Vanity\nTimeless Jewel\nLeague: Legion\nSource: Drops from Vaal Legion\nLimited to: 1 Historic\nVariant: Doryani (Corrupted Soul)\nVariant: Xibaqua (Divine Flesh)\nVariant: Zerphi (Eternal Youth) (Pre 3.11.0)\nVariant: Mazcotl (Immortal Ambition)\nRadius: Large\nImplicits: 0\n{variant:1}Bathed in the blood of (100-8000) sacrificed in the name of Doryani\n{variant:2}Bathed in the blood of (100-8000) sacrificed in the name of Xibaqua\n{variant:3}Bathed in the blood of (100-8000) sacrificed in the name of Zerphi\n{variant:4}Bathed in the blood of (100-8000) sacrificed in the name of Mazcotl\nPassives in radius are Conquered by the Vaal\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Heroic Tragedy",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "Legion",
+    "source": "Drops from Legion in Mirage",
+    "requires_level": 0,
+    "variants": [
+      "Vorana (Black Scythe Training)",
+      "Uhtred (Celestial Mathematics)",
+      "Medved (The Unbreaking Circle)"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Radius: Large",
+      "{variant:1}Remembrancing (100-8000) songworthy deeds by the line of Vorana",
+      "{variant:2}Remembrancing (100-8000) songworthy deeds by the line of Uhtred",
+      "{variant:3}Remembrancing (100-8000) songworthy deeds by the line of Medved",
+      "Passives in radius are Conquered by the Kalguur",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Heroic Tragedy\nTimeless Jewel\nLeague: Legion\nSource: Drops from Legion in Mirage\nLimited to: 1 Historic\nVariant: Vorana (Black Scythe Training)\nVariant: Uhtred (Celestial Mathematics)\nVariant: Medved (The Unbreaking Circle)\nRadius: Large\nImplicits: 0\n{variant:1}Remembrancing (100-8000) songworthy deeds by the line of Vorana\n{variant:2}Remembrancing (100-8000) songworthy deeds by the line of Uhtred\n{variant:3}Remembrancing (100-8000) songworthy deeds by the line of Medved\nPassives in radius are Conquered by the Kalguur\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Lethal Pride",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "Legion",
+    "source": "Drops from Karui Legion",
+    "requires_level": 0,
+    "variants": [
+      "Kaom (Strength of Blood)",
+      "Kiloava (Glancing Blows) (Pre 3.11.0)",
+      "Rakiata (Tempered by War)",
+      "Akoya (Chainbreaker)"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Radius: Large",
+      "{variant:1}Commanded leadership over (10000-18000) warriors under Kaom",
+      "{variant:2}Commanded leadership over (10000-18000) warriors under Kiloava",
+      "{variant:3}Commanded leadership over (10000-18000) warriors under Rakiata",
+      "{variant:4}Commanded leadership over (10000-18000) warriors under Akoya",
+      "Passives in radius are Conquered by the Karui",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Lethal Pride\nTimeless Jewel\nLeague: Legion\nSource: Drops from Karui Legion\nLimited to: 1 Historic\nVariant: Kaom (Strength of Blood)\nVariant: Kiloava (Glancing Blows) (Pre 3.11.0)\nVariant: Rakiata (Tempered by War)\nVariant: Akoya (Chainbreaker)\nRadius: Large\nImplicits: 0\n{variant:1}Commanded leadership over (10000-18000) warriors under Kaom\n{variant:2}Commanded leadership over (10000-18000) warriors under Kiloava\n{variant:3}Commanded leadership over (10000-18000) warriors under Rakiata\n{variant:4}Commanded leadership over (10000-18000) warriors under Akoya\nPassives in radius are Conquered by the Karui\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Militant Faith",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "Legion",
+    "source": "Drops from Templar Legion",
+    "requires_level": 0,
+    "variants": [
+      "Avarius (Power of Purpose)",
+      "Dominus (Inner Conviction)",
+      "Venarius (The Agnostic) (Pre 3.11.0)",
+      "Maxarius (Transcendence)",
+      "Totem Damage",
+      "Brand Damage",
+      "Channelling Damage",
+      "Area Damage",
+      "Elemental Damage",
+      "Elemental Resistances",
+      "Effect of non-Damaging Ailments",
+      "Elemental Ailment Duration",
+      "Duration of Curses",
+      "Minion Attack and Cast Speed",
+      "Minions Accuracy Rating",
+      "Mana Regen",
+      "Skill Cost (Pre 3.29.0)",
+      "Non-Curse Aura Effect",
+      "Defences from Shield",
+      "Skill Cost"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Has Alt Variant: true",
+      "Has Alt Variant Two: true",
+      "Selected Variant: 1",
+      "Radius: Large",
+      "{variant:1}Carved to glorify (2000-10000) new faithful converted by High Templar Avarius",
+      "{variant:2}Carved to glorify (2000-10000) new faithful converted by High Templar Dominus",
+      "{variant:3}Carved to glorify (2000-10000) new faithful converted by High Templar Venarius",
+      "{variant:4}Carved to glorify (2000-10000) new faithful converted by High Templar Maxarius",
+      "{variant:8}4% increased Area Damage per 10 Devotion",
+      "{variant:20}3% increased Mana Cost Efficiency per 10 Devotion",
+      "{variant:7}Channelling Skills deal 4% increased Damage per 10 Devotion",
+      "{variant:9}4% increased Elemental Damage per 10 Devotion",
+      "{variant:10}+2% to all Elemental Resistances per 10 Devotion",
+      "{variant:17}1% reduced Mana Cost of Skills per 10 Devotion",
+      "{variant:16}Regenerate 0.6 Mana per Second per 10 Devotion",
+      "{variant:15}Minions have +60 to Accuracy Rating per 10 Devotion",
+      "{variant:14}1% increased Minion Attack and Cast Speed per 10 Devotion",
+      "{variant:18}1% increased effect of Non-Curse Auras per 10 Devotion",
+      "{variant:11}3% increased Effect of non-Damaging Ailments on Enemies per 10 Devotion",
+      "{variant:13}4% reduced Duration of Curses on you per 10 Devotion",
+      "{variant:12}4% reduced Elemental Ailment Duration on you per 10 Devotion",
+      "{variant:19}3% increased Defences from Equipped Shield per 10 Devotion",
+      "{variant:6}4% increased Brand Damage per 10 Devotion",
+      "{variant:5}4% increased Totem Damage per 10 Devotion",
+      "Passives in radius are Conquered by the Templars",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Militant Faith\nTimeless Jewel\nLeague: Legion\nSource: Drops from Templar Legion\nLimited to: 1 Historic\nHas Alt Variant: true\nHas Alt Variant Two: true\nSelected Variant: 1\nVariant: Avarius (Power of Purpose)\nVariant: Dominus (Inner Conviction)\nVariant: Venarius (The Agnostic) (Pre 3.11.0)\nVariant: Maxarius (Transcendence)\nVariant: Totem Damage\nVariant: Brand Damage\nVariant: Channelling Damage\nVariant: Area Damage\nVariant: Elemental Damage\nVariant: Elemental Resistances\nVariant: Effect of non-Damaging Ailments\nVariant: Elemental Ailment Duration\nVariant: Duration of Curses\nVariant: Minion Attack and Cast Speed\nVariant: Minions Accuracy Rating\nVariant: Mana Regen\nVariant: Skill Cost (Pre 3.29.0)\nVariant: Non-Curse Aura Effect\nVariant: Defences from Shield\nVariant: Skill Cost\nRadius: Large\nImplicits: 0\n{variant:1}Carved to glorify (2000-10000) new faithful converted by High Templar Avarius\n{variant:2}Carved to glorify (2000-10000) new faithful converted by High Templar Dominus\n{variant:3}Carved to glorify (2000-10000) new faithful converted by High Templar Venarius\n{variant:4}Carved to glorify (2000-10000) new faithful converted by High Templar Maxarius\n{variant:8}4% increased Area Damage per 10 Devotion\n{variant:20}3% increased Mana Cost Efficiency per 10 Devotion\n{variant:7}Channelling Skills deal 4% increased Damage per 10 Devotion\n{variant:9}4% increased Elemental Damage per 10 Devotion\n{variant:10}+2% to all Elemental Resistances per 10 Devotion\n{variant:17}1% reduced Mana Cost of Skills per 10 Devotion\n{variant:16}Regenerate 0.6 Mana per Second per 10 Devotion\n{variant:15}Minions have +60 to Accuracy Rating per 10 Devotion\n{variant:14}1% increased Minion Attack and Cast Speed per 10 Devotion\n{variant:18}1% increased effect of Non-Curse Auras per 10 Devotion\n{variant:11}3% increased Effect of non-Damaging Ailments on Enemies per 10 Devotion\n{variant:13}4% reduced Duration of Curses on you per 10 Devotion\n{variant:12}4% reduced Elemental Ailment Duration on you per 10 Devotion\n{variant:19}3% increased Defences from Equipped Shield per 10 Devotion\n{variant:6}4% increased Brand Damage per 10 Devotion\n{variant:5}4% increased Totem Damage per 10 Devotion\nPassives in radius are Conquered by the Templars\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Festering Vengeance",
+    "base_type": "Murderous Eye Jewel",
+    "slot": "jewel",
+    "league": "Abyss",
+    "source": "Drops from unique{Zorath, Vile Assembled}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Subjugating (100-8000) souls in the thrall of Tecrod",
+      "Passives affected are Conquered by the Abyssal",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Festering Vengeance\nMurderous Eye Jewel\nLeague: Abyss\nSource: Drops from unique{Zorath, Vile Assembled}\nLimited to: 1 Historic\nImplicits: 0\nSubjugating (100-8000) souls in the thrall of Tecrod\nPassives affected are Conquered by the Abyssal\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Extinguishing Grasp",
+    "base_type": "Searching Eye Jewel",
+    "slot": "jewel",
+    "league": "Abyss",
+    "source": "Drops from unique{Zorath, Vile Assembled}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Subjugating (100-8000) souls in the thrall of Ulaman",
+      "Passives affected are Conquered by the Abyssal",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Extinguishing Grasp\nSearching Eye Jewel\nLeague: Abyss\nSource: Drops from unique{Zorath, Vile Assembled}\nLimited to: 1 Historic\nImplicits: 0\nSubjugating (100-8000) souls in the thrall of Ulaman\nPassives affected are Conquered by the Abyssal\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Baleful Dominion",
+    "base_type": "Hypnotic Eye Jewel",
+    "slot": "jewel",
+    "league": "Abyss",
+    "source": "Drops from unique{Zorath, Vile Assembled}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Subjugating (100-8000) souls in the thrall of Kurgal",
+      "Passives affected are Conquered by the Abyssal",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Baleful Dominion\nHypnotic Eye Jewel\nLeague: Abyss\nSource: Drops from unique{Zorath, Vile Assembled}\nLimited to: 1 Historic\nImplicits: 0\nSubjugating (100-8000) souls in the thrall of Kurgal\nPassives affected are Conquered by the Abyssal\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Destructive Aspiration",
+    "base_type": "Ghastly Eye Jewel",
+    "slot": "jewel",
+    "league": "Abyss",
+    "source": "Drops from unique{Zorath, Vile Assembled}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Subjugating (100-8000) souls in the thrall of Amanamu",
+      "Passives affected are Conquered by the Abyssal",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Destructive Aspiration\nGhastly Eye Jewel\nLeague: Abyss\nSource: Drops from unique{Zorath, Vile Assembled}\nLimited to: 1 Historic\nImplicits: 0\nSubjugating (100-8000) souls in the thrall of Amanamu\nPassives affected are Conquered by the Abyssal\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Reclaimed Malevolence",
+    "base_type": "Assembled Eye Jewel",
+    "slot": "jewel",
+    "league": "Abyss",
+    "source": "Vendor Recipe",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1 Historic",
+      "Binding (100-8000) souls to phylacteries to sustain Zorath",
+      "Passives affected are Conquered by the Abyssal",
+      "Historic"
+    ],
+    "tags": [],
+    "raw_text": "Reclaimed Malevolence\nAssembled Eye Jewel\nLeague: Abyss\nSource: Vendor Recipe\nLimited to: 1 Historic\nImplicits: 0\nBinding (100-8000) souls to phylacteries to sustain Zorath\nPassives affected are Conquered by the Abyssal\nHistoric",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  },
+  {
+    "name": "Item Class: Jewels",
+    "base_type": "Rarity: Unique",
+    "slot": "jewel",
+    "league": "Affliction",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "That Which Was Taken",
+      "Crimson Jewel",
+      "Crafted: true",
+      "Limited to: 1"
+    ],
+    "tags": [],
+    "raw_text": "Item Class: Jewels\nRarity: Unique\nThat Which Was Taken\nCrimson Jewel\nCrafted: true\nLeague: Affliction\nLimited to: 1\nImplicits: 0"
+  },
+  {
+    "name": "Putrid Seed",
+    "base_type": "Mycelium Core",
+    "slot": "jewel",
+    "league": "Covens",
+    "source": "Drops from unique{Effulgent Blightworm} in a Mycotic Blight encounter",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Limited to: 1",
+      "Grows four random Passive Skills when Anointed",
+      "Passive Skills grown are influenced by Oils used when Anointing"
+    ],
+    "tags": [],
+    "raw_text": "Putrid Seed\nMycelium Core\nLeague: Covens\nSource: Drops from unique{Effulgent Blightworm} in a Mycotic Blight encounter\nLimited to: 1\nGrows four random Passive Skills when Anointed\nPassive Skills grown are influenced by Oils used when Anointing",
+    "item_class": "Jewel",
+    "inventory_width": 1,
+    "inventory_height": 1
+  }
+]

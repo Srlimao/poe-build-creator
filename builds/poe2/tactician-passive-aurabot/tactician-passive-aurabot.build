@@ -1,0 +1,620 @@
+{
+  "name": "Tactician Passive Aurabot (1.0 Zero-Button)",
+  "author": "PoeBuildCreator",
+  "description": "Zero-button, controller-friendly party aura support for PoE2 1.0.\n- A Solid Plan halves Persistent Buff Spirit cost.\n- Stay Light, Use Cover (200% Armour) + Polish That Gear (Deflection & Ailment Threshold) + Tower Shield Block.\n- Toggle all Persistent Buffs once in town; just follow your carry in combat.",
+  "ascendancy": "Mercenary1",
+  "passives": [
+    {
+      "id": "armour_and_evasion2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #1 (Act 1-2) - Armour and Evasion"
+    },
+    {
+      "id": "strength34",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #2 (Act 1-2) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength33_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #3 (Act 1-2) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength32",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #4 (Act 1-2) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength31",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #5 (Act 1-2) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength86",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #6 (Act 1-2) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength27",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #7 (Act 1-2) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength24_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #8 (Act 1-2) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "marauder_brute_notable2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #9 (Act 1-2) - Relentless"
+    },
+    {
+      "id": "block7_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #10 (Act 1-2) - Block"
+    },
+    {
+      "id": "block15",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #11 (Act 1-2) - Defender's Resolve"
+    },
+    {
+      "id": "AscendancyMercenary1Small1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #12 (Act 1-2) - Spirit"
+    },
+    {
+      "id": "AscendancyMercenary1Notable1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Allocation Step #13 (Act 1-2) - A Solid Plan"
+    },
+    {
+      "id": "attributes64",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #14 (Act 3) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength40_",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #15 (Act 3) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength50",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #16 (Act 3) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength79",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #17 (Act 3) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "life_regeneration33",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #18 (Act 3) - Life Regeneration"
+    },
+    {
+      "id": "life_regeneration35",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #19 (Act 3) - Life Regeneration"
+    },
+    {
+      "id": "life_regeneration34",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #20 (Act 3) - Life Regeneration"
+    },
+    {
+      "id": "life_regeneration4_",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #21 (Act 3) - Mass Rejuvenation"
+    },
+    {
+      "id": "strength76",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #22 (Act 3) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "attributes59_",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #23 (Act 3) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength75",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #24 (Act 3) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "auras20",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #25 (Act 3) - Attack Damage with Ally"
+    },
+    {
+      "id": "auras21",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #26 (Act 3) - Ally Attack Damage"
+    },
+    {
+      "id": "auras23",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #27 (Act 3) - Warlord Leader"
+    },
+    {
+      "id": "AscendancyMercenary1Small7_",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #28 (Act 3) - Armour and Evasion"
+    },
+    {
+      "id": "AscendancyMercenary1Notable6",
+      "level_interval": [
+        18,
+        100
+      ],
+      "additional_text": "Allocation Step #29 (Act 3) - Polish That Gear"
+    },
+    {
+      "id": "strength23",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #30 (Act 4-6) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength22",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #31 (Act 4-6) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength21",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #32 (Act 4-6) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength19",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #33 (Act 4-6) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength58",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #34 (Act 4-6) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength57",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #35 (Act 4-6) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength11",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #36 (Act 4-6) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength2",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #37 (Act 4-6) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "auras13",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #38 (Act 4-6) - Presence Area"
+    },
+    {
+      "id": "auras14",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #39 (Act 4-6) - Aura Effect"
+    },
+    {
+      "id": "auras17",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #40 (Act 4-6) - Enveloping Presence"
+    },
+    {
+      "id": "AscendancyMercenary1Small6",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #41 (Act 4-6) - Armour and Evasion"
+    },
+    {
+      "id": "AscendancyMercenary1Notable7",
+      "level_interval": [
+        38,
+        100
+      ],
+      "additional_text": "Allocation Step #42 (Act 4-6) - Stay Light, Use Cover"
+    },
+    {
+      "id": "strength20",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #43 (Endgame) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength17",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #44 (Endgame) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength16",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #45 (Endgame) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength89",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #46 (Endgame) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength12",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #47 (Endgame) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "strength6",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #48 (Endgame) - Attribute\nPick Strength or Intelligence to meet gear/gem requirements."
+    },
+    {
+      "id": "templar_druid_notable1",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #49 (Endgame) - Relentless Vindicator"
+    },
+    {
+      "id": "area_of_effect1",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #50 (Endgame) - Area of Effect"
+    },
+    {
+      "id": "auras1",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #51 (Endgame) - Aura Effect"
+    },
+    {
+      "id": "auras18",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #52 (Endgame) - Bolstering Presence"
+    },
+    {
+      "id": "AscendancyMercenary1Small2",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #53 (Endgame) - Banner Area"
+    },
+    {
+      "id": "AscendancyMercenary1Notable3",
+      "level_interval": [
+        64,
+        100
+      ],
+      "additional_text": "Allocation Step #54 (Endgame) - Whoever Pays Best"
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemArcticArmour",
+      "level_interval": [
+        16,
+        100
+      ],
+      "additional_text": "Passive chill/freeze aura vs melee attackers.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitality",
+          "level_interval": [
+            16,
+            32
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWitheringPresence",
+      "level_interval": [
+        16,
+        100
+      ],
+      "additional_text": "Optional Chaos damage support aura (turn off if carry deals no Chaos)."
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBlasphemy",
+      "level_interval": [
+        33,
+        100
+      ],
+      "additional_text": "Socket Temporal Chains inside Blasphemy for a permanent slow aura.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitalityTwo",
+          "level_interval": [
+            33,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemTemporalChains",
+      "level_interval": [
+        33,
+        100
+      ],
+      "additional_text": "Socket inside Blasphemy (turns Temporal Chains into a passive aura)."
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemOverwhelmingPresence",
+      "level_interval": [
+        33,
+        100
+      ],
+      "additional_text": "Makes nearby enemies easier to Stun and Ailment.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemWarmBlooded",
+          "level_interval": [
+            33,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemTimeOfNeed",
+      "level_interval": [
+        33,
+        100
+      ],
+      "additional_text": "Periodically heals and cleanses Curses & Elemental Ailments automatically."
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        6,
+        100
+      ],
+      "additional_text": "Stoic Sceptre (Discipline) or Shrine Sceptre (Purity). Priorities: % increased Spirit, Allies in Presence Damage / All Ele Res / Life Regen, +Strength."
+    },
+    {
+      "inventory_id": "Offhand1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Vaal Tower Shield. Priorities: % increased Block chance, +maximum Life, % increased Armour, Resistances."
+    },
+    {
+      "inventory_id": "Helm1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        65,
+        100
+      ],
+      "unique_name": "Alpha's Howl",
+      "additional_text": "+100 Spirit and doubles Presence Radius. Before Alpha's Howl, use any rare Helm with Life + Resistances."
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Ornate Plate (Life Regen implicit). Priorities: +Spirit, +maximum Life, % increased Armour, Resistances."
+    },
+    {
+      "inventory_id": "Gloves1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Vaal Mitts. Priorities: +maximum Life, % increased Armour, +Strength, Resistances."
+    },
+    {
+      "inventory_id": "Boots1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Vaal Greaves. Priorities: 30% Movement Speed, +maximum Life, % increased Armour, Resistances."
+    },
+    {
+      "inventory_id": "Amulet1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        30,
+        100
+      ],
+      "additional_text": "Solar Amulet (+Spirit implicit). Priorities: +Spirit, +maximum Life, +all Attributes, Resistances. Anoint: Enveloping Presence (Fear+Greed+Fear)."
+    },
+    {
+      "inventory_id": "Ring1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Ruby Ring. Priorities: +maximum Life, +Intelligence, Fire/Chaos Resistance."
+    },
+    {
+      "inventory_id": "Ring2",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Sapphire Ring. Priorities: +maximum Life, +Intelligence, Lightning/Chaos Resistance."
+    },
+    {
+      "inventory_id": "Belt1",
+      "slot_x": 0,
+      "slot_y": 0,
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "Plate Belt. Priorities: +maximum Life, +Strength, Fire/Chaos Resistance."
+    }
+  ]
+}

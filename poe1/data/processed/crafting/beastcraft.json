@@ -1,0 +1,300 @@
+{
+  "GrantsCrabAspectCrafted": {
+    "1": "Grants Level 20 Aspect of the Crab",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsCrabAspect",
+    "weightKey": [
+      "default"
+    ],
+    "weightVal": [
+      0
+    ],
+    "modTags": [
+      "blue_herring",
+      "skill"
+    ],
+    "tradeHashes": {
+      "4102318278": [
+        ""
+      ]
+    },
+    "affix": "of Craiceann",
+    "level": 20
+  },
+  "GrantsLunarisAspectCrafted": {
+    "1": "Grants Level 20 Aspect of Lunaris",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsLunarisAspect",
+    "weightKey": [
+      "deepwater_pantheon_aspect",
+      "default"
+    ],
+    "weightVal": [
+      100,
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "937577116": [
+        ""
+      ]
+    },
+    "affix": "of Lunaris",
+    "level": 20
+  },
+  "GrantsSpiderAspectCrafted30": {
+    "1": "Grants Level 30 Aspect of the Spider",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsSpiderAspect",
+    "weightKey": [
+      "default"
+    ],
+    "weightVal": [
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "956546305": [
+        ""
+      ]
+    },
+    "affix": "of Fenumus",
+    "level": 20
+  },
+  "GrantsCatAspectCrafted30": {
+    "1": "Grants Level 30 Aspect of the Cat",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsCatAspect",
+    "weightKey": [
+      "default"
+    ],
+    "weightVal": [
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "1265282021": [
+        ""
+      ]
+    },
+    "affix": "of Farrul",
+    "level": 20
+  },
+  "GrantsSolarisAspectCrafted": {
+    "1": "Grants Level 20 Aspect of Solaris",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsSolarisAspect",
+    "weightKey": [
+      "deepwater_pantheon_aspect",
+      "default"
+    ],
+    "weightVal": [
+      100,
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "4280547417": [
+        ""
+      ]
+    },
+    "affix": "of Solaris",
+    "level": 20
+  },
+  "GrantsBirdAspectCrafted30": {
+    "1": "Grants Level 30 Aspect of the Avian",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsBirdAspect",
+    "weightKey": [
+      "default"
+    ],
+    "weightVal": [
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "3914740665": [
+        ""
+      ]
+    },
+    "affix": "of Saqawal",
+    "level": 20
+  },
+  "GrantsBirdAspectCrafted": {
+    "1": "Grants Level 20 Aspect of the Avian",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsBirdAspect",
+    "weightKey": [
+      "default"
+    ],
+    "weightVal": [
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "3914740665": [
+        ""
+      ]
+    },
+    "affix": "of Saqawal",
+    "level": 20
+  },
+  "GrantsCatAspectCrafted": {
+    "1": "Grants Level 20 Aspect of the Cat",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsCatAspect",
+    "weightKey": [
+      "default"
+    ],
+    "weightVal": [
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "1265282021": [
+        ""
+      ]
+    },
+    "affix": "of Farrul",
+    "level": 20
+  },
+  "GrantsArakaaliAspectCrafted": {
+    "1": "Grants Level 20 Aspect of Arakaali",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsArakaaliAspect",
+    "weightKey": [
+      "deepwater_pantheon_aspect",
+      "default"
+    ],
+    "weightVal": [
+      100,
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "1094971653": [
+        ""
+      ]
+    },
+    "affix": "of Arakaali",
+    "level": 20
+  },
+  "GrantsCrabAspectCrafted30": {
+    "1": "Grants Level 30 Aspect of the Crab",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsCrabAspect",
+    "weightKey": [
+      "default"
+    ],
+    "weightVal": [
+      0
+    ],
+    "modTags": [
+      "blue_herring",
+      "skill"
+    ],
+    "tradeHashes": {
+      "4102318278": [
+        ""
+      ]
+    },
+    "affix": "of Craiceann",
+    "level": 20
+  },
+  "GrantsSpiderAspectCrafted": {
+    "1": "Grants Level 20 Aspect of the Spider",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsSpiderAspect",
+    "weightKey": [
+      "default"
+    ],
+    "weightVal": [
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "956546305": [
+        ""
+      ]
+    },
+    "affix": "of Fenumus",
+    "level": 20
+  },
+  "GrantsBrineKingAspectCrafted": {
+    "1": "Grants Level 20 Aspect of the Brine King",
+    "statOrder": [
+      368
+    ],
+    "type": "Suffix",
+    "group": "GrantsBrineKingAspect",
+    "weightKey": [
+      "deepwater_pantheon_aspect",
+      "default"
+    ],
+    "weightVal": [
+      100,
+      0
+    ],
+    "modTags": [
+      "skill"
+    ],
+    "tradeHashes": {
+      "3054487153": [
+        ""
+      ]
+    },
+    "affix": "of the Brine King",
+    "level": 20
+  }
+}

@@ -1,0 +1,744 @@
+[
+  {
+    "name": "Ahuana's Bite",
+    "base_type": "Sharktooth Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 56,
+    "variants": [],
+    "implicits": [
+      "Gain (6-8) Life per Enemy Hit with Attacks"
+    ],
+    "explicits": [
+      "Adds (30-40) to (60-70) Cold Damage to Attacks",
+      "+(20-30)% to Cold Resistance",
+      "Enemies Chilled by your Hits have Damage taken increased by Chill Effect",
+      "Chill Enemies as though dealing (60-100)% more Damage"
+    ],
+    "tags": [],
+    "raw_text": "Ahuana's Bite\nSharktooth Arrow Quiver\nRequires Level 56\nImplicits: 1\nGain (6-8) Life per Enemy Hit with Attacks\nAdds (30-40) to (60-70) Cold Damage to Attacks\n+(20-30)% to Cold Resistance\nEnemies Chilled by your Hits have Damage taken increased by Chill Effect\nChill Enemies as though dealing (60-100)% more Damage",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Asphyxia's Wrath",
+    "base_type": "{variant:1,2}Two-Point Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}Feathered Arrow Quiver",
+      "{variant:1,2}(20-30)% increased Global Accuracy Rating"
+    ],
+    "explicits": [
+      "{variant:3}(20-30)% increased Projectile Speed",
+      "{variant:2,3}Grants Level 5 Frostbite",
+      "(8-12)% increased Attack Speed",
+      "+(30-40)% to Cold Resistance",
+      "(30-40)% increased Chill Duration on Enemies",
+      "Gain 20% of Physical Damage as Extra Cold Damage",
+      "(7-10)% chance to Freeze",
+      "{variant:1}40% reduced Area of Effect of Hex Skills",
+      "Hexes Transfer to all Enemies within 3 metres when Hexed Enemy dies"
+    ],
+    "tags": [],
+    "raw_text": "Asphyxia's Wrath\n{variant:1,2}Two-Point Arrow Quiver\n{variant:3}Feathered Arrow Quiver\nVariant: Pre 3.0.0\nVariant: Pre 3.17.0\nVariant: Current\nImplicits: 2\n{variant:1,2}(20-30)% increased Global Accuracy Rating\n{variant:3}(20-30)% increased Projectile Speed\n{variant:2,3}Grants Level 5 Frostbite\n(8-12)% increased Attack Speed\n+(30-40)% to Cold Resistance\n(30-40)% increased Chill Duration on Enemies\nGain 20% of Physical Damage as Extra Cold Damage\n(7-10)% chance to Freeze\n{variant:1}40% reduced Area of Effect of Hex Skills\nHexes Transfer to all Enemies within 3 metres when Hexed Enemy dies",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Blackgleam",
+    "base_type": "{variant:1}Cured Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 1.2.0",
+      "Pre 2.0.0",
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3}Fire Arrow Quiver",
+      "{variant:4}Blazing Arrow Quiver",
+      "{variant:1}Adds 2 to 4 Fire Damage to Attacks"
+    ],
+    "explicits": [
+      "{variant:4}Adds (12-15) to (24-27) Fire Damage to Attacks",
+      "{variant:2,3}4 to 8 Added Fire Damage with Bow Attacks",
+      "10% increased Attack Speed",
+      "{variant:1}+20 to Evasion Rating",
+      "{variant:2,3,4}+(80-100) to Evasion Rating",
+      "+(10-30) to maximum Mana",
+      "{variant:1,2}(30-50)% of Physical Damage Converted to Fire Damage",
+      "{variant:3,4}50% of Physical Damage Converted to Fire Damage",
+      "{variant:3,4}5 to 10 Added Fire Damage with Bow Attacks"
+    ],
+    "tags": [],
+    "raw_text": "Blackgleam\n{variant:1}Cured Quiver\n{variant:2,3}Fire Arrow Quiver\n{variant:4}Blazing Arrow Quiver\nVariant: Pre 1.2.0\nVariant: Pre 2.0.0\nVariant: Pre 3.17.0\nVariant: Current\nImplicits: 3\n{variant:1}Adds 2 to 4 Fire Damage to Attacks\n{variant:4}Adds (12-15) to (24-27) Fire Damage to Attacks\n{variant:2,3}4 to 8 Added Fire Damage with Bow Attacks\n10% increased Attack Speed\n{variant:1}+20 to Evasion Rating\n{variant:2,3,4}+(80-100) to Evasion Rating\n+(10-30) to maximum Mana\n{variant:1,2}(30-50)% of Physical Damage Converted to Fire Damage\n{variant:3,4}50% of Physical Damage Converted to Fire Damage\n{variant:3,4}5 to 10 Added Fire Damage with Bow Attacks",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "The Signal Fire",
+    "base_type": "{variant:1}Cured Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 1.2.0",
+      "Pre 2.0.0",
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3}Fire Arrow Quiver",
+      "{variant:4}Blazing Arrow Quiver",
+      "{variant:1}Adds 2 to 4 Fire Damage to Attacks"
+    ],
+    "explicits": [
+      "{variant:4}Adds (12-15) to (24-27) Fire Damage to Attacks",
+      "{variant:2,3}4 to 8 Added Fire Damage with Bow Attacks",
+      "10% increased Attack Speed",
+      "{variant:1}+20 to Evasion Rating",
+      "{variant:2,3,4}+(80-100) to Evasion Rating",
+      "+(10-30) to maximum Mana",
+      "{variant:1,2}(30-50)% of Physical Damage Converted to Fire Damage",
+      "{variant:3,4}50% of Physical Damage Converted to Fire Damage",
+      "{variant:3,4}5 to 10 Added Fire Damage with Bow Attacks",
+      "Gain (25-35)% of Physical Attack Damage as Extra Fire Damage"
+    ],
+    "tags": [],
+    "raw_text": "The Signal Fire\n{variant:1}Cured Quiver\n{variant:2,3}Fire Arrow Quiver\n{variant:4}Blazing Arrow Quiver\nVariant: Pre 1.2.0\nVariant: Pre 2.0.0\nVariant: Pre 3.17.0\nVariant: Current\nSource: No longer obtainable\nImplicits: 3\n{variant:1}Adds 2 to 4 Fire Damage to Attacks\n{variant:4}Adds (12-15) to (24-27) Fire Damage to Attacks\n{variant:2,3}4 to 8 Added Fire Damage with Bow Attacks\n10% increased Attack Speed\n{variant:1}+20 to Evasion Rating\n{variant:2,3,4}+(80-100) to Evasion Rating\n+(10-30) to maximum Mana\n{variant:1,2}(30-50)% of Physical Damage Converted to Fire Damage\n{variant:3,4}50% of Physical Damage Converted to Fire Damage\n{variant:3,4}5 to 10 Added Fire Damage with Bow Attacks\nGain (25-35)% of Physical Attack Damage as Extra Fire Damage",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Craghead",
+    "base_type": "Serrated Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 5,
+    "variants": [
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}Adds 1 to 4 Physical Damage to Attacks",
+      "{variant:1}1 to 4 Added Physical Damage with Bow Attacks"
+    ],
+    "explicits": [
+      "(20-25)% reduced Enemy Stun Threshold",
+      "25% reduced Projectile Speed",
+      "{variant:1}(60-80)% increased Stun Duration on Enemies",
+      "{variant:2}(140-200)% increased Stun Duration on Enemies",
+      "6 to 10 Added Physical Damage with Bow Attacks"
+    ],
+    "tags": [],
+    "raw_text": "Craghead\nSerrated Arrow Quiver\nVariant: Pre 3.17.0\nVariant: Current\nRequires Level 5\nImplicits: 2\n{variant:2}Adds 1 to 4 Physical Damage to Attacks\n{variant:1}1 to 4 Added Physical Damage with Bow Attacks\n(20-25)% reduced Enemy Stun Threshold\n25% reduced Projectile Speed\n{variant:1}(60-80)% increased Stun Duration on Enemies\n{variant:2}(140-200)% increased Stun Duration on Enemies\n6 to 10 Added Physical Damage with Bow Attacks",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Cragfall",
+    "base_type": "Serrated Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 5,
+    "variants": [],
+    "implicits": [
+      "1 to 4 Added Physical Damage with Bow Attacks"
+    ],
+    "explicits": [
+      "(20-25)% reduced Enemy Stun Threshold",
+      "25% reduced Projectile Speed",
+      "(60-80)% increased Stun Duration on Enemies",
+      "6 to 10 Added Physical Damage with Bow Attacks",
+      "50% chance to double Stun Duration"
+    ],
+    "tags": [],
+    "raw_text": "Cragfall\nSerrated Arrow Quiver\nSource: No longer obtainable\nRequires Level 5\nImplicits: 1\n1 to 4 Added Physical Damage with Bow Attacks\n(20-25)% reduced Enemy Stun Threshold\n25% reduced Projectile Speed\n(60-80)% increased Stun Duration on Enemies\n6 to 10 Added Physical Damage with Bow Attacks\n50% chance to double Stun Duration",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Drillneck",
+    "base_type": "Penetrating Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 36,
+    "variants": [],
+    "implicits": [
+      "Arrows Pierce an additional Target"
+    ],
+    "explicits": [
+      "(8-12)% increased Attack Speed",
+      "+350 to Evasion Rating",
+      "+(40-50) to maximum Life",
+      "(10-14) to (19-24) Added Physical Damage with Bow Attacks",
+      "Arrows deal 50% increased Damage with Hits and Ailments to Targets they Pierce"
+    ],
+    "tags": [],
+    "raw_text": "Drillneck\nPenetrating Arrow Quiver\nRequires Level 36\nImplicits: 1\nArrows Pierce an additional Target\n(8-12)% increased Attack Speed\n+350 to Evasion Rating\n+(40-50) to maximum Life\n(10-14) to (19-24) Added Physical Damage with Bow Attacks\nArrows deal 50% increased Damage with Hits and Ailments to Targets they Pierce",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "The Fracturing Spinner",
+    "base_type": "Blunt Arrow Quiver",
+    "slot": "quiver",
+    "league": "Harbinger",
+    "source": "No longer obtainable",
+    "requires_level": 60,
+    "variants": [],
+    "implicits": [
+      "Adds (7-9) to (13-16) Physical Damage to Attacks"
+    ],
+    "explicits": [
+      "Grants Summon Harbinger of Directions",
+      "+(30-50) to Strength and Dexterity",
+      "Adds (19-22) to (30-35) Fire Damage to Spells and Attacks",
+      "Adds (19-22) to (30-35) Cold Damage to Spells and Attacks",
+      "+(15-25)% to Fire and Cold Resistances"
+    ],
+    "tags": [],
+    "raw_text": "The Fracturing Spinner\nBlunt Arrow Quiver\nLeague: Harbinger\nSource: No longer obtainable\nRequires Level 60\nImplicits: 1\nAdds (7-9) to (13-16) Physical Damage to Attacks\nGrants Summon Harbinger of Directions\n+(30-50) to Strength and Dexterity\nAdds (19-22) to (30-35) Fire Damage to Spells and Attacks\nAdds (19-22) to (30-35) Cold Damage to Spells and Attacks\n+(15-25)% to Fire and Cold Resistances",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "The Shattered Divinity",
+    "base_type": "Blunt Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 60,
+    "variants": [],
+    "implicits": [
+      "Adds (7-9) to (13-16) Physical Damage to Attacks"
+    ],
+    "explicits": [
+      "Grants Summon Greater Harbinger of Directions",
+      "+(30-50) to Strength and Dexterity",
+      "Adds (19-22) to (30-35) Fire Damage to Spells and Attacks",
+      "Adds (19-22) to (30-35) Cold Damage to Spells and Attacks",
+      "+(15-25)% to Fire and Cold Resistances"
+    ],
+    "tags": [],
+    "raw_text": "The Shattered Divinity\nBlunt Arrow Quiver\nRequires Level 60\nImplicits: 1\nAdds (7-9) to (13-16) Physical Damage to Attacks\nGrants Summon Greater Harbinger of Directions\n+(30-50) to Strength and Dexterity\nAdds (19-22) to (30-35) Fire Damage to Spells and Attacks\nAdds (19-22) to (30-35) Cold Damage to Spells and Attacks\n+(15-25)% to Fire and Cold Resistances",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Hyrri's Bite",
+    "base_type": "Sharktooth Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "Vendor Recipe",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [
+      "Gain (6-8) Life per Enemy Hit with Attacks"
+    ],
+    "explicits": [
+      "+(15-25) to Strength",
+      "+(35-45) to Dexterity",
+      "+(15-25) to Intelligence",
+      "{variant:2}Adds 10 to 20 Cold Damage to Attacks",
+      "(7-10)% increased Attack Speed",
+      "Gain (2-3) Life per Enemy Hit with Attacks",
+      "10% increased Area of Effect"
+    ],
+    "tags": [],
+    "raw_text": "Hyrri's Bite\nSharktooth Arrow Quiver\nSource: Vendor Recipe\nVariant: Pre 2.6.0\nVariant: Current\nImplicits: 1\nGain (6-8) Life per Enemy Hit with Attacks\n+(15-25) to Strength\n+(35-45) to Dexterity\n+(15-25) to Intelligence\n{variant:2}Adds 10 to 20 Cold Damage to Attacks\n(7-10)% increased Attack Speed\nGain (2-3) Life per Enemy Hit with Attacks\n10% increased Area of Effect",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Hyrri's Demise",
+    "base_type": "Sharktooth Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 45,
+    "variants": [],
+    "implicits": [
+      "Gain (6-8) Life per Enemy Hit with Attacks"
+    ],
+    "explicits": [
+      "+(15-30) to all Attributes",
+      "(7-10)% increased Attack Speed",
+      "Gain (2-3) Life per Enemy Hit with Attacks",
+      "10% increased Area of Effect",
+      "Adds 1 to 2 Cold Damage to Attacks per 10 Dexterity",
+      "Adds 1 to 2 Fire Damage to Attacks per 10 Strength",
+      "Adds 0 to 3 Lightning Damage to Attacks per 10 Intelligence"
+    ],
+    "tags": [],
+    "raw_text": "Hyrri's Demise\nSharktooth Arrow Quiver\nSource: No longer obtainable\nRequires Level 45\nImplicits: 1\nGain (6-8) Life per Enemy Hit with Attacks\n+(15-30) to all Attributes\n(7-10)% increased Attack Speed\nGain (2-3) Life per Enemy Hit with Attacks\n10% increased Area of Effect\nAdds 1 to 2 Cold Damage to Attacks per 10 Dexterity\nAdds 1 to 2 Fire Damage to Attacks per 10 Strength\nAdds 0 to 3 Lightning Damage to Attacks per 10 Intelligence",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Maloney's Mechanism",
+    "base_type": "Ornate Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Has 1 Socket"
+    ],
+    "explicits": [
+      "Has 2 Sockets",
+      "Trigger a Socketed Bow Skill when you Attack with a Bow, with a 1 second Cooldown",
+      "(7-12)% increased Attack Speed",
+      "+(50-70) to maximum Life",
+      "5% chance to Blind Enemies on Hit with Attacks"
+    ],
+    "tags": [],
+    "raw_text": "Maloney's Mechanism\nOrnate Quiver\nImplicits: 1\nHas 1 Socket\nHas 2 Sockets\nTrigger a Socketed Bow Skill when you Attack with a Bow, with a 1 second Cooldown\n(7-12)% increased Attack Speed\n+(50-70) to maximum Life\n5% chance to Blind Enemies on Hit with Attacks",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Replica Maloney's Mechanism",
+    "base_type": "Ornate Quiver",
+    "slot": "quiver",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Has 1 Socket"
+    ],
+    "explicits": [
+      "Has 2 Sockets",
+      "Trigger a Socketed Bow Skill when you Cast a Spell while",
+      "wielding a Bow, with a 1 second Cooldown",
+      "(7-12)% increased Cast Speed",
+      "+(50-70) to maximum Life",
+      "5% chance to Blind Enemies on Hit with Attacks"
+    ],
+    "tags": [],
+    "raw_text": "Replica Maloney's Mechanism\nOrnate Quiver\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nImplicits: 1\nHas 1 Socket\nHas 2 Sockets\nTrigger a Socketed Bow Skill when you Cast a Spell while\nwielding a Bow, with a 1 second Cooldown\n(7-12)% increased Cast Speed\n+(50-70) to maximum Life\n5% chance to Blind Enemies on Hit with Attacks",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Maloney's Nightfall",
+    "base_type": "{variant:1,2}Blunt Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}Vile Arrow Quiver",
+      "{variant:1,2}(25-35)% increased Stun Duration on Enemies"
+    ],
+    "explicits": [
+      "{variant:3}Gain (10-15)% of Physical Damage as Extra Chaos Damage",
+      "{variant:1}(8-10)% increased Attack Speed",
+      "{variant:2,3}10% increased Attack Speed",
+      "+(50-70) to maximum Life",
+      "+(12-16)% to Chaos Resistance",
+      "{variant:1}(5-7) to (8-10) Added Physical Damage with Bow Attacks",
+      "{variant:2,3}(8-10) to (14-16) Added Physical Damage with Bow Attacks",
+      "{variant:1}10% chance to create a Smoke Cloud when Hit",
+      "{variant:2,3}25% chance to create a Smoke Cloud when Hit",
+      "{variant:1}(20-40)% increased Damage with Hits and Ailments against Blinded Enemies",
+      "{variant:2,3}(40-60)% increased Damage with Hits and Ailments against Blinded Enemies"
+    ],
+    "tags": [],
+    "raw_text": "Maloney's Nightfall\n{variant:1,2}Blunt Arrow Quiver\n{variant:3}Vile Arrow Quiver\nVariant: Pre 2.6.0\nVariant: Pre 3.17.0\nVariant: Current\nImplicits: 2\n{variant:1,2}(25-35)% increased Stun Duration on Enemies\n{variant:3}Gain (10-15)% of Physical Damage as Extra Chaos Damage\n{variant:1}(8-10)% increased Attack Speed\n{variant:2,3}10% increased Attack Speed\n+(50-70) to maximum Life\n+(12-16)% to Chaos Resistance\n{variant:1}(5-7) to (8-10) Added Physical Damage with Bow Attacks\n{variant:2,3}(8-10) to (14-16) Added Physical Damage with Bow Attacks\n{variant:1}10% chance to create a Smoke Cloud when Hit\n{variant:2,3}25% chance to create a Smoke Cloud when Hit\n{variant:1}(20-40)% increased Damage with Hits and Ailments against Blinded Enemies\n{variant:2,3}(40-60)% increased Damage with Hits and Ailments against Blinded Enemies",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Rearguard",
+    "base_type": "{variant:1}Broadhead Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}Blunt Arrow Quiver",
+      "{variant:2}Adds (7-9) to (13-16) Physical Damage to Attacks"
+    ],
+    "explicits": [
+      "{variant:1}6 to 12 Added Physical Damage with Bow Attacks",
+      "(20-24)% Chance to Block Attack Damage",
+      "(12-15)% Chance to Block Spell Damage",
+      "+(400-450) to Armour",
+      "(20-30)% increased Projectile Speed",
+      "50% increased Stun and Block Recovery",
+      "(15-20)% increased Projectile Damage"
+    ],
+    "tags": [],
+    "raw_text": "Rearguard\n{variant:1}Broadhead Arrow Quiver\n{variant:2}Blunt Arrow Quiver\nVariant: Pre 3.17.0\nVariant: Current\nImplicits: 2\n{variant:2}Adds (7-9) to (13-16) Physical Damage to Attacks\n{variant:1}6 to 12 Added Physical Damage with Bow Attacks\n(20-24)% Chance to Block Attack Damage\n(12-15)% Chance to Block Spell Damage\n+(400-450) to Armour\n(20-30)% increased Projectile Speed\n50% increased Stun and Block Recovery\n(15-20)% increased Projectile Damage",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Rigwald's Quills",
+    "base_type": "Two-Point Arrow Quiver",
+    "slot": "quiver",
+    "league": "Talisman Standard, Talisman Hardcore",
+    "source": "Drops from unique{Rigwald, The Wolven King} (Level 70+)",
+    "requires_level": 56,
+    "variants": [
+      "Pre 3.14.0",
+      "Current"
+    ],
+    "implicits": [
+      "(20-30)% increased Global Accuracy Rating"
+    ],
+    "explicits": [
+      "-10% to Fire Resistance",
+      "+(20-30)% to Lightning Resistance",
+      "Gain 7 Life per Enemy Hit with Attacks",
+      "20% reduced Projectile Speed",
+      "(30-50)% increased Projectile Damage",
+      "{variant:2}Arrows Fork",
+      "{variant:1}Projectiles Fork"
+    ],
+    "tags": [],
+    "raw_text": "Rigwald's Quills\nTwo-Point Arrow Quiver\nVariant: Pre 3.14.0\nVariant: Current\nLeague: Talisman Standard, Talisman Hardcore\nSource: Drops from unique{Rigwald, The Wolven King} (Level 70+)\nRequires Level 56\nImplicits: 1\n(20-30)% increased Global Accuracy Rating\n-10% to Fire Resistance\n+(20-30)% to Lightning Resistance\nGain 7 Life per Enemy Hit with Attacks\n20% reduced Projectile Speed\n(30-50)% increased Projectile Damage\n{variant:2}Arrows Fork\n{variant:1}Projectiles Fork",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Saemus' Gift",
+    "base_type": "{variant:1}Spike-Point Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 45,
+    "variants": [
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}Feathered Arrow Quiver",
+      "{variant:1}(20-30)% increased Critical Strike Chance with Bows"
+    ],
+    "explicits": [
+      "{variant:2}(20-30)% increased Projectile Speed",
+      "+(30-40) to Dexterity",
+      "(8-12)% increased Cast Speed",
+      "+(30-60) to maximum Life",
+      "+(20-40)% to Lightning Resistance",
+      "20% chance to Avoid being Stunned",
+      "1% increased Lightning Damage per 10 Intelligence"
+    ],
+    "tags": [],
+    "raw_text": "Saemus' Gift\n{variant:1}Spike-Point Arrow Quiver\n{variant:2}Feathered Arrow Quiver\nVariant: Pre 3.17.0\nVariant: Current\nRequires Level 45\nImplicits: 2\n{variant:1}(20-30)% increased Critical Strike Chance with Bows\n{variant:2}(20-30)% increased Projectile Speed\n+(30-40) to Dexterity\n(8-12)% increased Cast Speed\n+(30-60) to maximum Life\n+(20-40)% to Lightning Resistance\n20% chance to Avoid being Stunned\n1% increased Lightning Damage per 10 Intelligence",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Scorpion's Call",
+    "base_type": "{variant:1}Broadhead Arrow Quiver",
+    "slot": "quiver",
+    "league": "Harvest",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.17.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}Heavy Arrow Quiver",
+      "{variant:2}Adds (12-15) to (24-27) Physical Damage to Attacks"
+    ],
+    "explicits": [
+      "{variant:1}6 to 12 Added Physical Damage with Bow Attacks",
+      "+(20-40) to Dexterity",
+      "Regenerate (150-200) Life per Second while in Blood Stance",
+      "(40-60)% increased Projectile Damage while in Blood Stance",
+      "+(700-1000) to Evasion Rating while in Sand Stance",
+      "(20-30)% increased Area of Effect while in Sand Stance",
+      "(25-30)% increased Attack Speed if you've changed Stance Recently"
+    ],
+    "tags": [],
+    "raw_text": "Scorpion's Call\n{variant:1}Broadhead Arrow Quiver\n{variant:2}Heavy Arrow Quiver\nVariant: Pre 3.17.0\nVariant: Current\nLeague: Harvest\nImplicits: 2\n{variant:2}Adds (12-15) to (24-27) Physical Damage to Attacks\n{variant:1}6 to 12 Added Physical Damage with Bow Attacks\n+(20-40) to Dexterity\nRegenerate (150-200) Life per Second while in Blood Stance\n(40-60)% increased Projectile Damage while in Blood Stance\n+(700-1000) to Evasion Rating while in Sand Stance\n(20-30)% increased Area of Effect while in Sand Stance\n(25-30)% increased Attack Speed if you've changed Stance Recently",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Skirmish",
+    "base_type": "Two-Point Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "(20-30)% increased Global Accuracy Rating"
+    ],
+    "explicits": [
+      "+(15-25) to Intelligence",
+      "+(30-50) to maximum Mana",
+      "(20-30)% increased Mana Regeneration Rate",
+      "0.2% of Physical Attack Damage Leeched as Mana",
+      "Attack skills can have 1 additional Totem Summoned at a time"
+    ],
+    "tags": [],
+    "raw_text": "Skirmish\nTwo-Point Arrow Quiver\nImplicits: 1\n(20-30)% increased Global Accuracy Rating\n+(15-25) to Intelligence\n+(30-50) to maximum Mana\n(20-30)% increased Mana Regeneration Rate\n0.2% of Physical Attack Damage Leeched as Mana\nAttack skills can have 1 additional Totem Summoned at a time",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Steelworm",
+    "base_type": "Broadhead Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "Labyrinth",
+    "requires_level": 52,
+    "variants": [
+      "Pre 3.17.0",
+      "Pre 3.26.0",
+      "Pre 3.30.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3,4}(8-10)% increased Attack Speed",
+      "{variant:1}6 to 12 Added Physical Damage with Bow Attacks"
+    ],
+    "explicits": [
+      "Grants Call of Steel",
+      "(30-60)% increased Evasion Rating and Armour",
+      "Deal no Non-Physical Damage",
+      "Attacks that Fire Projectiles Consume up to 1 additional Steel Shard",
+      "{variant:3,4}Skills Fire 3 additional Projectiles for 4 seconds after",
+      "{variant:3,4}you consume a total of 8 Steel Shards",
+      "{variant:1,2}Skills Fire 3 additional Projectiles for 4 seconds after",
+      "{variant:1,2}you consume a total of 12 Steel Shards",
+      "{variant:4}(20-30)% increased Impale Effect"
+    ],
+    "tags": [],
+    "raw_text": "Steelworm\nBroadhead Arrow Quiver\nVariant: Pre 3.17.0\nVariant: Pre 3.26.0\nVariant: Pre 3.30.0\nVariant: Current\nSource: Labyrinth\nRequires Level 52\nImplicits: 2\n{variant:2,3,4}(8-10)% increased Attack Speed\n{variant:1}6 to 12 Added Physical Damage with Bow Attacks\nGrants Call of Steel\n(30-60)% increased Evasion Rating and Armour\nDeal no Non-Physical Damage\nAttacks that Fire Projectiles Consume up to 1 additional Steel Shard\n{variant:3,4}Skills Fire 3 additional Projectiles for 4 seconds after\n{variant:3,4}you consume a total of 8 Steel Shards\n{variant:1,2}Skills Fire 3 additional Projectiles for 4 seconds after\n{variant:1,2}you consume a total of 12 Steel Shards\n{variant:4}(20-30)% increased Impale Effect",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Soul Strike",
+    "base_type": "Spike-Point Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 64,
+    "variants": [
+      "Pre 2.5.0",
+      "Current"
+    ],
+    "implicits": [
+      "(20-30)% increased Critical Strike Chance with Bows"
+    ],
+    "explicits": [
+      "+30 to Dexterity",
+      "Adds (13-18) to (26-32) Chaos Damage to Attacks",
+      "(8-12)% increased Attack Speed",
+      "+(100-120) to maximum Energy Shield",
+      "{variant:1}150% faster start of Energy Shield Recharge",
+      "{variant:2}80% faster start of Energy Shield Recharge",
+      "40% reduced Energy Shield Recharge Rate"
+    ],
+    "tags": [],
+    "raw_text": "Soul Strike\nSpike-Point Arrow Quiver\nVariant: Pre 2.5.0\nVariant: Current\nRequires Level 64\nImplicits: 1\n(20-30)% increased Critical Strike Chance with Bows\n+30 to Dexterity\nAdds (13-18) to (26-32) Chaos Damage to Attacks\n(8-12)% increased Attack Speed\n+(100-120) to maximum Energy Shield\n{variant:1}150% faster start of Energy Shield Recharge\n{variant:2}80% faster start of Energy Shield Recharge\n40% reduced Energy Shield Recharge Rate",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Replica Soul Strike",
+    "base_type": "Spike-Point Arrow Quiver",
+    "slot": "quiver",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 64,
+    "variants": [],
+    "implicits": [
+      "(20-30)% increased Critical Strike Chance with Bows"
+    ],
+    "explicits": [
+      "+30 to Dexterity",
+      "Adds (13-18) to (26-32) Physical Damage to Attacks",
+      "(8-12)% increased Attack Speed",
+      "+(60-80) to maximum Life",
+      "80% reduced Maximum Recovery per Life Leech",
+      "40% increased Maximum total Life Recovery per second from Leech"
+    ],
+    "tags": [],
+    "raw_text": "Replica Soul Strike\nSpike-Point Arrow Quiver\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nRequires Level 64\nImplicits: 1\n(20-30)% increased Critical Strike Chance with Bows\n+30 to Dexterity\nAdds (13-18) to (26-32) Physical Damage to Attacks\n(8-12)% increased Attack Speed\n+(60-80) to maximum Life\n80% reduced Maximum Recovery per Life Leech\n40% increased Maximum total Life Recovery per second from Leech",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Voidfletcher",
+    "base_type": "{variant:1,2}Penetrating Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "Drops from unique{The Elder} (Uber)",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.5.0",
+      "Pre 3.17.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}Primal Arrow Quiver",
+      "{variant:4}Ornate Quiver",
+      "Shaper Item"
+    ],
+    "explicits": [
+      "Elder Item",
+      "{variant:4}Has 1 Socket",
+      "{variant:1,2}Arrows Pierce an additional Target",
+      "{variant:3}(20-30)% increased Elemental Damage with Attack Skills",
+      "{variant:4}Has 2 Sockets",
+      "Consumes a Void Charge to Trigger Level 20 Void Shot when you fire Arrows with a Non-Triggered Skill",
+      "Adds (30-40) to (80-100) Cold Damage to Attacks",
+      "+(80-120) to maximum Energy Shield",
+      "+(20-30)% to Cold Resistance",
+      "{variant:1,2,3}Gain (20-40) Mana per Enemy Killed",
+      "{variant:1,2,3}30% increased Projectile Speed",
+      "{variant:1,4}5 Maximum Void Charges",
+      "{variant:1,4}Gain a Void Charge every second",
+      "{variant:2,3}5 Maximum Void Charges",
+      "{variant:2,3}Gain a Void Charge every 0.5 seconds"
+    ],
+    "tags": [],
+    "raw_text": "Voidfletcher\n{variant:1,2}Penetrating Arrow Quiver\n{variant:3}Primal Arrow Quiver\n{variant:4}Ornate Quiver\nShaper Item\nElder Item\nVariant: Pre 3.5.0\nVariant: Pre 3.17.0\nVariant: Pre 3.29.0\nVariant: Current\nSource: Drops from unique{The Elder} (Uber)\nImplicits: 3\n{variant:4}Has 1 Socket\n{variant:1,2}Arrows Pierce an additional Target\n{variant:3}(20-30)% increased Elemental Damage with Attack Skills\n{variant:4}Has 2 Sockets\nConsumes a Void Charge to Trigger Level 20 Void Shot when you fire Arrows with a Non-Triggered Skill\nAdds (30-40) to (80-100) Cold Damage to Attacks\n+(80-120) to maximum Energy Shield\n+(20-30)% to Cold Resistance\n{variant:1,2,3}Gain (20-40) Mana per Enemy Killed\n{variant:1,2,3}30% increased Projectile Speed\n{variant:1,4}5 Maximum Void Charges\n{variant:1,4}Gain a Void Charge every second\n{variant:2,3}5 Maximum Void Charges\n{variant:2,3}Gain a Void Charge every 0.5 seconds",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "The Poised Prism",
+    "base_type": "Primal Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "(20-30)% increased Elemental Damage with Attack Skills"
+    ],
+    "explicits": [
+      "+(15-25)% to Fire Resistance",
+      "+(15-25)% to Cold Resistance",
+      "+(15-25)% to Lightning Resistance",
+      "Adds 1 to 2 Cold Damage to Attacks per 10 Dexterity",
+      "Adds 1 to 2 Fire Damage to Attacks per 10 Strength",
+      "Adds 0 to 3 Lightning Damage to Attacks per 10 Intelligence"
+    ],
+    "tags": [],
+    "raw_text": "The Poised Prism\nPrimal Arrow Quiver\nImplicits: 1\n(20-30)% increased Elemental Damage with Attack Skills\n+(15-25)% to Fire Resistance\n+(15-25)% to Cold Resistance\n+(15-25)% to Lightning Resistance\nAdds 1 to 2 Cold Damage to Attacks per 10 Dexterity\nAdds 1 to 2 Fire Damage to Attacks per 10 Strength\nAdds 0 to 3 Lightning Damage to Attacks per 10 Intelligence",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Spinehail",
+    "base_type": "Vile Arrow Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "Drops from unique{Catarina} in normal{Mastermind's Lair}",
+    "requires_level": 0,
+    "variants": [
+      "Minion Damage affects you",
+      "Minion Attack Speed affects you",
+      "Minion Cast Speed affects you",
+      "Cast Speed with Minion Skills",
+      "Minions are Aggressive",
+      "Armour and Evasion Rating",
+      "Evasion Rating and Energy Shield",
+      "Life and Mana Regen",
+      "Mana and Life Regen",
+      "Fire and Cold Damage",
+      "Fire and Lightning Damage",
+      "Cold and Lightning Damage"
+    ],
+    "implicits": [
+      "Gain (10-15)% of Physical Damage as Extra Chaos Damage"
+    ],
+    "explicits": [
+      "+(10-20) to Dexterity and Intelligence",
+      "(7-14)% increased Attack Speed",
+      "Minions deal (30-50)% increased Damage",
+      "(5-10) to (12-24) Added Physical Damage with Bow Attacks",
+      "Bow Attacks Sacrifice a random Damageable Minion to fire (1-3) additional Arrow",
+      "{variant:1}Increases and Reductions to Minion Damage also affect you",
+      "{variant:2}Increases and Reductions to Minion Attack Speed also affect you",
+      "{variant:3}Increases and Reductions to Minion Cast Speed also affect you",
+      "{variant:4}(20-40)% increased Cast Speed with Minion Skills",
+      "{variant:5}Minions are Aggressive",
+      "{variant:6}+(365-400) to Armour and Evasion Rating",
+      "{variant:7}+(365-400) to Evasion Rating",
+      "{variant:7}+(31-35) to maximum Energy Shield",
+      "{variant:8}+(55-60) to maximum Life",
+      "{variant:8}Regenerate 5.3 Mana per second",
+      "{variant:9}+(55-60) to maximum Mana",
+      "{variant:9}Regenerate 33.3 Life per second",
+      "{variant:10}Adds (14-16) to (20-22) Fire Damage",
+      "{variant:10}Adds (14-16) to (20-22) Cold Damage",
+      "{variant:11}Adds (14-16) to (20-22) Fire Damage",
+      "{variant:11}Adds (14-16) to (20-22) Lightning Damage",
+      "{variant:12}Adds (14-16) to (20-22) Cold Damage",
+      "{variant:12}Adds (14-16) to (20-22) Lightning Damage"
+    ],
+    "tags": [],
+    "raw_text": "Spinehail\nVile Arrow Quiver\nSource: Drops from unique{Catarina} in normal{Mastermind's Lair}\nVariant: Minion Damage affects you\nVariant: Minion Attack Speed affects you\nVariant: Minion Cast Speed affects you\nVariant: Cast Speed with Minion Skills\nVariant: Minions are Aggressive\nVariant: Armour and Evasion Rating\nVariant: Evasion Rating and Energy Shield\nVariant: Life and Mana Regen\nVariant: Mana and Life Regen\nVariant: Fire and Cold Damage\nVariant: Fire and Lightning Damage\nVariant: Cold and Lightning Damage\nImplicits: 1\nGain (10-15)% of Physical Damage as Extra Chaos Damage\n+(10-20) to Dexterity and Intelligence\n(7-14)% increased Attack Speed\nMinions deal (30-50)% increased Damage\n(5-10) to (12-24) Added Physical Damage with Bow Attacks\nBow Attacks Sacrifice a random Damageable Minion to fire (1-3) additional Arrow\n{variant:1}Increases and Reductions to Minion Damage also affect you\n{variant:2}Increases and Reductions to Minion Attack Speed also affect you\n{variant:3}Increases and Reductions to Minion Cast Speed also affect you\n{variant:4}(20-40)% increased Cast Speed with Minion Skills\n{variant:5}Minions are Aggressive\n{variant:6}+(365-400) to Armour and Evasion Rating\n{variant:7}+(365-400) to Evasion Rating\n{variant:7}+(31-35) to maximum Energy Shield\n{variant:8}+(55-60) to maximum Life\n{variant:8}Regenerate 5.3 Mana per second\n{variant:9}+(55-60) to maximum Mana\n{variant:9}Regenerate 33.3 Life per second\n{variant:10}Adds (14-16) to (20-22) Fire Damage\n{variant:10}Adds (14-16) to (20-22) Cold Damage\n{variant:11}Adds (14-16) to (20-22) Fire Damage\n{variant:11}Adds (14-16) to (20-22) Lightning Damage\n{variant:12}Adds (14-16) to (20-22) Cold Damage\n{variant:12}Adds (14-16) to (20-22) Lightning Damage",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  }
+]

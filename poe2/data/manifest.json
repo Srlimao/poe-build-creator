@@ -1,0 +1,63 @@
+{
+  "updated_at": "2026-12-12T17:52:15.487057+00:00",
+  "pob": {
+    "pob_version": "0.24.0",
+    "latest_tree_version": "1_0",
+    "commit": "a646ef9",
+    "source_mode": "local-appdata"
+  },
+  "ggg_tree": {
+    "ggg_tree_tag": "1.0.0",
+    "status": "cached",
+    "bytes": 5332408
+  },
+  "repoe": {
+    "repoe_version": "1.0.0.2.4",
+    "downloaded": "21",
+    "cached": "0"
+  },
+  "engine_snapshot": {
+    "id": "0.24.0-1_0-a646ef9",
+    "size_mb": 59.51,
+    "verified": true,
+    "saved_at": "2026-12-12T17:52:12.194874+00:00"
+  },
+  "patch_notes": {
+    "latest_patch": "1.0.0",
+    "versions": [
+      "1.0.0"
+    ]
+  },
+  "counts": {
+    "uniques": 435,
+    "unique_files": 20,
+    "bases": 1832,
+    "base_files": 28,
+    "mods": 9084,
+    "rune_mods": 627,
+    "gems": 970,
+    "passive_nodes": 5422,
+    "keystones": 38,
+    "notables": 1066,
+    "anoints": 0,
+    "essences": 82,
+    "liquid_emotions": 26,
+    "augments": 318,
+    "bosses": 22,
+    "quest_rewards": 29,
+    "minions": 32,
+    "spectres": 617,
+    "world_areas": 430,
+    "patch_notes_versions": 1,
+    "patch_notes_entries": 1438,
+    "indexed_files": 15,
+    "sqlite_uniques": 435,
+    "sqlite_bases": 1832,
+    "sqlite_mods": 9084,
+    "sqlite_gems": 970,
+    "sqlite_passives": 5422,
+    "sqlite_augments": 627,
+    "sqlite_patch_notes": 1438,
+    "sqlite_patch_links": 1083
+  }
+}

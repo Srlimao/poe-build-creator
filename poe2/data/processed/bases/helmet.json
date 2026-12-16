@@ -1,0 +1,8760 @@
+[
+  {
+    "name": "Shabby Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "helmet"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Covert Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex10",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 56,
+      "dex": 79
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 257
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Covert Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex10Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 56,
+      "dex": 79
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 248
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Covert Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex10VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 56,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 56,
+      "dex": 79
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 129,
+      "Ward": 124
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Armoured Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 296
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Armoured Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex11Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 282
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Armoured Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex11VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 178,
+      "Ward": 113
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rotted Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex1Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 210
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Shabby Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex1Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 19,
+      "Ward": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Shabby Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex1VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 201
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Felt Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 10,
+      "dex": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 58
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wool Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex2Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 48,
+      "dex": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 222
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Woven Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex2Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 296
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Woven Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex2EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 290,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Felt Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex2Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 10,
+      "dex": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 58,
+      "Ward": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Felt Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex2VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 134,
+      "Ward": 54
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lace Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 25
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 84
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Narrow Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex3Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 51,
+      "dex": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 235
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Lace Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex3Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 25
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 84,
+      "Ward": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Lace Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex3VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54
+    },
+    "implicits": "(30-50)% increased Ignite Magnitude",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Evasion": 90,
+      "Ward": 72
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Swathed Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 26,
+      "dex": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 127
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wrapped Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex4Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 77
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 248
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Wrapped Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex4CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 77
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 219,
+      "Ward": 72
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Desert Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex4Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 311
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Desert Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex4EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 243,
+      "Ward": 99
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Swathed Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex4Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 26,
+      "dex": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 127,
+      "Ward": 48
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hunter Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 158
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Deerstalker Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex5Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 270
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Deerstalker Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex5CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 227,
+      "Ward": 91
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Trapper Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex5Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 107
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 326
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Trapper Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex5EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 107
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 320,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hunter Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex5Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 158,
+      "Ward": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Hunter Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex5VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 73,
+      "Ward": 75
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Viper Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 179
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Viper Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex6Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 179,
+      "Ward": 52
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Viper Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex6VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 139,
+      "Ward": 110
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Corsair Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 210
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Freebooter Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex7Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 115
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 340
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Freebooter Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex7EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 115
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 154,
+      "Ward": 240
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Corsair Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex7Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 210,
+      "Ward": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Corsair Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex7VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 202,
+      "Ward": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Leatherbound Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 50,
+      "dex": 71
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 231
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Leatherbound Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex8Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 50,
+      "dex": 71
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 231,
+      "Ward": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Leatherbound Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex8VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 266,
+      "Ward": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Velvet Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex9",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 74
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 240
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Velvet Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex9Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 74
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 233
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Velvet Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex9VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 222,
+      "Ward": 70
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hewn Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 5,
+      "dex": 7,
+      "int": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 20,
+      "EnergyShield": 13
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Oak Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 115,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hewn Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 5,
+      "dex": 7,
+      "int": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 26,
+      "Evasion": 20,
+      "EnergyShield": 13
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Hewn Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt1VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 31,
+      "int": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 54,
+      "Evasion": 30,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Face Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 10,
+      "dex": 10,
+      "int": 10
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 32,
+      "EnergyShield": 16
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bandit Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 48,
+      "dex": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 122,
+      "EnergyShield": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Brigand Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 50,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 163,
+      "EnergyShield": 50
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Brigand Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 50,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 42,
+      "Evasion": 160,
+      "EnergyShield": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Face Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 10,
+      "dex": 10,
+      "int": 10
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 30,
+      "Evasion": 32,
+      "EnergyShield": 16
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Face Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt2VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 31,
+      "int": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 18,
+      "Evasion": 118,
+      "EnergyShield": 40
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hooded Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 15,
+      "int": 15
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 46,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Skulking Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 51,
+      "dex": 40,
+      "int": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 129,
+      "EnergyShield": 41
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hooded Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 15,
+      "int": 15
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 35,
+      "Evasion": 46,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Hooded Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt3VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 31,
+      "int": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 54,
+      "Evasion": 69,
+      "EnergyShield": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Veiled Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 28,
+      "dex": 23,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 75,
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pariah Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 42,
+      "int": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 137,
+      "EnergyShield": 43
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Pariah Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 42,
+      "int": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 60,
+      "Evasion": 126,
+      "EnergyShield": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Faridun Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 54,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 171,
+      "EnergyShield": 52
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Faridun Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 54,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 99,
+      "Evasion": 133,
+      "EnergyShield": 41
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Veiled Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 28,
+      "dex": 23,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 43,
+      "Evasion": 75,
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Veiled Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt4VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 57,
+      "Evasion": 78,
+      "EnergyShield": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tribal Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 27,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 87,
+      "EnergyShield": 30
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Avian Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 46,
+      "int": 46
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 149,
+      "EnergyShield": 46
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Avian Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 46,
+      "int": 46
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 91,
+      "Evasion": 125,
+      "EnergyShield": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Soaring Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 179,
+      "EnergyShield": 55
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Soaring Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 56,
+      "Evasion": 169,
+      "EnergyShield": 52
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Tribal Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 27,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 44,
+      "Evasion": 87,
+      "EnergyShield": 30
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Tribal Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt5VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 52,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 41,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 47,
+      "Evasion": 105,
+      "EnergyShield": 33
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Solid Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 115,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grinning Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 63,
+      "int": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 187,
+      "EnergyShield": 57
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Grinning Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 63,
+      "int": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 254,
+      "Evasion": 78,
+      "EnergyShield": 24
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Solid Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 52,
+      "Evasion": 115,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Solid Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt6VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 43,
+      "int": 43
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 37,
+      "Evasion": 125,
+      "EnergyShield": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Shaded Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 41,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 132,
+      "EnergyShield": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Shaded Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt7Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 41,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 233
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Death Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 50,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 163,
+      "EnergyShield": 50
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Death Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 50,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 282
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Death Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDexInt8VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 50,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 70,
+      "Evasion": 130,
+      "EnergyShield": 40
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Twig Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Twilight Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt10",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 58,
+      "int": 82
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 82
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Twilight Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt10Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 58,
+      "int": 82
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 256
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Twilight Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt10VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 72,
+      "Ward": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Magus Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt11",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 90
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Magus Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt11Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 282
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Magus Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt11VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 68,
+      "Ward": 70
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Druidic Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt1Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 68
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Twig Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt1Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 19,
+      "Ward": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Twig Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt1VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 48,
+      "Ward": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wicker Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 10,
+      "int": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 29
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Avian Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt2Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 48,
+      "int": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 71
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Skycrown Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt2Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 90
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Skycrown Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt2EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 85,
+      "Ward": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Wicker Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt2Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 10,
+      "int": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 29,
+      "Ward": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Wicker Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt2VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 45,
+      "Ward": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Beaded Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "int": 25
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Desert Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt3Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "int": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 75
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Beaded Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt3Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "int": 25
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 35,
+      "Ward": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Beaded Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt3VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 24,
+      "Ward": 72
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Chain Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 26,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 47
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sandsworn Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt4Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "int": 77
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 78
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sandsworn Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt4CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 54,
+      "int": 77
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 75,
+      "Ward": 48
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sorcerous Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt4Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "int": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 97
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sorcerous Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt4EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "int": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 70,
+      "Ward": 113
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Chain Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt4Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 26,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 47,
+      "Ward": 48
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Chain Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt4VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 40,
+      "int": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 62
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Feathered Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 54
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jungle Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt5Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "int": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 84
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Jungle Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt5CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "int": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 67,
+      "Ward": 104
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Kamasan Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt5Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 107
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 103
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Kamasan Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt5EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 107
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 97,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Feathered Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt5Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 54,
+      "Ward": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Feathered Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt5VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "int": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 32,
+      "Ward": 98
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gold Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 40,
+      "int": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 62
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gold Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt6Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 40,
+      "int": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 62,
+      "Ward": 55
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Gold Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt6VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "int": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 16,
+      "Ward": 196
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vermeil Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 68
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Vermeil Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt7Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 68,
+      "Ward": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Vermeil Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt7VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 55,
+      "int": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 67,
+      "Ward": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jade Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 50,
+      "int": 71
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 73
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ancestral Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt8Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "int": 115
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 109
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ancestral Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt8EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "int": 115
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 47,
+      "Ward": 240
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Jade Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt8Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 50,
+      "int": 71
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 73,
+      "Ward": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Jade Tiara",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt8VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 45,
+      "Ward": 141
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Noble Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt9",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 74
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 76
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Noble Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetInt9Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 74
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 233
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rusted Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 29
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Goliath Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr10",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 57,
+      "str": 81
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 288
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Goliath Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr10Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 57,
+      "str": 81
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 252
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Guardian Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr11",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 325
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Guardian Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr11Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 282
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Corroded Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr1Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 233
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Rusted Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr1Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 29,
+      "Ward": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Rusted Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr1VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 360,
+      "Ward": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Soldier Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 12,
+      "str": 19
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 80
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Mercenary Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr2Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 246
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Warmonger Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr2Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 325
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Warmonger Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr2EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 305,
+      "Ward": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Soldier Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr2Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 12,
+      "str": 19
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 80,
+      "Ward": 29
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Soldier Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr2VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 140,
+      "Ward": 54
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wrapped Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 25
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 99
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Homeguard Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr3Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 260
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Wrapped Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr3Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 25
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 99,
+      "Ward": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Wrapped Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr3VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 170,
+      "Ward": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spired Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 27,
+      "str": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 149
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elegant Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr4Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 77
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 274
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Elegant Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr4CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 77
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 252,
+      "Ward": 60
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Masked Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr4Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 341
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Masked Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr4EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 279,
+      "Ward": 85
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Spired Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr4Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 27,
+      "str": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 149,
+      "Ward": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Spired Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr4VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 115,
+      "Ward": 85
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elite Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 177
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Noble Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr5Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 297
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Noble Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr5CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 238,
+      "Ward": 104
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Paragon Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr5Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 107
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 357
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Paragon Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr5EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 107
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 351,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Elite Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr5Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 177,
+      "Ward": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Elite Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr5VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 209,
+      "Ward": 61
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Warrior Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 36,
+      "str": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 191
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Warrior Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr6Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 36,
+      "str": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 191,
+      "Ward": 50
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Warrior Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr6VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 111,
+      "Ward": 147
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Commander Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 233
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Imperial Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr7Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 115
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 374
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Imperial Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr7EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 115
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 169,
+      "Ward": 240
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Commander Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr7Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 233,
+      "Ward": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fierce Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 260
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Fierce Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr8Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 260,
+      "Ward": 57
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Fierce Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr8VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 334,
+      "Ward": 24
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sentinel Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr9",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 74
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 265
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sentinel Greathelm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStr9Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 74
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 233
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Brimmed Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "dex": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 26,
+      "Evasion": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Domed Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 128,
+      "Evasion": 115
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Brimmed Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "dex": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 26,
+      "Armour": 26,
+      "Evasion": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Brimmed Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex1VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 109,
+      "Armour": 44,
+      "Evasion": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Guarded Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 11,
+      "str": 11,
+      "dex": 11
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 42,
+      "Evasion": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Engraved Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "dex": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 136,
+      "Evasion": 122
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Warded Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 179,
+      "Evasion": 163
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Warded Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 48,
+      "Armour": 172,
+      "Evasion": 156
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Guarded Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 11,
+      "str": 11,
+      "dex": 11
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 32,
+      "Armour": 42,
+      "Evasion": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Guarded Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex2VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 36,
+      "Armour": 275,
+      "Evasion": 247
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Visored Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": 15
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 54,
+      "Evasion": 46
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Soldier Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 143,
+      "Evasion": 129
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Visored Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": 15
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 35,
+      "Armour": 54,
+      "Evasion": 46
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Visored Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex3VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 54,
+      "Armour": 77,
+      "Evasion": 69
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cowled Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 22,
+      "dex": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 80,
+      "Evasion": 70
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cabalist Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 151,
+      "Evasion": 137
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cabalist Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 96,
+      "Armour": 121,
+      "Evasion": 109
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cryptic Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 188,
+      "Evasion": 171
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cryptic Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 85,
+      "Armour": 154,
+      "Evasion": 140
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cowled Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 22,
+      "dex": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 41,
+      "Armour": 80,
+      "Evasion": 70
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Cowled Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex4VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 32,
+      "dex": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 19,
+      "Armour": 104,
+      "Evasion": 93
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Shielded Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 97,
+      "Evasion": 87
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cassis Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": 46
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 163,
+      "Evasion": 149
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gladiatorial Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": 46
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 65,
+      "Armour": 150,
+      "Evasion": 137
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Champion Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 197,
+      "Evasion": 179
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Champion Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 56,
+      "Armour": 186,
+      "Evasion": 169
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Shielded Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 44,
+      "Armour": 97,
+      "Evasion": 87
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Shielded Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex5VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 43,
+      "dex": 43
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 122,
+      "Armour": 107,
+      "Evasion": 97
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Closed Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 128,
+      "Evasion": 115
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gladiatorial Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 206,
+      "Evasion": 187
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gladiatorial Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 254,
+      "Armour": 86,
+      "Evasion": 78
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Closed Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex6Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 52,
+      "Armour": 128,
+      "Evasion": 115
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Decorated Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 146,
+      "Evasion": 132
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Decorated Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 233
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Decorated Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex7VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 70,
+      "Armour": 161,
+      "Evasion": 146
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gallant Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 179,
+      "Evasion": 163
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gallant Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDex8Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 282
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grand Visage",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 36,
+      "dex": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 33,
+      "Armour": 119,
+      "Evasion": 109
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Grand Visage",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 36,
+      "dex": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 56,
+      "EnergyShield": 31,
+      "Armour": 113,
+      "Evasion": 103
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Grand Visage",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexInt1VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 36,
+      "dex": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 99,
+      "EnergyShield": 22,
+      "Armour": 77,
+      "Evasion": 71
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Visor",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 59,
+      "dex": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 179,
+      "Evasion": 163
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Ancient Visor",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrDexVerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 59,
+      "dex": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 59,
+      "Armour": 168,
+      "Evasion": 153
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "int": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 26,
+      "EnergyShield": 13
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Mailed Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 128,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Iron Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "int": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 26,
+      "Armour": 26,
+      "EnergyShield": 13
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Iron Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt1VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "int": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 72,
+      "Armour": 72,
+      "EnergyShield": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Horned Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 10,
+      "str": 10,
+      "int": 10
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 39,
+      "EnergyShield": 16
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Forest Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 136,
+      "EnergyShield": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Druidic Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 179,
+      "EnergyShield": 50
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Druidic Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 56,
+      "Armour": 168,
+      "EnergyShield": 47
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Horned Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 10,
+      "str": 10,
+      "int": 10
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 30,
+      "Armour": 39,
+      "EnergyShield": 16
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Horned Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt2VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "int": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 54,
+      "Armour": 83,
+      "EnergyShield": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cultist Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "int": 15
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 54,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Zealot Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "int": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 143,
+      "EnergyShield": 41
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cultist Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "int": 15
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 35,
+      "Armour": 54,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Cultist Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt3VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "int": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 49,
+      "Armour": 165,
+      "EnergyShield": 50
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Martyr Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 28,
+      "str": 23,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 85,
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hallowed Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "int": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 151,
+      "EnergyShield": 43
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hallowed Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "int": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 84,
+      "Armour": 127,
+      "EnergyShield": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Saintly Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 188,
+      "EnergyShield": 52
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Saintly Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 113,
+      "Armour": 139,
+      "EnergyShield": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Martyr Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 28,
+      "str": 23,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 43,
+      "Armour": 85,
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Martyr Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt4VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "maraketh_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 81,
+      "Armour": 66,
+      "EnergyShield": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Heavy Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 97,
+      "EnergyShield": 30
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Inquisitor Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Cruel",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "int": 46
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 163,
+      "EnergyShield": 46
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Inquisitor Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5CruelVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "int": 46
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 52,
+      "Armour": 157,
+      "EnergyShield": 44
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Divine Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 197,
+      "EnergyShield": 55
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Divine Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 56,
+      "Armour": 186,
+      "EnergyShield": 52
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Heavy Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 44,
+      "Armour": 97,
+      "EnergyShield": 30
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Heavy Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt5VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 43,
+      "int": 43
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 122,
+      "Armour": 77,
+      "EnergyShield": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spiritbone Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 128,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cryptic Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6Endgame",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "int": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 206,
+      "EnergyShield": 57
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cryptic Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6EndgameVerisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "int": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 254,
+      "Armour": 86,
+      "EnergyShield": 24
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Spiritbone Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 52,
+      "Armour": 128,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Spiritbone Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "Has 3 Sockets",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "Ward": 113,
+      "Armour": 116,
+      "EnergyShield": 32
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Spiritbone Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "+250 Intelligence Requirement\n100% reduced Duration of Curses on you\n(25-50)% increased Runic Ward Regeneration Rate",
+    "implicit_mod_types": [
+      {},
+      [
+        "caster",
+        "curse"
+      ],
+      [
+        "runic_ward"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Ward": 113,
+      "Armour": 116,
+      "EnergyShield": 32
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Spiritbone Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt6VerisiumUnique3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "Every 5 seconds, gain a Verisium Infusion",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "Ward": 113,
+      "Armour": 116,
+      "EnergyShield": 32
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lavish Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 146,
+      "EnergyShield": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Lavish Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt7Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 233
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Archon Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 179,
+      "EnergyShield": 50
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Archon Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrInt8Verisium",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 282
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tenebrous Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrIntUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 179,
+      "EnergyShield": 50
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Tenebrous Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetStrIntVerisiumUnique1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 56,
+      "Armour": 143,
+      "EnergyShield": 40
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Visage",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDemigods1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "",
+    "item_class": "Helmet",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "demigods",
+      "helmet",
+      "not_for_sale"
+    ],
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(8-16)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {},
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Wreath",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetWreath1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "",
+    "item_class": "Helmet",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "demigods",
+      "helmet",
+      "not_for_sale"
+    ],
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(16-24) to all Attributes",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": {},
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

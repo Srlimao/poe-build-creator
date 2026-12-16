@@ -1,0 +1,344 @@
+[
+  {
+    "name": "Broadhead Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver1",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {},
+    "implicits": "Adds 1 to 3 Physical Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Volant Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver10",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 58,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 60
+    },
+    "implicits": "(20-30)% increased Arrow Speed",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Visceral Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver11",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 61,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 64
+    },
+    "implicits": "(20-30)% increased Critical Hit Chance for Attacks",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "critical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fire Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver2",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 8,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "Adds 3 to 5 Fire damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sacral Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver3",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "Gain (2-3) Life per Enemy Hit with Attacks",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Point Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver4",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 24,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "(20-30)% increased Accuracy Rating",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Blunt Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver5",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 33,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "(25-40)% increased Stun Buildup",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Toxic Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver6",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 39,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 39
+    },
+    "implicits": "(20-30)% chance to Poison on Hit with Attacks",
+    "implicit_mod_types": [
+      [
+        "poison",
+        "chaos",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Serrated Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver7",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 44,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 44
+    },
+    "implicits": "Attacks have (20-30)% chance to cause Bleeding",
+    "implicit_mod_types": [
+      [
+        "bleed",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Primed Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver8",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 51,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 51
+    },
+    "implicits": "(7-10)% increased Attack Speed",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Penetrating Quiver",
+    "base_id": "Metadata/Items/Quivers/FourQuiver9",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 54,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "requirements": {
+      "level": 55
+    },
+    "implicits": "100% chance to Pierce an Enemy",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

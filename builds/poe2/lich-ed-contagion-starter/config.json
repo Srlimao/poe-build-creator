@@ -1,0 +1,108 @@
+{
+  "name": "Witch Lich ED/Contagion Starter (Medium Gear)",
+  "class": "Witch",
+  "ascendancy": "Lich",
+  "level": 80,
+  "tree_version": "0_5",
+  "nodes": [
+    54447,
+    116, 517, 858, 2138, 2254, 3041, 3215, 3242, 3251, 3492, 4456, 4748, 4847, 4925, 5314,
+    6294, 6715, 7424, 8540, 8569, 8616, 9642, 10131, 11672, 11679, 12367, 12419, 13769, 14446,
+    14543, 14666, 14739, 14934, 15885, 17973, 18913, 19112, 19240, 19779, 26762, 27491, 28229,
+    29009, 29695, 30346, 31644, 34058, 35380, 36358, 36994, 39037, 39987, 41372, 42077, 42999,
+    43736, 44373, 44871, 45230, 46554, 46604, 46819, 47177, 47555, 48030, 48736, 49235, 49512,
+    50485, 51184, 52429, 52454, 53697, 56063, 57710, 58022, 58387, 58930, 59362, 59636, 61403,
+    62436, 62677, 63074, 63891,
+    23710, 33141, 33570, 36696, 28431, 39241, 58932, 62797, 23352
+  ],
+  "main_socket_group": 1,
+  "skills": [
+    {
+      "label": "Main — Essence Drain",
+      "enabled": true,
+      "include_in_full_dps": true,
+      "gems": [
+        { "name": "Essence Drain", "level": 18, "quality": 0, "enabled": true, "stat_set": 2 },
+        { "name": "Swift Affliction II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Considered Casting", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Deliberation", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Chaos Mastery", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Clear — Contagion",
+      "enabled": true,
+      "include_in_full_dps": true,
+      "gems": [
+        { "name": "Contagion", "level": 18, "quality": 0, "enabled": true },
+        { "name": "Magnified Area II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Prolonged Duration I", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Unleash", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Boss Totem — Dark Effigy",
+      "enabled": true,
+      "include_in_full_dps": true,
+      "gems": [
+        { "name": "Dark Effigy", "level": 18, "quality": 0, "enabled": true },
+        { "name": "Overabundance I", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Prolonged Duration I", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Chaos Mastery", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Curse — Despair",
+      "enabled": true,
+      "include_in_full_dps": false,
+      "gems": [
+        { "name": "Despair", "level": 18, "quality": 0, "enabled": true },
+        { "name": "Heightened Curse", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Cursed Ground", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Decaying Hex", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Spirit — Withering Presence",
+      "enabled": true,
+      "include_in_full_dps": false,
+      "gems": [
+        { "name": "Withering Presence", "level": 18, "quality": 0, "enabled": true },
+        { "name": "Prolonged Duration I", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Clarity I", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Spirit — Blasphemy (Temporal Chains)",
+      "enabled": true,
+      "include_in_full_dps": false,
+      "gems": [
+        { "name": "Blasphemy", "level": 18, "quality": 0, "enabled": true },
+        { "name": "Temporal Chains", "level": 18, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Spirit — Convalescence (Emergency ES Recharge)",
+      "enabled": true,
+      "include_in_full_dps": false,
+      "gems": [
+        { "name": "Convalescence", "level": 18, "quality": 0, "enabled": true }
+      ]
+    }
+  ],
+  "items": {
+    "Weapon 1": "Rarity: RARE\nBlight Branch\nPrimordial Wand\nItem Level: 75\nImplicits: 1\nGrants Skill: Level 18 Wither\n70% increased Chaos Damage\n82% increased Spell Damage\n+3 to Level of all Chaos Spell Skills\n18% increased Cast Speed",
+    "Weapon 2": "Rarity: RARE\nGloom Grimoire\nLeyline Focus\nQuality: 20\nItem Level: 75\nImplicits: 0\n68% increased Chaos Damage\n85% increased Energy Shield\n+67 to maximum Energy Shield\n+1 to Level of all Spell Skills\n+28% to Fire Resistance",
+    "Body Armour": "Rarity: RARE\nDusk Shroud\nFlowing Raiment\nQuality: 20\nItem Level: 75\nImplicits: 1\n45% increased Mana Regeneration Rate\n+45 to Spirit\n85% increased Energy Shield\n+67 to maximum Energy Shield\n+33% to Cold Resistance\n+33% to Lightning Resistance",
+    "Helmet": "Rarity: RARE\nWraith Crown\nSorcerous Tiara\nQuality: 20\nItem Level: 75\nImplicits: 0\n85% increased Energy Shield\n+108 to maximum Life\n+33% to Fire Resistance\n+28% to Lightning Resistance\n+17% to Chaos Resistance",
+    "Gloves": "Rarity: RARE\nHollow Mitts\nOpulent Gloves\nQuality: 20\nItem Level: 75\nImplicits: 0\n74% increased Energy Shield\n+92 to maximum Life\n+28% to Fire Resistance\n+33% to Cold Resistance\n+22 to Intelligence",
+    "Boots": "Rarity: RARE\nAsh Striders\nLuxurious Slippers\nQuality: 20\nItem Level: 75\nImplicits: 0\n25% increased Movement Speed\n74% increased Energy Shield\n+33% to Lightning Resistance\n+17% to Chaos Resistance",
+    "Amulet": "Rarity: RARE\nSoul Pendant\nSolar Amulet\nItem Level: 75\nImplicits: 1\n+13 to Spirit\n+40 to Spirit\n42% increased maximum Energy Shield\n+2 to Level of all Spell Skills\n+26 to Intelligence",
+    "Ring 1": "Rarity: RARE\nBlight Loop\nAmethyst Ring\nItem Level: 75\nImplicits: 1\n+11% to Chaos Resistance\n+92 to maximum Life\n20% increased Chaos Damage\n+33% to Fire Resistance\n+33% to Cold Resistance\n+26 to Intelligence",
+    "Ring 2": "Rarity: RARE\nDread Coil\nAmethyst Ring\nItem Level: 75\nImplicits: 1\n+11% to Chaos Resistance\n+92 to maximum Life\n20% increased Chaos Damage\n+28% to Cold Resistance\n+33% to Lightning Resistance\n17% increased Cast Speed",
+    "Belt": "Rarity: RARE\nMarrow Sash\nFine Belt\nItem Level: 75\nImplicits: 2\nHas 2 Charm Slots\nFlasks gain 0.17 charges per Second\n+135 to maximum Life\n+33% to Fire Resistance\n+33% to Cold Resistance\n+33% to Lightning Resistance"
+  },
+  "config": {
+    "enemyIsBoss": "Boss"
+  }
+}

@@ -1,0 +1,429 @@
+[
+  {
+    "name": "Rattling Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre1",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "physical_implicit_skill",
+      "sceptre"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wrath Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre10",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 49,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "lightning_implicit_skill",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 49,
+      "int": 87
+    },
+    "implicits": "Grants Skill: Level (1-20) Fulmination",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Aromatic Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre11",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 92
+    },
+    "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pious Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre12",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 58,
+      "int": 102
+    },
+    "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hallowed Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre13",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 114
+    },
+    "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stoic Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre2",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 6,
+      "int": 12
+    },
+    "implicits": "Grants Skill: Level (1-20) Discipline",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lupine Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre3",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 12,
+      "int": 24
+    },
+    "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Omen Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre4",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 12,
+      "int": 25
+    },
+    "implicits": "Grants Skill: Level (1-20) Malice",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ochre Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre5",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 21,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 21,
+      "int": 40
+    },
+    "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Shrine Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6a",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "fire_implicit_skill",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 17,
+      "int": 38
+    },
+    "implicits": "Grants Skill: Level (1-20) Purity of Fire",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Shrine Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6b",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "cold_implicit_skill",
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 17,
+      "int": 38
+    },
+    "implicits": "Grants Skill: Level (1-20) Purity of Ice",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Shrine Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre6c",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "lightning_implicit_skill",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 17,
+      "int": 38
+    },
+    "implicits": "Grants Skill: Level (1-20) Purity of Lightning",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Devouring Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre7",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 60
+    },
+    "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Clasped Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre8",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 36,
+      "int": 65
+    },
+    "implicits": "Grants Skill: Level (1-20) Heart of Ice",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Devotional Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre9",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 26,
+      "int": 63
+    },
+    "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

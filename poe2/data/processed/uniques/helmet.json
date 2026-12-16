@@ -1,0 +1,1310 @@
+[
+  {
+    "name": "Black Sun Crest",
+    "base_type": "Wrapped Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(50-80)% increased Armour",
+      "(5-15)% increased Strength",
+      "(5-15)% increased Dexterity",
+      "(5-15)% increased Intelligence",
+      "20% reduced Light Radius"
+    ],
+    "tags": [],
+    "raw_text": "Black Sun Crest\nWrapped Greathelm\n(50-80)% increased Armour\n(5-15)% increased Strength\n(5-15)% increased Dexterity\n(5-15)% increased Intelligence\n20% reduced Light Radius",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Blood Price",
+    "base_type": "Fierce Greathelm",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(80-120)% increased Armour",
+      "(10-15) Life Regeneration per second",
+      "+(100-150) to Stun Threshold",
+      "(30-60)% increased Presence Area of Effect",
+      "Enemies in your Presence have at least 10% of Life Reserved"
+    ],
+    "tags": [],
+    "raw_text": "Blood Price\nFierce Greathelm\nLeague: Dawn of the Hunt\n(80-120)% increased Armour\n(10-15) Life Regeneration per second\n+(100-150) to Stun Threshold\n(30-60)% increased Presence Area of Effect\nEnemies in your Presence have at least 10% of Life Reserved",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Corona of the Red Sun",
+    "base_type": "Warrior Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+(100-150) to Accuracy Rating",
+      "+(60-80) to maximum Life",
+      "{variant:2}+(20-25)% to Fire Resistance",
+      "25% increased Light Radius",
+      "Leeching Life from your Hits causes Allies in your Presence to also Leech the same amount of Life"
+    ],
+    "tags": [],
+    "raw_text": "Corona of the Red Sun\nWarrior Greathelm\nVariant: Pre 0.1.1\nVariant: Current\n+(100-150) to Accuracy Rating\n+(60-80) to maximum Life\n{variant:2}+(20-25)% to Fire Resistance\n25% increased Light Radius\nLeeching Life from your Hits causes Allies in your Presence to also Leech the same amount of Life",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Deidbell",
+    "base_type": "Elite Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(60-100)% increased Armour",
+      "{variant:2}+(10-20) to Strength",
+      "(20-30)% increased Warcry Speed",
+      "Warcries Explode Corpses dealing 10% of their Life as Physical Damage",
+      "Warcry Skills have (20-30)% increased Area of Effect"
+    ],
+    "tags": [],
+    "raw_text": "Deidbell\nElite Greathelm\nVariant: Pre 0.1.1\nVariant: Current\n(60-100)% increased Armour\n{variant:2}+(10-20) to Strength\n(20-30)% increased Warcry Speed\nWarcries Explode Corpses dealing 10% of their Life as Physical Damage\nWarcry Skills have (20-30)% increased Area of Effect",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Ezomyte Peak",
+    "base_type": "Soldier Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(50-100)% increased Armour",
+      "{variant:1}+(30-50) to maximum Life",
+      "{variant:2}+(50-80) to maximum Life",
+      "{variant:2}(3-6) Life Regeneration per second",
+      "(10-20)% increased Area of Effect",
+      "Unwavering Stance"
+    ],
+    "tags": [],
+    "raw_text": "Ezomyte Peak\nSoldier Greathelm\nVariant: Pre 0.1.1\nVariant: Current\n(50-100)% increased Armour\n{variant:1}+(30-50) to maximum Life\n{variant:2}+(50-80) to maximum Life\n{variant:2}(3-6) Life Regeneration per second\n(10-20)% increased Area of Effect\nUnwavering Stance",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Horns of Bynden",
+    "base_type": "Rusted Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2}+20 to Armour",
+      "(5-15)% increased Rarity of Items found",
+      "+(20-30) to Strength",
+      "Gain 1 Rage on Melee Hit",
+      "Every Rage also grants 1% increased Armour"
+    ],
+    "tags": [],
+    "raw_text": "Horns of Bynden\nRusted Greathelm\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}+20 to Armour\n(5-15)% increased Rarity of Items found\n+(20-30) to Strength\nGain 1 Rage on Melee Hit\nEvery Rage also grants 1% increased Armour"
+  },
+  {
+    "name": "Thrillsteel",
+    "base_type": "Spired Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Onslaught"
+    ],
+    "tags": [],
+    "raw_text": "Thrillsteel\nSpired Greathelm\nOnslaught",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Wings of Caelyn",
+    "base_type": "Rusted Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2}+20 to Armour",
+      "(5-15)% increased Rarity of Items found",
+      "+(20-30) to Dexterity",
+      "Gain 1 Rage on Melee Hit",
+      "Every Rage also grants 1% increased Stun Threshold"
+    ],
+    "tags": [],
+    "raw_text": "Wings of Caelyn\nRusted Greathelm\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}+20 to Armour\n(5-15)% increased Rarity of Items found\n+(20-30) to Dexterity\nGain 1 Rage on Melee Hit\nEvery Rage also grants 1% increased Stun Threshold",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Alpha's Howl",
+    "base_type": "Armoured Cap",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(80-100)% increased Evasion Rating",
+      "+100 to Spirit",
+      "+(50-75)% to Cold Resistance",
+      "Presence Radius is doubled"
+    ],
+    "tags": [],
+    "raw_text": "Alpha's Howl\nArmoured Cap\n(80-100)% increased Evasion Rating\n+100 to Spirit\n+(50-75)% to Cold Resistance\nPresence Radius is doubled",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Black Insignia",
+    "base_type": "Corsair Cap",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(70-100)% increased Evasion Rating",
+      "(10-20)% increased Rarity of Items found",
+      "+(15-25)% to Lightning Resistance",
+      "Gain Tailwind on Critical Hit, no more than once per second",
+      "Lose all Tailwind when Hit"
+    ],
+    "tags": [],
+    "raw_text": "The Black Insignia\nCorsair Cap\nLeague: Dawn of the Hunt\n(70-100)% increased Evasion Rating\n(10-20)% increased Rarity of Items found\n+(15-25)% to Lightning Resistance\nGain Tailwind on Critical Hit, no more than once per second\nLose all Tailwind when Hit",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Constricting Command",
+    "base_type": "Viper Cap",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+(80-120) to maximum Life",
+      "+(10-15) to all Attributes",
+      "(8-12) Life Regeneration per second",
+      "{variant:1}Pin Enemies which are Primed for Pinning",
+      "{variant:2}Require (2-4) fewer enemies to be Surrounded"
+    ],
+    "tags": [],
+    "raw_text": "Constricting Command\nViper Cap\nLeague: Dawn of the Hunt\nVariant: Pre 0.3.0\nVariant: Current\n+(80-120) to maximum Life\n+(10-15) to all Attributes\n(8-12) Life Regeneration per second\n{variant:1}Pin Enemies which are Primed for Pinning\n{variant:2}Require (2-4) fewer enemies to be Surrounded",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Elevore",
+    "base_type": "Hunter Hood",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.5.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(50-80)% increased Evasion Rating",
+      "{variant:1}+(10-20) to Dexterity",
+      "{variant:2,3}+(20-30) to Dexterity",
+      "{variant:1,2}Charms gain 0.5 charges per Second",
+      "{variant:3}Charms gain 1 charge per Second",
+      "{variant:2}+1 Charm Slot",
+      "{variant:3}+(1-2) Charm Slot"
+    ],
+    "tags": [],
+    "raw_text": "Elevore\nHunter Hood\nVariant: Pre 0.1.1\nVariant: Pre 0.5.0\nVariant: Current\n(50-80)% increased Evasion Rating\n{variant:1}+(10-20) to Dexterity\n{variant:2,3}+(20-30) to Dexterity\n{variant:1,2}Charms gain 0.5 charges per Second\n{variant:3}Charms gain 1 charge per Second\n{variant:2}+1 Charm Slot\n{variant:3}+(1-2) Charm Slot",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Goldrim",
+    "base_type": "Felt Cap",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(30-50) to Evasion Rating",
+      "10% increased Rarity of Items found",
+      "+(25-35)% to all Elemental Resistances"
+    ],
+    "tags": [],
+    "raw_text": "Goldrim\nFelt Cap\n+(30-50) to Evasion Rating\n10% increased Rarity of Items found\n+(25-35)% to all Elemental Resistances",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Heatshiver",
+    "base_type": "Velvet Cap",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(50-70)% increased Evasion Rating",
+      "+(60-100) to maximum Mana",
+      "+(20-30)% to Fire Resistance",
+      "+(20-30)% to Cold Resistance",
+      "Gain 1% of Cold damage as Extra Fire damage per 1% Chill Magnitude on enemy"
+    ],
+    "tags": [],
+    "raw_text": "Heatshiver\nVelvet Cap\nLeague: Dawn of the Hunt\n(50-70)% increased Evasion Rating\n+(60-100) to maximum Mana\n+(20-30)% to Fire Resistance\n+(20-30)% to Cold Resistance\nGain 1% of Cold damage as Extra Fire damage per 1% Chill Magnitude on enemy",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Innsmouth",
+    "base_type": "Shabby Hood",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2}+(20-30) to Evasion Rating",
+      "25% reduced maximum Mana",
+      "+(10-20)% to Cold Resistance",
+      "+(13-19)% to Chaos Resistance",
+      "100% increased Mana Regeneration Rate"
+    ],
+    "tags": [],
+    "raw_text": "Innsmouth\nShabby Hood\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}+(20-30) to Evasion Rating\n25% reduced maximum Mana\n+(10-20)% to Cold Resistance\n+(13-19)% to Chaos Resistance\n100% increased Mana Regeneration Rate",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Myris Uxor",
+    "base_type": "Covert Hood",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(40-60)% increased Evasion Rating",
+      "+(100-150) to Accuracy Rating",
+      "+(40-60) to maximum Mana",
+      "100% increased Culling Strike Threshold"
+    ],
+    "tags": [],
+    "raw_text": "Myris Uxor\nCovert Hood\n(40-60)% increased Evasion Rating\n+(100-150) to Accuracy Rating\n+(40-60) to maximum Mana\n100% increased Culling Strike Threshold",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Radiant Grief",
+    "base_type": "Lace Hood",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.5.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(80-100)% increased Evasion Rating",
+      "+(15-25)% to Fire Resistance",
+      "30% increased Light Radius",
+      "{variant:1}Enemies in your Presence are Ignited as though dealt 100 Base Fire Damage",
+      "{variant:2}Enemies in your Presence are Ignited as though dealt 200 Base Fire Damage"
+    ],
+    "tags": [],
+    "raw_text": "Radiant Grief\nLace Hood\nVariant: Pre 0.5.0\nVariant: Current\n(80-100)% increased Evasion Rating\n+(15-25)% to Fire Resistance\n30% increased Light Radius\n{variant:1}Enemies in your Presence are Ignited as though dealt 100 Base Fire Damage\n{variant:2}Enemies in your Presence are Ignited as though dealt 200 Base Fire Damage",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Starkonja's Head",
+    "base_type": "Leatherbound Hood",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(100-200)% increased Evasion Rating",
+      "(15-25)% increased Critical Hit Chance",
+      "+(30-40) to Dexterity",
+      "150% increased Global Evasion Rating when on Low Life",
+      "15% of Damage from Hits is taken from your Damageable Companion's Life before you"
+    ],
+    "tags": [],
+    "raw_text": "Starkonja's Head\nLeatherbound Hood\nLeague: Dawn of the Hunt\n(100-200)% increased Evasion Rating\n(15-25)% increased Critical Hit Chance\n+(30-40) to Dexterity\n150% increased Global Evasion Rating when on Low Life\n15% of Damage from Hits is taken from your Damageable Companion's Life before you",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Atziri's Disdain",
+    "base_type": "Gold Circlet",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "0.2.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}+(40-60) to maximum Mana",
+      "{variant:2}+(60-100) to maximum Mana",
+      "{variant:1}(10-20)% increased Rarity of Items found",
+      "{variant:2}(10-20)% increased Rarity of Items found",
+      "{variant:1}Gain (25-30)% of maximum Life as Extra maximum Energy Shield",
+      "{variant:2}Gain (10-15)% of maximum Life as Extra maximum Energy Shield",
+      "{variant:1}(20-25)% of Damage taken bypasses Energy Shield",
+      "{variant:2}10% of Damage taken bypasses Energy Shield"
+    ],
+    "tags": [],
+    "raw_text": "Atziri's Disdain\nGold Circlet\nVariant: 0.2.0\nVariant: Current\n{variant:1}+(40-60) to maximum Mana\n{variant:2}+(60-100) to maximum Mana\n{variant:1}(10-20)% increased Rarity of Items found\n{variant:2}(10-20)% increased Rarity of Items found\n{variant:1}Gain (25-30)% of maximum Life as Extra maximum Energy Shield\n{variant:2}Gain (10-15)% of maximum Life as Extra maximum Energy Shield\n{variant:1}(20-25)% of Damage taken bypasses Energy Shield\n{variant:2}10% of Damage taken bypasses Energy Shield",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Crown of Eyes",
+    "base_type": "Vermeil Circlet",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(100-140)% increased Energy Shield",
+      "+(150-200) to Accuracy Rating",
+      "+(10-15) to all Attributes",
+      "-10% to Fire Resistance",
+      "Increases and Reductions to Spell damage also apply to Attacks"
+    ],
+    "tags": [],
+    "raw_text": "Crown of Eyes\nVermeil Circlet\nLeague: Dawn of the Hunt\n(100-140)% increased Energy Shield\n+(150-200) to Accuracy Rating\n+(10-15) to all Attributes\n-10% to Fire Resistance\nIncreases and Reductions to Spell damage also apply to Attacks",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Crown of Thorns",
+    "base_type": "Twig Circlet",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(100-150) to maximum Energy Shield",
+      "Lose 5 Life when you use a Skill",
+      "(3-5) to (6-10) Physical Thorns damage",
+      "Pain Attunement"
+    ],
+    "tags": [],
+    "raw_text": "Crown of Thorns\nTwig Circlet\n+(100-150) to maximum Energy Shield\nLose 5 Life when you use a Skill\n(3-5) to (6-10) Physical Thorns damage\nPain Attunement",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Devouring Diadem",
+    "base_type": "Wicker Tiara",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(60-100)% increased Energy Shield",
+      "{variant:2}+(40-60) to maximum Life",
+      "+(10-20) to Intelligence",
+      "+(13-19)% to Chaos Resistance",
+      "Every 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life"
+    ],
+    "tags": [],
+    "raw_text": "The Devouring Diadem\nWicker Tiara\nVariant: Pre 0.1.1\nVariant: Current\n(60-100)% increased Energy Shield\n{variant:2}+(40-60) to maximum Life\n+(10-20) to Intelligence\n+(13-19)% to Chaos Resistance\nEvery 3 seconds, Consume a nearby Corpse to Recover 20% of maximum Life",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Forbidden Gaze",
+    "base_type": "Chain Tiara",
+    "slot": "helmet",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(60-100)% increased Energy Shield",
+      "+(3-5)% to Maximum Cold Resistance",
+      "{variant:1}+(25-35)% to Cold Resistance",
+      "{variant:2}+(30-50)% to Cold Resistance",
+      "25% reduced Light Radius"
+    ],
+    "tags": [],
+    "raw_text": "Forbidden Gaze\nChain Tiara\nSource: No longer obtainable\nVariant: Pre 0.1.1\nVariant: Current\n(60-100)% increased Energy Shield\n+(3-5)% to Maximum Cold Resistance\n{variant:1}+(25-35)% to Cold Resistance\n{variant:2}+(30-50)% to Cold Resistance\n25% reduced Light Radius",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Indigon",
+    "base_type": "Magus Tiara",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(60-100)% increased Energy Shield",
+      "{variant:2}(100-140)% increased Energy Shield",
+      "+(80-120) to maximum Mana",
+      "{variant:1}(35-50)% increased Cost of Skills for each 200 total Mana Spent Recently",
+      "{variant:2}(5-10)% increased Cost of Skills for each 200 total Mana Spent Recently",
+      "{variant:1}(35-50)% increased Spell damage for each 200 total Mana you have Spent Recently",
+      "{variant:2}(10-15)% increased Spell damage for each 200 total Mana you have Spent Recently",
+      "Mana Recovery other than Regeneration cannot Recover Mana"
+    ],
+    "tags": [],
+    "raw_text": "Indigon\nMagus Tiara\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}(60-100)% increased Energy Shield\n{variant:2}(100-140)% increased Energy Shield\n+(80-120) to maximum Mana\n{variant:1}(35-50)% increased Cost of Skills for each 200 total Mana Spent Recently\n{variant:2}(5-10)% increased Cost of Skills for each 200 total Mana Spent Recently\n{variant:1}(35-50)% increased Spell damage for each 200 total Mana you have Spent Recently\n{variant:2}(10-15)% increased Spell damage for each 200 total Mana you have Spent Recently\nMana Recovery other than Regeneration cannot Recover Mana",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Mask of the Stitched Demon",
+    "base_type": "Feathered Tiara",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(120-160)% increased Energy Shield",
+      "+(17-23)% to Chaos Resistance",
+      "Cannot have Energy Shield",
+      "Regenerate 0.05 Life per second per Maximum Energy Shield"
+    ],
+    "tags": [],
+    "raw_text": "Mask of the Stitched Demon\nFeathered Tiara\n(120-160)% increased Energy Shield\n+(17-23)% to Chaos Resistance\nCannot have Energy Shield\nRegenerate 0.05 Life per second per Maximum Energy Shield",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Sandstorm Visage",
+    "base_type": "Chain Tiara",
+    "slot": "helmet",
+    "league": "",
+    "source": "Drops from unique{Zarokh, the Temporal}",
+    "requires_level": 52,
+    "variants": [
+      "Pre 0.2.0",
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+(80-120) to maximum Energy Shield",
+      "+(20-30) to Dexterity",
+      "Enemies in your Presence are Blinded",
+      "{variant:1}Every second, inflicts Critical Weakness on enemies in your Presence for 1 second",
+      "{variant:2}Every second, inflicts Critical Weakness on enemies in your Presence for 15 seconds",
+      "{variant:3}Every second, inflicts Critical Weakness on enemies in your Presence for (15-20) seconds"
+    ],
+    "tags": [],
+    "raw_text": "Sandstorm Visage\nChain Tiara\nSource: Drops from unique{Zarokh, the Temporal}\nVariant: Pre 0.2.0\nVariant: Pre 0.4.0\nVariant: Current\nRequires Level 52\n+(80-120) to maximum Energy Shield\n+(20-30) to Dexterity\nEnemies in your Presence are Blinded\n{variant:1}Every second, inflicts Critical Weakness on enemies in your Presence for 1 second\n{variant:2}Every second, inflicts Critical Weakness on enemies in your Presence for 15 seconds\n{variant:3}Every second, inflicts Critical Weakness on enemies in your Presence for (15-20) seconds",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Scold's Bridle",
+    "base_type": "Jade Tiara",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(75-150) to maximum Energy Shield",
+      "(60-100)% increased Spell Damage",
+      "+(80-100) to maximum Mana",
+      "15% reduced Cast Speed",
+      "Take (25-100)% of Mana Costs you pay for Skills as Physical Damage"
+    ],
+    "tags": [],
+    "raw_text": "Scold's Bridle\nJade Tiara\nLeague: Dawn of the Hunt\n+(75-150) to maximum Energy Shield\n(60-100)% increased Spell Damage\n+(80-100) to maximum Mana\n15% reduced Cast Speed\nTake (25-100)% of Mana Costs you pay for Skills as Physical Damage",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Visage of Ayah",
+    "base_type": "Beaded Circlet",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(50-80)% increased Energy Shield",
+      "(10-15)% increased Rarity of Items found",
+      "(20-30)% increased Critical Hit Chance",
+      "{variant:2}+(10-20)% to Lightning Resistance",
+      "Eldritch Battery"
+    ],
+    "tags": [],
+    "raw_text": "Visage of Ayah\nBeaded Circlet\nVariant: Pre 0.1.1\nVariant: Current\n(50-80)% increased Energy Shield\n(10-15)% increased Rarity of Items found\n(20-30)% increased Critical Hit Chance\n{variant:2}+(10-20)% to Lightning Resistance\nEldritch Battery",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Assailum",
+    "base_type": "Closed Helm",
+    "slot": "helmet",
+    "league": "",
+    "source": "Drops from unique{Kosis, The Revelation}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(50-100)% increased Armour and Evasion",
+      "{variant:2}(200-300)% increased Armour and Evasion",
+      "+(200-400) to Accuracy Rating",
+      "(30-50)% increased Critical Hit Chance",
+      "Skills have a (100-150)% longer Perfect Timing window"
+    ],
+    "tags": [],
+    "raw_text": "Assailum\nClosed Helm\nSource: Drops from unique{Kosis, The Revelation}\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}(50-100)% increased Armour and Evasion\n{variant:2}(200-300)% increased Armour and Evasion\n+(200-400) to Accuracy Rating\n(30-50)% increased Critical Hit Chance\nSkills have a (100-150)% longer Perfect Timing window",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Bringer of Rain",
+    "base_type": "Decorated Helm",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.2.1",
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(600-800)% increased Armour and Evasion",
+      "+(200-300) to Accuracy Rating",
+      "{variant:2,3}100% increased Critical Hit Chance",
+      "(30-60) Life Regeneration per second",
+      "Can't use Body Armour",
+      "You can wield Two-Handed Axes, Maces and Swords in one hand",
+      "{variant:3}This item gains bonuses from Socketed Items as though it was a Body Armour",
+      "{variant:3}Has 4 Augment Sockets"
+    ],
+    "tags": [],
+    "raw_text": "The Bringer of Rain\nDecorated Helm\nLeague: Dawn of the Hunt\nVariant: Pre 0.2.1\nVariant: Pre 0.4.0\nVariant: Current\n(600-800)% increased Armour and Evasion\n+(200-300) to Accuracy Rating\n{variant:2,3}100% increased Critical Hit Chance\n(30-60) Life Regeneration per second\nCan't use Body Armour\nYou can wield Two-Handed Axes, Maces and Swords in one hand\n{variant:3}This item gains bonuses from Socketed Items as though it was a Body Armour\n{variant:3}Has 4 Augment Sockets",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Decree of Acuity",
+    "base_type": "Ancient Visor",
+    "slot": "helmet",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(150-250)% increased Armour and Evasion",
+      "+(25-35) to Dexterity",
+      "Gain (15-30)% of Evasion Rating as extra Armour",
+      "You are Blind",
+      "The Effect of Blind on you is reversed"
+    ],
+    "tags": [],
+    "raw_text": "Decree of Acuity\nAncient Visor\nLeague: Runes of Aldur\n(150-250)% increased Armour and Evasion\n+(25-35) to Dexterity\nGain (15-30)% of Evasion Rating as extra Armour\nYou are Blind\nThe Effect of Blind on you is reversed",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Erian's Cobble",
+    "base_type": "Guarded Helm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}+(0-20) to Armour",
+      "{variant:2}+(0-40) to Armour",
+      "{variant:1}+(0-15) to Evasion Rating",
+      "{variant:2}+(0-30) to Evasion Rating",
+      "{variant:1}+(0-10) to maximum Energy Shield",
+      "{variant:2}+(0-20) to maximum Energy Shield",
+      "{variant:1}+(0-30) to Accuracy Rating",
+      "{variant:2}+(0-60) to Accuracy Rating",
+      "{variant:1}+(0-15) to maximum Life",
+      "{variant:2}+(0-30) to maximum Life",
+      "{variant:1}+(0-10) to maximum Mana",
+      "{variant:2}+(0-20) to maximum Mana",
+      "{variant:1}(0-10)% increased Rarity of Items found",
+      "{variant:2}(0-20)% increased Rarity of Items found",
+      "{variant:1}(0-15)% increased Critical Hit Chance",
+      "{variant:2}(0-30)% increased Critical Hit Chance",
+      "{variant:1}+(0-5) to Strength",
+      "{variant:2}+(0-10) to Strength",
+      "{variant:1}+(0-5) to Dexterity",
+      "{variant:2}+(0-10) to Dexterity",
+      "{variant:1}+(0-5) to Intelligence",
+      "{variant:2}+(0-10) to Intelligence",
+      "{variant:1}+(0-5)% to Fire Resistance",
+      "{variant:2}+(0-10)% to Fire Resistance",
+      "{variant:1}+(0-5)% to Cold Resistance",
+      "{variant:2}+(0-10)% to Cold Resistance",
+      "{variant:1}+(0-5)% to Lightning Resistance",
+      "{variant:2}+(0-10)% to Lightning Resistance",
+      "{variant:1}(0-0.05) Life Regeneration per second",
+      "{variant:2}(0-6) Life Regeneration per second"
+    ],
+    "tags": [],
+    "raw_text": "Erian's Cobble\nGuarded Helm\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}+(0-20) to Armour\n{variant:2}+(0-40) to Armour\n{variant:1}+(0-15) to Evasion Rating\n{variant:2}+(0-30) to Evasion Rating\n{variant:1}+(0-10) to maximum Energy Shield\n{variant:2}+(0-20) to maximum Energy Shield\n{variant:1}+(0-30) to Accuracy Rating\n{variant:2}+(0-60) to Accuracy Rating\n{variant:1}+(0-15) to maximum Life\n{variant:2}+(0-30) to maximum Life\n{variant:1}+(0-10) to maximum Mana\n{variant:2}+(0-20) to maximum Mana\n{variant:1}(0-10)% increased Rarity of Items found\n{variant:2}(0-20)% increased Rarity of Items found\n{variant:1}(0-15)% increased Critical Hit Chance\n{variant:2}(0-30)% increased Critical Hit Chance\n{variant:1}+(0-5) to Strength\n{variant:2}+(0-10) to Strength\n{variant:1}+(0-5) to Dexterity\n{variant:2}+(0-10) to Dexterity\n{variant:1}+(0-5) to Intelligence\n{variant:2}+(0-10) to Intelligence\n{variant:1}+(0-5)% to Fire Resistance\n{variant:2}+(0-10)% to Fire Resistance\n{variant:1}+(0-5)% to Cold Resistance\n{variant:2}+(0-10)% to Cold Resistance\n{variant:1}+(0-5)% to Lightning Resistance\n{variant:2}+(0-10)% to Lightning Resistance\n{variant:1}(0-0.05) Life Regeneration per second\n{variant:2}(0-6) Life Regeneration per second",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Greymake",
+    "base_type": "Brimmed Helm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+(30-50) to Strength",
+      "+(30-50) to Dexterity",
+      "+(30-50) to Intelligence",
+      "-1 to all Attributes per Level",
+      "{variant:2}Has 4 Augment Sockets"
+    ],
+    "tags": [],
+    "raw_text": "Greymake\nBrimmed Helm\nVariant: Pre 0.4.0\nVariant: Current\n+(30-50) to Strength\n+(30-50) to Dexterity\n+(30-50) to Intelligence\n-1 to all Attributes per Level\n{variant:2}Has 4 Augment Sockets",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Ironride",
+    "base_type": "Visored Helm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(60-80)% increased Armour and Evasion",
+      "{variant:2}+(30-50) to maximum Life",
+      "+(30-50) to maximum Mana",
+      "+(10-15)% to Lightning Resistance",
+      "You have no Accuracy Penalty at Distance"
+    ],
+    "tags": [],
+    "raw_text": "Ironride\nVisored Helm\nVariant: Pre 0.1.1\nVariant: Current\n(60-80)% increased Armour and Evasion\n{variant:2}+(30-50) to maximum Life\n+(30-50) to maximum Mana\n+(10-15)% to Lightning Resistance\nYou have no Accuracy Penalty at Distance",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Smiling Knight",
+    "base_type": "Cowled Helm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(30-50)% increased Armour and Evasion",
+      "{variant:2}(150-200)% increased Armour and Evasion",
+      "+(50-100) to Accuracy Rating",
+      "(15-25)% increased Critical Hit Chance",
+      "Aggravate Bleeding on targets you Critically Hit with Attacks"
+    ],
+    "tags": [],
+    "raw_text": "The Smiling Knight\nCowled Helm\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(30-50)% increased Armour and Evasion\n{variant:2}(150-200)% increased Armour and Evasion\n+(50-100) to Accuracy Rating\n(15-25)% increased Critical Hit Chance\nAggravate Bleeding on targets you Critically Hit with Attacks",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Vile Knight",
+    "base_type": "Shielded Helm",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(60-100)% increased Armour and Evasion",
+      "+(75-125) to Accuracy Rating",
+      "(10-15) Life Regeneration per second",
+      "Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%"
+    ],
+    "tags": [],
+    "raw_text": "The Vile Knight\nShielded Helm\n(60-100)% increased Armour and Evasion\n+(75-125) to Accuracy Rating\n(10-15) Life Regeneration per second\nDeal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Bronzebeard",
+    "base_type": "Horned Crown",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "10% reduced Movement Speed",
+      "(50-100)% increased Armour and Energy Shield",
+      "{variant:1}+(40-60) to maximum Life",
+      "{variant:2}+100 to maximum Life",
+      "(35-50)% reduced Effect of Chill on you",
+      "(35-50)% reduced Magnitude of Ignite on you",
+      "(35-50)% reduced effect of Shock on you"
+    ],
+    "tags": [],
+    "raw_text": "Bronzebeard\nHorned Crown\nVariant: Pre 0.1.1\nVariant: Current\n10% reduced Movement Speed\n(50-100)% increased Armour and Energy Shield\n{variant:1}+(40-60) to maximum Life\n{variant:2}+100 to maximum Life\n(35-50)% reduced Effect of Chill on you\n(35-50)% reduced Magnitude of Ignite on you\n(35-50)% reduced effect of Shock on you",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Cornathaum",
+    "base_type": "Heavy Crown",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(10-20)% increased Rarity of Items found",
+      "+(40-50) to Intelligence",
+      "30% increased Light Radius",
+      "5% increased Experience gain"
+    ],
+    "tags": [],
+    "raw_text": "Cornathaum\nHeavy Crown\n(10-20)% increased Rarity of Items found\n+(40-50) to Intelligence\n30% increased Light Radius\n5% increased Experience gain",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Crown of the Pale King",
+    "base_type": "Cultist Crown",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(50-100)% increased Armour and Energy Shield",
+      "+(40-80) to maximum Life",
+      "10% increased Rarity of Items found",
+      "{variant:2}(10-15) to (20-25) Physical Thorns damage",
+      "Thorns can Retaliate against all Hits"
+    ],
+    "tags": [],
+    "raw_text": "Crown of the Pale King\nCultist Crown\nVariant: Pre 0.1.1\nVariant: Current\n(50-100)% increased Armour and Energy Shield\n+(40-80) to maximum Life\n10% increased Rarity of Items found\n{variant:2}(10-15) to (20-25) Physical Thorns damage\nThorns can Retaliate against all Hits",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Crown of the Victor",
+    "base_type": "Iron Crown",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.2.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(10-20)% increased Rarity of Items found",
+      "{variant:2}(10-15)% increased Rarity of Items found",
+      "+1 to Level of all Skills",
+      "Gain 10 Life per enemy killed",
+      "Gain 10 Mana per enemy killed"
+    ],
+    "tags": [],
+    "raw_text": "Crown of the Victor\nIron Crown\nVariant: Pre 0.2.0\nVariant: Current\n{variant:1}(10-20)% increased Rarity of Items found\n{variant:2}(10-15)% increased Rarity of Items found\n+1 to Level of all Skills\nGain 10 Life per enemy killed\nGain 10 Mana per enemy killed",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Deepest Tower",
+    "base_type": "Spiritbone Crown",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(70-130)% increased Armour and Energy Shield",
+      "+(70-100) to maximum Life",
+      "+(17-23)% to Chaos Resistance",
+      "50% reduced Presence Area of Effect",
+      "10% reduced Light Radius",
+      "Enemies in your Presence count as being on Low Life"
+    ],
+    "tags": [],
+    "raw_text": "The Deepest Tower\nSpiritbone Crown\nSource: No longer obtainable\nLeague: Dawn of the Hunt\n(70-130)% increased Armour and Energy Shield\n+(70-100) to maximum Life\n+(17-23)% to Chaos Resistance\n50% reduced Presence Area of Effect\n10% reduced Light Radius\nEnemies in your Presence count as being on Low Life",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Keeper of the Arc",
+    "base_type": "Spiritbone Crown",
+    "slot": "helmet",
+    "league": "",
+    "source": "Drops from unique{Olroth, Origin of the Fall}",
+    "requires_level": 62,
+    "variants": [
+      "Pre 0.4.0",
+      "Pre 0.5.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(100-150)% increased Armour and Energy Shield",
+      "{variant:2}(150-250)% increased Armour and Energy Shield",
+      "{variant:3}(240-340)% increased Armour and Energy Shield",
+      "(15-25) Life Regeneration per second",
+      "(15-25)% increased Mana Regeneration Rate",
+      "{variant:1}Alternating every 5 seconds:",
+      "{variant:1}Take 30% less Damage from Hits",
+      "{variant:1}Take 30% less Damage over time",
+      "{variant:2,3}Alternating every 5 seconds:",
+      "{variant:2,3}Take 40% less Damage from Hits",
+      "{variant:2,3}Take 40% less Damage over time"
+    ],
+    "tags": [],
+    "raw_text": "Keeper of the Arc\nSpiritbone Crown\nSource: Drops from unique{Olroth, Origin of the Fall}\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\nRequires Level 62\n{variant:1}(100-150)% increased Armour and Energy Shield\n{variant:2}(150-250)% increased Armour and Energy Shield\n{variant:3}(240-340)% increased Armour and Energy Shield\n(15-25) Life Regeneration per second\n(15-25)% increased Mana Regeneration Rate\n{variant:1}Alternating every 5 seconds:\n{variant:1}Take 30% less Damage from Hits\n{variant:1}Take 30% less Damage over time\n{variant:2,3}Alternating every 5 seconds:\n{variant:2,3}Take 40% less Damage from Hits\n{variant:2,3}Take 40% less Damage over time",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Vestige of Darkness",
+    "base_type": "Tenebrous Crown",
+    "slot": "helmet",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(150-200)% increased Armour and Energy Shield",
+      "+(20-30) to Strength and Intelligence",
+      "Physical damage from Hits Contributes to Chill Magnitude and Freeze Buildup",
+      "Enemies in your Presence are Blinded",
+      "The Bodach haunts your Presence"
+    ],
+    "tags": [],
+    "raw_text": "Vestige of Darkness\nTenebrous Crown\nLeague: Runes of Aldur\n(150-200)% increased Armour and Energy Shield\n+(20-30) to Strength and Intelligence\nPhysical damage from Hits Contributes to Chill Magnitude and Freeze Buildup\nEnemies in your Presence are Blinded\nThe Bodach haunts your Presence",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Veil of the Night",
+    "base_type": "Martyr Crown",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "50% increased maximum Life",
+      "+(10-20) to all Attributes",
+      "40% reduced Light Radius",
+      "You have no Elemental Resistances"
+    ],
+    "tags": [],
+    "raw_text": "Veil of the Night\nMartyr Crown\n50% increased maximum Life\n+(10-20) to all Attributes\n40% reduced Light Radius\nYou have no Elemental Resistances",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Atsak's Sight",
+    "base_type": "Veiled Mask",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2}(100-150)% increased Evasion and Energy Shield",
+      "{variant:1}(20-40)% increased Critical Hit Chance",
+      "{variant:2}(30-40)% increased Critical Hit Chance",
+      "+(10-20) to Dexterity",
+      "+(10-20) to Intelligence",
+      "Critical Hits Poison the enemy"
+    ],
+    "tags": [],
+    "raw_text": "Atsak's Sight\nVeiled Mask\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}(100-150)% increased Evasion and Energy Shield\n{variant:1}(20-40)% increased Critical Hit Chance\n{variant:2}(30-40)% increased Critical Hit Chance\n+(10-20) to Dexterity\n+(10-20) to Intelligence\nCritical Hits Poison the enemy",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Glimpse of Chaos",
+    "base_type": "Tribal Mask",
+    "slot": "helmet",
+    "league": "",
+    "source": "Drops from unique{Trialmaster} in normal{The Trial of Chaos}",
+    "requires_level": 52,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Can be modified while Corrupted",
+      "+(50-150) to maximum Life",
+      "+(50-150) to maximum Mana",
+      "+(-30-30)% to Fire Resistance",
+      "+(-30-30)% to Cold Resistance",
+      "+(-30-30)% to Lightning Resistance",
+      "Chaos Resistance is zero"
+    ],
+    "tags": [],
+    "raw_text": "Glimpse of Chaos\nTribal Mask\nSource: Drops from unique{Trialmaster} in normal{The Trial of Chaos}\nRequires Level 52\nCan be modified while Corrupted\n+(50-150) to maximum Life\n+(50-150) to maximum Mana\n+(-30-30)% to Fire Resistance\n+(-30-30)% to Cold Resistance\n+(-30-30)% to Lightning Resistance\nChaos Resistance is zero",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Hollow Mask",
+    "base_type": "Hewn Mask",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.5.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}Grants Skill: Level (1-20) Wildwood's Gifts"
+    ],
+    "explicits": [
+      "+(60-80) to maximum Life",
+      "15% additional Physical Damage Reduction",
+      "-10% to all Elemental Resistances",
+      "{variant:2,3}+13% to Chaos Resistance",
+      "{variant:3}Remnants you create affect Allies in your Presence as well as you when collected",
+      "{variant:3}(80-100)% increased Reservation Efficiency of Remnant Skills"
+    ],
+    "tags": [],
+    "raw_text": "The Hollow Mask\nHewn Mask\nVariant: Pre 0.1.1\nVariant: Pre 0.5.0\nVariant: Current\nImplicits: 1\n{variant:3}Grants Skill: Level (1-20) Wildwood's Gifts\n+(60-80) to maximum Life\n15% additional Physical Damage Reduction\n-10% to all Elemental Resistances\n{variant:2,3}+13% to Chaos Resistance\n{variant:3}Remnants you create affect Allies in your Presence as well as you when collected\n{variant:3}(80-100)% increased Reservation Efficiency of Remnant Skills",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Leer Cast",
+    "base_type": "Hooded Mask",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+(30-50) to maximum Life",
+      "+(30-50) to maximum Mana",
+      "Allies in your Presence deal 50% increased Damage",
+      "{variant:2}+(10-20) to Dexterity",
+      "25% reduced Damage"
+    ],
+    "tags": [],
+    "raw_text": "Leer Cast\nHooded Mask\nVariant: Pre 0.1.1\nVariant: Current\n+(30-50) to maximum Life\n+(30-50) to maximum Mana\nAllies in your Presence deal 50% increased Damage\n{variant:2}+(10-20) to Dexterity\n25% reduced Damage",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Mask of the Sanguimancer",
+    "base_type": "Face Mask",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(20-25) to Evasion Rating",
+      "+(10-15) to maximum Energy Shield",
+      "(20-40)% increased Critical Hit Chance for Spells",
+      "+(10-20) to Strength",
+      "+(10-20) to Intelligence",
+      "Blood Magic"
+    ],
+    "tags": [],
+    "raw_text": "Mask of the Sanguimancer\nFace Mask\n+(20-25) to Evasion Rating\n+(10-15) to maximum Energy Shield\n(20-40)% increased Critical Hit Chance for Spells\n+(10-20) to Strength\n+(10-20) to Intelligence\nBlood Magic",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Mind of the Council",
+    "base_type": "Death Mask",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(60-90)% increased Evasion and Energy Shield",
+      "{variant:2}(150-200)% increased Evasion and Energy Shield",
+      "+(60-90) to maximum Mana",
+      "+(20-30)% to Lightning Resistance",
+      "Attacks cost an additional 6% of your maximum Mana",
+      "Attacks have Added maximum Lightning Damage equal to (6-9)% of maximum Mana"
+    ],
+    "tags": [],
+    "raw_text": "Mind of the Council\nDeath Mask\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}(60-90)% increased Evasion and Energy Shield\n{variant:2}(150-200)% increased Evasion and Energy Shield\n+(60-90) to maximum Mana\n+(20-30)% to Lightning Resistance\nAttacks cost an additional 6% of your maximum Mana\nAttacks have Added maximum Lightning Damage equal to (6-9)% of maximum Mana",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Three Dragons",
+    "base_type": "Solid Mask",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(40-60)% increased Evasion and Energy Shield",
+      "+(10-20)% to all Elemental Resistances",
+      "Fire Damage from Hits Contributes to Shock Chance instead of Flammability and Ignite Magnitudes",
+      "Cold Damage from Hits Contributes to Flammability and Ignite Magnitudes instead of Chill Magnitude or Freeze Buildup",
+      "Lightning Damage from Hits Contributes to Freeze Buildup instead of Shock Chance"
+    ],
+    "tags": [],
+    "raw_text": "The Three Dragons\nSolid Mask\n(40-60)% increased Evasion and Energy Shield\n+(10-20)% to all Elemental Resistances\nFire Damage from Hits Contributes to Shock Chance instead of Flammability and Ignite Magnitudes\nCold Damage from Hits Contributes to Flammability and Ignite Magnitudes instead of Chill Magnitude or Freeze Buildup\nLightning Damage from Hits Contributes to Freeze Buildup instead of Shock Chance",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Vertex",
+    "base_type": "Tribal Mask",
+    "slot": "helmet",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Equipment",
+      "Skill Gems"
+    ],
+    "implicits": [],
+    "explicits": [
+      "Has no Attribute Requirements",
+      "(100-150)% increased Evasion and Energy Shield",
+      "(20-30)% increased Critical Hit Chance",
+      "+(13-17)% to Chaos Resistance",
+      "{variant:2}Equipment has no Attribute Requirements",
+      "{variant:3}Skill Gems have no Attribute Requirements",
+      "{variant:1}Equipment and Skill Gems have 50% reduced Attribute Requirements"
+    ],
+    "tags": [],
+    "raw_text": "The Vertex\nTribal Mask\nVariant: Pre 0.4.0\nVariant: Equipment\nVariant: Skill Gems\nHas no Attribute Requirements\n(100-150)% increased Evasion and Energy Shield\n(20-30)% increased Critical Hit Chance\n+(13-17)% to Chaos Resistance\n{variant:2}Equipment has no Attribute Requirements\n{variant:3}Skill Gems have no Attribute Requirements\n{variant:1}Equipment and Skill Gems have 50% reduced Attribute Requirements",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Solus Ipse",
+    "base_type": "Grand Visage",
+    "slot": "helmet",
+    "league": "",
+    "source": "Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(100-150)% increased Armour, Evasion and Energy Shield",
+      "{variant:2}(150-200)% increased Armour, Evasion and Energy Shield",
+      "+(60-100) to maximum Mana",
+      "25% increased Light Radius",
+      "Equipment and Skill Gems have 25% increased Attribute Requirements",
+      "{variant:1}You can Socket an additional copy of each Lineage Support Gem, in different Skills",
+      "{variant:2}You can Socket 2 additional copies of each Lineage Support Gem, in different Skills"
+    ],
+    "tags": [],
+    "raw_text": "Solus Ipse\nGrand Visage\nSource: Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}(100-150)% increased Armour, Evasion and Energy Shield\n{variant:2}(150-200)% increased Armour, Evasion and Energy Shield\n+(60-100) to maximum Mana\n25% increased Light Radius\nEquipment and Skill Gems have 25% increased Attribute Requirements\n{variant:1}You can Socket an additional copy of each Lineage Support Gem, in different Skills\n{variant:2}You can Socket 2 additional copies of each Lineage Support Gem, in different Skills",
+    "item_class": "Helmet",
+    "inventory_width": 2,
+    "inventory_height": 2
+  }
+]

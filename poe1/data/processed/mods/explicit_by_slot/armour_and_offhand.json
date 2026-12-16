@@ -1,0 +1,6342 @@
+[
+  {
+    "id": "AddedPhysicalDamageQuiver1",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Glinting",
+    "text": "Adds (1-2) to 3 Physical Damage to Attacks",
+    "lines": [
+      "Adds (1-2) to 3 Physical Damage to Attacks"
+    ],
+    "level": 5,
+    "mod_group": "PhysicalDamage",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "PhysicalDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedPhysicalDamageQuiver2",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Burnished",
+    "text": "Adds (3-4) to (6-8) Physical Damage to Attacks",
+    "lines": [
+      "Adds (3-4) to (6-8) Physical Damage to Attacks"
+    ],
+    "level": 13,
+    "mod_group": "PhysicalDamage",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "PhysicalDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedPhysicalDamageQuiver3",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Polished",
+    "text": "Adds (5-6) to (9-10) Physical Damage to Attacks",
+    "lines": [
+      "Adds (5-6) to (9-10) Physical Damage to Attacks"
+    ],
+    "level": 19,
+    "mod_group": "PhysicalDamage",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "PhysicalDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedPhysicalDamageQuiver4",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Honed",
+    "text": "Adds (6-9) to (13-16) Physical Damage to Attacks",
+    "lines": [
+      "Adds (6-9) to (13-16) Physical Damage to Attacks"
+    ],
+    "level": 28,
+    "mod_group": "PhysicalDamage",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "PhysicalDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedPhysicalDamageQuiver5",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Gleaming",
+    "text": "Adds (8-11) to (16-18) Physical Damage to Attacks",
+    "lines": [
+      "Adds (8-11) to (16-18) Physical Damage to Attacks"
+    ],
+    "level": 35,
+    "mod_group": "PhysicalDamage",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "PhysicalDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedPhysicalDamageQuiver6",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Annealed",
+    "text": "Adds (10-13) to (19-23) Physical Damage to Attacks",
+    "lines": [
+      "Adds (10-13) to (19-23) Physical Damage to Attacks"
+    ],
+    "level": 44,
+    "mod_group": "PhysicalDamage",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "PhysicalDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedPhysicalDamageQuiver7",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Razor-sharp",
+    "text": "Adds (11-16) to (23-26) Physical Damage to Attacks",
+    "lines": [
+      "Adds (11-16) to (23-26) Physical Damage to Attacks"
+    ],
+    "level": 52,
+    "mod_group": "PhysicalDamage",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "PhysicalDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedPhysicalDamageQuiver8",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Tempered",
+    "text": "Adds (14-19) to (28-33) Physical Damage to Attacks",
+    "lines": [
+      "Adds (14-19) to (28-33) Physical Damage to Attacks"
+    ],
+    "level": 64,
+    "mod_group": "PhysicalDamage",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "PhysicalDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedPhysicalDamageQuiver9",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Flaring",
+    "text": "Adds (17-23) to (34-39) Physical Damage to Attacks",
+    "lines": [
+      "Adds (17-23) to (34-39) Physical Damage to Attacks"
+    ],
+    "level": 76,
+    "mod_group": "PhysicalDamage",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "PhysicalDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedFireDamageQuiver1",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Heated",
+    "text": "Adds (1-2) to 3 Fire Damage to Attacks",
+    "lines": [
+      "Adds (1-2) to 3 Fire Damage to Attacks"
+    ],
+    "level": 1,
+    "mod_group": "FireDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "FireDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedFireDamageQuiver2",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Smouldering",
+    "text": "Adds (5-7) to (10-12) Fire Damage to Attacks",
+    "lines": [
+      "Adds (5-7) to (10-12) Fire Damage to Attacks"
+    ],
+    "level": 12,
+    "mod_group": "FireDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "FireDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedFireDamageQuiver3",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Smoking",
+    "text": "Adds (8-10) to (15-18) Fire Damage to Attacks",
+    "lines": [
+      "Adds (8-10) to (15-18) Fire Damage to Attacks"
+    ],
+    "level": 20,
+    "mod_group": "FireDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "FireDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedFireDamageQuiver4",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Burning",
+    "text": "Adds (11-14) to (21-25) Fire Damage to Attacks",
+    "lines": [
+      "Adds (11-14) to (21-25) Fire Damage to Attacks"
+    ],
+    "level": 28,
+    "mod_group": "FireDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "FireDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedFireDamageQuiver5_",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Flaming",
+    "text": "Adds (13-18) to (27-31) Fire Damage to Attacks",
+    "lines": [
+      "Adds (13-18) to (27-31) Fire Damage to Attacks"
+    ],
+    "level": 35,
+    "mod_group": "FireDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "FireDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedFireDamageQuiver6",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Scorching",
+    "text": "Adds (17-22) to (33-38) Fire Damage to Attacks",
+    "lines": [
+      "Adds (17-22) to (33-38) Fire Damage to Attacks"
+    ],
+    "level": 44,
+    "mod_group": "FireDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "FireDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedFireDamageQuiver7",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Incinerating",
+    "text": "Adds (20-27) to (40-47) Fire Damage to Attacks",
+    "lines": [
+      "Adds (20-27) to (40-47) Fire Damage to Attacks"
+    ],
+    "level": 52,
+    "mod_group": "FireDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "FireDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedFireDamageQuiver8__",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Blasting",
+    "text": "Adds (27-35) to (53-62) Fire Damage to Attacks",
+    "lines": [
+      "Adds (27-35) to (53-62) Fire Damage to Attacks"
+    ],
+    "level": 64,
+    "mod_group": "FireDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "FireDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedFireDamageQuiver9",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Cremating",
+    "text": "Adds (37-50) to (74-87) Fire Damage to Attacks",
+    "lines": [
+      "Adds (37-50) to (74-87) Fire Damage to Attacks"
+    ],
+    "level": 76,
+    "mod_group": "FireDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "FireDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
+    ]
+  },
+  {
+    "id": "IncreasedLife10",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Vigorous",
+    "text": "+(145-159) to maximum Life",
+    "lines": [
+      "+(145-159) to maximum Life"
+    ],
+    "level": 73,
+    "mod_group": "IncreasedLife",
+    "mod_tags": [
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreasedLife"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "IncreasedLife11",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Rapturous",
+    "text": "+(160-174) to maximum Life",
+    "lines": [
+      "+(160-174) to maximum Life"
+    ],
+    "level": 81,
+    "mod_group": "IncreasedLife",
+    "mod_tags": [
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreasedLife"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "IncreasedLife12",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Prime",
+    "text": "+(175-189) to maximum Life",
+    "lines": [
+      "+(175-189) to maximum Life"
+    ],
+    "level": 86,
+    "mod_group": "IncreasedLife",
+    "mod_tags": [
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreasedLife"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "Dexterity10",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Blur",
+    "text": "+(56-60) to Dexterity",
+    "lines": [
+      "+(56-60) to Dexterity"
+    ],
+    "level": 85,
+    "mod_group": "Dexterity",
+    "mod_tags": [
+      "attribute"
+    ],
+    "weights": [
+      {
+        "tag": "gloves",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "Dexterity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "gloves",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attribute"
+    ]
+  },
+  {
+    "id": "Intelligence10",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Polymath",
+    "text": "+(56-60) to Intelligence",
+    "lines": [
+      "+(56-60) to Intelligence"
+    ],
+    "level": 85,
+    "mod_group": "Intelligence",
+    "mod_tags": [
+      "attribute"
+    ],
+    "weights": [
+      {
+        "tag": "helmet",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "Intelligence"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "helmet",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attribute"
+    ]
+  },
+  {
+    "id": "IncreasedAttackSpeed3",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Mastery",
+    "text": "(11-13)% increased Attack Speed",
+    "lines": [
+      "(11-13)% increased Attack Speed"
+    ],
+    "level": 22,
+    "mod_group": "IncreasedAttackSpeed",
+    "mod_tags": [
+      "attack",
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "gloves",
+        "weight": 500
+      },
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "str_dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "dex_int_shield",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreasedAttackSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "gloves",
+        "weight": 500
+      },
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "str_dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "dex_int_shield",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [
+      "has_attack_mod"
+    ],
+    "implicit_tags": [
+      "attack",
+      "speed"
+    ]
+  },
+  {
+    "id": "ChanceToAvoidElementalStatusAilments3__",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Fortitude",
+    "text": "(26-30)% chance to Avoid Elemental Ailments",
+    "lines": [
+      "(26-30)% chance to Avoid Elemental Ailments"
+    ],
+    "level": 57,
+    "mod_group": "AvoidElementalStatusAilments",
+    "mod_tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "ailment"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AvoidElementalStatusAilments"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "ailment"
+    ]
+  },
+  {
+    "id": "ChanceToAvoidElementalStatusAilments4",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Will",
+    "text": "(31-35)% chance to Avoid Elemental Ailments",
+    "lines": [
+      "(31-35)% chance to Avoid Elemental Ailments"
+    ],
+    "level": 73,
+    "mod_group": "AvoidElementalStatusAilments",
+    "mod_tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "ailment"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AvoidElementalStatusAilments"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "ailment"
+    ]
+  },
+  {
+    "id": "GlobalDamageOverTimeMultiplierWithAttacks1h1",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Acrimony",
+    "text": "+(7-11)% to Damage over Time Multiplier with Attack Skills",
+    "lines": [
+      "+(7-11)% to Damage over Time Multiplier with Attack Skills"
+    ],
+    "level": 44,
+    "mod_group": "GlobalDamageOverTimeMultiplierWithAttacks",
+    "mod_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "GlobalDamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "GlobalDamageOverTimeMultiplierWithAttacks1h2___",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Dispersion",
+    "text": "+(12-15)% to Damage over Time Multiplier with Attack Skills",
+    "lines": [
+      "+(12-15)% to Damage over Time Multiplier with Attack Skills"
+    ],
+    "level": 55,
+    "mod_group": "GlobalDamageOverTimeMultiplierWithAttacks",
+    "mod_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "GlobalDamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "GlobalDamageOverTimeMultiplierWithAttacks1h3",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Liquefaction",
+    "text": "+(16-19)% to Damage over Time Multiplier with Attack Skills",
+    "lines": [
+      "+(16-19)% to Damage over Time Multiplier with Attack Skills"
+    ],
+    "level": 68,
+    "mod_group": "GlobalDamageOverTimeMultiplierWithAttacks",
+    "mod_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "GlobalDamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "CriticalMultiplierWithBows1",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Ire",
+    "text": "+(8-12)% to Critical Strike Multiplier with Bows",
+    "lines": [
+      "+(8-12)% to Critical Strike Multiplier with Bows"
+    ],
+    "level": 8,
+    "mod_group": "CriticalStrikeMultiplierWithBows",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "GlobalDamageOverTimeMultiplierWithAttacks1h4_",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Melting",
+    "text": "+(20-23)% to Damage over Time Multiplier with Attack Skills",
+    "lines": [
+      "+(20-23)% to Damage over Time Multiplier with Attack Skills"
+    ],
+    "level": 76,
+    "mod_group": "GlobalDamageOverTimeMultiplierWithAttacks",
+    "mod_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "GlobalDamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "GlobalDamageOverTimeMultiplierWithAttacks1h5",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Dissolution",
+    "text": "+(24-26)% to Damage over Time Multiplier with Attack Skills",
+    "lines": [
+      "+(24-26)% to Damage over Time Multiplier with Attack Skills"
+    ],
+    "level": 82,
+    "mod_group": "GlobalDamageOverTimeMultiplierWithAttacks",
+    "mod_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "GlobalDamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 300
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "dot_multi",
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "MovementVelocity2",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Sprinter's",
+    "text": "15% increased Movement Speed",
+    "lines": [
+      "15% increased Movement Speed"
+    ],
+    "level": 15,
+    "mod_group": "MovementVelocity",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MovementVelocity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "MovementVelocity3",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Stallion's",
+    "text": "20% increased Movement Speed",
+    "lines": [
+      "20% increased Movement Speed"
+    ],
+    "level": 30,
+    "mod_group": "MovementVelocity",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MovementVelocity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "LifeRegeneration10__",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Life-giving",
+    "text": "Regenerate (128.1-152) Life per second",
+    "lines": [
+      "Regenerate (128.1-152) Life per second"
+    ],
+    "level": 83,
+    "mod_group": "LifeRegeneration",
+    "mod_tags": [
+      "flat_life_regen",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LifeRegeneration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flat_life_regen",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "LifeRegeneration11____",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Convalescence",
+    "text": "Regenerate (152.1-176) Life per second",
+    "lines": [
+      "Regenerate (152.1-176) Life per second"
+    ],
+    "level": 86,
+    "mod_group": "LifeRegeneration",
+    "mod_tags": [
+      "flat_life_regen",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LifeRegeneration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flat_life_regen",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "CriticalStrikeChanceWithBows1_",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Needling",
+    "text": "(10-14)% increased Critical Strike Chance with Bows",
+    "lines": [
+      "(10-14)% increased Critical Strike Chance with Bows"
+    ],
+    "level": 5,
+    "mod_group": "CriticalStrikeChanceWithBows",
+    "mod_tags": [
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeChanceIncrease"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalStrikeChanceWithBows2_",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Stinging",
+    "text": "(15-19)% increased Critical Strike Chance with Bows",
+    "lines": [
+      "(15-19)% increased Critical Strike Chance with Bows"
+    ],
+    "level": 20,
+    "mod_group": "CriticalStrikeChanceWithBows",
+    "mod_tags": [
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeChanceIncrease"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalStrikeChanceWithBows3",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Piercing",
+    "text": "(20-24)% increased Critical Strike Chance with Bows",
+    "lines": [
+      "(20-24)% increased Critical Strike Chance with Bows"
+    ],
+    "level": 30,
+    "mod_group": "CriticalStrikeChanceWithBows",
+    "mod_tags": [
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeChanceIncrease"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalStrikeChanceWithBows4",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Rupturing",
+    "text": "(25-29)% increased Critical Strike Chance with Bows",
+    "lines": [
+      "(25-29)% increased Critical Strike Chance with Bows"
+    ],
+    "level": 44,
+    "mod_group": "CriticalStrikeChanceWithBows",
+    "mod_tags": [
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeChanceIncrease"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalStrikeChanceWithBows5_",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Penetrating",
+    "text": "(30-34)% increased Critical Strike Chance with Bows",
+    "lines": [
+      "(30-34)% increased Critical Strike Chance with Bows"
+    ],
+    "level": 58,
+    "mod_group": "CriticalStrikeChanceWithBows",
+    "mod_tags": [
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeChanceIncrease"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalStrikeChanceWithBows6",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Incision",
+    "text": "(35-38)% increased Critical Strike Chance with Bows",
+    "lines": [
+      "(35-38)% increased Critical Strike Chance with Bows"
+    ],
+    "level": 72,
+    "mod_group": "CriticalStrikeChanceWithBows",
+    "mod_tags": [
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeChanceIncrease"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalStrikeChanceWithBows7",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Rending",
+    "text": "(39-44)% increased Critical Strike Chance with Bows",
+    "lines": [
+      "(39-44)% increased Critical Strike Chance with Bows"
+    ],
+    "level": 85,
+    "mod_group": "CriticalStrikeChanceWithBows",
+    "mod_tags": [
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeChanceIncrease"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "AddedLightningDamageQuiver9",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Electrocuting",
+    "text": "Adds (5-11) to (124-140) Lightning Damage to Attacks",
+    "lines": [
+      "Adds (5-11) to (124-140) Lightning Damage to Attacks"
+    ],
+    "level": 76,
+    "mod_group": "LightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedChaosDamageQuiver1",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Malicious",
+    "text": "Adds (27-41) to (55-69) Chaos Damage to Attacks",
+    "lines": [
+      "Adds (27-41) to (55-69) Chaos Damage to Attacks"
+    ],
+    "level": 83,
+    "mod_group": "ChaosDamage",
+    "mod_tags": [
+      "chaos_damage",
+      "damage",
+      "chaos",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ChaosDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "chaos_damage",
+      "damage",
+      "chaos",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedColdDamageQuiver1",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Frosted",
+    "text": "Adds (1-2) to 3 Cold Damage to Attacks",
+    "lines": [
+      "Adds (1-2) to 3 Cold Damage to Attacks"
+    ],
+    "level": 2,
+    "mod_group": "ColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedColdDamageQuiver2",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Chilled",
+    "text": "Adds (5-6) to (9-10) Cold Damage to Attacks",
+    "lines": [
+      "Adds (5-6) to (9-10) Cold Damage to Attacks"
+    ],
+    "level": 13,
+    "mod_group": "ColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedColdDamageQuiver6",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Frozen",
+    "text": "Adds (15-20) to (30-35) Cold Damage to Attacks",
+    "lines": [
+      "Adds (15-20) to (30-35) Cold Damage to Attacks"
+    ],
+    "level": 45,
+    "mod_group": "ColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "MaximumFireResist1",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Bushfire",
+    "text": "+1% to maximum Fire Resistance",
+    "lines": [
+      "+1% to maximum Fire Resistance"
+    ],
+    "level": 68,
+    "mod_group": "MaximumFireResist",
+    "mod_tags": [
+      "elemental",
+      "fire",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumFireResist"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "fire",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumColdResist2",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Tundra",
+    "text": "+2% to maximum Cold Resistance",
+    "lines": [
+      "+2% to maximum Cold Resistance"
+    ],
+    "level": 75,
+    "mod_group": "MaximumColdResist",
+    "mod_tags": [
+      "elemental",
+      "cold",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumColdResist"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "cold",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumColdResist3",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Mammoth",
+    "text": "+3% to maximum Cold Resistance",
+    "lines": [
+      "+3% to maximum Cold Resistance"
+    ],
+    "level": 81,
+    "mod_group": "MaximumColdResist",
+    "mod_tags": [
+      "elemental",
+      "cold",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumColdResist"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "cold",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumLightningResist1",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Impedance",
+    "text": "+1% to maximum Lightning Resistance",
+    "lines": [
+      "+1% to maximum Lightning Resistance"
+    ],
+    "level": 68,
+    "mod_group": "MaximumLightningResistance",
+    "mod_tags": [
+      "elemental",
+      "lightning",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumLightningResistance"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "lightning",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumLightningResist3",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Lightning Rod",
+    "text": "+3% to maximum Lightning Resistance",
+    "lines": [
+      "+3% to maximum Lightning Resistance"
+    ],
+    "level": 81,
+    "mod_group": "MaximumLightningResistance",
+    "mod_tags": [
+      "elemental",
+      "lightning",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumLightningResistance"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "lightning",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumChaosResist1",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Regularity",
+    "text": "+1% to maximum Chaos Resistance",
+    "lines": [
+      "+1% to maximum Chaos Resistance"
+    ],
+    "level": 68,
+    "mod_group": "MaximumChaosResistance",
+    "mod_tags": [
+      "chaos",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumChaosResistance"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "chaos",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumChaosResist2_",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Concord",
+    "text": "+2% to maximum Chaos Resistance",
+    "lines": [
+      "+2% to maximum Chaos Resistance"
+    ],
+    "level": 75,
+    "mod_group": "MaximumChaosResistance",
+    "mod_tags": [
+      "chaos",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumChaosResistance"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "chaos",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumAllResist1_",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Sempiternal",
+    "text": "+1% to all maximum Resistances",
+    "lines": [
+      "+1% to all maximum Resistances"
+    ],
+    "level": 75,
+    "mod_group": "MaximumResistances",
+    "mod_tags": [
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumResistances"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resistance"
+    ]
+  },
+  {
+    "id": "DamageWithBowSkills4_",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Incisive",
+    "text": "(31-36)% increased Damage with Bow Skills",
+    "lines": [
+      "(31-36)% increased Damage with Bow Skills"
+    ],
+    "level": 60,
+    "mod_group": "DamageWithBowSkills",
+    "mod_tags": [
+      "damage"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DamageWithWeaponTypeSkill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage"
+    ]
+  },
+  {
+    "id": "DamageWithBowSkills5",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Lacerating",
+    "text": "(37-42)% increased Damage with Bow Skills",
+    "lines": [
+      "(37-42)% increased Damage with Bow Skills"
+    ],
+    "level": 81,
+    "mod_group": "DamageWithBowSkills",
+    "mod_tags": [
+      "damage"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DamageWithWeaponTypeSkill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage"
+    ]
+  },
+  {
+    "id": "DamageWithBowSkills6_",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Impaling",
+    "text": "(43-50)% increased Damage with Bow Skills",
+    "lines": [
+      "(43-50)% increased Damage with Bow Skills"
+    ],
+    "level": 86,
+    "mod_group": "DamageWithBowSkills",
+    "mod_tags": [
+      "damage"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DamageWithWeaponTypeSkill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage"
+    ]
+  },
+  {
+    "id": "AttackerTakesDamage3",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Barbed",
+    "text": "Reflects (11-24) Physical Damage to Melee Attackers",
+    "lines": [
+      "Reflects (11-24) Physical Damage to Melee Attackers"
+    ],
+    "level": 20,
+    "mod_group": "AttackerTakesDamageNoRange",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical"
+    ],
+    "weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AttackerTakesDamageNoRange"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical"
+    ]
+  },
+  {
+    "id": "AttackerTakesDamage4",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Jagged",
+    "text": "Reflects (25-50) Physical Damage to Melee Attackers",
+    "lines": [
+      "Reflects (25-50) Physical Damage to Melee Attackers"
+    ],
+    "level": 35,
+    "mod_group": "AttackerTakesDamageNoRange",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical"
+    ],
+    "weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AttackerTakesDamageNoRange"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical"
+    ]
+  },
+  {
+    "id": "ReducedLocalAttributeRequirements1",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Worthy",
+    "text": "18% reduced Attribute Requirements",
+    "lines": [
+      "18% reduced Attribute Requirements"
+    ],
+    "level": 36,
+    "mod_group": "LocalAttributeRequirements",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "weapon",
+        "weight": 1000
+      },
+      {
+        "tag": "body_armour",
+        "weight": 850
+      },
+      {
+        "tag": "helmet",
+        "weight": 650
+      },
+      {
+        "tag": "shield",
+        "weight": 750
+      },
+      {
+        "tag": "gloves",
+        "weight": 450
+      },
+      {
+        "tag": "boots",
+        "weight": 550
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LocalAttributeRequirements"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "weapon",
+        "weight": 1000
+      },
+      {
+        "tag": "body_armour",
+        "weight": 850
+      },
+      {
+        "tag": "helmet",
+        "weight": 650
+      },
+      {
+        "tag": "shield",
+        "weight": 750
+      },
+      {
+        "tag": "gloves",
+        "weight": 450
+      },
+      {
+        "tag": "boots",
+        "weight": 550
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "ReducedLocalAttributeRequirements2",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Apt",
+    "text": "32% reduced Attribute Requirements",
+    "lines": [
+      "32% reduced Attribute Requirements"
+    ],
+    "level": 60,
+    "mod_group": "LocalAttributeRequirements",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "weapon",
+        "weight": 1000
+      },
+      {
+        "tag": "body_armour",
+        "weight": 850
+      },
+      {
+        "tag": "helmet",
+        "weight": 650
+      },
+      {
+        "tag": "shield",
+        "weight": 750
+      },
+      {
+        "tag": "gloves",
+        "weight": 450
+      },
+      {
+        "tag": "boots",
+        "weight": 550
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LocalAttributeRequirements"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "weapon",
+        "weight": 1000
+      },
+      {
+        "tag": "body_armour",
+        "weight": 850
+      },
+      {
+        "tag": "helmet",
+        "weight": 650
+      },
+      {
+        "tag": "shield",
+        "weight": 750
+      },
+      {
+        "tag": "gloves",
+        "weight": 450
+      },
+      {
+        "tag": "boots",
+        "weight": 550
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "LocalIncreasedEvasionAndEnergyShield8",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Incorporeal",
+    "text": "(101-110)% increased Evasion and Energy Shield",
+    "lines": [
+      "(101-110)% increased Evasion and Energy Shield"
+    ],
+    "level": 86,
+    "mod_group": "LocalEvasionAndEnergyShield",
+    "mod_tags": [
+      "defences",
+      "evasion",
+      "energy_shield"
+    ],
+    "weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DefencesPercent"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "defences",
+      "evasion",
+      "energy_shield"
+    ]
+  },
+  {
+    "id": "MovementVelocity1",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Runner's",
+    "text": "10% increased Movement Speed",
+    "lines": [
+      "10% increased Movement Speed"
+    ],
+    "level": 1,
+    "mod_group": "MovementVelocity",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MovementVelocity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "ProjectileSpeed5",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Gale",
+    "text": "(42-46)% increased Projectile Speed",
+    "lines": [
+      "(42-46)% increased Projectile Speed"
+    ],
+    "level": 82,
+    "mod_group": "ProjectileSpeed",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ProjectileSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "ProjectileSpeed4",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Zephyr",
+    "text": "(34-41)% increased Projectile Speed",
+    "lines": [
+      "(34-41)% increased Projectile Speed"
+    ],
+    "level": 55,
+    "mod_group": "ProjectileSpeed",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ProjectileSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "AddedLightningDamageQuiver1",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Humming",
+    "text": "Adds 1 to (3-4) Lightning Damage to Attacks",
+    "lines": [
+      "Adds 1 to (3-4) Lightning Damage to Attacks"
+    ],
+    "level": 3,
+    "mod_group": "LightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "ProjectileSpeed3",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Propulsion",
+    "text": "(26-33)% increased Projectile Speed",
+    "lines": [
+      "(26-33)% increased Projectile Speed"
+    ],
+    "level": 41,
+    "mod_group": "ProjectileSpeed",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ProjectileSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "ProjectileSpeed2",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Flight",
+    "text": "(18-25)% increased Projectile Speed",
+    "lines": [
+      "(18-25)% increased Projectile Speed"
+    ],
+    "level": 27,
+    "mod_group": "ProjectileSpeed",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ProjectileSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "ProjectileSpeed1",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Darting",
+    "text": "(10-17)% increased Projectile Speed",
+    "lines": [
+      "(10-17)% increased Projectile Speed"
+    ],
+    "level": 14,
+    "mod_group": "ProjectileSpeed",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ProjectileSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "ranged",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "LocalIncreasedArmourAndEnergyShield8",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Interpermeated",
+    "text": "(101-110)% increased Armour and Energy Shield",
+    "lines": [
+      "(101-110)% increased Armour and Energy Shield"
+    ],
+    "level": 86,
+    "mod_group": "LocalArmourAndEnergyShield",
+    "mod_tags": [
+      "defences",
+      "armour",
+      "energy_shield"
+    ],
+    "weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DefencesPercent"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "defences",
+      "armour",
+      "energy_shield"
+    ]
+  },
+  {
+    "id": "CriticalMultiplierWithBows6",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Destruction",
+    "text": "+(35-38)% to Critical Strike Multiplier with Bows",
+    "lines": [
+      "+(35-38)% to Critical Strike Multiplier with Bows"
+    ],
+    "level": 74,
+    "mod_group": "CriticalStrikeMultiplierWithBows",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalMultiplierWithBows5_",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Ferocity",
+    "text": "+(30-34)% to Critical Strike Multiplier with Bows",
+    "lines": [
+      "+(30-34)% to Critical Strike Multiplier with Bows"
+    ],
+    "level": 59,
+    "mod_group": "CriticalStrikeMultiplierWithBows",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalMultiplierWithBows4__",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Fury",
+    "text": "+(25-29)% to Critical Strike Multiplier with Bows",
+    "lines": [
+      "+(25-29)% to Critical Strike Multiplier with Bows"
+    ],
+    "level": 45,
+    "mod_group": "CriticalStrikeMultiplierWithBows",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalMultiplierWithBows3",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Rage",
+    "text": "+(20-24)% to Critical Strike Multiplier with Bows",
+    "lines": [
+      "+(20-24)% to Critical Strike Multiplier with Bows"
+    ],
+    "level": 31,
+    "mod_group": "CriticalStrikeMultiplierWithBows",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "CriticalMultiplierWithBows2",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Anger",
+    "text": "+(13-19)% to Critical Strike Multiplier with Bows",
+    "lines": [
+      "+(13-19)% to Critical Strike Multiplier with Bows"
+    ],
+    "level": 21,
+    "mod_group": "CriticalStrikeMultiplierWithBows",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "IncreasedAttackSpeed2",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Ease",
+    "text": "(8-10)% increased Attack Speed",
+    "lines": [
+      "(8-10)% increased Attack Speed"
+    ],
+    "level": 11,
+    "mod_group": "IncreasedAttackSpeed",
+    "mod_tags": [
+      "attack",
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "gloves",
+        "weight": 500
+      },
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "str_dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "dex_int_shield",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreasedAttackSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "gloves",
+        "weight": 500
+      },
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "str_dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "dex_int_shield",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [
+      "has_attack_mod"
+    ],
+    "implicit_tags": [
+      "attack",
+      "speed"
+    ]
+  },
+  {
+    "id": "IncreasedAccuracyNew6",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Lioneye",
+    "text": "+(481-600) to Accuracy Rating",
+    "lines": [
+      "+(481-600) to Accuracy Rating"
+    ],
+    "level": 85,
+    "mod_group": "IncreasedAccuracy",
+    "mod_tags": [
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "gloves",
+        "weight": 1000
+      },
+      {
+        "tag": "helmet",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreasedAccuracy"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "gloves",
+        "weight": 1000
+      },
+      {
+        "tag": "helmet",
+        "weight": 1000
+      },
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [
+      "has_attack_mod"
+    ],
+    "implicit_tags": [
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedColdDamageQuiver3_",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Icy",
+    "text": "Adds (7-9) to (14-16) Cold Damage to Attacks",
+    "lines": [
+      "Adds (7-9) to (14-16) Cold Damage to Attacks"
+    ],
+    "level": 21,
+    "mod_group": "ColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedColdDamageQuiver7",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Glaciated",
+    "text": "Adds (18-24) to (36-42) Cold Damage to Attacks",
+    "lines": [
+      "Adds (18-24) to (36-42) Cold Damage to Attacks"
+    ],
+    "level": 53,
+    "mod_group": "ColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedColdDamageQuiver8",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Polar",
+    "text": "Adds (23-32) to (48-55) Cold Damage to Attacks",
+    "lines": [
+      "Adds (23-32) to (48-55) Cold Damage to Attacks"
+    ],
+    "level": 65,
+    "mod_group": "ColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedColdDamageQuiver9_",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Entombing",
+    "text": "Adds (33-45) to (67-78) Cold Damage to Attacks",
+    "lines": [
+      "Adds (33-45) to (67-78) Cold Damage to Attacks"
+    ],
+    "level": 77,
+    "mod_group": "ColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedLightningDamageQuiver3",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Snapping",
+    "text": "Adds (1-3) to (25-28) Lightning Damage to Attacks",
+    "lines": [
+      "Adds (1-3) to (25-28) Lightning Damage to Attacks"
+    ],
+    "level": 22,
+    "mod_group": "LightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedLightningDamageQuiver5_",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Sparking",
+    "text": "Adds (2-4) to (44-50) Lightning Damage to Attacks",
+    "lines": [
+      "Adds (2-4) to (44-50) Lightning Damage to Attacks"
+    ],
+    "level": 35,
+    "mod_group": "LightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedLightningDamageQuiver6___",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Arcing",
+    "text": "Adds (2-5) to (56-62) Lightning Damage to Attacks",
+    "lines": [
+      "Adds (2-5) to (56-62) Lightning Damage to Attacks"
+    ],
+    "level": 44,
+    "mod_group": "LightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "IncreasedAttackSpeed4",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Grandmastery",
+    "text": "(14-16)% increased Attack Speed",
+    "lines": [
+      "(14-16)% increased Attack Speed"
+    ],
+    "level": 76,
+    "mod_group": "IncreasedAttackSpeed",
+    "mod_tags": [
+      "attack",
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "gloves",
+        "weight": 500
+      },
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "str_dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "dex_int_shield",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreasedAttackSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "gloves",
+        "weight": 500
+      },
+      {
+        "tag": "quiver",
+        "weight": 500
+      },
+      {
+        "tag": "dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "str_dex_shield",
+        "weight": 500
+      },
+      {
+        "tag": "dex_int_shield",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [
+      "has_attack_mod"
+    ],
+    "implicit_tags": [
+      "attack",
+      "speed"
+    ]
+  },
+  {
+    "id": "LocalIncreasedEvasionRatingPercent8",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Illusion's",
+    "text": "(101-110)% increased Evasion Rating",
+    "lines": [
+      "(101-110)% increased Evasion Rating"
+    ],
+    "level": 86,
+    "mod_group": "LocalEvasionRatingIncreasePercent",
+    "mod_tags": [
+      "defences",
+      "evasion"
+    ],
+    "weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DefencesPercent"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "defences",
+      "evasion"
+    ]
+  },
+  {
+    "id": "LocalIncreasedPhysicalDamageReductionRatingPercent8_",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Impenetrable",
+    "text": "(101-110)% increased Armour",
+    "lines": [
+      "(101-110)% increased Armour"
+    ],
+    "level": 86,
+    "mod_group": "LocalPhysicalDamageReductionRatingPercent",
+    "mod_tags": [
+      "defences",
+      "armour"
+    ],
+    "weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DefencesPercent"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "defences",
+      "armour"
+    ]
+  },
+  {
+    "id": "LocalIncreasedEnergyShieldPercent8",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Unfaltering",
+    "text": "(101-110)% increased Energy Shield",
+    "lines": [
+      "(101-110)% increased Energy Shield"
+    ],
+    "level": 86,
+    "mod_group": "LocalEnergyShieldPercent",
+    "mod_tags": [
+      "defences",
+      "energy_shield"
+    ],
+    "weights": [
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DefencesPercent"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "defences",
+      "energy_shield"
+    ]
+  },
+  {
+    "id": "GlobalIncreaseMinionSpellSkillGemLevel1",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Taskmaster's",
+    "text": "+1 to Level of all Minion Skill Gems",
+    "lines": [
+      "+1 to Level of all Minion Skill Gems"
+    ],
+    "level": 14,
+    "mod_group": "GlobalIncreaseMinionSpellSkillGemLevel",
+    "mod_tags": [
+      "minion",
+      "gem"
+    ],
+    "weights": [
+      {
+        "tag": "helmet",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreaseSpecificSocketedGemLevel"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "helmet",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "minion",
+      "gem"
+    ]
+  },
+  {
+    "id": "LocalIncreaseSocketedMeleeGemLevel",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Weaponmaster's",
+    "text": "+2 to Level of Socketed Melee Gems",
+    "lines": [
+      "+2 to Level of Socketed Melee Gems"
+    ],
+    "level": 63,
+    "mod_group": "LocalIncreaseSocketedMeleeGemLevel",
+    "mod_tags": [
+      "attack",
+      "gem"
+    ],
+    "weights": [
+      {
+        "tag": "bow",
+        "weight": 0
+      },
+      {
+        "tag": "wand",
+        "weight": 0
+      },
+      {
+        "tag": "focus",
+        "weight": 0
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "weapon",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreaseSpecificSocketedGemLevel"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "bow",
+        "weight": 0
+      },
+      {
+        "tag": "wand",
+        "weight": 0
+      },
+      {
+        "tag": "focus",
+        "weight": 0
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "weapon",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [
+      "has_attack_mod"
+    ],
+    "implicit_tags": [
+      "attack",
+      "gem"
+    ]
+  },
+  {
+    "id": "AddedLightningDamageQuiver4",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Crackling",
+    "text": "Adds (2-3) to (35-40) Lightning Damage to Attacks",
+    "lines": [
+      "Adds (2-3) to (35-40) Lightning Damage to Attacks"
+    ],
+    "level": 28,
+    "mod_group": "LightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "ChanceToAvoidElementalStatusAilments1",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Stoicism",
+    "text": "(16-20)% chance to Avoid Elemental Ailments",
+    "lines": [
+      "(16-20)% chance to Avoid Elemental Ailments"
+    ],
+    "level": 23,
+    "mod_group": "AvoidElementalStatusAilments",
+    "mod_tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "ailment"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AvoidElementalStatusAilments"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "ailment"
+    ]
+  },
+  {
+    "id": "MovementVelocity4",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Gazelle's",
+    "text": "25% increased Movement Speed",
+    "lines": [
+      "25% increased Movement Speed"
+    ],
+    "level": 40,
+    "mod_group": "MovementVelocity",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MovementVelocity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "MovementVelocity5",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Cheetah's",
+    "text": "30% increased Movement Speed",
+    "lines": [
+      "30% increased Movement Speed"
+    ],
+    "level": 55,
+    "mod_group": "MovementVelocity",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MovementVelocity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "MovementVelocity6",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Hellion's",
+    "text": "35% increased Movement Speed",
+    "lines": [
+      "35% increased Movement Speed"
+    ],
+    "level": 86,
+    "mod_group": "MovementVelocity",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MovementVelocity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "boots",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
+    ]
+  },
+  {
+    "id": "AddedLightningDamageQuiver7",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Shocking",
+    "text": "Adds (2-6) to (66-75) Lightning Damage to Attacks",
+    "lines": [
+      "Adds (2-6) to (66-75) Lightning Damage to Attacks"
+    ],
+    "level": 52,
+    "mod_group": "LightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "ChanceToAvoidElementalStatusAilments2",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Resolve",
+    "text": "(21-25)% chance to Avoid Elemental Ailments",
+    "lines": [
+      "(21-25)% chance to Avoid Elemental Ailments"
+    ],
+    "level": 41,
+    "mod_group": "AvoidElementalStatusAilments",
+    "mod_tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "ailment"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AvoidElementalStatusAilments"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "ailment"
+    ]
+  },
+  {
+    "id": "LocalIncreaseSocketedMeleeGemLevel1",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Combatant's",
+    "text": "+1 to Level of Socketed Melee Gems",
+    "lines": [
+      "+1 to Level of Socketed Melee Gems"
+    ],
+    "level": 8,
+    "mod_group": "LocalIncreaseSocketedMeleeGemLevel",
+    "mod_tags": [
+      "attack",
+      "gem"
+    ],
+    "weights": [
+      {
+        "tag": "bow",
+        "weight": 0
+      },
+      {
+        "tag": "wand",
+        "weight": 0
+      },
+      {
+        "tag": "focus",
+        "weight": 0
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "weapon",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreaseSpecificSocketedGemLevel"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "bow",
+        "weight": 0
+      },
+      {
+        "tag": "wand",
+        "weight": 0
+      },
+      {
+        "tag": "focus",
+        "weight": 0
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "weapon",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [
+      "has_attack_mod"
+    ],
+    "implicit_tags": [
+      "attack",
+      "gem"
+    ]
+  },
+  {
+    "id": "GlobalIncreaseMinionSpellSkillGemLevel2",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Overseer's",
+    "text": "+2 to Level of all Minion Skill Gems",
+    "lines": [
+      "+2 to Level of all Minion Skill Gems"
+    ],
+    "level": 75,
+    "mod_group": "GlobalIncreaseMinionSpellSkillGemLevel",
+    "mod_tags": [
+      "minion",
+      "gem"
+    ],
+    "weights": [
+      {
+        "tag": "helmet",
+        "weight": 25
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreaseSpecificSocketedGemLevel"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "helmet",
+        "weight": 25
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "minion",
+      "gem"
+    ]
+  },
+  {
+    "id": "AdditionalArrowQuiver1_",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Splintering",
+    "text": "Bow Attacks fire an additional Arrow",
+    "lines": [
+      "Bow Attacks fire an additional Arrow"
+    ],
+    "level": 70,
+    "mod_group": "AdditionalArrows",
+    "mod_tags": [
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AdditionalArrows"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedColdDamageQuiver4__",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Frigid",
+    "text": "Adds (10-13) to (19-22) Cold Damage to Attacks",
+    "lines": [
+      "Adds (10-13) to (19-22) Cold Damage to Attacks"
+    ],
+    "level": 29,
+    "mod_group": "ColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "DamageWithBowSkills3",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Perforating",
+    "text": "(21-30)% increased Damage with Bow Skills",
+    "lines": [
+      "(21-30)% increased Damage with Bow Skills"
+    ],
+    "level": 30,
+    "mod_group": "DamageWithBowSkills",
+    "mod_tags": [
+      "damage"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DamageWithWeaponTypeSkill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage"
+    ]
+  },
+  {
+    "id": "DamageWithBowSkills2",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Trenchant",
+    "text": "(11-20)% increased Damage with Bow Skills",
+    "lines": [
+      "(11-20)% increased Damage with Bow Skills"
+    ],
+    "level": 15,
+    "mod_group": "DamageWithBowSkills",
+    "mod_tags": [
+      "damage"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DamageWithWeaponTypeSkill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage"
+    ]
+  },
+  {
+    "id": "DamageWithBowSkills1",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Acute",
+    "text": "(5-10)% increased Damage with Bow Skills",
+    "lines": [
+      "(5-10)% increased Damage with Bow Skills"
+    ],
+    "level": 4,
+    "mod_group": "DamageWithBowSkills",
+    "mod_tags": [
+      "damage"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DamageWithWeaponTypeSkill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage"
+    ]
+  },
+  {
+    "id": "MaximumAllResist2",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Deathless",
+    "text": "+2% to all maximum Resistances",
+    "lines": [
+      "+2% to all maximum Resistances"
+    ],
+    "level": 81,
+    "mod_group": "MaximumResistances",
+    "mod_tags": [
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumResistances"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumChaosResist3",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Harmony",
+    "text": "+3% to maximum Chaos Resistance",
+    "lines": [
+      "+3% to maximum Chaos Resistance"
+    ],
+    "level": 81,
+    "mod_group": "MaximumChaosResistance",
+    "mod_tags": [
+      "chaos",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumChaosResistance"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 125
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "chaos",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumLightningResist2___",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Shockproofing",
+    "text": "+2% to maximum Lightning Resistance",
+    "lines": [
+      "+2% to maximum Lightning Resistance"
+    ],
+    "level": 75,
+    "mod_group": "MaximumLightningResistance",
+    "mod_tags": [
+      "elemental",
+      "lightning",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumLightningResistance"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "lightning",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumColdResist1",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of Furs",
+    "text": "+1% to maximum Cold Resistance",
+    "lines": [
+      "+1% to maximum Cold Resistance"
+    ],
+    "level": 68,
+    "mod_group": "MaximumColdResist",
+    "mod_tags": [
+      "elemental",
+      "cold",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumColdResist"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "cold",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumFireResist3",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Solar Storm",
+    "text": "+3% to maximum Fire Resistance",
+    "lines": [
+      "+3% to maximum Fire Resistance"
+    ],
+    "level": 81,
+    "mod_group": "MaximumFireResist",
+    "mod_tags": [
+      "elemental",
+      "fire",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumFireResist"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "fire",
+      "resistance"
+    ]
+  },
+  {
+    "id": "MaximumFireResist2_",
+    "pool": "explicit",
+    "generation_type": "suffix",
+    "affix": "of the Molten Core",
+    "text": "+2% to maximum Fire Resistance",
+    "lines": [
+      "+2% to maximum Fire Resistance"
+    ],
+    "level": 75,
+    "mod_group": "MaximumFireResist",
+    "mod_tags": [
+      "elemental",
+      "fire",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumFireResist"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "fire",
+      "resistance"
+    ]
+  },
+  {
+    "id": "AddedLightningDamageQuiver8",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Discharging",
+    "text": "Adds (3-8) to (89-99) Lightning Damage to Attacks",
+    "lines": [
+      "Adds (3-8) to (89-99) Lightning Damage to Attacks"
+    ],
+    "level": 64,
+    "mod_group": "LightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedLightningDamageQuiver2",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Buzzing",
+    "text": "Adds 2 to (16-18) Lightning Damage to Attacks",
+    "lines": [
+      "Adds 2 to (16-18) Lightning Damage to Attacks"
+    ],
+    "level": 13,
+    "mod_group": "LightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "AddedColdDamageQuiver5",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Freezing",
+    "text": "Adds (12-16) to (24-28) Cold Damage to Attacks",
+    "lines": [
+      "Adds (12-16) to (24-28) Cold Damage to Attacks"
+    ],
+    "level": 36,
+    "mod_group": "ColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 250
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "LocalIncreasedArmourAndEvasion8",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Victor's",
+    "text": "(101-110)% increased Armour and Evasion",
+    "lines": [
+      "(101-110)% increased Armour and Evasion"
+    ],
+    "level": 86,
+    "mod_group": "LocalArmourAndEvasion",
+    "mod_tags": [
+      "defences",
+      "armour",
+      "evasion"
+    ],
+    "weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DefencesPercent"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "shield",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "defences",
+      "armour",
+      "evasion"
+    ]
+  },
+  {
+    "id": "LocalIncreasedArmourEvasionEnergyShield7__",
+    "pool": "explicit",
+    "generation_type": "prefix",
+    "affix": "Incorporeal",
+    "text": "(101-110)% increased Armour, Evasion and Energy Shield",
+    "lines": [
+      "(101-110)% increased Armour, Evasion and Energy Shield"
+    ],
+    "level": 85,
+    "mod_group": "LocalArmourAndEvasionAndEnergyShield",
+    "mod_tags": [
+      "defences",
+      "armour",
+      "evasion",
+      "energy_shield"
+    ],
+    "weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DefencesPercent"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_armour",
+        "weight": 0
+      },
+      {
+        "tag": "str_dex_armour",
+        "weight": 0
+      },
+      {
+        "tag": "dex_int_armour",
+        "weight": 0
+      },
+      {
+        "tag": "body_armour",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "defences",
+      "armour",
+      "evasion",
+      "energy_shield"
+    ]
+  }
+]

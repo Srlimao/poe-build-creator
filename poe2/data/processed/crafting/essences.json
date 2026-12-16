@@ -1,0 +1,1273 @@
+{
+  "Metadata/Items/Currency/CurrencyPerfectEssenceLightning": {
+    "tierLevel": 72,
+    "type": "Lightning",
+    "mods": {
+      "One Hand Sword": "EssenceDamageasExtraLightning1",
+      "One Hand Axe": "EssenceDamageasExtraLightning1",
+      "One Hand Mace": "EssenceDamageasExtraLightning1",
+      "Two Hand Sword": "EssenceDamageasExtraLightning2H",
+      "Two Hand Axe": "EssenceDamageasExtraLightning2H",
+      "Two Hand Mace": "EssenceDamageasExtraLightning2H",
+      "Crossbow": "EssenceDamageasExtraLightning2H",
+      "Flail": "EssenceDamageasExtraLightning1",
+      "Spear": "EssenceDamageasExtraLightning1",
+      "Warstaff": "EssenceDamageasExtraLightning2H",
+      "Talisman": "EssenceDamageasExtraLightning2H",
+      "Dagger": "EssenceDamageasExtraLightning1",
+      "Bow": "EssenceDamageasExtraLightning1"
+    },
+    "name": "Perfect Essence of Electricity"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceAttack": {
+    "tierLevel": 40,
+    "type": "Attack",
+    "mods": {
+      "One Hand Sword": "LocalIncreasedAccuracy5",
+      "One Hand Axe": "LocalIncreasedAccuracy5",
+      "One Hand Mace": "LocalIncreasedAccuracy5",
+      "Two Hand Sword": "LocalIncreasedAccuracy5",
+      "Two Hand Axe": "LocalIncreasedAccuracy5",
+      "Two Hand Mace": "LocalIncreasedAccuracy5",
+      "Crossbow": "LocalIncreasedAccuracy5",
+      "Flail": "LocalIncreasedAccuracy5",
+      "Spear": "LocalIncreasedAccuracy5",
+      "Warstaff": "LocalIncreasedAccuracy5",
+      "Talisman": "LocalIncreasedAccuracy5",
+      "Dagger": "LocalIncreasedAccuracy5",
+      "Bow": "LocalIncreasedAccuracy5"
+    },
+    "name": "Essence of Battle"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceCaster": {
+    "tierLevel": 40,
+    "type": "Caster",
+    "mods": {
+      "Staff": "SpellDamageOnTwoHandWeapon4",
+      "Focus": "SpellDamageOnWeapon4",
+      "Wand": "SpellDamageOnWeapon4"
+    },
+    "name": "Essence of Sorcery"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceFire": {
+    "tierLevel": 12,
+    "type": "Fire",
+    "mods": {
+      "One Hand Sword": "LocalAddedFireDamage2",
+      "One Hand Axe": "LocalAddedFireDamage2",
+      "One Hand Mace": "LocalAddedFireDamage2",
+      "Two Hand Sword": "LocalAddedFireDamageTwoHand2",
+      "Two Hand Axe": "LocalAddedFireDamageTwoHand2",
+      "Two Hand Mace": "LocalAddedFireDamageTwoHand2",
+      "Crossbow": "LocalAddedFireDamageTwoHand2",
+      "Flail": "LocalAddedFireDamage2",
+      "Spear": "LocalAddedFireDamage2",
+      "Warstaff": "LocalAddedFireDamageTwoHand2",
+      "Talisman": "LocalAddedFireDamageTwoHand2",
+      "Dagger": "LocalAddedFireDamage2",
+      "Bow": "LocalAddedFireDamage2"
+    },
+    "name": "Lesser Essence of Flames"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceSpeed": {
+    "tierLevel": 40,
+    "type": "Speed",
+    "mods": {
+      "One Hand Sword": "LocalIncreasedAttackSpeed5",
+      "One Hand Axe": "LocalIncreasedAttackSpeed5",
+      "One Hand Mace": "LocalIncreasedAttackSpeed5",
+      "Two Hand Sword": "LocalIncreasedAttackSpeed5",
+      "Two Hand Axe": "LocalIncreasedAttackSpeed5",
+      "Two Hand Mace": "LocalIncreasedAttackSpeed5",
+      "Crossbow": "LocalIncreasedAttackSpeed3",
+      "Flail": "LocalIncreasedAttackSpeed5",
+      "Spear": "LocalIncreasedAttackSpeed5",
+      "Warstaff": "LocalIncreasedAttackSpeed5",
+      "Talisman": "LocalIncreasedAttackSpeed5",
+      "Bow": "LocalIncreasedAttackSpeed3",
+      "Dagger": "LocalIncreasedAttackSpeed5"
+    },
+    "name": "Essence of Haste"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceRarity": {
+    "tierLevel": 72,
+    "type": "Rarity",
+    "mods": {
+      "Gloves": "EssenceGoldDropped1"
+    },
+    "name": "Perfect Essence of Opulence"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceCold": {
+    "tierLevel": 12,
+    "type": "Cold",
+    "mods": {
+      "One Hand Sword": "LocalAddedColdDamage2",
+      "One Hand Axe": "LocalAddedColdDamage2",
+      "One Hand Mace": "LocalAddedColdDamage2",
+      "Two Hand Sword": "LocalAddedColdDamageTwoHand2",
+      "Two Hand Axe": "LocalAddedColdDamageTwoHand2",
+      "Two Hand Mace": "LocalAddedColdDamageTwoHand2",
+      "Crossbow": "LocalAddedColdDamageTwoHand2",
+      "Flail": "LocalAddedColdDamage2",
+      "Spear": "LocalAddedColdDamage2",
+      "Warstaff": "LocalAddedColdDamageTwoHand2",
+      "Talisman": "LocalAddedColdDamageTwoHand2",
+      "Dagger": "LocalAddedColdDamage2",
+      "Bow": "LocalAddedColdDamage2"
+    },
+    "name": "Lesser Essence of Ice"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceAlly": {
+    "tierLevel": 12,
+    "type": "Ally",
+    "mods": {
+      "Sceptre": "NearbyAlliesAllDamage2"
+    },
+    "name": "Lesser Essence of Command"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceLife": {
+    "tierLevel": 60,
+    "type": "Life",
+    "mods": {
+      "Belt": "IncreasedLife8",
+      "Buckler": "IncreasedLife8",
+      "Helmet": "IncreasedLife8",
+      "Gloves": "IncreasedLife7",
+      "Body Armour": "IncreasedLife8",
+      "Amulet": "IncreasedLife7",
+      "Boots": "IncreasedLife7",
+      "Shield": "IncreasedLife8"
+    },
+    "name": "Greater Essence of the Body"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceLightning": {
+    "tierLevel": 12,
+    "type": "Lightning",
+    "mods": {
+      "One Hand Sword": "LocalAddedLightningDamage2",
+      "One Hand Axe": "LocalAddedLightningDamage2",
+      "One Hand Mace": "LocalAddedLightningDamage2",
+      "Two Hand Sword": "LocalAddedLightningDamageTwoHand2",
+      "Two Hand Axe": "LocalAddedLightningDamageTwoHand2",
+      "Two Hand Mace": "LocalAddedLightningDamageTwoHand2",
+      "Crossbow": "LocalAddedLightningDamageTwoHand2",
+      "Flail": "LocalAddedLightningDamage2",
+      "Spear": "LocalAddedLightningDamage2",
+      "Warstaff": "LocalAddedLightningDamageTwoHand2",
+      "Talisman": "LocalAddedLightningDamageTwoHand2",
+      "Dagger": "LocalAddedLightningDamage2",
+      "Bow": "LocalAddedLightningDamage2"
+    },
+    "name": "Lesser Essence of Electricity"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceMana": {
+    "tierLevel": 60,
+    "type": "Mana",
+    "mods": {
+      "Belt": "IncreasedMana7",
+      "Helmet": "IncreasedMana7",
+      "Ring": "IncreasedMana8",
+      "Gloves": "IncreasedMana7",
+      "Boots": "IncreasedMana7",
+      "Amulet": "IncreasedMana8"
+    },
+    "name": "Greater Essence of the Mind"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceAttribute": {
+    "tierLevel": 72,
+    "type": "Attribute",
+    "mods": {
+      "Amulet": "EssenceDisplayAttributes5"
+    },
+    "name": "Perfect Essence of the Infinite"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceChaos": {
+    "tierLevel": 25,
+    "type": "Chaos",
+    "mods": {
+      "Belt": "ChaosResist1",
+      "Buckler": "ChaosResist1",
+      "Focus": "ChaosResist1",
+      "Ring": "ChaosResist1",
+      "Amulet": "ChaosResist1",
+      "Helmet": "ChaosResist1",
+      "Body Armour": "ChaosResist1",
+      "Gloves": "ChaosResist1",
+      "Boots": "ChaosResist1",
+      "Shield": "ChaosResist1"
+    },
+    "name": "Lesser Essence of Ruin"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceDefences": {
+    "tierLevel": 60,
+    "type": "Defences",
+    "mods": {
+      "Buckler": "EssenceDisplayDefences3",
+      "Helmet": "EssenceDisplayDefences3",
+      "Focus": "EssenceDisplayDefences3",
+      "Body Armour": "EssenceDisplayDefences3",
+      "Gloves": "EssenceDisplayDefences3",
+      "Boots": "EssenceDisplayDefences3",
+      "Shield": "EssenceDisplayDefences3"
+    },
+    "name": "Greater Essence of Enhancement"
+  },
+  "Metadata/Items/Currency/CurrencyCorruptedEssenceHysteria": {
+    "tierLevel": 1,
+    "type": "Hysteria",
+    "mods": {
+      "Belt": "StunThreshold10",
+      "Buckler": "LocalBlockChance2",
+      "Focus": "EnergyShieldRechargeRate5______",
+      "Ring": "ManaRegeneration5",
+      "Amulet": "DamageTakenGainedAsLife4_",
+      "Quiver": "DamageWithBows5",
+      "Helmet": "GlobalMinionSpellSkillGemLevel1",
+      "Body Armour": "AttackerTakesDamage6",
+      "Gloves": "CriticalMultiplier4",
+      "Boots": "MovementVelocity5",
+      "Shield": "LocalBlockChance2"
+    },
+    "name": "Essence of Hysteria"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceAttack": {
+    "tierLevel": 20,
+    "type": "Attack",
+    "mods": {
+      "One Hand Sword": "LocalIncreasedAccuracy3",
+      "One Hand Axe": "LocalIncreasedAccuracy3",
+      "One Hand Mace": "LocalIncreasedAccuracy3",
+      "Two Hand Sword": "LocalIncreasedAccuracy3",
+      "Two Hand Axe": "LocalIncreasedAccuracy3",
+      "Two Hand Mace": "LocalIncreasedAccuracy3",
+      "Crossbow": "LocalIncreasedAccuracy3",
+      "Flail": "LocalIncreasedAccuracy3",
+      "Spear": "LocalIncreasedAccuracy3",
+      "Warstaff": "LocalIncreasedAccuracy3",
+      "Talisman": "LocalIncreasedAccuracy3",
+      "Dagger": "LocalIncreasedAccuracy3",
+      "Bow": "LocalIncreasedAccuracy3"
+    },
+    "name": "Lesser Essence of Battle"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceAlly": {
+    "tierLevel": 72,
+    "type": "Ally",
+    "mods": {
+      "Sceptre": "EssenceAuraEffect1"
+    },
+    "name": "Perfect Essence of Command"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceCaster": {
+    "tierLevel": 12,
+    "type": "Caster",
+    "mods": {
+      "Staff": "SpellDamageOnTwoHandWeapon2",
+      "Focus": "SpellDamageOnWeapon2",
+      "Wand": "SpellDamageOnWeapon2"
+    },
+    "name": "Lesser Essence of Sorcery"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceSpeed": {
+    "tierLevel": 22,
+    "type": "Speed",
+    "mods": {
+      "One Hand Sword": "LocalIncreasedAttackSpeed3",
+      "One Hand Axe": "LocalIncreasedAttackSpeed3",
+      "One Hand Mace": "LocalIncreasedAttackSpeed3",
+      "Two Hand Sword": "LocalIncreasedAttackSpeed3",
+      "Two Hand Axe": "LocalIncreasedAttackSpeed3",
+      "Two Hand Mace": "LocalIncreasedAttackSpeed3",
+      "Crossbow": "LocalIncreasedAttackSpeed2",
+      "Flail": "LocalIncreasedAttackSpeed3",
+      "Spear": "LocalIncreasedAttackSpeed3",
+      "Warstaff": "LocalIncreasedAttackSpeed3",
+      "Talisman": "LocalIncreasedAttackSpeed3",
+      "Bow": "LocalIncreasedAttackSpeed2",
+      "Dagger": "LocalIncreasedAttackSpeed3"
+    },
+    "name": "Lesser Essence of Haste"
+  },
+  "Metadata/Items/Currency/CurrencyCorruptedEssenceDelirium": {
+    "tierLevel": 1,
+    "type": "Delirium",
+    "mods": {
+      "Body Armour": "EssenceGrantedPassive"
+    },
+    "name": "Essence of Delirium"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceAttribute": {
+    "tierLevel": 12,
+    "type": "Attribute",
+    "mods": {
+      "One Hand Sword": "EssenceDisplayAttributes1",
+      "One Hand Axe": "EssenceDisplayAttributes1",
+      "One Hand Mace": "EssenceDisplayAttributes1",
+      "Two Hand Sword": "EssenceDisplayAttributes1",
+      "Two Hand Axe": "EssenceDisplayAttributes1",
+      "Two Hand Mace": "EssenceDisplayAttributes1",
+      "Sceptre": "EssenceDisplayAttributes1",
+      "Quiver": "EssenceDisplayAttributes1",
+      "Helmet": "EssenceDisplayAttributes1",
+      "Body Armour": "EssenceDisplayAttributes1",
+      "Gloves": "EssenceDisplayAttributes1",
+      "Boots": "EssenceDisplayAttributes1",
+      "Shield": "EssenceDisplayAttributes1",
+      "Bow": "EssenceDisplayAttributes1",
+      "Buckler": "EssenceDisplayAttributes1",
+      "Dagger": "EssenceDisplayAttributes1",
+      "Ring": "EssenceDisplayAttributes1",
+      "Staff": "EssenceDisplayAttributes1",
+      "Amulet": "EssenceDisplayAttributes1",
+      "Wand": "EssenceDisplayAttributes1",
+      "Crossbow": "EssenceDisplayAttributes1",
+      "Flail": "EssenceDisplayAttributes1",
+      "Spear": "EssenceDisplayAttributes1",
+      "Warstaff": "EssenceDisplayAttributes1",
+      "Talisman": "EssenceDisplayAttributes1",
+      "Focus": "EssenceDisplayAttributes1",
+      "Belt": "EssenceDisplayAttributes1"
+    },
+    "name": "Lesser Essence of the Infinite"
+  },
+  "Metadata/Items/Currency/CurrencyCorruptedEssenceHorror": {
+    "tierLevel": 1,
+    "type": "Horror",
+    "mods": {
+      "Boots": "EssenceLocalRuneAndSoulCoreEffect1",
+      "Gloves": "EssenceLocalRuneAndSoulCoreEffect1"
+    },
+    "name": "Essence of Horror"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceLife": {
+    "tierLevel": 40,
+    "type": "Life",
+    "mods": {
+      "Belt": "IncreasedLife7",
+      "Buckler": "IncreasedLife7",
+      "Ring": "IncreasedLife6",
+      "Amulet": "IncreasedLife6",
+      "Helmet": "IncreasedLife7",
+      "Body Armour": "IncreasedLife7",
+      "Gloves": "IncreasedLife6",
+      "Boots": "IncreasedLife6",
+      "Shield": "IncreasedLife7"
+    },
+    "name": "Essence of the Body"
+  },
+  "Metadata/Items/Currency/CurrencyCorruptedEssenceInsanity": {
+    "tierLevel": 1,
+    "type": "Insanity",
+    "mods": {
+      "Belt": "EssenceCorruptForTwoEnchantments1"
+    },
+    "name": "Essence of Insanity"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceMana": {
+    "tierLevel": 40,
+    "type": "Mana",
+    "mods": {
+      "Belt": "IncreasedMana6",
+      "Helmet": "IncreasedMana6",
+      "Ring": "IncreasedMana7",
+      "Gloves": "IncreasedMana6",
+      "Boots": "IncreasedMana6",
+      "Amulet": "IncreasedMana7"
+    },
+    "name": "Essence of the Mind"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceCritical": {
+    "tierLevel": 23,
+    "type": "Critical",
+    "mods": {
+      "One Hand Sword": "LocalCriticalStrikeChance2",
+      "Staff": "SpellCriticalStrikeChanceTwoHand2",
+      "One Hand Axe": "LocalCriticalStrikeChance2",
+      "One Hand Mace": "LocalCriticalStrikeChance2",
+      "Two Hand Sword": "LocalCriticalStrikeChance2",
+      "Wand": "SpellCriticalStrikeChance2",
+      "Two Hand Axe": "LocalCriticalStrikeChance2",
+      "Two Hand Mace": "LocalCriticalStrikeChance2",
+      "Focus": "SpellCriticalStrikeChance2",
+      "Crossbow": "LocalCriticalStrikeChance2",
+      "Flail": "LocalCriticalStrikeChance2",
+      "Spear": "LocalCriticalStrikeChance2",
+      "Warstaff": "LocalCriticalStrikeChance2",
+      "Talisman": "LocalCriticalStrikeChance2",
+      "Dagger": "LocalCriticalStrikeChance2",
+      "Bow": "LocalCriticalStrikeChance2"
+    },
+    "name": "Lesser Essence of Seeking"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceDefences": {
+    "tierLevel": 40,
+    "type": "Defences",
+    "mods": {
+      "Buckler": "EssenceDisplayDefences2",
+      "Helmet": "EssenceDisplayDefences2",
+      "Focus": "EssenceDisplayDefences2",
+      "Body Armour": "EssenceDisplayDefences2",
+      "Gloves": "EssenceDisplayDefences2",
+      "Boots": "EssenceDisplayDefences2",
+      "Shield": "EssenceDisplayDefences2"
+    },
+    "name": "Essence of Enhancement"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceCritical": {
+    "tierLevel": 40,
+    "type": "Critical",
+    "mods": {
+      "One Hand Sword": "LocalCriticalStrikeChance3",
+      "Staff": "SpellCriticalStrikeChanceTwoHand3",
+      "One Hand Axe": "LocalCriticalStrikeChance3",
+      "One Hand Mace": "LocalCriticalStrikeChance3",
+      "Two Hand Sword": "LocalCriticalStrikeChance3",
+      "Wand": "SpellCriticalStrikeChance3",
+      "Two Hand Axe": "LocalCriticalStrikeChance3",
+      "Two Hand Mace": "LocalCriticalStrikeChance3",
+      "Focus": "SpellCriticalStrikeChance3",
+      "Crossbow": "LocalCriticalStrikeChance3",
+      "Flail": "LocalCriticalStrikeChance3",
+      "Spear": "LocalCriticalStrikeChance3",
+      "Warstaff": "LocalCriticalStrikeChance3",
+      "Talisman": "LocalCriticalStrikeChance3",
+      "Dagger": "LocalCriticalStrikeChance3",
+      "Bow": "LocalCriticalStrikeChance3"
+    },
+    "name": "Essence of Seeking"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceFire": {
+    "tierLevel": 40,
+    "type": "Fire",
+    "mods": {
+      "One Hand Sword": "LocalAddedFireDamage5",
+      "One Hand Axe": "LocalAddedFireDamage5",
+      "One Hand Mace": "LocalAddedFireDamage5",
+      "Two Hand Sword": "LocalAddedFireDamageTwoHand5",
+      "Two Hand Axe": "LocalAddedFireDamageTwoHand5",
+      "Two Hand Mace": "LocalAddedFireDamageTwoHand5",
+      "Crossbow": "LocalAddedFireDamageTwoHand5",
+      "Flail": "LocalAddedFireDamage5",
+      "Spear": "LocalAddedFireDamage5",
+      "Warstaff": "LocalAddedFireDamageTwoHand5",
+      "Talisman": "LocalAddedFireDamageTwoHand5",
+      "Dagger": "LocalAddedFireDamage5",
+      "Bow": "LocalAddedFireDamage5"
+    },
+    "name": "Essence of Flames"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceCritical": {
+    "tierLevel": 60,
+    "type": "Critical",
+    "mods": {
+      "One Hand Sword": "LocalCriticalStrikeChance4",
+      "Staff": "SpellCriticalStrikeChanceTwoHand4",
+      "One Hand Axe": "LocalCriticalStrikeChance4",
+      "One Hand Mace": "LocalCriticalStrikeChance4",
+      "Two Hand Sword": "LocalCriticalStrikeChance4",
+      "Wand": "SpellCriticalStrikeChance4",
+      "Two Hand Axe": "LocalCriticalStrikeChance4",
+      "Two Hand Mace": "LocalCriticalStrikeChance4",
+      "Focus": "SpellCriticalStrikeChance4",
+      "Crossbow": "LocalCriticalStrikeChance4",
+      "Flail": "LocalCriticalStrikeChance4",
+      "Spear": "LocalCriticalStrikeChance4",
+      "Warstaff": "LocalCriticalStrikeChance4",
+      "Talisman": "LocalCriticalStrikeChance4",
+      "Dagger": "LocalCriticalStrikeChance4",
+      "Bow": "LocalCriticalStrikeChance4"
+    },
+    "name": "Greater Essence of Seeking"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceCritical": {
+    "tierLevel": 72,
+    "type": "Critical",
+    "mods": {
+      "Body Armour": "EssenceReducedCriticalDamageAgainstYou1"
+    },
+    "name": "Perfect Essence of Seeking"
+  },
+  "Metadata/Items/Currency/CurrencyCorruptedEssenceAbyss": {
+    "tierLevel": 1,
+    "type": "Abyss",
+    "mods": {},
+    "name": "Essence of the Abyss"
+  },
+  "Metadata/Items/Currency/CurrencyCorruptedEssenceBreach": {
+    "tierLevel": 1,
+    "type": "Breach",
+    "mods": {
+      "Amulet": "EssenceBreach",
+      "Ring": "EssenceBreach"
+    },
+    "name": "Essence of the Breach"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceFireResist": {
+    "tierLevel": 12,
+    "type": "FireResist",
+    "mods": {
+      "Belt": "FireResist2",
+      "Buckler": "FireResist2",
+      "Focus": "FireResist2",
+      "Ring": "FireResist2",
+      "Amulet": "FireResist2",
+      "Helmet": "FireResist2",
+      "Body Armour": "FireResist2",
+      "Gloves": "FireResist2",
+      "Boots": "FireResist2",
+      "Shield": "FireResist2"
+    },
+    "name": "Lesser Essence of Insulation"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssencePhysical": {
+    "tierLevel": 60,
+    "type": "Physical",
+    "mods": {
+      "One Hand Sword": "LocalAddedPhysicalDamage7",
+      "One Hand Axe": "LocalAddedPhysicalDamage7",
+      "One Hand Mace": "LocalAddedPhysicalDamage7",
+      "Two Hand Sword": "LocalAddedPhysicalDamageTwoHand7",
+      "Two Hand Axe": "LocalAddedPhysicalDamageTwoHand7",
+      "Two Hand Mace": "LocalAddedPhysicalDamageTwoHand7",
+      "Crossbow": "LocalAddedPhysicalDamageTwoHand7",
+      "Flail": "LocalAddedPhysicalDamage7",
+      "Spear": "LocalAddedPhysicalDamage7",
+      "Warstaff": "LocalAddedPhysicalDamageTwoHand7",
+      "Talisman": "LocalAddedPhysicalDamageTwoHand7",
+      "Dagger": "LocalAddedPhysicalDamage7",
+      "Bow": "LocalAddedPhysicalDamage7"
+    },
+    "name": "Greater Essence of Abrasion"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceFireResist": {
+    "tierLevel": 40,
+    "type": "FireResist",
+    "mods": {
+      "Belt": "FireResist4",
+      "Buckler": "FireResist4",
+      "Focus": "FireResist4",
+      "Ring": "FireResist4",
+      "Amulet": "FireResist4",
+      "Helmet": "FireResist4",
+      "Body Armour": "FireResist4",
+      "Gloves": "FireResist4",
+      "Boots": "FireResist4",
+      "Shield": "FireResist4"
+    },
+    "name": "Essence of Insulation"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceFire": {
+    "tierLevel": 60,
+    "type": "Fire",
+    "mods": {
+      "One Hand Sword": "LocalAddedFireDamage7",
+      "One Hand Axe": "LocalAddedFireDamage7",
+      "One Hand Mace": "LocalAddedFireDamage7",
+      "Two Hand Sword": "LocalAddedFireDamageTwoHand7",
+      "Two Hand Axe": "LocalAddedFireDamageTwoHand7",
+      "Two Hand Mace": "LocalAddedFireDamageTwoHand7",
+      "Crossbow": "LocalAddedFireDamageTwoHand7",
+      "Flail": "LocalAddedFireDamage7",
+      "Spear": "LocalAddedFireDamage7",
+      "Warstaff": "LocalAddedFireDamageTwoHand7",
+      "Talisman": "LocalAddedFireDamageTwoHand7",
+      "Dagger": "LocalAddedFireDamage7",
+      "Bow": "LocalAddedFireDamage7"
+    },
+    "name": "Greater Essence of Flames"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceFireResist": {
+    "tierLevel": 60,
+    "type": "FireResist",
+    "mods": {
+      "Belt": "FireResist6",
+      "Buckler": "FireResist6",
+      "Focus": "FireResist6",
+      "Ring": "FireResist6",
+      "Amulet": "FireResist6",
+      "Helmet": "FireResist6",
+      "Body Armour": "FireResist6",
+      "Gloves": "FireResist6",
+      "Boots": "FireResist6",
+      "Shield": "FireResist6"
+    },
+    "name": "Greater Essence of Insulation"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceFireResist": {
+    "tierLevel": 72,
+    "type": "FireResist",
+    "mods": {
+      "Belt": "EssenceFireRecoupLife1"
+    },
+    "name": "Perfect Essence of Insulation"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceAlly": {
+    "tierLevel": 65,
+    "type": "Ally",
+    "mods": {
+      "Sceptre": "NearbyAlliesAllDamage6"
+    },
+    "name": "Greater Essence of Command"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceColdResist": {
+    "tierLevel": 12,
+    "type": "ColdResist",
+    "mods": {
+      "Belt": "ColdResist2",
+      "Buckler": "ColdResist2",
+      "Focus": "ColdResist2",
+      "Ring": "ColdResist2",
+      "Amulet": "ColdResist2",
+      "Helmet": "ColdResist2",
+      "Body Armour": "ColdResist2",
+      "Gloves": "ColdResist2",
+      "Boots": "ColdResist2",
+      "Shield": "ColdResist2"
+    },
+    "name": "Lesser Essence of Thawing"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceLightning": {
+    "tierLevel": 60,
+    "type": "Lightning",
+    "mods": {
+      "One Hand Sword": "LocalAddedLightningDamage7",
+      "One Hand Axe": "LocalAddedLightningDamage7",
+      "One Hand Mace": "LocalAddedLightningDamage7",
+      "Two Hand Sword": "LocalAddedLightningDamageTwoHand7",
+      "Two Hand Axe": "LocalAddedLightningDamageTwoHand7",
+      "Two Hand Mace": "LocalAddedLightningDamageTwoHand7",
+      "Crossbow": "LocalAddedLightningDamageTwoHand7",
+      "Flail": "LocalAddedLightningDamage7",
+      "Spear": "LocalAddedLightningDamage7",
+      "Warstaff": "LocalAddedLightningDamageTwoHand7",
+      "Talisman": "LocalAddedLightningDamageTwoHand7",
+      "Dagger": "LocalAddedLightningDamage7",
+      "Bow": "LocalAddedLightningDamage7"
+    },
+    "name": "Greater Essence of Electricity"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceAlly": {
+    "tierLevel": 40,
+    "type": "Ally",
+    "mods": {
+      "Sceptre": "NearbyAlliesAllDamage4"
+    },
+    "name": "Essence of Command"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceRarity": {
+    "tierLevel": 65,
+    "type": "Rarity",
+    "mods": {
+      "Helmet": "ItemFoundRarityIncrease3",
+      "Ring": "ItemFoundRarityIncrease3",
+      "Amulet": "ItemFoundRarityIncrease3",
+      "Boots": "ItemFoundRarityIncrease3",
+      "Gloves": "ItemFoundRarityIncrease3"
+    },
+    "name": "Greater Essence of Opulence"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceColdResist": {
+    "tierLevel": 40,
+    "type": "ColdResist",
+    "mods": {
+      "Belt": "ColdResist4",
+      "Buckler": "ColdResist4",
+      "Focus": "ColdResist4",
+      "Ring": "ColdResist4",
+      "Amulet": "ColdResist4",
+      "Helmet": "ColdResist4",
+      "Body Armour": "ColdResist4",
+      "Gloves": "ColdResist4",
+      "Boots": "ColdResist4",
+      "Shield": "ColdResist4"
+    },
+    "name": "Essence of Thawing"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceChaos": {
+    "tierLevel": 60,
+    "type": "Chaos",
+    "mods": {
+      "Belt": "ChaosResist4",
+      "Buckler": "ChaosResist4",
+      "Focus": "ChaosResist4",
+      "Ring": "ChaosResist4",
+      "Amulet": "ChaosResist4",
+      "Helmet": "ChaosResist4",
+      "Body Armour": "ChaosResist4",
+      "Gloves": "ChaosResist4",
+      "Boots": "ChaosResist4",
+      "Shield": "ChaosResist4"
+    },
+    "name": "Greater Essence of Ruin"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceRarity": {
+    "tierLevel": 40,
+    "type": "Rarity",
+    "mods": {
+      "Helmet": "ItemFoundRarityIncrease2",
+      "Ring": "ItemFoundRarityIncrease2",
+      "Amulet": "ItemFoundRarityIncrease2",
+      "Boots": "ItemFoundRarityIncrease2",
+      "Gloves": "ItemFoundRarityIncrease2"
+    },
+    "name": "Essence of Opulence"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceColdResist": {
+    "tierLevel": 60,
+    "type": "ColdResist",
+    "mods": {
+      "Belt": "ColdResist6",
+      "Buckler": "ColdResist6",
+      "Focus": "ColdResist6",
+      "Ring": "ColdResist6",
+      "Amulet": "ColdResist6",
+      "Helmet": "ColdResist6",
+      "Body Armour": "ColdResist6",
+      "Gloves": "ColdResist6",
+      "Boots": "ColdResist6",
+      "Shield": "ColdResist6"
+    },
+    "name": "Greater Essence of Thawing"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceAttack": {
+    "tierLevel": 60,
+    "type": "Attack",
+    "mods": {
+      "One Hand Sword": "IncreasedAccuracy7",
+      "One Hand Axe": "IncreasedAccuracy7",
+      "One Hand Mace": "IncreasedAccuracy7",
+      "Two Hand Sword": "IncreasedAccuracy7",
+      "Talisman": "IncreasedAccuracy7",
+      "Two Hand Axe": "IncreasedAccuracy7",
+      "Two Hand Mace": "IncreasedAccuracy7",
+      "Crossbow": "IncreasedAccuracy7",
+      "Quiver": "IncreasedAccuracy7",
+      "Flail": "IncreasedAccuracy7",
+      "Spear": "IncreasedAccuracy7",
+      "Warstaff": "IncreasedAccuracy7",
+      "Gloves": "IncreasedAccuracy7",
+      "Dagger": "IncreasedAccuracy7",
+      "Bow": "IncreasedAccuracy7"
+    },
+    "name": "Greater Essence of Battle"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceRarity": {
+    "tierLevel": 25,
+    "type": "Rarity",
+    "mods": {
+      "Helmet": "ItemFoundRarityIncrease1",
+      "Ring": "ItemFoundRarityIncrease1",
+      "Amulet": "ItemFoundRarityIncrease1",
+      "Boots": "ItemFoundRarityIncrease1",
+      "Gloves": "ItemFoundRarityIncrease1"
+    },
+    "name": "Lesser Essence of Opulence"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceColdResist": {
+    "tierLevel": 72,
+    "type": "ColdResist",
+    "mods": {
+      "Helmet": "EssenceColdRecoupLife1"
+    },
+    "name": "Perfect Essence of Thawing"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceCaster": {
+    "tierLevel": 60,
+    "type": "Caster",
+    "mods": {
+      "Staff": "SpellDamageOnTwoHandWeapon6",
+      "Focus": "SpellDamageOnWeapon6",
+      "Wand": "SpellDamageOnWeapon6"
+    },
+    "name": "Greater Essence of Sorcery"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceSpeedCaster": {
+    "tierLevel": 72,
+    "type": "SpeedCaster",
+    "mods": {
+      "Staff": "EssenceManaCostReduction2H",
+      "Focus": "EssenceManaCostReduction",
+      "Wand": "EssenceManaCostReduction"
+    },
+    "name": "Perfect Essence of Alacrity"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceLightningResist": {
+    "tierLevel": 12,
+    "type": "LightningResist",
+    "mods": {
+      "Belt": "LightningResist2",
+      "Buckler": "LightningResist2",
+      "Focus": "LightningResist2",
+      "Ring": "LightningResist2",
+      "Amulet": "LightningResist2",
+      "Helmet": "LightningResist2",
+      "Body Armour": "LightningResist2",
+      "Gloves": "LightningResist2",
+      "Boots": "LightningResist2",
+      "Shield": "LightningResist2"
+    },
+    "name": "Lesser Essence of Grounding"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceSpeedCaster": {
+    "tierLevel": 60,
+    "type": "SpeedCaster",
+    "mods": {
+      "Staff": "IncreasedCastSpeedTwoHand5",
+      "Focus": "IncreasedCastSpeed5",
+      "Wand": "IncreasedCastSpeed5"
+    },
+    "name": "Greater Essence of Alacrity"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceLife": {
+    "tierLevel": 12,
+    "type": "Life",
+    "mods": {
+      "Belt": "IncreasedLife3",
+      "Buckler": "IncreasedLife3",
+      "Focus": "IncreasedLife3",
+      "Ring": "IncreasedLife2",
+      "Amulet": "IncreasedLife2",
+      "Helmet": "IncreasedLife3",
+      "Body Armour": "IncreasedLife3",
+      "Gloves": "IncreasedLife3",
+      "Boots": "IncreasedLife3",
+      "Shield": "IncreasedLife3"
+    },
+    "name": "Lesser Essence of the Body"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceSpeedCaster": {
+    "tierLevel": 40,
+    "type": "SpeedCaster",
+    "mods": {
+      "Staff": "IncreasedCastSpeedTwoHand3",
+      "Focus": "IncreasedCastSpeed3",
+      "Wand": "IncreasedCastSpeed3"
+    },
+    "name": "Essence of Alacrity"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceLightningResist": {
+    "tierLevel": 40,
+    "type": "LightningResist",
+    "mods": {
+      "Belt": "LightningResist4",
+      "Buckler": "LightningResist4",
+      "Focus": "LightningResist4",
+      "Ring": "LightningResist4",
+      "Amulet": "LightningResist4",
+      "Helmet": "LightningResist4",
+      "Body Armour": "LightningResist4",
+      "Gloves": "LightningResist4",
+      "Boots": "LightningResist4",
+      "Shield": "LightningResist4"
+    },
+    "name": "Essence of Grounding"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceCaster": {
+    "tierLevel": 72,
+    "type": "Caster",
+    "mods": {
+      "Wand": "EssenceSpellSkillLevel1H1",
+      "Staff": "EssenceSpellSkillLevel2H1"
+    },
+    "name": "Perfect Essence of Sorcery"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceAttribute": {
+    "tierLevel": 60,
+    "type": "Attribute",
+    "mods": {
+      "One Hand Sword": "EssenceDisplayAttributes3",
+      "One Hand Axe": "EssenceDisplayAttributes3",
+      "One Hand Mace": "EssenceDisplayAttributes3",
+      "Two Hand Sword": "EssenceDisplayAttributes3",
+      "Two Hand Axe": "EssenceDisplayAttributes3",
+      "Two Hand Mace": "EssenceDisplayAttributes3",
+      "Sceptre": "EssenceDisplayAttributes3",
+      "Quiver": "EssenceDisplayAttributes3",
+      "Helmet": "EssenceDisplayAttributes3",
+      "Body Armour": "EssenceDisplayAttributes3",
+      "Gloves": "EssenceDisplayAttributes3",
+      "Boots": "EssenceDisplayAttributes3",
+      "Shield": "EssenceDisplayAttributes3",
+      "Bow": "EssenceDisplayAttributes3",
+      "Buckler": "EssenceDisplayAttributes3",
+      "Dagger": "EssenceDisplayAttributes3",
+      "Ring": "EssenceDisplayAttributes3",
+      "Staff": "EssenceDisplayAttributes3",
+      "Amulet": "EssenceDisplayAttributes3",
+      "Wand": "EssenceDisplayAttributes3",
+      "Crossbow": "EssenceDisplayAttributes3",
+      "Flail": "EssenceDisplayAttributes3",
+      "Spear": "EssenceDisplayAttributes3",
+      "Warstaff": "EssenceDisplayAttributes3",
+      "Talisman": "EssenceDisplayAttributes3",
+      "Focus": "EssenceDisplayAttributes3",
+      "Belt": "EssenceDisplayAttributes3"
+    },
+    "name": "Greater Essence of the Infinite"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceLightningResist": {
+    "tierLevel": 60,
+    "type": "LightningResist",
+    "mods": {
+      "Belt": "LightningResist6",
+      "Buckler": "LightningResist6",
+      "Focus": "LightningResist6",
+      "Ring": "LightningResist6",
+      "Amulet": "LightningResist6",
+      "Helmet": "LightningResist6",
+      "Body Armour": "LightningResist6",
+      "Gloves": "LightningResist6",
+      "Boots": "LightningResist6",
+      "Shield": "LightningResist6"
+    },
+    "name": "Greater Essence of Grounding"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceCold": {
+    "tierLevel": 60,
+    "type": "Cold",
+    "mods": {
+      "One Hand Sword": "LocalAddedColdDamage7",
+      "One Hand Axe": "LocalAddedColdDamage7",
+      "One Hand Mace": "LocalAddedColdDamage7",
+      "Two Hand Sword": "LocalAddedColdDamageTwoHand7",
+      "Two Hand Axe": "LocalAddedColdDamageTwoHand7",
+      "Two Hand Mace": "LocalAddedColdDamageTwoHand7",
+      "Crossbow": "LocalAddedColdDamageTwoHand7",
+      "Flail": "LocalAddedColdDamage7",
+      "Spear": "LocalAddedColdDamage7",
+      "Warstaff": "LocalAddedColdDamageTwoHand7",
+      "Talisman": "LocalAddedColdDamageTwoHand7",
+      "Dagger": "LocalAddedColdDamage7",
+      "Bow": "LocalAddedColdDamage7"
+    },
+    "name": "Greater Essence of Ice"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceLife": {
+    "tierLevel": 72,
+    "type": "Life",
+    "mods": {
+      "Body Armour": "EssenceIncreasedLifePercent1"
+    },
+    "name": "Perfect Essence of the Body"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceLightningResist": {
+    "tierLevel": 72,
+    "type": "LightningResist",
+    "mods": {
+      "Gloves": "EssenceLightningRecoupLife1"
+    },
+    "name": "Perfect Essence of Grounding"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceChaos": {
+    "tierLevel": 72,
+    "type": "Chaos",
+    "mods": {
+      "Body Armour": "EssencePhysicalDamageTakenAsChaos1"
+    },
+    "name": "Perfect Essence of Ruin"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceMana": {
+    "tierLevel": 72,
+    "type": "Mana",
+    "mods": {
+      "Ring": "EssenceIncreasedManaPercent1"
+    },
+    "name": "Perfect Essence of the Mind"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceSpeedCaster": {
+    "tierLevel": 23,
+    "type": "SpeedCaster",
+    "mods": {
+      "Staff": "IncreasedCastSpeedTwoHand2",
+      "Focus": "IncreasedCastSpeed2",
+      "Wand": "IncreasedCastSpeed2"
+    },
+    "name": "Lesser Essence of Alacrity"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceAttack": {
+    "tierLevel": 72,
+    "type": "Attack",
+    "mods": {
+      "One Hand Sword": "EssenceAttackSkillLevel1H1",
+      "One Hand Axe": "EssenceAttackSkillLevel1H1",
+      "One Hand Mace": "EssenceAttackSkillLevel1H1",
+      "Two Hand Sword": "EssenceAttackSkillLevel2H1",
+      "Two Hand Axe": "EssenceAttackSkillLevel2H1",
+      "Two Hand Mace": "EssenceAttackSkillLevel2H1",
+      "Crossbow": "EssenceAttackSkillLevel2H1",
+      "Flail": "EssenceAttackSkillLevel1H1",
+      "Spear": "EssenceAttackSkillLevel1H1",
+      "Warstaff": "EssenceAttackSkillLevel2H1",
+      "Talisman": "EssenceAttackSkillLevel2H1",
+      "Dagger": "EssenceAttackSkillLevel1H1",
+      "Bow": "EssenceAttackSkillLevel1H1"
+    },
+    "name": "Perfect Essence of Battle"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceDefences": {
+    "tierLevel": 72,
+    "type": "Defences",
+    "mods": {
+      "Amulet": "EssenceGlobalDefences1"
+    },
+    "name": "Perfect Essence of Enhancement"
+  },
+  "Metadata/Items/Currency/CurrencyGreaterEssenceSpeed": {
+    "tierLevel": 60,
+    "type": "Speed",
+    "mods": {
+      "One Hand Sword": "LocalIncreasedAttackSpeed7",
+      "One Hand Axe": "LocalIncreasedAttackSpeed7",
+      "One Hand Mace": "LocalIncreasedAttackSpeed7",
+      "Two Hand Sword": "LocalIncreasedAttackSpeed7",
+      "Two Hand Axe": "LocalIncreasedAttackSpeed7",
+      "Two Hand Mace": "LocalIncreasedAttackSpeed7",
+      "Crossbow": "LocalIncreasedAttackSpeed4",
+      "Flail": "LocalIncreasedAttackSpeed7",
+      "Spear": "LocalIncreasedAttackSpeed7",
+      "Warstaff": "LocalIncreasedAttackSpeed7",
+      "Talisman": "LocalIncreasedAttackSpeed7",
+      "Bow": "LocalIncreasedAttackSpeed4",
+      "Dagger": "LocalIncreasedAttackSpeed7"
+    },
+    "name": "Greater Essence of Haste"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceAttribute": {
+    "tierLevel": 40,
+    "type": "Attribute",
+    "mods": {
+      "One Hand Sword": "EssenceDisplayAttributes2",
+      "One Hand Axe": "EssenceDisplayAttributes2",
+      "One Hand Mace": "EssenceDisplayAttributes2",
+      "Two Hand Sword": "EssenceDisplayAttributes2",
+      "Two Hand Axe": "EssenceDisplayAttributes2",
+      "Two Hand Mace": "EssenceDisplayAttributes2",
+      "Sceptre": "EssenceDisplayAttributes2",
+      "Quiver": "EssenceDisplayAttributes2",
+      "Helmet": "EssenceDisplayAttributes2",
+      "Body Armour": "EssenceDisplayAttributes2",
+      "Gloves": "EssenceDisplayAttributes2",
+      "Boots": "EssenceDisplayAttributes2",
+      "Shield": "EssenceDisplayAttributes2",
+      "Bow": "EssenceDisplayAttributes2",
+      "Buckler": "EssenceDisplayAttributes2",
+      "Dagger": "EssenceDisplayAttributes2",
+      "Ring": "EssenceDisplayAttributes2",
+      "Staff": "EssenceDisplayAttributes2",
+      "Amulet": "EssenceDisplayAttributes2",
+      "Wand": "EssenceDisplayAttributes2",
+      "Crossbow": "EssenceDisplayAttributes2",
+      "Flail": "EssenceDisplayAttributes2",
+      "Spear": "EssenceDisplayAttributes2",
+      "Warstaff": "EssenceDisplayAttributes2",
+      "Talisman": "EssenceDisplayAttributes2",
+      "Focus": "EssenceDisplayAttributes2",
+      "Belt": "EssenceDisplayAttributes2"
+    },
+    "name": "Essence of the Infinite"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssencePhysical": {
+    "tierLevel": 72,
+    "type": "Physical",
+    "mods": {
+      "One Hand Sword": "EssenceDamageasExtraPhysical1",
+      "One Hand Axe": "EssenceDamageasExtraPhysical1",
+      "One Hand Mace": "EssenceDamageasExtraPhysical1",
+      "Two Hand Sword": "EssenceDamageasExtraPhysical2H",
+      "Two Hand Axe": "EssenceDamageasExtraPhysical2H",
+      "Two Hand Mace": "EssenceDamageasExtraPhysical2H",
+      "Crossbow": "EssenceDamageasExtraPhysical2H",
+      "Flail": "EssenceDamageasExtraPhysical1",
+      "Spear": "EssenceDamageasExtraPhysical1",
+      "Warstaff": "EssenceDamageasExtraPhysical2H",
+      "Talisman": "EssenceDamageasExtraPhysical2H",
+      "Dagger": "EssenceDamageasExtraPhysical1",
+      "Bow": "EssenceDamageasExtraPhysical1"
+    },
+    "name": "Perfect Essence of Abrasion"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceMana": {
+    "tierLevel": 12,
+    "type": "Mana",
+    "mods": {
+      "Belt": "IncreasedMana3",
+      "Helmet": "IncreasedMana3",
+      "Ring": "IncreasedMana3",
+      "Gloves": "IncreasedMana3",
+      "Boots": "IncreasedMana3",
+      "Amulet": "IncreasedMana3"
+    },
+    "name": "Lesser Essence of the Mind"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceCold": {
+    "tierLevel": 40,
+    "type": "Cold",
+    "mods": {
+      "One Hand Sword": "LocalAddedColdDamage5",
+      "One Hand Axe": "LocalAddedColdDamage5",
+      "One Hand Mace": "LocalAddedColdDamage5",
+      "Two Hand Sword": "LocalAddedColdDamageTwoHand5",
+      "Two Hand Axe": "LocalAddedColdDamageTwoHand5",
+      "Two Hand Mace": "LocalAddedColdDamageTwoHand5",
+      "Crossbow": "LocalAddedColdDamageTwoHand5",
+      "Flail": "LocalAddedColdDamage5",
+      "Spear": "LocalAddedColdDamage5",
+      "Warstaff": "LocalAddedColdDamageTwoHand5",
+      "Talisman": "LocalAddedColdDamageTwoHand5",
+      "Dagger": "LocalAddedColdDamage5",
+      "Bow": "LocalAddedColdDamage5"
+    },
+    "name": "Essence of Ice"
+  },
+  "Metadata/Items/Currency/CurrencyEssencePhysical": {
+    "tierLevel": 40,
+    "type": "Physical",
+    "mods": {
+      "One Hand Sword": "LocalAddedPhysicalDamage5",
+      "One Hand Axe": "LocalAddedPhysicalDamage5",
+      "One Hand Mace": "LocalAddedPhysicalDamage5",
+      "Two Hand Sword": "LocalAddedPhysicalDamageTwoHand5",
+      "Two Hand Axe": "LocalAddedPhysicalDamageTwoHand5",
+      "Two Hand Mace": "LocalAddedPhysicalDamageTwoHand5",
+      "Crossbow": "LocalAddedPhysicalDamageTwoHand5",
+      "Flail": "LocalAddedPhysicalDamage5",
+      "Spear": "LocalAddedPhysicalDamage5",
+      "Warstaff": "LocalAddedPhysicalDamageTwoHand5",
+      "Talisman": "LocalAddedPhysicalDamageTwoHand5",
+      "Dagger": "LocalAddedPhysicalDamage5",
+      "Bow": "LocalAddedPhysicalDamage5"
+    },
+    "name": "Essence of Abrasion"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceFire": {
+    "tierLevel": 72,
+    "type": "Fire",
+    "mods": {
+      "One Hand Sword": "EssenceDamageasExtraFire1",
+      "One Hand Axe": "EssenceDamageasExtraFire1",
+      "One Hand Mace": "EssenceDamageasExtraFire1",
+      "Two Hand Sword": "EssenceDamageasExtraFire2H",
+      "Two Hand Axe": "EssenceDamageasExtraFire2H",
+      "Two Hand Mace": "EssenceDamageasExtraFire2H",
+      "Crossbow": "EssenceDamageasExtraFire2H",
+      "Flail": "EssenceDamageasExtraFire1",
+      "Spear": "EssenceDamageasExtraFire1",
+      "Warstaff": "EssenceDamageasExtraFire2H",
+      "Talisman": "EssenceDamageasExtraFire2H",
+      "Dagger": "EssenceDamageasExtraFire1",
+      "Bow": "EssenceDamageasExtraFire1"
+    },
+    "name": "Perfect Essence of Flames"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssenceDefences": {
+    "tierLevel": 16,
+    "type": "Defences",
+    "mods": {
+      "Buckler": "EssenceDisplayDefences1",
+      "Helmet": "EssenceDisplayDefences1",
+      "Focus": "EssenceDisplayDefences1",
+      "Body Armour": "EssenceDisplayDefences1",
+      "Gloves": "EssenceDisplayDefences1",
+      "Boots": "EssenceDisplayDefences1",
+      "Shield": "EssenceDisplayDefences1"
+    },
+    "name": "Lesser Essence of Enhancement"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceLightning": {
+    "tierLevel": 40,
+    "type": "Lightning",
+    "mods": {
+      "One Hand Sword": "LocalAddedLightningDamage5",
+      "One Hand Axe": "LocalAddedLightningDamage5",
+      "One Hand Mace": "LocalAddedLightningDamage5",
+      "Two Hand Sword": "LocalAddedLightningDamageTwoHand5",
+      "Two Hand Axe": "LocalAddedLightningDamageTwoHand5",
+      "Two Hand Mace": "LocalAddedLightningDamageTwoHand5",
+      "Crossbow": "LocalAddedLightningDamageTwoHand5",
+      "Flail": "LocalAddedLightningDamage5",
+      "Spear": "LocalAddedLightningDamage5",
+      "Warstaff": "LocalAddedLightningDamageTwoHand5",
+      "Talisman": "LocalAddedLightningDamageTwoHand5",
+      "Dagger": "LocalAddedLightningDamage5",
+      "Bow": "LocalAddedLightningDamage5"
+    },
+    "name": "Essence of Electricity"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceSpeed": {
+    "tierLevel": 72,
+    "type": "Speed",
+    "mods": {
+      "One Hand Sword": "EssenceOnslaughtonKill1",
+      "One Hand Axe": "EssenceOnslaughtonKill1",
+      "One Hand Mace": "EssenceOnslaughtonKill1",
+      "Two Hand Sword": "EssenceOnslaughtonKill1",
+      "Two Hand Axe": "EssenceOnslaughtonKill1",
+      "Two Hand Mace": "EssenceOnslaughtonKill1",
+      "Crossbow": "EssenceOnslaughtonKill1",
+      "Flail": "EssenceOnslaughtonKill1",
+      "Spear": "EssenceOnslaughtonKill1",
+      "Warstaff": "EssenceOnslaughtonKill1",
+      "Talisman": "EssenceOnslaughtonKill1",
+      "Dagger": "EssenceOnslaughtonKill1",
+      "Bow": "EssenceOnslaughtonKill1"
+    },
+    "name": "Perfect Essence of Haste"
+  },
+  "Metadata/Items/Currency/CurrencyPerfectEssenceCold": {
+    "tierLevel": 72,
+    "type": "Cold",
+    "mods": {
+      "One Hand Sword": "EssenceDamageasExtraCold1",
+      "One Hand Axe": "EssenceDamageasExtraCold1",
+      "One Hand Mace": "EssenceDamageasExtraCold1",
+      "Two Hand Sword": "EssenceDamageasExtraCold2H",
+      "Two Hand Axe": "EssenceDamageasExtraCold2H",
+      "Two Hand Mace": "EssenceDamageasExtraCold2H",
+      "Crossbow": "EssenceDamageasExtraCold2H",
+      "Flail": "EssenceDamageasExtraCold1",
+      "Spear": "EssenceDamageasExtraCold1",
+      "Warstaff": "EssenceDamageasExtraCold2H",
+      "Talisman": "EssenceDamageasExtraCold2H",
+      "Dagger": "EssenceDamageasExtraCold1",
+      "Bow": "EssenceDamageasExtraCold1"
+    },
+    "name": "Perfect Essence of Ice"
+  },
+  "Metadata/Items/Currency/CurrencyLesserEssencePhysical": {
+    "tierLevel": 12,
+    "type": "Physical",
+    "mods": {
+      "One Hand Sword": "LocalAddedPhysicalDamage2",
+      "One Hand Axe": "LocalAddedPhysicalDamage2",
+      "One Hand Mace": "LocalAddedPhysicalDamage2",
+      "Two Hand Sword": "LocalAddedPhysicalDamageTwoHand2",
+      "Two Hand Axe": "LocalAddedPhysicalDamageTwoHand2",
+      "Two Hand Mace": "LocalAddedPhysicalDamageTwoHand2",
+      "Crossbow": "LocalAddedPhysicalDamageTwoHand2",
+      "Flail": "LocalAddedPhysicalDamage2",
+      "Spear": "LocalAddedPhysicalDamage2",
+      "Warstaff": "LocalAddedPhysicalDamageTwoHand2",
+      "Talisman": "LocalAddedPhysicalDamageTwoHand2",
+      "Dagger": "LocalAddedPhysicalDamage2",
+      "Bow": "LocalAddedPhysicalDamage2"
+    },
+    "name": "Lesser Essence of Abrasion"
+  },
+  "Metadata/Items/Currency/CurrencyEssenceChaos": {
+    "tierLevel": 40,
+    "type": "Chaos",
+    "mods": {
+      "Belt": "ChaosResist2",
+      "Buckler": "ChaosResist2",
+      "Focus": "ChaosResist2",
+      "Ring": "ChaosResist2",
+      "Amulet": "ChaosResist2",
+      "Helmet": "ChaosResist2",
+      "Body Armour": "ChaosResist2",
+      "Gloves": "ChaosResist2",
+      "Boots": "ChaosResist2",
+      "Shield": "ChaosResist2"
+    },
+    "name": "Essence of Ruin"
+  }
+}

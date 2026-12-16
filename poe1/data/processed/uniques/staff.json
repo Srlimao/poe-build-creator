@@ -1,0 +1,1464 @@
+[
+  {
+    "name": "Agnerod East",
+    "base_type": "Imperial Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+25% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "40% increased Strength Requirement",
+      "+(80-120) to Intelligence",
+      "(30-50)% increased Lightning Damage",
+      "{variant:1}+1 to Level of all Lightning Spell Skill Gems",
+      "{variant:2,3}+2 to Level of all Lightning Spell Skill Gems",
+      "Damage Penetrates 20% Lightning Resistance",
+      "100% increased Duration of Lightning Ailments"
+    ],
+    "tags": [],
+    "raw_text": "Agnerod East\nImperial Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+25% Chance to Block Spell Damage\n40% increased Strength Requirement\n+(80-120) to Intelligence\n(30-50)% increased Lightning Damage\n{variant:1}+1 to Level of all Lightning Spell Skill Gems\n{variant:2,3}+2 to Level of all Lightning Spell Skill Gems\nDamage Penetrates 20% Lightning Resistance\n100% increased Duration of Lightning Ailments",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Agnerod North",
+    "base_type": "Imperial Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+25% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "40% increased Strength Requirement",
+      "+(80-120) to Intelligence",
+      "(30-50)% increased Lightning Damage",
+      "{variant:1}+1 to Level of all Lightning Spell Skill Gems",
+      "{variant:2,3}+2 to Level of all Lightning Spell Skill Gems",
+      "15% chance to Shock",
+      "Damage Penetrates 20% Lightning Resistance"
+    ],
+    "tags": [],
+    "raw_text": "Agnerod North\nImperial Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+25% Chance to Block Spell Damage\n40% increased Strength Requirement\n+(80-120) to Intelligence\n(30-50)% increased Lightning Damage\n{variant:1}+1 to Level of all Lightning Spell Skill Gems\n{variant:2,3}+2 to Level of all Lightning Spell Skill Gems\n15% chance to Shock\nDamage Penetrates 20% Lightning Resistance",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Agnerod South",
+    "base_type": "Imperial Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+25% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "40% increased Strength Requirement",
+      "+(80-120) to Intelligence",
+      "(30-50)% increased Lightning Damage",
+      "{variant:1}+1 to Level of all Lightning Spell Skill Gems",
+      "{variant:2,3}+2 to Level of all Lightning Spell Skill Gems",
+      "+5% to maximum Lightning Resistance",
+      "Damage Penetrates 20% Lightning Resistance"
+    ],
+    "tags": [],
+    "raw_text": "Agnerod South\nImperial Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+25% Chance to Block Spell Damage\n40% increased Strength Requirement\n+(80-120) to Intelligence\n(30-50)% increased Lightning Damage\n{variant:1}+1 to Level of all Lightning Spell Skill Gems\n{variant:2,3}+2 to Level of all Lightning Spell Skill Gems\n+5% to maximum Lightning Resistance\nDamage Penetrates 20% Lightning Resistance",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Agnerod West",
+    "base_type": "Imperial Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+25% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "40% increased Strength Requirement",
+      "+(80-120) to Intelligence",
+      "(30-50)% increased Lightning Damage",
+      "Adds (5-15) to (100-140) Lightning Damage to Spells",
+      "{variant:1}+1 to Level of all Lightning Spell Skill Gems",
+      "{variant:2,3}+2 to Level of all Lightning Spell Skill Gems",
+      "Damage Penetrates 20% Lightning Resistance"
+    ],
+    "tags": [],
+    "raw_text": "Agnerod West\nImperial Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+25% Chance to Block Spell Damage\n40% increased Strength Requirement\n+(80-120) to Intelligence\n(30-50)% increased Lightning Damage\nAdds (5-15) to (100-140) Lightning Damage to Spells\n{variant:1}+1 to Level of all Lightning Spell Skill Gems\n{variant:2,3}+2 to Level of all Lightning Spell Skill Gems\nDamage Penetrates 20% Lightning Resistance",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Annihilating Light",
+    "base_type": "Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "source": "Drops from unique{The Searing Exarch} (Uber)",
+    "requires_level": 68,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+22% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "(60-70)% reduced Elemental Resistances",
+      "Deal Triple Damage with Elemental Skills"
+    ],
+    "tags": [],
+    "raw_text": "The Annihilating Light\nQuarterstaff\nVariant: Pre 3.25.0\nVariant: Current\nSource: Drops from unique{The Searing Exarch} (Uber)\nRequires Level 68\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+22% Chance to Block Spell Damage\n(60-70)% reduced Elemental Resistances\nDeal Triple Damage with Elemental Skills",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Atziri's Rule",
+    "base_type": "Judgement Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "Drops from unique{Atziri, Queen of the Vaal} in normal{The Alluring Abyss}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3}+25% Chance to Block Attack Damage",
+      "{variant:1}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "Grants Level 20 Queen's Demand",
+      "Queen's Demand can Trigger Level 20 Flames of Judgement",
+      "Queen's Demand can Trigger Level 20 Storm of Judgement",
+      "{variant:3}(100-300)% increased Spell Critical Strike Chance",
+      "Cannot be Stunned",
+      "Damage cannot be Reflected"
+    ],
+    "tags": [],
+    "raw_text": "Atziri's Rule\nJudgement Staff\nVariant: Pre 3.25.0\nVariant: Pre 3.29.0\nVariant: Current\nSource: Drops from unique{Atziri, Queen of the Vaal} in normal{The Alluring Abyss}\nImplicits: 2\n{variant:2,3}+25% Chance to Block Attack Damage\n{variant:1}+20% Chance to Block Spell Damage\nGrants Level 20 Queen's Demand\nQueen's Demand can Trigger Level 20 Flames of Judgement\nQueen's Demand can Trigger Level 20 Storm of Judgement\n{variant:3}(100-300)% increased Spell Critical Strike Chance\nCannot be Stunned\nDamage cannot be Reflected",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Winds of Fate",
+    "base_type": "Foul Staff",
+    "slot": "staff",
+    "league": "Sanctum",
+    "source": "Drops from unique{Lycia, Herald of the Scourge} in normal{The Beyond}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Pre 3.26.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2,3}+22% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "(700-800)% increased Physical Damage",
+      "{variant:1,2}+100% to Global Critical Strike Multiplier",
+      "{variant:3}+(100-150)% to Global Critical Strike Multiplier",
+      "75% of Physical Damage converted to a random Element",
+      "25% of Physical Damage Converted to Chaos Damage",
+      "Maximum Critical Strike Chance is 50%",
+      "Non-Critical Strikes deal no Damage"
+    ],
+    "tags": [],
+    "raw_text": "The Winds of Fate\nFoul Staff\nVariant: Pre 3.25.0\nVariant: Pre 3.26.0\nVariant: Current\nLeague: Sanctum\nSource: Drops from unique{Lycia, Herald of the Scourge} in normal{The Beyond}\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2,3}+22% Chance to Block Attack Damage\n(700-800)% increased Physical Damage\n{variant:1,2}+100% to Global Critical Strike Multiplier\n{variant:3}+(100-150)% to Global Critical Strike Multiplier\n75% of Physical Damage converted to a random Element\n25% of Physical Damage Converted to Chaos Damage\nMaximum Critical Strike Chance is 50%\nNon-Critical Strikes deal no Damage",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Blood Thorn",
+    "base_type": "Gnarled Branch",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "+12% Chance to Block Attack Damage while wielding a Staff",
+      "100% increased Physical Damage",
+      "(5-10)% increased Attack Speed",
+      "Reflects (22-44) Physical Damage to Attackers on Block",
+      "Curse Enemies with Vulnerability on Block"
+    ],
+    "tags": [],
+    "raw_text": "The Blood Thorn\nGnarled Branch\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+20% Chance to Block Spell Damage\n+12% Chance to Block Attack Damage while wielding a Staff\n100% increased Physical Damage\n(5-10)% increased Attack Speed\nReflects (22-44) Physical Damage to Attackers on Block\nCurse Enemies with Vulnerability on Block",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Replica Blood Thorn",
+    "base_type": "Gnarled Branch",
+    "slot": "staff",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "+12% Chance to Block Attack Damage while wielding a Staff",
+      "100% increased Fire Damage",
+      "(5-10)% increased Attack Speed",
+      "Curse Enemies with Flammability on Block",
+      "Reflects (22-44) Fire Damage to Attackers on Block"
+    ],
+    "tags": [],
+    "raw_text": "Replica Blood Thorn\nGnarled Branch\nVariant: Pre 3.25.0\nVariant: Current\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+20% Chance to Block Spell Damage\n+12% Chance to Block Attack Damage while wielding a Staff\n100% increased Fire Damage\n(5-10)% increased Attack Speed\nCurse Enemies with Flammability on Block\nReflects (22-44) Fire Damage to Attackers on Block",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Broken Elegy",
+    "base_type": "Foul Staff",
+    "slot": "staff",
+    "league": "Mirage",
+    "source": "No longer obtainable",
+    "requires_level": 64,
+    "variants": [],
+    "implicits": [
+      "+22% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "Trigger level 25 Ceaseless Flesh once every second",
+      "Minions deal (113-157)% increased Damage",
+      "(17-31)% increased Minion Duration",
+      "When a Minion within 4 metres dies, gain Rotten Bulwark equal to (7-9)% of its maximum Life",
+      "Minions gain (59-83)% of Physical Damage as Extra Chaos Damage"
+    ],
+    "tags": [],
+    "raw_text": "The Broken Elegy\nFoul Staff\nLeague: Mirage\nSource: No longer obtainable\nRequires Level 64\nImplicits: 1\n+22% Chance to Block Attack Damage\nTrigger level 25 Ceaseless Flesh once every second\nMinions deal (113-157)% increased Damage\n(17-31)% increased Minion Duration\nWhen a Minion within 4 metres dies, gain Rotten Bulwark equal to (7-9)% of its maximum Life\nMinions gain (59-83)% of Physical Damage as Extra Chaos Damage",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Cane of Unravelling",
+    "base_type": "Ezomyte Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.5.0",
+      "Pre 3.11.0",
+      "Pre 3.25.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1,2}+18% Chance to Block Attack Damage",
+      "{variant:3}+20% Chance to Block Attack Damage",
+      "{variant:4,5}+25% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:2,3,4,5}+(40-55)% to Chaos Damage over Time Multiplier",
+      "{variant:1}(60-80)% increased Chaos Damage",
+      "{variant:2,3,4}(20-30)% increased Chaos Damage",
+      "+2 to Level of all Chaos Spell Skill Gems",
+      "{variant:5}+1 to Maximum Power Charges",
+      "{variant:1,2,3,4}2% increased Cast Speed per Power Charge",
+      "{variant:5}5% increased Cast Speed per Power Charge",
+      "{variant:1,2,3,4}Regenerate 2 Mana per Second per Power Charge",
+      "{variant:5}Regenerate 5 Mana per Second per Power Charge",
+      "Gain a Power Charge after Spending a total of 200 Mana"
+    ],
+    "tags": [],
+    "raw_text": "Cane of Unravelling\nEzomyte Staff\nVariant: Pre 3.5.0\nVariant: Pre 3.11.0\nVariant: Pre 3.25.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 3\n{variant:1,2}+18% Chance to Block Attack Damage\n{variant:3}+20% Chance to Block Attack Damage\n{variant:4,5}+25% Chance to Block Attack Damage\n{variant:2,3,4,5}+(40-55)% to Chaos Damage over Time Multiplier\n{variant:1}(60-80)% increased Chaos Damage\n{variant:2,3,4}(20-30)% increased Chaos Damage\n+2 to Level of all Chaos Spell Skill Gems\n{variant:5}+1 to Maximum Power Charges\n{variant:1,2,3,4}2% increased Cast Speed per Power Charge\n{variant:5}5% increased Cast Speed per Power Charge\n{variant:1,2,3,4}Regenerate 2 Mana per Second per Power Charge\n{variant:5}Regenerate 5 Mana per Second per Power Charge\nGain a Power Charge after Spending a total of 200 Mana",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Crustacean's Call",
+    "base_type": "Primordial Staff",
+    "slot": "staff",
+    "league": "Allflame",
+    "source": "Drops from unique{Velka, the Tide Witch}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+25% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "Socketed Spells are Supported by level 20 Crab Totem",
+      "Totems have 100% increased Movement Speed",
+      "(150-200)% increased Spell Damage",
+      "(50-75)% increased Totem Duration",
+      "+2 to maximum number of Summoned Totems"
+    ],
+    "tags": [],
+    "raw_text": "The Crustacean's Call\nPrimordial Staff\nLeague: Allflame\nSource: Drops from unique{Velka, the Tide Witch}\nImplicits: 1\n+25% Chance to Block Spell Damage\nSocketed Spells are Supported by level 20 Crab Totem\nTotems have 100% increased Movement Speed\n(150-200)% increased Spell Damage\n(50-75)% increased Totem Duration\n+2 to maximum number of Summoned Totems",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Disintegrator",
+    "base_type": "Maelstrom Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "Drops from unique{The Elder} (Uber)",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.7.0",
+      "Pre 3.11.0",
+      "Pre 3.13.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "Shaper Item",
+      "Elder Item"
+    ],
+    "explicits": [
+      "{variant:1,2}+20% Chance to Block Attack Damage",
+      "{variant:3,4,5}+25% Chance to Block Attack Damage",
+      "{variant:1}Adds (270-300) to (340-380) Physical Damage",
+      "{variant:2}Adds (250-280) to (315-355) Physical Damage",
+      "{variant:3,4,5}Adds (220-240) to (270-300) Physical Damage",
+      "+1 to Maximum Siphoning Charges per Elder or Shaper Item Equipped",
+      "25% chance to gain a Siphoning Charge when you use a Skill",
+      "{variant:1,2,3,4}Adds (12-14) to (15-16) Physical Damage to Attacks and Spells per Siphoning Charge",
+      "{variant:5}Adds (20-23) to (26-30) Physical Damage to Attacks and Spells per Siphoning Charge",
+      "Gain 4% of Non-Chaos Damage as extra Chaos Damage per Siphoning Charge",
+      "{variant:1,2,3,4}1% additional Physical Damage Reduction from Hits per Siphoning Charge",
+      "{variant:5}2% additional Physical Damage Reduction from Hits per Siphoning Charge",
+      "0.2% of Damage Leeched as Life per Siphoning Charge",
+      "Take 150 Physical Damage per Second per Siphoning Charge if you've used a Skill Recently",
+      "{variant:1,2,3,4,5}Battlemage"
+    ],
+    "tags": [],
+    "raw_text": "Disintegrator\nMaelstrom Staff\nShaper Item\nElder Item\nSource: Drops from unique{The Elder} (Uber)\nVariant: Pre 3.7.0\nVariant: Pre 3.11.0\nVariant: Pre 3.13.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 2\n{variant:1,2}+20% Chance to Block Attack Damage\n{variant:3,4,5}+25% Chance to Block Attack Damage\n{variant:1}Adds (270-300) to (340-380) Physical Damage\n{variant:2}Adds (250-280) to (315-355) Physical Damage\n{variant:3,4,5}Adds (220-240) to (270-300) Physical Damage\n+1 to Maximum Siphoning Charges per Elder or Shaper Item Equipped\n25% chance to gain a Siphoning Charge when you use a Skill\n{variant:1,2,3,4}Adds (12-14) to (15-16) Physical Damage to Attacks and Spells per Siphoning Charge\n{variant:5}Adds (20-23) to (26-30) Physical Damage to Attacks and Spells per Siphoning Charge\nGain 4% of Non-Chaos Damage as extra Chaos Damage per Siphoning Charge\n{variant:1,2,3,4}1% additional Physical Damage Reduction from Hits per Siphoning Charge\n{variant:5}2% additional Physical Damage Reduction from Hits per Siphoning Charge\n0.2% of Damage Leeched as Life per Siphoning Charge\nTake 150 Physical Damage per Second per Siphoning Charge if you've used a Skill Recently\n{variant:1,2,3,4,5}Battlemage",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Duskdawn",
+    "base_type": "Maelstr\u00f6m Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "Vendor Recipe",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.5.0",
+      "Pre 3.11.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2,3}+20% Chance to Block Attack Damage",
+      "{variant:4,5}+25% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:1,2}+4% Chance to Block Attack Damage while wielding a Staff",
+      "{variant:3,4}+10% Chance to Block Attack Damage while wielding a Staff",
+      "{variant:5}+(20-30)% Chance to Block Attack Damage while wielding a Staff",
+      "(60-80)% increased Spell Critical Strike Chance",
+      "Gain (10-20)% of Elemental Damage as Extra Chaos Damage",
+      "+1% to Critical Strike Multiplier per 1% Chance to Block Attack Damage",
+      "+60% to Critical Strike Multiplier if you've dealt a Non-Critical Strike Recently",
+      "{variant:1,2}120% increased Spell Damage if you've dealt a Critical Strike Recently",
+      "{variant:3,4,5}(120-150)% increased Spell Damage if you've dealt a Critical Strike Recently"
+    ],
+    "tags": [],
+    "raw_text": "Duskdawn\nMaelstr\u00f6m Staff\nSource: Vendor Recipe\nVariant: Pre 2.6.0\nVariant: Pre 3.5.0\nVariant: Pre 3.11.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 3\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2,3}+20% Chance to Block Attack Damage\n{variant:4,5}+25% Chance to Block Attack Damage\n{variant:1,2}+4% Chance to Block Attack Damage while wielding a Staff\n{variant:3,4}+10% Chance to Block Attack Damage while wielding a Staff\n{variant:5}+(20-30)% Chance to Block Attack Damage while wielding a Staff\n(60-80)% increased Spell Critical Strike Chance\nGain (10-20)% of Elemental Damage as Extra Chaos Damage\n+1% to Critical Strike Multiplier per 1% Chance to Block Attack Damage\n+60% to Critical Strike Multiplier if you've dealt a Non-Critical Strike Recently\n{variant:1,2}120% increased Spell Damage if you've dealt a Critical Strike Recently\n{variant:3,4,5}(120-150)% increased Spell Damage if you've dealt a Critical Strike Recently",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Replica Duskdawn",
+    "base_type": "Maelstr\u00f6m Staff",
+    "slot": "staff",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "+25% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:1}+10% Chance to Block Attack Damage while wielding a Staff",
+      "{variant:2}+(20-30)% Chance to Block Attack Damage while wielding a Staff",
+      "(40-50)% increased Critical Strike Chance",
+      "Gain (10-20)% of Elemental Damage as Extra Chaos Damage",
+      "+1% to Critical Strike Multiplier per 1% Chance to Block Attack Damage",
+      "+60% to Critical Strike Multiplier if you've dealt a Non-Critical Strike Recently",
+      "(120-150)% increased Elemental Damage if you've dealt a Critical Strike Recently"
+    ],
+    "tags": [],
+    "raw_text": "Replica Duskdawn\nMaelstr\u00f6m Staff\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 1\n+25% Chance to Block Attack Damage\n{variant:1}+10% Chance to Block Attack Damage while wielding a Staff\n{variant:2}+(20-30)% Chance to Block Attack Damage while wielding a Staff\n(40-50)% increased Critical Strike Chance\nGain (10-20)% of Elemental Damage as Extra Chaos Damage\n+1% to Critical Strike Multiplier per 1% Chance to Block Attack Damage\n+60% to Critical Strike Multiplier if you've dealt a Non-Critical Strike Recently\n(120-150)% increased Elemental Damage if you've dealt a Critical Strike Recently",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Dying Breath",
+    "base_type": "{variant:1}Coiled Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3}Iron Staff",
+      "{variant:1,2}+18% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:3}+20% Chance to Block Attack Damage",
+      "18% increased Cast Speed",
+      "18% increased maximum Mana",
+      "18% increased Area of Effect of Aura Skills",
+      "18% increased Area of Effect of Hex Skills",
+      "Enemies within 7.5 metres have 18% increased Effect of Curses on them",
+      "Allies within 7.5 metres gain 18% increased Damage",
+      "18% increased effect of Non-Curse Auras from your Skills"
+    ],
+    "tags": [],
+    "raw_text": "Dying Breath\n{variant:1}Coiled Staff\n{variant:2,3}Iron Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 2\n{variant:1,2}+18% Chance to Block Attack Damage\n{variant:3}+20% Chance to Block Attack Damage\n18% increased Cast Speed\n18% increased maximum Mana\n18% increased Area of Effect of Aura Skills\n18% increased Area of Effect of Hex Skills\nEnemies within 7.5 metres have 18% increased Effect of Curses on them\nAllies within 7.5 metres gain 18% increased Damage\n18% increased effect of Non-Curse Auras from your Skills",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Enmity Divine",
+    "base_type": "Imperial Staff",
+    "slot": "staff",
+    "league": "Harbinger",
+    "source": "Created from item parts obtained from Boss in The Beachhead",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.11.0",
+      "Pre 3.25.0",
+      "Pre 3.26.0",
+      "Current"
+    ],
+    "implicits": [
+      "Upgrade: Upgrades to unique{The Yielding Mortality} via currency{Haemocombustion Scroll}",
+      "{variant:2}+18% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:3,4}+25% Chance to Block Spell Damage",
+      "{variant:1}Socketed Gems are Supported by Level 10 Life Leech Support",
+      "{variant:2,3,4}Socketed Gems are Supported by Level 1 Chance to Bleed Support",
+      "Grants Summon Harbinger of Brutality",
+      "+5% Chance to Block Attack Damage while wielding a Staff",
+      "{variant:2,3}+(30-40)% to Damage over Time Multiplier for Bleeding from Critical Strikes",
+      "{variant:4}+(60-80)% to Damage over Time Multiplier for Bleeding from Critical Strikes",
+      "{variant:1,2,3}Adds (160-185) to (200-225) Physical Damage",
+      "{variant:4}Adds (225-265) to (315-385) Physical Damage",
+      "(30-40)% increased Critical Strike Chance"
+    ],
+    "tags": [],
+    "raw_text": "The Enmity Divine\nImperial Staff\nLeague: Harbinger\nSource: Created from item parts obtained from Boss in The Beachhead\nUpgrade: Upgrades to unique{The Yielding Mortality} via currency{Haemocombustion Scroll}\nVariant: Pre 3.11.0\nVariant: Pre 3.25.0\nVariant: Pre 3.26.0\nVariant: Current\nImplicits: 2\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3,4}+25% Chance to Block Spell Damage\n{variant:1}Socketed Gems are Supported by Level 10 Life Leech Support\n{variant:2,3,4}Socketed Gems are Supported by Level 1 Chance to Bleed Support\nGrants Summon Harbinger of Brutality\n+5% Chance to Block Attack Damage while wielding a Staff\n{variant:2,3}+(30-40)% to Damage over Time Multiplier for Bleeding from Critical Strikes\n{variant:4}+(60-80)% to Damage over Time Multiplier for Bleeding from Critical Strikes\n{variant:1,2,3}Adds (160-185) to (200-225) Physical Damage\n{variant:4}Adds (225-265) to (315-385) Physical Damage\n(30-40)% increased Critical Strike Chance",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Yielding Mortality",
+    "base_type": "Imperial Staff",
+    "slot": "staff",
+    "league": "Harvest",
+    "source": "Upgraded from unique{The Enmity Divine} via currency{Haemocombustion Scroll}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Pre 3.26.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2,3}+25% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "Socketed Gems are Supported by Level 1 Chance to Bleed Support",
+      "Grants Summon Greater Harbinger of Brutality",
+      "+5% Chance to Block Attack Damage while wielding a Staff",
+      "{variant:1,2}+(30-40)% to Damage over Time Multiplier for Bleeding from Critical Strikes",
+      "{variant:3}+(60-80)% to Damage over Time Multiplier for Bleeding from Critical Strikes",
+      "{variant:1,2}Adds (160-185) to (200-225) Physical Damage",
+      "{variant:3}Adds (225-265) to (315-385) Physical Damage",
+      "(30-40)% increased Critical Strike Chance"
+    ],
+    "tags": [],
+    "raw_text": "The Yielding Mortality\nImperial Staff\nVariant: Pre 3.25.0\nVariant: Pre 3.26.0\nVariant: Current\nLeague: Harvest\nSource: Upgraded from unique{The Enmity Divine} via currency{Haemocombustion Scroll}\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2,3}+25% Chance to Block Spell Damage\nSocketed Gems are Supported by Level 1 Chance to Bleed Support\nGrants Summon Greater Harbinger of Brutality\n+5% Chance to Block Attack Damage while wielding a Staff\n{variant:1,2}+(30-40)% to Damage over Time Multiplier for Bleeding from Critical Strikes\n{variant:3}+(60-80)% to Damage over Time Multiplier for Bleeding from Critical Strikes\n{variant:1,2}Adds (160-185) to (200-225) Physical Damage\n{variant:3}Adds (225-265) to (315-385) Physical Damage\n(30-40)% increased Critical Strike Chance",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Femurs of the Saints",
+    "base_type": "Primordial Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Minion Damage per Spectre",
+      "Spell Damage per Skeleton",
+      "Attack Damage per Zombie",
+      "Block per Skeleton",
+      "Life Regen per Zombie",
+      "Mana Regen per Spectre",
+      "Speed per Raging Spirit"
+    ],
+    "implicits": [
+      "Version: Pre 2.6.0",
+      "Version: Pre 3.8.0",
+      "Version: Pre 3.25.0"
+    ],
+    "explicits": [
+      "Version: Pre 3.30.0",
+      "Version: Current",
+      "Selected Variant Group: 1=1",
+      "Selected Variant Group: 2=2",
+      "Selected Variant Group: 3=3",
+      "Selected Variant Group: 4=4",
+      "{version:1}+12% Chance to Block Attack Damage",
+      "{version:2,3}+18% Chance to Block Attack Damage",
+      "{version:4,5}+25% Chance to Block Spell Damage",
+      "{version:1,2,3,4}+2 to Level of Socketed Minion Gems",
+      "{version:5}+(2-3) to Level of Socketed Minion Gems",
+      "{version:3,4}Minions deal (60-80)% increased Damage",
+      "{version:5}Minions deal (80-100)% increased Damage",
+      "{version:1,2}Minions Regenerate (1.5-2.5)% of Life per second",
+      "{version:1,2}2% increased Minion Attack and Cast Speed per Skeleton you own",
+      "{version:1,2}2% increased Minion Duration per Raised Zombie",
+      "{version:1,2}(10-15)% increased Minion Damage per Raised Spectre",
+      "{version:5}{variant:1}{group:1,2,3,4}(10-15)% increased Minion Damage per Raised Spectre",
+      "{version:3,4}+1% Chance to Block Attack Damage per Summoned Skeleton",
+      "{version:5}{variant:4}{group:1,2,3,4}+(1-2)% Chance to Block Attack Damage per Summoned Skeleton",
+      "{version:3,4}2% increased Attack and Cast Speed per Summoned Raging Spirit",
+      "{version:5}{variant:7}{group:1,2,3,4}(3-5)% increased Attack and Cast Speed per Summoned Raging Spirit",
+      "{version:5}{variant:3}{group:1,2,3,4}(16-24)% increased Attack Damage per Raised Zombie",
+      "{version:3,4}Regenerate 0.6% of Life per second for each Raised Zombie",
+      "{version:5}{variant:5}{group:1,2,3,4}Regenerate (0.8-1)% of Life per second for each Raised Zombie",
+      "{version:3,4}30% increased Mana Regeneration Rate per Raised Spectre",
+      "{version:5}{variant:6}{group:1,2,3,4}(40-60)% increased Mana Regeneration Rate per Raised Spectre",
+      "{version:5}{variant:2}{group:1,2,3,4}(12-18)% increased Spell Damage per Summoned Skeleton"
+    ],
+    "tags": [],
+    "raw_text": "Femurs of the Saints\nPrimordial Staff\nVersion: Pre 2.6.0\nVersion: Pre 3.8.0\nVersion: Pre 3.25.0\nVersion: Pre 3.30.0\nVersion: Current\nVariant: Minion Damage per Spectre\nVariant: Spell Damage per Skeleton\nVariant: Attack Damage per Zombie\nVariant: Block per Skeleton\nVariant: Life Regen per Zombie\nVariant: Mana Regen per Spectre\nVariant: Speed per Raging Spirit\nSelected Variant Group: 1=1\nSelected Variant Group: 2=2\nSelected Variant Group: 3=3\nSelected Variant Group: 4=4\nImplicits: 3\n{version:1}+12% Chance to Block Attack Damage\n{version:2,3}+18% Chance to Block Attack Damage\n{version:4,5}+25% Chance to Block Spell Damage\n{version:1,2,3,4}+2 to Level of Socketed Minion Gems\n{version:5}+(2-3) to Level of Socketed Minion Gems\n{version:3,4}Minions deal (60-80)% increased Damage\n{version:5}Minions deal (80-100)% increased Damage\n{version:1,2}Minions Regenerate (1.5-2.5)% of Life per second\n{version:1,2}2% increased Minion Attack and Cast Speed per Skeleton you own\n{version:1,2}2% increased Minion Duration per Raised Zombie\n{version:1,2}(10-15)% increased Minion Damage per Raised Spectre\n{version:5}{variant:1}{group:1,2,3,4}(10-15)% increased Minion Damage per Raised Spectre\n{version:3,4}+1% Chance to Block Attack Damage per Summoned Skeleton\n{version:5}{variant:4}{group:1,2,3,4}+(1-2)% Chance to Block Attack Damage per Summoned Skeleton\n{version:3,4}2% increased Attack and Cast Speed per Summoned Raging Spirit\n{version:5}{variant:7}{group:1,2,3,4}(3-5)% increased Attack and Cast Speed per Summoned Raging Spirit\n{version:5}{variant:3}{group:1,2,3,4}(16-24)% increased Attack Damage per Raised Zombie\n{version:3,4}Regenerate 0.6% of Life per second for each Raised Zombie\n{version:5}{variant:5}{group:1,2,3,4}Regenerate (0.8-1)% of Life per second for each Raised Zombie\n{version:3,4}30% increased Mana Regeneration Rate per Raised Spectre\n{version:5}{variant:6}{group:1,2,3,4}(40-60)% increased Mana Regeneration Rate per Raised Spectre\n{version:5}{variant:2}{group:1,2,3,4}(12-18)% increased Spell Damage per Summoned Skeleton",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Fencoil",
+    "base_type": "Gnarled Branch",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "Socketed Gems are Supported by Level 8 Trap Support",
+      "(40-50)% increased Global Damage",
+      "(10-20)% increased maximum Life",
+      "(10-20)% increased maximum Mana"
+    ],
+    "tags": [],
+    "raw_text": "Fencoil\nGnarled Branch\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+20% Chance to Block Spell Damage\nSocketed Gems are Supported by Level 8 Trap Support\n(40-50)% increased Global Damage\n(10-20)% increased maximum Life\n(10-20)% increased maximum Mana",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Replica Fencoil",
+    "base_type": "Gnarled Branch",
+    "slot": "staff",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "Socketed Gems are Supported by Level 1 Multiple Totems Support",
+      "(40-50)% increased Global Damage",
+      "(10-20)% increased maximum Life",
+      "(10-20)% increased maximum Mana"
+    ],
+    "tags": [],
+    "raw_text": "Replica Fencoil\nGnarled Branch\nVariant: Pre 3.25.0\nVariant: Current\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+20% Chance to Block Spell Damage\nSocketed Gems are Supported by Level 1 Multiple Totems Support\n(40-50)% increased Global Damage\n(10-20)% increased maximum Life\n(10-20)% increased maximum Mana",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Burden of Shadows",
+    "base_type": "Primordial Staff",
+    "slot": "staff",
+    "league": "Affliction",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+25% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "Socketed Gems are Supported by Level 1 Lifetap Support",
+      "(20-30)% increased Cast Speed",
+      "{variant:2}Lose 500 Life per second",
+      "{variant:1}Lose 500 Life per second",
+      "Spells deal added Chaos Damage equal to (15-20)% of your maximum Life"
+    ],
+    "tags": [],
+    "raw_text": "The Burden of Shadows\nPrimordial Staff\nVariant: Pre 3.25.0\nVariant: Current\nLeague: Affliction\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+25% Chance to Block Spell Damage\nSocketed Gems are Supported by Level 1 Lifetap Support\n(20-30)% increased Cast Speed\n{variant:2}Lose 500 Life per second\n{variant:1}Lose 500 Life per second\nSpells deal added Chaos Damage equal to (15-20)% of your maximum Life",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Fulcrum",
+    "base_type": "Ezomyte Staff",
+    "slot": "staff",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+20% Chance to Block Attack Damage",
+      "{variant:2}+25% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "(140-180)% increased Physical Damage",
+      "(0-50)% of Physical Damage Converted to Fire Damage",
+      "(0-50)% of Physical Damage Converted to Cold Damage",
+      "(0-50)% of Physical Damage Converted to Lightning Damage",
+      "Elemental Ailments you inflict are Reflected to you",
+      "Elemental Damage with Hits is Lucky while you are Shocked",
+      "Damage Penetrates (8-10)% Elemental Resistances while you are Chilled",
+      "Gain (30-40)% of Physical Damage as Extra Damage of a random Element while you are Ignited"
+    ],
+    "tags": [],
+    "raw_text": "The Fulcrum\nEzomyte Staff\nVariant: Pre 3.25.0\nVariant: Current\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nImplicits: 2\n{variant:1}+20% Chance to Block Attack Damage\n{variant:2}+25% Chance to Block Attack Damage\n(140-180)% increased Physical Damage\n(0-50)% of Physical Damage Converted to Fire Damage\n(0-50)% of Physical Damage Converted to Cold Damage\n(0-50)% of Physical Damage Converted to Lightning Damage\nElemental Ailments you inflict are Reflected to you\nElemental Damage with Hits is Lucky while you are Shocked\nDamage Penetrates (8-10)% Elemental Resistances while you are Chilled\nGain (30-40)% of Physical Damage as Extra Damage of a random Element while you are Ignited",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Mirebough",
+    "base_type": "Gnarled Branch",
+    "slot": "staff",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 32,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "Socketed Gems are Supported by Level 16 Trap Support",
+      "Socketed Gems are Supported by Level 16 Cluster Traps Support",
+      "Socketed Gems are Supported by Level 16 Trap and Mine Damage Support",
+      "(40-50)% increased Global Damage",
+      "(10-20)% increased maximum Life",
+      "(10-20)% increased maximum Mana"
+    ],
+    "tags": [],
+    "raw_text": "Mirebough\nGnarled Branch\nVariant: Pre 3.25.0\nVariant: Current\nSource: No longer obtainable\nRequires Level 32\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+20% Chance to Block Spell Damage\nSocketed Gems are Supported by Level 16 Trap Support\nSocketed Gems are Supported by Level 16 Cluster Traps Support\nSocketed Gems are Supported by Level 16 Trap and Mine Damage Support\n(40-50)% increased Global Damage\n(10-20)% increased maximum Life\n(10-20)% increased maximum Mana",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Grey Spire",
+    "base_type": "Judgement Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.11.0",
+      "Pre 3.25.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:3,4}+25% Chance to Block Attack Damage",
+      "{variant:2}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "Has no Sockets",
+      "{variant:1,2,3}(250-300)% increased Global Damage",
+      "{variant:4}(300-400)% increased Global Damage",
+      "(20-30)% increased Attack Speed",
+      "{variant:1,2,3}+(1-4)% to all maximum Resistances",
+      "{variant:4}+(1-5)% to all maximum Resistances",
+      "{variant:4}Implicit Modifier magnitudes are doubled"
+    ],
+    "tags": [],
+    "raw_text": "The Grey Spire\nJudgement Staff\nVariant: Pre 3.11.0\nVariant: Pre 3.25.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 3\n{variant:1}+18% Chance to Block Attack Damage\n{variant:3,4}+25% Chance to Block Attack Damage\n{variant:2}+20% Chance to Block Spell Damage\nHas no Sockets\n{variant:1,2,3}(250-300)% increased Global Damage\n{variant:4}(300-400)% increased Global Damage\n(20-30)% increased Attack Speed\n{variant:1,2,3}+(1-4)% to all maximum Resistances\n{variant:4}+(1-5)% to all maximum Resistances\n{variant:4}Implicit Modifier magnitudes are doubled",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Hegemony's Era",
+    "base_type": "Judgement Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.7.0",
+      "Pre 3.11.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2,3}+18% Chance to Block Attack Damage",
+      "{variant:5}+25% Chance to Block Attack Damage",
+      "{variant:4}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "+6% Chance to Block Attack Damage while wielding a Staff",
+      "{variant:1,2}Adds (180-190) to (190-220) Physical Damage",
+      "{variant:3}Adds (165-175) to (185-205) Physical Damage",
+      "{variant:4,5}Adds (135-145) to (160-175) Physical Damage",
+      "(12-16)% increased Attack Speed",
+      "{variant:1,2,3}(20-30)% increased Critical Strike Chance",
+      "{variant:4,5}(10-20)% increased Critical Strike Chance",
+      "+1 to Maximum Power Charges",
+      "10% chance to gain a Power Charge if you Knock an Enemy Back with Melee Damage"
+    ],
+    "tags": [],
+    "raw_text": "Hegemony's Era\nJudgement Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.7.0\nVariant: Pre 3.11.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 4\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2,3}+18% Chance to Block Attack Damage\n{variant:5}+25% Chance to Block Attack Damage\n{variant:4}+20% Chance to Block Spell Damage\n+6% Chance to Block Attack Damage while wielding a Staff\n{variant:1,2}Adds (180-190) to (190-220) Physical Damage\n{variant:3}Adds (165-175) to (185-205) Physical Damage\n{variant:4,5}Adds (135-145) to (160-175) Physical Damage\n(12-16)% increased Attack Speed\n{variant:1,2,3}(20-30)% increased Critical Strike Chance\n{variant:4,5}(10-20)% increased Critical Strike Chance\n+1 to Maximum Power Charges\n10% chance to gain a Power Charge if you Knock an Enemy Back with Melee Damage",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Jiquani's Potential",
+    "base_type": "Imperial Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "Drops from unique{It That Was Esh} and unique{It That Was Tul} in normal{Hive Colony}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "+25% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "(1-7)% increased Intelligence",
+      "(-17-17)% reduced maximum Life",
+      "+(-1-1) to Level of all Spell Skill Gems",
+      "31% increased Cost of Skills",
+      "{variant:1}Adds 1 to (32-53) Lightning Damage to Spells per 10 Intelligence",
+      "{variant:2}Adds 1 to (24-35) Lightning Damage to Spells per 10 Intelligence",
+      "Blood Magic"
+    ],
+    "tags": [],
+    "raw_text": "Jiquani's Potential\nImperial Staff\nSource: Drops from unique{It That Was Esh} and unique{It That Was Tul} in normal{Hive Colony}\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 1\n+25% Chance to Block Spell Damage\n(1-7)% increased Intelligence\n(-17-17)% reduced maximum Life\n+(-1-1) to Level of all Spell Skill Gems\n31% increased Cost of Skills\n{variant:1}Adds 1 to (32-53) Lightning Damage to Spells per 10 Intelligence\n{variant:2}Adds 1 to (24-35) Lightning Damage to Spells per 10 Intelligence\nBlood Magic",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Legacy of the Rose",
+    "base_type": "Judgement Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "Drops from unique{Incarnation of Neglect} in normal{Moment of Loneliness}",
+    "requires_level": 0,
+    "variants": [
+      "Shaper's Despair",
+      "Shaper's Ire",
+      "Shaper's Devastation"
+    ],
+    "implicits": [
+      "+25% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:1}Grants Level 20 Summon Shaper Memory",
+      "{variant:1}Grants Level 20 Shaper's Despair, which will be used by Shaper Memory",
+      "{variant:2}Grants Level 20 Summon Shaper Memory",
+      "{variant:2}Grants Level 20 Shaper's Ire, which will be used by Shaper Memory",
+      "{variant:3}Grants Level 20 Summon Shaper Memory",
+      "{variant:3}Grants Level 20 Shaper's Devastation, which will be used by Shaper Memory",
+      "(200-300)% increased Physical Damage",
+      "(25-40)% increased Cast Speed",
+      "+(3-5) to Level of all Spell Skill Gems",
+      "Gain 1 Remembrance when you spend a total of 200 Energy",
+      "Shield with no Shaper Memory Summoned",
+      "Maximum 10 Remembrance",
+      "Eldritch Battery"
+    ],
+    "tags": [],
+    "raw_text": "Legacy of the Rose\nJudgement Staff\nVariant: Shaper's Despair\nVariant: Shaper's Ire\nVariant: Shaper's Devastation\nSource: Drops from unique{Incarnation of Neglect} in normal{Moment of Loneliness}\nImplicits: 1\n+25% Chance to Block Attack Damage\n{variant:1}Grants Level 20 Summon Shaper Memory\n{variant:1}Grants Level 20 Shaper's Despair, which will be used by Shaper Memory\n{variant:2}Grants Level 20 Summon Shaper Memory\n{variant:2}Grants Level 20 Shaper's Ire, which will be used by Shaper Memory\n{variant:3}Grants Level 20 Summon Shaper Memory\n{variant:3}Grants Level 20 Shaper's Devastation, which will be used by Shaper Memory\n(200-300)% increased Physical Damage\n(25-40)% increased Cast Speed\n+(3-5) to Level of all Spell Skill Gems\nGain 1 Remembrance when you spend a total of 200 Energy\nShield with no Shaper Memory Summoned\nMaximum 10 Remembrance\nEldritch Battery",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Martyr of Innocence",
+    "base_type": "Highborn Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.5.0",
+      "Pre 3.13.0",
+      "Pre 3.25.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1,2,3}+18% Chance to Block Attack Damage",
+      "{variant:4,5}+22% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "{variant:1,2,3,4}+(12-16)% Chance to Block Attack Damage while wielding a Staff",
+      "{variant:5}+(20-25)% Chance to Block Attack Damage while wielding a Staff",
+      "{variant:1,2,3,4}100% increased Fire Damage",
+      "{variant:5}(100-200)% increased Fire Damage",
+      "{variant:1,2}Adds (350-400) to (500-600) Fire Damage",
+      "{variant:3,4,5}Adds (315-360) to (450-540) Fire Damage",
+      "Damage Penetrates 15% of Fire Resistance if you have Blocked Recently",
+      "Immune to Freeze and Chill while Ignited",
+      "Battlemage"
+    ],
+    "tags": [],
+    "raw_text": "Martyr of Innocence\nHighborn Staff\nVariant: Pre 3.5.0\nVariant: Pre 3.13.0\nVariant: Pre 3.25.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 2\n{variant:1,2,3}+18% Chance to Block Attack Damage\n{variant:4,5}+22% Chance to Block Spell Damage\n{variant:1,2,3,4}+(12-16)% Chance to Block Attack Damage while wielding a Staff\n{variant:5}+(20-25)% Chance to Block Attack Damage while wielding a Staff\n{variant:1,2,3,4}100% increased Fire Damage\n{variant:5}(100-200)% increased Fire Damage\n{variant:1,2}Adds (350-400) to (500-600) Fire Damage\n{variant:3,4,5}Adds (315-360) to (450-540) Fire Damage\nDamage Penetrates 15% of Fire Resistance if you have Blocked Recently\nImmune to Freeze and Chill while Ignited\nBattlemage",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Pillar of the Caged God",
+    "base_type": "Iron Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+20% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "1% increased Area of Effect per 20 Intelligence",
+      "1% increased Attack Speed per 10 Dexterity",
+      "16% increased Physical Weapon Damage per 10 Strength"
+    ],
+    "tags": [],
+    "raw_text": "Pillar of the Caged God\nIron Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+20% Chance to Block Attack Damage\n1% increased Area of Effect per 20 Intelligence\n1% increased Attack Speed per 10 Dexterity\n16% increased Physical Weapon Damage per 10 Strength",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Pledge of Hands",
+    "base_type": "Judgement Staff",
+    "slot": "staff",
+    "league": "Legion",
+    "source": "Drops from unique{Atziri, Queen of the Vaal} in normal{The Apex of Sacrifice}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.11.0",
+      "Pre 3.15.0",
+      "Pre 3.25.0",
+      "Pre 3.28.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:5,6}+25% Chance to Block Attack Damage",
+      "{variant:3,4}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "{variant:1,2,3,4,5}Socketed Gems are Supported by Level 30 Greater Spell Echo Support",
+      "{variant:6}Socketed Gems are Supported by Level 1 Greater Spell Echo Support",
+      "(120-160)% increased Spell Damage",
+      "{variant:1,2,3}100% increased maximum Mana",
+      "{variant:4,5}50% increased maximum Mana",
+      "{variant:6}(50-100)% increased maximum Mana"
+    ],
+    "tags": [],
+    "raw_text": "Pledge of Hands\nJudgement Staff\nLeague: Legion\nSource: Drops from unique{Atziri, Queen of the Vaal} in normal{The Apex of Sacrifice}\nVariant: Pre 2.6.0\nVariant: Pre 3.11.0\nVariant: Pre 3.15.0\nVariant: Pre 3.25.0\nVariant: Pre 3.28.0\nVariant: Current\nImplicits: 4\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:5,6}+25% Chance to Block Attack Damage\n{variant:3,4}+20% Chance to Block Spell Damage\n{variant:1,2,3,4,5}Socketed Gems are Supported by Level 30 Greater Spell Echo Support\n{variant:6}Socketed Gems are Supported by Level 1 Greater Spell Echo Support\n(120-160)% increased Spell Damage\n{variant:1,2,3}100% increased maximum Mana\n{variant:4,5}50% increased maximum Mana\n{variant:6}(50-100)% increased maximum Mana",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Realmshaper",
+    "base_type": "Iron Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3,4}+20% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:1,2,3}+1 to Level of Socketed Fire Gems",
+      "{variant:4}+2 to Level of Socketed Fire Gems",
+      "{variant:1,2,3}+1 to Level of Socketed Cold Gems",
+      "{variant:4}+2 to Level of Socketed Cold Gems",
+      "Socketed Gems are Supported by Level 5 Cold to Fire Support",
+      "Adds (10-15) to (20-25) Fire Damage",
+      "Adds (10-15) to (20-25) Cold Damage",
+      "(30-50)% increased Elemental Damage"
+    ],
+    "tags": [],
+    "raw_text": "Realmshaper\nIron Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3,4}+20% Chance to Block Attack Damage\n{variant:1,2,3}+1 to Level of Socketed Fire Gems\n{variant:4}+2 to Level of Socketed Fire Gems\n{variant:1,2,3}+1 to Level of Socketed Cold Gems\n{variant:4}+2 to Level of Socketed Cold Gems\nSocketed Gems are Supported by Level 5 Cold to Fire Support\nAdds (10-15) to (20-25) Fire Damage\nAdds (10-15) to (20-25) Cold Damage\n(30-50)% increased Elemental Damage",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Realm Ender",
+    "base_type": "Iron Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 40,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+20% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "+2 to Level of Socketed Fire Gems",
+      "+2 to Level of Socketed Cold Gems",
+      "+2 to Level of Socketed Elemental Gems",
+      "Socketed Gems are Supported by Level 5 Cold to Fire Support",
+      "Adds (10-15) to (20-25) Fire Damage",
+      "Adds (10-15) to (20-25) Cold Damage",
+      "(30-50)% increased Elemental Damage"
+    ],
+    "tags": [],
+    "raw_text": "Realm Ender\nIron Staff\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nRequires Level 40\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+20% Chance to Block Attack Damage\n+2 to Level of Socketed Fire Gems\n+2 to Level of Socketed Cold Gems\n+2 to Level of Socketed Elemental Gems\nSocketed Gems are Supported by Level 5 Cold to Fire Support\nAdds (10-15) to (20-25) Fire Damage\nAdds (10-15) to (20-25) Cold Damage\n(30-50)% increased Elemental Damage",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Searing Touch",
+    "base_type": "{variant:1}Long Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.0.0",
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Pre 3.8.0",
+      "Pre 3.25.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3,4,5,6,7}Lathi",
+      "{variant:1,2}+12% Chance to Block Attack Damage",
+      "{variant:3,4,5}+18% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:6,7}+25% Chance to Block Spell Damage",
+      "{variant:1,2,3}(30-50)% increased Spell Damage",
+      "{variant:5,6,7}+(40-60)% to Fire Damage over Time Multiplier",
+      "{variant:1,2,3}(20-40)% increased Fire Damage",
+      "{variant:4,5,6,7}(70-90)% increased Fire Damage",
+      "{variant:1,2,3,4,5,6}10% increased Cast Speed",
+      "{variant:7}(20-40)% increased Cast Speed",
+      "+2 to Level of all Fire Spell Skill Gems",
+      "{variant:1,2,3,4}70% increased Burning Damage",
+      "{variant:7}Voracious Flame"
+    ],
+    "tags": [],
+    "raw_text": "The Searing Touch\n{variant:1}Long Staff\n{variant:2,3,4,5,6,7}Lathi\nVariant: Pre 2.0.0\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Pre 3.8.0\nVariant: Pre 3.25.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 3\n{variant:1,2}+12% Chance to Block Attack Damage\n{variant:3,4,5}+18% Chance to Block Attack Damage\n{variant:6,7}+25% Chance to Block Spell Damage\n{variant:1,2,3}(30-50)% increased Spell Damage\n{variant:5,6,7}+(40-60)% to Fire Damage over Time Multiplier\n{variant:1,2,3}(20-40)% increased Fire Damage\n{variant:4,5,6,7}(70-90)% increased Fire Damage\n{variant:1,2,3,4,5,6}10% increased Cast Speed\n{variant:7}(20-40)% increased Cast Speed\n+2 to Level of all Fire Spell Skill Gems\n{variant:1,2,3,4}70% increased Burning Damage\n{variant:7}Voracious Flame",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Sire of Shards",
+    "base_type": "Serpentine Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+20% Chance to Block Attack Damage",
+      "{variant:3}+22% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "Socketed Gems fire 4 additional Projectiles",
+      "Socketed Gems fire Projectiles in a circle",
+      "+(15-20) to all Attributes",
+      "+(5-7)% to all Elemental Resistances",
+      "(60-100)% increased Projectile Damage",
+      "20% increased Light Radius"
+    ],
+    "tags": [],
+    "raw_text": "Sire of Shards\nSerpentine Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+20% Chance to Block Attack Damage\n{variant:3}+22% Chance to Block Attack Damage\nSocketed Gems fire 4 additional Projectiles\nSocketed Gems fire Projectiles in a circle\n+(15-20) to all Attributes\n+(5-7)% to all Elemental Resistances\n(60-100)% increased Projectile Damage\n20% increased Light Radius",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Soulwrest",
+    "base_type": "Ezomyte Staff",
+    "slot": "staff",
+    "league": "Delve",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.11.0",
+      "Pre 3.25.0",
+      "Pre 3.26.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+20% Chance to Block Attack Damage",
+      "{variant:3,4}+25% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:1,2,3}Trigger Level 20 Summon Phantasm Skill when you Consume a corpse",
+      "{variant:4}Trigger Level 25 Summon Phantasm Skill when you Consume a corpse",
+      "(100-140)% increased Spell Damage",
+      "(25-30)% increased Cast Speed",
+      "(80-100)% increased Mana Regeneration Rate",
+      "{variant:1,2,3}Minions deal (45-51) to (66-78) additional Physical Damage",
+      "{variant:4}Minions deal (90-102) to (132-156) additional Physical Damage",
+      "If you Consumed a corpse Recently, you and Allies within 5 metres Regenerate 5% of Life per second"
+    ],
+    "tags": [],
+    "raw_text": "Soulwrest\nEzomyte Staff\nLeague: Delve\nVariant: Pre 3.11.0\nVariant: Pre 3.25.0\nVariant: Pre 3.26.0\nVariant: Current\nImplicits: 3\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+20% Chance to Block Attack Damage\n{variant:3,4}+25% Chance to Block Attack Damage\n{variant:1,2,3}Trigger Level 20 Summon Phantasm Skill when you Consume a corpse\n{variant:4}Trigger Level 25 Summon Phantasm Skill when you Consume a corpse\n(100-140)% increased Spell Damage\n(25-30)% increased Cast Speed\n(80-100)% increased Mana Regeneration Rate\n{variant:1,2,3}Minions deal (45-51) to (66-78) additional Physical Damage\n{variant:4}Minions deal (90-102) to (132-156) additional Physical Damage\nIf you Consumed a corpse Recently, you and Allies within 5 metres Regenerate 5% of Life per second",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Stormheart",
+    "base_type": "Royal Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "(80-100)% increased Physical Damage",
+      "Adds (25-35) to (45-60) Cold Damage",
+      "Adds (1-10) to (70-90) Lightning Damage",
+      "(20-35)% increased Critical Strike Chance",
+      "{variant:1}You cannot be Shocked while Frozen",
+      "{variant:2,3}100% chance to Avoid being Shocked while Chilled",
+      "{variant:2,3}50% chance to Shock Chilled Enemies"
+    ],
+    "tags": [],
+    "raw_text": "The Stormheart\nRoyal Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+20% Chance to Block Spell Damage\n(80-100)% increased Physical Damage\nAdds (25-35) to (45-60) Cold Damage\nAdds (1-10) to (70-90) Lightning Damage\n(20-35)% increased Critical Strike Chance\n{variant:1}You cannot be Shocked while Frozen\n{variant:2,3}100% chance to Avoid being Shocked while Chilled\n{variant:2,3}50% chance to Shock Chilled Enemies",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Stormwall",
+    "base_type": "Royal Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 60,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+20% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "+15% Chance to Block Attack Damage while wielding a Staff",
+      "Adds (242-260) to (268-285) Physical Damage",
+      "(20-35)% increased Critical Strike Chance",
+      "50% of Physical Damage Converted to Cold Damage",
+      "50% of Physical Damage Converted to Lightning Damage",
+      "100% chance to Avoid being Shocked while Chilled",
+      "(30-40)% chance to Chill Attackers for 4 seconds on Block",
+      "(30-40)% chance to Shock Attackers for 4 seconds on Block"
+    ],
+    "tags": [],
+    "raw_text": "The Stormwall\nRoyal Staff\nVariant: Pre 3.25.0\nVariant: Current\nSource: No longer obtainable\nRequires Level 60\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+20% Chance to Block Spell Damage\n+15% Chance to Block Attack Damage while wielding a Staff\nAdds (242-260) to (268-285) Physical Damage\n(20-35)% increased Critical Strike Chance\n50% of Physical Damage Converted to Cold Damage\n50% of Physical Damage Converted to Lightning Damage\n100% chance to Avoid being Shocked while Chilled\n(30-40)% chance to Chill Attackers for 4 seconds on Block\n(30-40)% chance to Shock Attackers for 4 seconds on Block",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Taryn's Shiver",
+    "base_type": "Maelstr\u00f6m Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.0.0",
+      "Pre 2.6.0",
+      "Pre 3.11.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1,2}+18% Chance to Block Attack Damage",
+      "{variant:3}+20% Chance to Block Attack Damage",
+      "{variant:4,5}+25% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:1}(40-50)% increased Spell Damage",
+      "{variant:2,3,4}(50-60)% increased Spell Damage",
+      "{variant:1,2,3,4}(40-50)% increased Cold Damage",
+      "{variant:5}(80-140)% increased Cold Damage",
+      "(10-20)% increased Cast Speed",
+      "{variant:1,2}+1 to Level of all Cold Spell Skill Gems",
+      "{variant:3,4}+2 to Level of all Cold Spell Skill Gems",
+      "{variant:5}+(2-4) to Level of all Cold Spell Skill Gems",
+      "{variant:1,2,3,4}8% chance to Freeze",
+      "{variant:5}(25-50)% chance to Freeze",
+      "Enemies Frozen by you take 20% increased Damage",
+      "{variant:5}Bitter Frost"
+    ],
+    "tags": [],
+    "raw_text": "Taryn's Shiver\nMaelstr\u00f6m Staff\nVariant: Pre 2.0.0\nVariant: Pre 2.6.0\nVariant: Pre 3.11.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 3\n{variant:1,2}+18% Chance to Block Attack Damage\n{variant:3}+20% Chance to Block Attack Damage\n{variant:4,5}+25% Chance to Block Attack Damage\n{variant:1}(40-50)% increased Spell Damage\n{variant:2,3,4}(50-60)% increased Spell Damage\n{variant:1,2,3,4}(40-50)% increased Cold Damage\n{variant:5}(80-140)% increased Cold Damage\n(10-20)% increased Cast Speed\n{variant:1,2}+1 to Level of all Cold Spell Skill Gems\n{variant:3,4}+2 to Level of all Cold Spell Skill Gems\n{variant:5}+(2-4) to Level of all Cold Spell Skill Gems\n{variant:1,2,3,4}8% chance to Freeze\n{variant:5}(25-50)% chance to Freeze\nEnemies Frozen by you take 20% increased Damage\n{variant:5}Bitter Frost",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Tremor Rod",
+    "base_type": "Military Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.8.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2,3}+18% Chance to Block Attack Damage",
+      "{variant:4}+22% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "{variant:3,4}+2 to Level of Socketed Spell Gems",
+      "{variant:1,2,3,4}Socketed Gems are Supported by Level 10 Blastchain Mine Support",
+      "{variant:1,2}35% less Mine Damage",
+      "(40-60)% increased Spell Damage",
+      "(15-20)% reduced Enemy Stun Threshold",
+      "{variant:1,2}(40-60)% increased Mine Throwing Speed",
+      "Mines can be Detonated an additional time"
+    ],
+    "tags": [],
+    "raw_text": "Tremor Rod\nMilitary Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.8.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2,3}+18% Chance to Block Attack Damage\n{variant:4}+22% Chance to Block Attack Damage\n{variant:3,4}+2 to Level of Socketed Spell Gems\n{variant:1,2,3,4}Socketed Gems are Supported by Level 10 Blastchain Mine Support\n{variant:1,2}35% less Mine Damage\n(40-60)% increased Spell Damage\n(15-20)% reduced Enemy Stun Threshold\n{variant:1,2}(40-60)% increased Mine Throwing Speed\nMines can be Detonated an additional time",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Whispering Ice",
+    "base_type": "Vile Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+12% Chance to Block Attack Damage",
+      "{variant:2}+18% Chance to Block Attack Damage",
+      "{variant:3}+20% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "+1 to Level of Socketed Support Gems",
+      "Grants Level 1 Icestorm",
+      "(14-18)% increased Intelligence",
+      "(8-12)% increased Cast Speed",
+      "1% increased Spell Damage per 10 Intelligence"
+    ],
+    "tags": [],
+    "raw_text": "The Whispering Ice\nVile Staff\nVariant: Pre 2.6.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 3\n{variant:1}+12% Chance to Block Attack Damage\n{variant:2}+18% Chance to Block Attack Damage\n{variant:3}+20% Chance to Block Attack Damage\n+1 to Level of Socketed Support Gems\nGrants Level 1 Icestorm\n(14-18)% increased Intelligence\n(8-12)% increased Cast Speed\n1% increased Spell Damage per 10 Intelligence",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Witchhunter's Judgment",
+    "base_type": "Highborn Staff",
+    "slot": "staff",
+    "league": "Harvest",
+    "source": "Drops from unique{Oshabi, Avatar of the Grove}",
+    "requires_level": 68,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+22% Chance to Block Spell Damage"
+    ],
+    "explicits": [
+      "Grants Level 20 Brandsurge",
+      "Brand Skills have (50-100)% increased Duration"
+    ],
+    "tags": [],
+    "raw_text": "Witchhunter's Judgment\nHighborn Staff\nVariant: Pre 3.25.0\nVariant: Current\nLeague: Harvest\nSource: Drops from unique{Oshabi, Avatar of the Grove}\nRequires Level 68\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+22% Chance to Block Spell Damage\nGrants Level 20 Brandsurge\nBrand Skills have (50-100)% increased Duration",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Geomantic Gyre",
+    "base_type": "Highborn Staff",
+    "slot": "staff",
+    "league": "Crucible",
+    "source": "Drops from Crucible monsters",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2}+22% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "Has 1 Socket",
+      "(150-200)% increased Spell Damage",
+      "(80-120)% increased Spell Critical Strike Chance",
+      "+(150-200) to maximum Mana",
+      "Gain 150 Life per Enemy Killed",
+      "Has a Crucible Passive Skill Tree with only Support Passive Skills",
+      "Crucible Passive Skill Tree is removed if this Modifier is removed"
+    ],
+    "tags": [],
+    "raw_text": "The Geomantic Gyre\nHighborn Staff\nVariant: Pre 3.25.0\nVariant: Current\nLeague: Crucible\nSource: Drops from Crucible monsters\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2}+22% Chance to Block Attack Damage\nHas 1 Socket\n(150-200)% increased Spell Damage\n(80-120)% increased Spell Critical Strike Chance\n+(150-200) to maximum Mana\nGain 150 Life per Enemy Killed\nHas a Crucible Passive Skill Tree with only Support Passive Skills\nCrucible Passive Skill Tree is removed if this Modifier is removed",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Xirgil's Crank",
+    "base_type": "Coiled Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "Drops in The Lord's Labyrinth",
+    "requires_level": 28,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.26.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+18% Chance to Block Attack Damage",
+      "{variant:2,3}+20% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "+15% Chance to Block Attack Damage while wielding a Staff",
+      "(60-80)% increased Spell Damage",
+      "{variant:1,2}+(70-100) to maximum Energy Shield",
+      "{variant:3}+(70-150) to maximum Energy Shield",
+      "+1 to Level of all Spell Skill Gems",
+      "Reflects 1 to 150 Lightning Damage to Melee Attackers",
+      "{variant:1,2}20% chance for Energy Shield Recharge to start when you Block",
+      "{variant:3}(25-35)% chance for Energy Shield Recharge to start when you Block"
+    ],
+    "tags": [],
+    "raw_text": "Xirgil's Crank\nCoiled Staff\nSource: Drops in The Lord's Labyrinth\nVariant: Pre 2.6.0\nVariant: Pre 3.26.0\nVariant: Current\nRequires Level 28\nImplicits: 2\n{variant:1}+18% Chance to Block Attack Damage\n{variant:2,3}+20% Chance to Block Attack Damage\n+15% Chance to Block Attack Damage while wielding a Staff\n(60-80)% increased Spell Damage\n{variant:1,2}+(70-100) to maximum Energy Shield\n{variant:3}+(70-150) to maximum Energy Shield\n+1 to Level of all Spell Skill Gems\nReflects 1 to 150 Lightning Damage to Melee Attackers\n{variant:1,2}20% chance for Energy Shield Recharge to start when you Block\n{variant:3}(25-35)% chance for Energy Shield Recharge to start when you Block",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Cane of Kulemak",
+    "base_type": "Serpentine Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "Drops from unique{Catarina, Master of Undeath}",
+    "requires_level": 68,
+    "variants": [],
+    "implicits": [
+      "Crafted: true"
+    ],
+    "explicits": [
+      "+22% Chance to Block Attack Damage",
+      "(60-90)% increased Unveiled Modifier magnitudes"
+    ],
+    "tags": [],
+    "raw_text": "Cane of Kulemak\nSerpentine Staff\nSource: Drops from unique{Catarina, Master of Undeath}\nCrafted: true\nRequires Level 68\nImplicits: 1\n+22% Chance to Block Attack Damage\n(60-90)% increased Unveiled Modifier magnitudes",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Bane of the Apostate",
+    "base_type": "Judgement Staff",
+    "slot": "staff",
+    "league": "Covens",
+    "source": "Drops from unique{The Coven Queen}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+25% Chance to Block Attack Damage"
+    ],
+    "explicits": [
+      "Grants Level 20 Witchhunter's Pyre",
+      "(150-220)% increased Fire Damage",
+      "(35-50)% increased Area of Effect",
+      "(20-30)% increased Skill Effect Duration"
+    ],
+    "tags": [],
+    "raw_text": "Bane of the Apostate\nJudgement Staff\nLeague: Covens\nSource: Drops from unique{The Coven Queen}\nImplicits: 1\n+25% Chance to Block Attack Damage\nGrants Level 20 Witchhunter's Pyre\n(150-220)% increased Fire Damage\n(35-50)% increased Area of Effect\n(20-30)% increased Skill Effect Duration",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  }
+]

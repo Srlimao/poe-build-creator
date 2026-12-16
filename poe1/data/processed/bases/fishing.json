@@ -1,0 +1,36 @@
+[
+  {
+    "name": "Fishing Rod",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapon/FishingRods/FishingRod1",
+    "slot": "fishing",
+    "type": "Fishing Rod",
+    "sub_type": "",
+    "item_class": "FishingRod",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "tags": [
+      "default",
+      "fishing_rod",
+      "not_for_sale",
+      "twohand"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "dex": 8,
+      "str": 8
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "Range": 13,
+      "PhysicalMin": 8,
+      "PhysicalMax": 15,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

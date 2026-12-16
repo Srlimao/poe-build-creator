@@ -1,0 +1,799 @@
+[
+  {
+    "name": "Artillery Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverAtlas1",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 74,
+    "socket_limit": 0,
+    "tags": [
+      "atlas_base_type",
+      "default",
+      "not_for_sale",
+      "quiver",
+      "quiveratlas1"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {},
+    "implicits": "Attack Skills have +1 to maximum number of Summoned Totems",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Blazing Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew9",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 45
+    },
+    "implicits": "Adds (12-15) to (24-27) Fire Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Blunt Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew6",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 31,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 31
+    },
+    "implicits": "Adds (7-9) to (13-16) Physical Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Broadhead Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew10",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 49,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 49
+    },
+    "implicits": "(8-10)% increased Attack Speed",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Conductive Quiver",
+    "base_id": "Metadata/Items/Quivers/Quiver3",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 2,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {},
+    "implicits": "Adds 1 to 5 Lightning Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cured Quiver",
+    "base_id": "Metadata/Items/Quivers/Quiver1",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 2,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {},
+    "implicits": "Adds 2 to 4 Fire Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Feathered Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew4",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "(20-30)% increased Projectile Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fire Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew2",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 9,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 9
+    },
+    "implicits": "Adds 3 to 5 Fire Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Heavy Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew12",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 61,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 61
+    },
+    "implicits": "Adds (12-15) to (24-27) Physical Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Heavy Quiver",
+    "base_id": "Metadata/Items/Quivers/Quiver4",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 7,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 5
+    },
+    "implicits": "Adds 1 to 4 Physical Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Light Quiver",
+    "base_id": "Metadata/Items/Quivers/Quiver5",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 15,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(30-40) to Dexterity",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Quiver",
+    "base_id": "Metadata/Items/Quivers/Quiver14",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 45
+    },
+    "implicits": "Has 1 Socket",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Penetrating Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew5",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 25
+    },
+    "implicits": "Arrows Pierce an additional Target",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Primal Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew13",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 66,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 66
+    },
+    "implicits": "(20-30)% increased Elemental Damage with Attack Skills",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rugged Quiver",
+    "base_id": "Metadata/Items/Quivers/Quiver2",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 2,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {},
+    "implicits": "Adds 2 to 3 Cold Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Serrated Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew1",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 4,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 4
+    },
+    "implicits": "Adds 1 to 4 Physical Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sharktooth Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew3",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 14,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 14
+    },
+    "implicits": "Gain (6-8) Life per Enemy Hit with Attacks",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spike-Point Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew8",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "(20-30)% increased Critical Strike Chance with Bows",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "critical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Point Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew7",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 36,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 36
+    },
+    "implicits": "(20-30)% increased Global Accuracy Rating",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vile Arrow Quiver",
+    "base_id": "Metadata/Items/Quivers/QuiverNew11",
+    "slot": "quiver",
+    "type": "Quiver",
+    "sub_type": "",
+    "item_class": "Quiver",
+    "drop_level": 55,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "quiver"
+    ],
+    "influence_tags": {
+      "tangle": "quiver_tangle",
+      "adjudicator": "quiver_adjudicator",
+      "cleansing": "quiver_cleansing",
+      "basilisk": "quiver_basilisk",
+      "eyrie": "quiver_eyrie",
+      "shaper": "quiver_shaper",
+      "crusader": "quiver_crusader",
+      "elder": "quiver_elder"
+    },
+    "requirements": {
+      "level": 55
+    },
+    "implicits": "Gain (10-15)% of Physical Damage as Extra Chaos Damage",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "chaos_damage",
+        "damage",
+        "physical",
+        "chaos"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

@@ -1,0 +1,3485 @@
+{
+  "pob": {
+    "notableSortOrder": {
+      "Blowback": 11415,
+      "Unwaveringly Evil": 11403,
+      "Purposeful Harbinger": 11294,
+      "Pure Agony": 11462,
+      "Hit and Run": 11364,
+      "Overwhelming Malice": 11301,
+      "Replenishing Presence": 11291,
+      "Magnifier": 11302,
+      "Sage": 11547,
+      "Burning Bright": 11418,
+      "Conjured Wall": 11379,
+      "Primordial Bond": 11414,
+      "Numbing Elixir": 11334,
+      "Exposure Therapy": 11432,
+      "Student of Decay": 11553,
+      "Blacksmith": 11537,
+      "Feed the Fury": 11377,
+      "Deadly Repartee": 11368,
+      "Surging Vitality": 11492,
+      "Run Through": 11343,
+      "Pure Guile": 11541,
+      "Ancestral Might": 11315,
+      "Wound Aggravation": 11344,
+      "Daring Ideas": 11499,
+      "Shrieking Bolts": 11471,
+      "Unspeakable Gifts": 11404,
+      "Rend": 11421,
+      "Phlebotomist": 14130,
+      "Eldritch Inspiration": 11428,
+      "Battlefield Dominator": 11357,
+      "Skullbreaker": 11299,
+      "Hound's Mark": 12410,
+      "Destructive Aspect": 11295,
+      "Doedre's Apathy": 12412,
+      "Chilling Presence": 11440,
+      "Smoking Remains": 11393,
+      "Furious Assault": 11287,
+      "Rotten Claws": 11410,
+      "Aerodynamics": 11474,
+      "Mystical Ward": 11525,
+      "Essence Rush": 11384,
+      "Dark Messenger": 11457,
+      "Practiced Caster": 11381,
+      "Peak Vigour": 11488,
+      "Cremator": 11394,
+      "Chip Away": 11475,
+      "Deep Cuts": 11284,
+      "Surefooted Striker": 11359,
+      "Storm's Hand": 11356,
+      "Molten One's Mark": 11534,
+      "Ancestral Inspiration": 11320,
+      "Distilled Perfection": 11329,
+      "Enduring Ward": 11279,
+      "Alchemist": 11542,
+      "Snaring Spirits": 11317,
+      "Introspection": 12474,
+      "Feast of Flesh": 11490,
+      "Thaumophage": 11383,
+      "Readiness": 11521,
+      "Expansive Might": 11346,
+      "Pressure Points": 11300,
+      "Winter Prowler": 11539,
+      "Energy From Naught": 11507,
+      "Cult-Leader": 11455,
+      "Darting Movements": 11532,
+      "Disease Vector": 11350,
+      "Genius": 11503,
+      "Life from Death": 11466,
+      "Inspired Oppression": 11439,
+      "Blood Artist": 14129,
+      "Uncompromising": 12415,
+      "Heavy Hitter": 11371,
+      "Careful Handling": 11487,
+      "Touch of Cruelty": 11402,
+      "Vast Power": 11308,
+      "Ancestral Reach": 11314,
+      "Arcane Heroism": 11380,
+      "Clarity of Purpose": 11500,
+      "Arcane Pyrotechnics": 11485,
+      "Aerialist": 11530,
+      "Blanketed Snow": 11399,
+      "Bloodscent": 11342,
+      "Spiked Concoction": 11330,
+      "Natural Vigour": 11518,
+      "Cold-Blooded Killer": 11401,
+      "Sleepless Sentries": 11318,
+      "Heart of Iron": 11511,
+      "Ancestral Echo": 11313,
+      "Broadside": 11353,
+      "Blessed": 11552,
+      "Surprise Sabotage": 11486,
+      "Guerilla Tactics": 11483,
+      "Spring Back": 11509,
+      "Enduring Composure": 11516,
+      "Insatiable Killer": 11365,
+      "Savour the Moment": 11506,
+      "Elegant Form": 11531,
+      "Feasting Fiends": 11467,
+      "Quick Getaway": 11306,
+      "Mage Hunter": 11527,
+      "Mage Bane": 11366,
+      "Grim Oath": 11289,
+      "Devastator": 11374,
+      "Openness": 11498,
+      "Cold Conduction": 11438,
+      "Invigorating Portents": 11461,
+      "Calamitous": 11373,
+      "Unholy Grace": 11406,
+      "Fettle": 11489,
+      "Untouchable": 11519,
+      "Repeater": 11473,
+      "Fire Attunement": 11535,
+      "Flow of Life": 11431,
+      "Battle-Hardened": 11290,
+      "Exploit Weakness": 12409,
+      "Wicked Pall": 11407,
+      "Vile Reinvigoration": 11434,
+      "Holy Conquest": 11479,
+      "Hex Breaker": 11327,
+      "Sap Psyche": 11385,
+      "Cooked Alive": 11417,
+      "Expendability": 11484,
+      "Holistic Health": 11502,
+      "Graceful Execution": 11360,
+      "Improvisor": 11504,
+      "Dark Ideation": 11405,
+      "Blizzard Caller": 12406,
+      "Weight Advantage": 11347,
+      "Veteran Defender": 11282,
+      "Follow-Through": 11469,
+      "Savage Response": 11303,
+      "Endbringer": 11454,
+      "Snowstorm": 11395,
+      "Sadist": 11386,
+      "Blessed Rebirth": 11465,
+      "Brewed for Potency": 11436,
+      "Self-Fulfilling Prophecy": 11460,
+      "Hibernator": 11540,
+      "Intensity": 11310,
+      "Victim Maker": 11450,
+      "Conservation of Energy": 11510,
+      "Evil Eye": 11447,
+      "Eye to Eye": 11472,
+      "Haunting Shout": 11337,
+      "Disorienting Wounds": 11422,
+      "Ancestral Guidance": 11319,
+      "Master the Fundamentals": 11285,
+      "Skeletal Atrophy": 11704,
+      "Iron Breaker": 11283,
+      "Vital Focus": 11321,
+      "Drive the Destruction": 11376,
+      "Brush with Death": 11433,
+      "Vivid Hues": 11420,
+      "Hulking Corpses": 11412,
+      "Cold to the Core": 11400,
+      "Seal Mender": 11378,
+      "Stoic Focus": 11326,
+      "Wind-up": 11348,
+      "Righteous Path": 11298,
+      "Powerful Ward": 11278,
+      "Doryani's Lesson": 11388,
+      "Precise Retaliation": 11281,
+      "Brand Loyalty": 11478,
+      "Powerful Assault": 11309,
+      "Thunderstruck": 11443,
+      "Unrestrained Focus": 11322,
+      "Mender's Wellspring": 11332,
+      "Low Tolerance": 11425,
+      "Liquid Inspiration": 11497,
+      "Prismatic Carapace": 11512,
+      "Shifting Shadow": 11520,
+      "Gladiatorial Combat": 11276,
+      "Enduring Focus": 11324,
+      "Insulated": 11548,
+      "Peace Amidst Chaos": 11493,
+      "Flexible Sentry": 11523,
+      "Streamlined": 11470,
+      "Lead By Example": 11338,
+      "Vicious Skewering": 11288,
+      "Overshock": 11445,
+      "Prismatic Heart": 11390,
+      "Widespread Destruction": 11391,
+      "Advance Guard": 11275,
+      "Gladiator's Fortitude": 11280,
+      "Call to the Slaughter": 11411,
+      "Wizardry": 11544,
+      "Non-Flammable": 11538,
+      "Wrapped in Flame": 11419,
+      "Prodigious Defence": 11274,
+      "Fan the Flames": 11416,
+      "Eternal Suffering": 11427,
+      "Rote Reinforcement": 11526,
+      "Martial Prowess": 11372,
+      "Disorienting Display": 11389,
+      "Strike Leader": 11277,
+      "Holy Word": 22467,
+      "Wall of Muscle": 11495,
+      "Basics of Pain": 11305,
+      "Smite the Weak": 11370,
+      "Seeker Runes": 11476,
+      "Compound Injury": 11423,
+      "Master of the Maelstrom": 12413,
+      "Mindfulness": 11496,
+      "Brutal Infamy": 11361,
+      "Aggressive Defence": 15583,
+      "Fasting": 11331,
+      "Set and Forget": 11481,
+      "Doedre's Gluttony": 12411,
+      "Stormrider": 11444,
+      "Militarism": 11513,
+      "Frantic Aspect": 12473,
+      "Mortifying Aspect": 12472,
+      "Steady Torment": 11426,
+      "Vicious Guard": 11524,
+      "Renewal": 11408,
+      "Sublime Form": 12416,
+      "Fearsome Warrior": 11362,
+      "Misery Everlasting": 12408,
+      "Agent of Destruction": 11458,
+      "Forbidden Words": 11448,
+      "Rot-Resistant": 11551,
+      "Rattling Bellow": 11341,
+      "Antivenom": 11550,
+      "Bodyguards": 11468,
+      "Prismatic Dance": 11517,
+      "Pure Aptitude": 11546,
+      "Special Reserve": 11333,
+      "Capacitor": 11545,
+      "Antifreeze": 11543,
+      "Master of Command": 11292,
+      "Dread March": 11464,
+      "No Witnesses": 11533,
+      "Assert Dominance": 11307,
+      "One with the Shield": 11529,
+      "Riot Queller": 11528,
+      "Confident Combatant": 11522,
+      "Burden Projection": 11382,
+      "Tempered Arrowheads": 11352,
+      "Electric Presence": 11296,
+      "Paralysis": 11397,
+      "Martial Momentum": 11367,
+      "Opportunistic Fusilade": 11355,
+      "Eye of the Storm": 11304,
+      "Vicious Bite": 11413,
+      "Spiteful Presence": 11293,
+      "Lord of Drought": 12405,
+      "Mob Mentality": 11335,
+      "Deep Chill": 11441,
+      "Explosive Force": 11354,
+      "Supercharge": 11398,
+      "Tempt the Storm": 12407,
+      "Ancestral Preservation": 11316,
+      "Volatile Presence": 11297,
+      "Cry Wolf": 11336,
+      "Quick and Deadly": 11369,
+      "Towering Threat": 11312,
+      "Astonishing Affliction": 11437,
+      "Fan of Blades": 11349,
+      "Pure Might": 11536,
+      "Force Multiplier": 11286,
+      "Corrosive Elements": 11387,
+      "Arcane Adept": 11328,
+      "Born of Chaos": 11549,
+      "Dragon Hunter": 11515,
+      "Provocateur": 11339,
+      "Raze and Pillage": 11409,
+      "Storm Drinker": 11396,
+      "Master of Fear": 11451,
+      "Self-Control": 12414,
+      "Warning Call": 11340,
+      "Overlord": 11345,
+      "Wasting Affliction": 11429,
+      "Haemorrhage": 11430,
+      "Martial Mastery": 11358,
+      "Unwavering Focus": 11323,
+      "Circling Oblivion": 11435,
+      "Blast-Freeze": 11442,
+      "Lasting Impression": 11459,
+      "Wish for Death": 11452,
+      "Doedre's Spite": 11449,
+      "Arcing Shot": 11351,
+      "Heraldry": 11453,
+      "Septic Spells": 11424,
+      "Combat Rhythm": 11363,
+      "Empowered Envoy": 11456,
+      "Disciples": 11463,
+      "Fiery Aegis": 22468,
+      "Master of Fire": 11392,
+      "Expert Sabotage": 11482,
+      "Fuel the Fight": 11375,
+      "Remarkable": 11477,
+      "Sublime Sensation": 11491,
+      "Adrenaline": 11494,
+      "Precise Focus": 11325,
+      "Scintillating Idea": 11501,
+      "Stubborn Student": 11505,
+      "Will Shaper": 11508,
+      "Second Skin": 11514,
+      "Titanic Swings": 11311,
+      "Grand Design": 11480
+    },
+    "keystones": [
+      "Disciple of Kitava",
+      "Lone Messenger",
+      "Nature's Patience",
+      "Secrets of Suffering",
+      "Kineticism",
+      "Veteran's Awareness",
+      "Hollow Palm Technique",
+      "Pitfighter"
+    ],
+    "orbitOffsets": {
+      "37898": {
+        "0": 5,
+        "1": 11
+      },
+      "48132": {
+        "0": 5,
+        "1": 9,
+        "2": 9
+      },
+      "35070": {
+        "0": 1
+      },
+      "24452": {
+        "0": 5,
+        "1": 9
+      },
+      "44470": {
+        "0": 5
+      },
+      "43989": {
+        "0": 3,
+        "1": 5,
+        "2": 5
+      },
+      "64166": {
+        "0": 1,
+        "1": 1
+      },
+      "18756": {
+        "0": 4,
+        "1": 7,
+        "2": 7
+      },
+      "57194": {
+        "0": 5,
+        "1": 11
+      },
+      "50179": {
+        "0": 5,
+        "1": 11
+      },
+      "26661": {
+        "0": 3,
+        "1": 5
+      },
+      "27475": {
+        "0": 0
+      },
+      "13201": {
+        "0": 3,
+        "1": 7
+      },
+      "27819": {
+        "0": 4
+      },
+      "34013": {
+        "0": 4,
+        "1": 7
+      },
+      "3854": {
+        "0": 0
+      },
+      "25134": {
+        "0": 0,
+        "1": 11,
+        "2": 11
+      },
+      "30275": {
+        "0": 2,
+        "1": 3,
+        "2": 3
+      },
+      "7956": {
+        "0": 3
+      },
+      "40114": {
+        "0": 1
+      },
+      "51233": {
+        "0": 5,
+        "1": 9
+      },
+      "25441": {
+        "0": 1,
+        "1": 1
+      },
+      "35853": {
+        "0": 0,
+        "1": 1
+      },
+      "37147": {
+        "0": 0
+      },
+      "35313": {
+        "0": 4
+      },
+      "33833": {
+        "0": 5,
+        "1": 9
+      },
+      "63754": {
+        "0": 2
+      },
+      "36414": {
+        "0": 3
+      },
+      "55706": {
+        "0": 2,
+        "1": 3
+      },
+      "56439": {
+        "0": 5
+      },
+      "35926": {
+        "0": 4,
+        "1": 7
+      },
+      "58194": {
+        "0": 3,
+        "1": 5
+      },
+      "18361": {
+        "0": 2
+      },
+      "54600": {
+        "0": 3
+      },
+      "28018": {
+        "0": 2,
+        "1": 3
+      },
+      "10643": {
+        "0": 4
+      },
+      "22046": {
+        "0": 2
+      },
+      "58355": {
+        "0": 2,
+        "1": 3
+      },
+      "48128": {
+        "0": 5
+      },
+      "49951": {
+        "0": 1
+      },
+      "28650": {
+        "0": 1,
+        "1": 1,
+        "2": 1
+      },
+      "53203": {
+        "0": 3,
+        "1": 5
+      }
+    },
+    "jewels": {
+      "Large Cluster Jewel": {
+        "skills": {
+          "affliction_spell_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupCast.png",
+            "tag": "affliction_spell_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Spell Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/IncreasedSpellDamageNode.png",
+            "name": "Spell Damage",
+            "stats": [
+              "10% increased Spell Damage"
+            ]
+          },
+          "affliction_minion_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupMinions.png",
+            "tag": "affliction_minion_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: Minions deal 10% increased Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/IncreasedMinionDamageNode.png",
+            "name": "Minion Damage",
+            "stats": [
+              "Minions deal 10% increased Damage"
+            ]
+          },
+          "affliction_elemental_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryElementalDamage.png",
+            "tag": "affliction_elemental_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Elemental Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/ElementalDamagenode.png",
+            "name": "Elemental Damage",
+            "stats": [
+              "10% increased Elemental Damage"
+            ]
+          },
+          "affliction_physical_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryPhysicalDamage.png",
+            "tag": "affliction_physical_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Physical Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/PhysicalDamagenode2.png",
+            "name": "Physical Damage",
+            "stats": [
+              "12% increased Physical Damage"
+            ]
+          },
+          "affliction_fire_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupFire.png",
+            "tag": "affliction_fire_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Fire Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/FireDamagenode.png",
+            "name": "Fire Damage",
+            "stats": [
+              "12% increased Fire Damage"
+            ]
+          },
+          "affliction_axe_and_sword_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupSwordAndAxe.png",
+            "tag": "affliction_axe_and_sword_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: Axe Attacks deal 12% increased Damage with Hits and Ailments",
+              "Added Small Passive Skills grant: Sword Attacks deal 12% increased Damage with Hits and Ailments"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/NodeAxeandSwordDamage.png",
+            "name": "Axe and Sword Damage",
+            "stats": [
+              "Axe Attacks deal 12% increased Damage with Hits and Ailments",
+              "Sword Attacks deal 12% increased Damage with Hits and Ailments"
+            ]
+          },
+          "affliction_mace_and_staff_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupMaceAndStaff.png",
+            "tag": "affliction_mace_and_staff_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: Staff Attacks deal 12% increased Damage with Hits and Ailments",
+              "Added Small Passive Skills grant: Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/NodeMaceandStaffDamage.png",
+            "name": "Mace and Staff Damage",
+            "stats": [
+              "Staff Attacks deal 12% increased Damage with Hits and Ailments",
+              "Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments"
+            ]
+          },
+          "affliction_dagger_and_claw_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltDaggerClawDamageMastery.png",
+            "tag": "affliction_dagger_and_claw_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: Claw Attacks deal 12% increased Damage with Hits and Ailments",
+              "Added Small Passive Skills grant: Dagger Attacks deal 12% increased Damage with Hits and Ailments"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/NodeDaggerandClawDamage.png",
+            "name": "Dagger and Claw Damage",
+            "stats": [
+              "Claw Attacks deal 12% increased Damage with Hits and Ailments",
+              "Dagger Attacks deal 12% increased Damage with Hits and Ailments"
+            ]
+          },
+          "affliction_bow_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupBow.png",
+            "tag": "affliction_bow_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Damage with Bows",
+              "Added Small Passive Skills grant: 12% increased Damage Over Time with Bow Skills"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/NodeBowDamage.png",
+            "name": "Bow Damage",
+            "stats": [
+              "12% increased Damage with Bows",
+              "12% increased Damage Over Time with Bow Skills"
+            ]
+          },
+          "affliction_wand_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupWand.png",
+            "tag": "affliction_wand_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: Wand Attacks deal 12% increased Damage with Hits and Ailments"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/NodeWandDamage.png",
+            "name": "Wand Damage",
+            "stats": [
+              "Wand Attacks deal 12% increased Damage with Hits and Ailments"
+            ]
+          },
+          "affliction_damage_with_two_handed_melee_weapons": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupTwoHands.png",
+            "tag": "affliction_damage_with_two_handed_melee_weapons",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Damage with Two Handed Weapons"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/NodeTwoHandedMeleeDamage.png",
+            "name": "Damage with Two Handed Weapons",
+            "stats": [
+              "12% increased Damage with Two Handed Weapons"
+            ]
+          },
+          "affliction_attack_damage_while_dual_wielding_": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupDualWield.png",
+            "tag": "affliction_attack_damage_while_dual_wielding_",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Attack Damage while Dual Wielding"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/NodeDualWieldingDamage.png",
+            "name": "Attack Damage while Dual Wielding",
+            "stats": [
+              "12% increased Attack Damage while Dual Wielding"
+            ]
+          },
+          "affliction_lightning_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupLightning.png",
+            "tag": "affliction_lightning_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Lightning Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/LightningDamagenode.png",
+            "name": "Lightning Damage",
+            "stats": [
+              "12% increased Lightning Damage"
+            ]
+          },
+          "affliction_attack_damage_while_holding_a_shield": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupShield.png",
+            "tag": "affliction_attack_damage_while_holding_a_shield",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Attack Damage while holding a Shield"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/NodeHoldingShieldDamage.png",
+            "name": "Attack Damage while holding a Shield",
+            "stats": [
+              "12% increased Attack Damage while holding a Shield"
+            ]
+          },
+          "affliction_cold_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupCold.png",
+            "tag": "affliction_cold_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Cold Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/ColdDamagenode.png",
+            "name": "Cold Damage",
+            "stats": [
+              "12% increased Cold Damage"
+            ]
+          },
+          "affliction_attack_damage_": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltAttackDamageMastery.png",
+            "tag": "affliction_attack_damage_",
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Attack Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/IncreasedAttackDamageNode.png",
+            "name": "Attack Damage",
+            "stats": [
+              "10% increased Attack Damage"
+            ]
+          },
+          "affliction_chaos_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryChaos.png",
+            "tag": "affliction_chaos_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Chaos Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/ChaosDamagenode.png",
+            "name": "Chaos Damage",
+            "stats": [
+              "12% increased Chaos Damage"
+            ]
+          }
+        },
+        "size": "Large",
+        "sizeIndex": 2,
+        "minNodes": 8,
+        "maxNodes": 12,
+        "smallIndicies": [
+          0,
+          4,
+          6,
+          8,
+          10,
+          2,
+          7,
+          5,
+          9,
+          3,
+          11,
+          1
+        ],
+        "notableIndicies": [
+          6,
+          4,
+          8,
+          10,
+          2
+        ],
+        "socketIndicies": [
+          4,
+          8,
+          6
+        ],
+        "totalIndicies": 12
+      },
+      "Medium Cluster Jewel": {
+        "skills": {
+          "affliction_damage_over_time_multiplier": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltDamageOverTimeMultiplierMastery.png",
+            "tag": "affliction_damage_over_time_multiplier",
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Damage over Time"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/DamageOverTimeNode.png",
+            "name": "Damage over Time",
+            "stats": [
+              "10% increased Damage over Time"
+            ]
+          },
+          "affliction_effect_of_non-damaging_ailments": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltNonDamagingAilmentsMastery.png",
+            "tag": "affliction_effect_of_non-damaging_ailments",
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Effect of Non-Damaging Ailments"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/IncreasedNonDamageAilmentNode.png",
+            "name": "Effect of Non-Damaging Ailments",
+            "stats": [
+              "10% increased Effect of Non-Damaging Ailments"
+            ]
+          },
+          "affliction_aura_effect": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryAuras.png",
+            "tag": "old_do_not_use_affliction_aura_effect",
+            "enchant": [
+              "Added Small Passive Skills grant: 3% increased effect of Non-Curse Auras from your Skills"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/AuraEffectNode.png",
+            "name": "Aura Effect (Legacy)",
+            "stats": [
+              "3% increased effect of Non-Curse Auras from your Skills"
+            ]
+          },
+          "affliction_curse_effect": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryCurse.png",
+            "tag": "old_do_not_use_affliction_curse_effect",
+            "enchant": [
+              "Added Small Passive Skills grant: 2% increased Effect of your Curses"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/CurseEffectNode.png",
+            "name": "Curse Effect (Legacy)",
+            "stats": [
+              "2% increased Effect of your Curses"
+            ]
+          },
+          "affliction_damage_while_you_have_a_herald": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltDamageWithHeraldMastery.png",
+            "tag": "affliction_damage_while_you_have_a_herald",
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Damage while affected by a Herald"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/DmgHeraldSkillsNode.png",
+            "name": "Damage while you have a Herald",
+            "stats": [
+              "10% increased Damage while affected by a Herald"
+            ]
+          },
+          "affliction_minion_damage_while_you_have_a_herald": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMinionDamageHeraldMastery.png",
+            "tag": "affliction_minion_damage_while_you_have_a_herald",
+            "enchant": [
+              "Added Small Passive Skills grant: Minions deal 10% increased Damage while you are affected by a Herald"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/MinionDmgHeraldSkillsNode.png",
+            "name": "Minion Damage while you have a Herald",
+            "stats": [
+              "Minions deal 10% increased Damage while you are affected by a Herald"
+            ]
+          },
+          "affliction_warcry_buff_effect": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltWarcryMastery.png",
+            "tag": "affliction_warcry_buff_effect",
+            "enchant": [
+              "Added Small Passive Skills grant: Exerted Attacks deal 20% increased Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/IncreasedWarcryNode.png",
+            "name": "Exerted Attack Damage",
+            "stats": [
+              "Exerted Attacks deal 20% increased Damage"
+            ]
+          },
+          "affliction_critical_chance": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupCrit.png",
+            "tag": "affliction_critical_chance",
+            "enchant": [
+              "Added Small Passive Skills grant: 15% increased Critical Strike Chance"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/IncreaseCritChanceNode.png",
+            "name": "Critical Chance",
+            "stats": [
+              "15% increased Critical Strike Chance"
+            ]
+          },
+          "affliction_life_and_mana_recovery_from_flasks": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryFlasks.png",
+            "tag": "affliction_life_and_mana_recovery_from_flasks",
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Life Recovery from Flasks",
+              "Added Small Passive Skills grant: 10% increased Mana Recovery from Flasks"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/LifeManaFlasksrecoverynode.png",
+            "name": "Life and Mana recovery from Flasks",
+            "stats": [
+              "10% increased Life Recovery from Flasks",
+              "10% increased Mana Recovery from Flasks"
+            ]
+          },
+          "affliction_minion_life": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryGroupMinions.png",
+            "tag": "affliction_minion_life",
+            "enchant": [
+              "Added Small Passive Skills grant: Minions have 12% increased maximum Life"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/IncreaseMinionLifeNode.png",
+            "name": "Minion Life",
+            "stats": [
+              "Minions have 12% increased maximum Life"
+            ]
+          },
+          "affliction_flask_duration": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryFlasks.png",
+            "tag": "affliction_flask_duration",
+            "enchant": [
+              "Added Small Passive Skills grant: 6% increased Flask Effect Duration"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/FlaskDurationnode.png",
+            "name": "Flask Duration",
+            "stats": [
+              "6% increased Flask Effect Duration"
+            ]
+          },
+          "affliction_area_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltAreaDamageMastery.png",
+            "tag": "affliction_area_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Area Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/AreaDmgNode.png",
+            "name": "Area Damage",
+            "stats": [
+              "10% increased Area Damage"
+            ]
+          },
+          "affliction_channelling_skill_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryChannelling.png",
+            "tag": "affliction_channelling_skill_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: Channelling Skills deal 12% increased Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/DmgWhenChannelSkillsNode.png",
+            "name": "Channelling Skill Damage",
+            "stats": [
+              "Channelling Skills deal 12% increased Damage"
+            ]
+          },
+          "affliction_projectile_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryProjectiles.png",
+            "tag": "affliction_projectile_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 10% increased Projectile Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/ProjectileDmgNode.png",
+            "name": "Projectile Damage",
+            "stats": [
+              "10% increased Projectile Damage"
+            ]
+          },
+          "affliction_brand_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryBrand.png",
+            "tag": "affliction_brand_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Brand Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/BrandDmgNode.png",
+            "name": "Brand Damage",
+            "stats": [
+              "12% increased Brand Damage"
+            ]
+          },
+          "affliction_trap_and_mine_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryTraps.png",
+            "tag": "affliction_trap_and_mine_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Trap Damage",
+              "Added Small Passive Skills grant: 12% increased Mine Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/TrapAndMineDmgNode.png",
+            "name": "Trap and Mine Damage",
+            "stats": [
+              "12% increased Trap Damage",
+              "12% increased Mine Damage"
+            ]
+          },
+          "affliction_chaos_damage_over_time_multiplier": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltChaosDamageMastery.png",
+            "tag": "affliction_chaos_damage_over_time_multiplier",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Chaos Damage over Time"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/ChaosDamageOverTimeNode.png",
+            "name": "Chaos Damage over Time",
+            "stats": [
+              "12% increased Chaos Damage over Time"
+            ]
+          },
+          "affliction_totem_damage": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltMasteryTotem.png",
+            "tag": "affliction_totem_damage",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Totem Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/TotemDmgNode.png",
+            "name": "Totem Damage",
+            "stats": [
+              "12% increased Totem Damage"
+            ]
+          },
+          "affliction_physical_damage_over_time_multiplier": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltBloodMastery.png",
+            "tag": "affliction_physical_damage_over_time_multiplier",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Physical Damage over Time"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/PhysicalDamageOverTimeNode.png",
+            "name": "Physical Damage over Time",
+            "stats": [
+              "12% increased Physical Damage over Time"
+            ]
+          },
+          "affliction_fire_damage_over_time_multiplier": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltFireDamageMastery.png",
+            "tag": "affliction_fire_damage_over_time_multiplier",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Burning Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/FireDamageOverTimeNode.png",
+            "name": "Fire Damage over Time",
+            "stats": [
+              "12% increased Burning Damage"
+            ]
+          },
+          "affliction_cold_damage_over_time_multiplier": {
+            "masteryIcon": "Art/2DArt/SkillIcons/passives/AltColdDamageMastery.png",
+            "tag": "affliction_cold_damage_over_time_multiplier",
+            "enchant": [
+              "Added Small Passive Skills grant: 12% increased Cold Damage over Time"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/ColdDamageOverTimeNode.png",
+            "name": "Cold Damage over Time",
+            "stats": [
+              "12% increased Cold Damage over Time"
+            ]
+          }
+        },
+        "size": "Medium",
+        "sizeIndex": 1,
+        "minNodes": 4,
+        "maxNodes": 6,
+        "smallIndicies": [
+          0,
+          6,
+          8,
+          4,
+          10,
+          2
+        ],
+        "notableIndicies": [
+          6,
+          10,
+          2,
+          0
+        ],
+        "socketIndicies": [
+          6
+        ],
+        "totalIndicies": 12
+      },
+      "Small Cluster Jewel": {
+        "skills": {
+          "affliction_chance_to_block_spell_damage": {
+            "stats": [
+              "2% Chance to Block Spell Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 2% Chance to Block Spell Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/BlockSpellDmgNode.png",
+            "name": "Chance to Block Spell Damage",
+            "tag": "affliction_chance_to_block"
+          },
+          "affliction_fire_resistance": {
+            "stats": [
+              "+15% to Fire Resistance"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +15% to Fire Resistance"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/FireResistNode.png",
+            "name": "Fire Resistance",
+            "tag": "affliction_fire_resistance"
+          },
+          "affliction_cold_resistance": {
+            "stats": [
+              "+15% to Cold Resistance"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +15% to Cold Resistance"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/ColdResistNode.png",
+            "name": "Cold Resistance",
+            "tag": "affliction_cold_resistance"
+          },
+          "affliction_lightning_resistance": {
+            "stats": [
+              "+15% to Lightning Resistance"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +15% to Lightning Resistance"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/LightningResistNode.png",
+            "name": "Lightning Resistance",
+            "tag": "affliction_lightning_resistance"
+          },
+          "affliction_chaos_resistance": {
+            "stats": [
+              "+12% to Chaos Resistance"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +12% to Chaos Resistance"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/ChaosResistNode.png",
+            "name": "Chaos Resistance",
+            "tag": "affliction_chaos_resistance"
+          },
+          "affliction_chance_to_dodge_attacks": {
+            "stats": [
+              "+4% chance to Suppress Spell Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +4% chance to Suppress Spell Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/DodgeAtksNode.png",
+            "name": "Chance to Suppress Spell Damage",
+            "tag": "affliction_chance_to_dodge_attacks"
+          },
+          "affliction_strength": {
+            "stats": [
+              "+10 to Strength"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +10 to Strength"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/plusstrength.png",
+            "name": "Strength",
+            "tag": "affliction_strength"
+          },
+          "affliction_dexterity": {
+            "stats": [
+              "+10 to Dexterity"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +10 to Dexterity"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/plusdexterity.png",
+            "name": "Dexterity",
+            "tag": "affliction_dexterity"
+          },
+          "affliction_intelligence": {
+            "stats": [
+              "+10 to Intelligence"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +10 to Intelligence"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/plusintelligence.png",
+            "name": "Intelligence",
+            "tag": "affliction_intelligence"
+          },
+          "affliction_maximum_life": {
+            "stats": [
+              "4% increased maximum Life"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 4% increased maximum Life"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/IncreasedMaximumLifeNode.png",
+            "name": "Life",
+            "tag": "affliction_maximum_life"
+          },
+          "affliction_reservation_efficiency_small": {
+            "stats": [
+              "6% increased Mana Reservation Efficiency of Skills"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 6% increased Mana Reservation Efficiency of Skills"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/AuraEffectNode.png",
+            "name": "Reservation Efficiency",
+            "tag": "affliction_reservation_efficiency_small"
+          },
+          "affliction_curse_effect_small": {
+            "stats": [
+              "2% increased Effect of your Curses"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 2% increased Effect of your Curses"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/CurseEffectNode.png",
+            "name": "Curse Effect",
+            "tag": "affliction_curse_effect_small"
+          },
+          "affliction_maximum_energy_shield": {
+            "stats": [
+              "6% increased maximum Energy Shield"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 6% increased maximum Energy Shield"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/EnergyShieldNode.png",
+            "name": "Energy Shield",
+            "tag": "affliction_maximum_energy_shield"
+          },
+          "affliction_maximum_mana": {
+            "stats": [
+              "6% increased maximum Mana"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 6% increased maximum Mana"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/MaxManaNode.png",
+            "name": "Mana",
+            "tag": "affliction_maximum_mana"
+          },
+          "affliction_armour": {
+            "stats": [
+              "15% increased Armour"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 15% increased Armour"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/ArmourNode.png",
+            "name": "Armour",
+            "tag": "affliction_armour"
+          },
+          "affliction_evasion": {
+            "stats": [
+              "15% increased Evasion Rating"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: 15% increased Evasion Rating"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/EvasionNode.png",
+            "name": "Evasion",
+            "tag": "affliction_evasion"
+          },
+          "affliction_chance_to_block_attack_damage": {
+            "stats": [
+              "+2% Chance to Block Attack Damage"
+            ],
+            "enchant": [
+              "Added Small Passive Skills grant: +2% Chance to Block Attack Damage"
+            ],
+            "icon": "Art/2DArt/SkillIcons/passives/BlockAttackDmgNode.png",
+            "name": "Chance to Block Attack Damage",
+            "tag": "affliction_chance_to_block"
+          }
+        },
+        "size": "Small",
+        "sizeIndex": 0,
+        "minNodes": 2,
+        "maxNodes": 3,
+        "smallIndicies": [
+          0,
+          4,
+          2
+        ],
+        "notableIndicies": [
+          4
+        ],
+        "socketIndicies": [
+          4
+        ],
+        "totalIndicies": 6
+      }
+    },
+    "blightcoreNotableIndex": {
+      "10198": 4,
+      "12572": 2,
+      "23095": 2,
+      "63437": 2,
+      "42461": 4,
+      "40214": 2,
+      "13560": 3,
+      "17936": 2,
+      "12922": 1,
+      "58805": 4,
+      "39736": 3,
+      "45087": 1,
+      "55337": 4,
+      "27212": 3,
+      "64935": 3,
+      "44094": 2,
+      "27715": 1,
+      "58887": 1,
+      "11849": 1,
+      "18097": 3,
+      "30872": 4,
+      "25220": 4,
+      "2326": 3,
+      "31962": 1
+    }
+  },
+  "repoe_jewels": {
+    "Metadata/Items/Jewels/JewelPassiveTreeExpansionLarge": {
+      "max_skills": 12,
+      "min_skills": 8,
+      "name": "Large Cluster Jewel",
+      "notable_indices": [
+        6,
+        4,
+        8,
+        10,
+        2
+      ],
+      "passive_skills": [
+        {
+          "id": "affliction_axe_and_sword_damage",
+          "name": "Axe and Sword Damage",
+          "stats": {
+            "axe_hit_and_ailment_damage_+%": 12,
+            "sword_hit_and_ailment_damage_+%": 12
+          },
+          "stat_text": [
+            "Axe Attacks deal 12% increased Damage with Hits and Ailments",
+            "Sword Attacks deal 12% increased Damage with Hits and Ailments"
+          ],
+          "tag": "affliction_axe_and_sword_damage"
+        },
+        {
+          "id": "affliction_mace_and_staff_damage",
+          "name": "Mace and Staff Damage",
+          "stats": {
+            "mace_hit_and_ailment_damage_+%": 12,
+            "staff_hit_and_ailment_damage_+%": 12
+          },
+          "stat_text": [
+            "Mace or Sceptre Attacks deal 12% increased Damage with Hits and Ailments",
+            "Staff Attacks deal 12% increased Damage with Hits and Ailments"
+          ],
+          "tag": "affliction_mace_and_staff_damage"
+        },
+        {
+          "id": "affliction_dagger_and_claw_damage",
+          "name": "Dagger and Claw Damage",
+          "stats": {
+            "dagger_hit_and_ailment_damage_+%": 12,
+            "claw_hit_and_ailment_damage_+%": 12
+          },
+          "stat_text": [
+            "Dagger Attacks deal 12% increased Damage with Hits and Ailments",
+            "Claw Attacks deal 12% increased Damage with Hits and Ailments"
+          ],
+          "tag": "affliction_dagger_and_claw_damage"
+        },
+        {
+          "id": "affliction_bow_damage",
+          "name": "Bow Damage",
+          "stats": {
+            "bow_damage_+%": 12,
+            "damage_over_time_+%_with_bow_skills": 12
+          },
+          "stat_text": [
+            "12% increased Damage with Bows",
+            "12% increased Damage Over Time with Bow Skills"
+          ],
+          "tag": "affliction_bow_damage"
+        },
+        {
+          "id": "affliction_wand_damage",
+          "name": "Wand Damage",
+          "stats": {
+            "wand_hit_and_ailment_damage_+%": 12
+          },
+          "stat_text": [
+            "Wand Attacks deal 12% increased Damage with Hits and Ailments"
+          ],
+          "tag": "affliction_wand_damage"
+        },
+        {
+          "id": "affliction_damage_with_two_handed_melee_weapons",
+          "name": "Damage with Two Handed Weapons",
+          "stats": {
+            "damage_+%_with_two_handed_weapons": 12
+          },
+          "stat_text": [
+            "12% increased Damage with Two Handed Weapons"
+          ],
+          "tag": "affliction_damage_with_two_handed_melee_weapons"
+        },
+        {
+          "id": "affliction_attack_damage_while_dual_wielding_",
+          "name": "Attack Damage while Dual Wielding",
+          "stats": {
+            "damage_while_dual_wielding_+%": 12
+          },
+          "stat_text": [
+            "12% increased Attack Damage while Dual Wielding"
+          ],
+          "tag": "affliction_attack_damage_while_dual_wielding_"
+        },
+        {
+          "id": "affliction_attack_damage_while_holding_a_shield",
+          "name": "Attack Damage while holding a Shield",
+          "stats": {
+            "attack_damage_+%_while_holding_a_shield": 12
+          },
+          "stat_text": [
+            "12% increased Attack Damage while holding a Shield"
+          ],
+          "tag": "affliction_attack_damage_while_holding_a_shield"
+        },
+        {
+          "id": "affliction_attack_damage_",
+          "name": "Attack Damage",
+          "stats": {
+            "attack_damage_+%": 10
+          },
+          "stat_text": [
+            "10% increased Attack Damage"
+          ],
+          "tag": "affliction_attack_damage_"
+        },
+        {
+          "id": "affliction_spell_damage",
+          "name": "Spell Damage",
+          "stats": {
+            "spell_damage_+%": 10
+          },
+          "stat_text": [
+            "10% increased Spell Damage"
+          ],
+          "tag": "affliction_spell_damage"
+        },
+        {
+          "id": "affliction_elemental_damage",
+          "name": "Elemental Damage",
+          "stats": {
+            "elemental_damage_+%": 10
+          },
+          "stat_text": [
+            "10% increased Elemental Damage"
+          ],
+          "tag": "affliction_elemental_damage"
+        },
+        {
+          "id": "affliction_physical_damage",
+          "name": "Physical Damage",
+          "stats": {
+            "physical_damage_+%": 12
+          },
+          "stat_text": [
+            "12% increased Physical Damage"
+          ],
+          "tag": "affliction_physical_damage"
+        },
+        {
+          "id": "affliction_fire_damage",
+          "name": "Fire Damage",
+          "stats": {
+            "fire_damage_+%": 12
+          },
+          "stat_text": [
+            "12% increased Fire Damage"
+          ],
+          "tag": "affliction_fire_damage"
+        },
+        {
+          "id": "affliction_lightning_damage",
+          "name": "Lightning Damage",
+          "stats": {
+            "lightning_damage_+%": 12
+          },
+          "stat_text": [
+            "12% increased Lightning Damage"
+          ],
+          "tag": "affliction_lightning_damage"
+        },
+        {
+          "id": "affliction_cold_damage",
+          "name": "Cold Damage",
+          "stats": {
+            "cold_damage_+%": 12
+          },
+          "stat_text": [
+            "12% increased Cold Damage"
+          ],
+          "tag": "affliction_cold_damage"
+        },
+        {
+          "id": "affliction_chaos_damage",
+          "name": "Chaos Damage",
+          "stats": {
+            "chaos_damage_+%": 12
+          },
+          "stat_text": [
+            "12% increased Chaos Damage"
+          ],
+          "tag": "affliction_chaos_damage"
+        },
+        {
+          "id": "affliction_minion_damage",
+          "name": "Minion Damage",
+          "stats": {
+            "minion_damage_+%": 10
+          },
+          "stat_text": [
+            "Minions deal 10% increased Damage"
+          ],
+          "tag": "affliction_minion_damage"
+        }
+      ],
+      "size": "Large",
+      "small_indices": [
+        0,
+        4,
+        6,
+        8,
+        10,
+        2,
+        7,
+        5,
+        9,
+        3,
+        11,
+        1
+      ],
+      "socket_indices": [
+        4,
+        8,
+        6
+      ],
+      "total_indices": 12
+    },
+    "Metadata/Items/Jewels/JewelPassiveTreeExpansionMedium": {
+      "max_skills": 6,
+      "min_skills": 4,
+      "name": "Medium Cluster Jewel",
+      "notable_indices": [
+        6,
+        10,
+        2,
+        0
+      ],
+      "passive_skills": [
+        {
+          "id": "affliction_fire_damage_over_time_multiplier",
+          "name": "Fire Damage over Time",
+          "stats": {
+            "burn_damage_+%": 12
+          },
+          "stat_text": [
+            "12% increased Burning Damage"
+          ],
+          "tag": "affliction_fire_damage_over_time_multiplier"
+        },
+        {
+          "id": "affliction_chaos_damage_over_time_multiplier",
+          "name": "Chaos Damage over Time",
+          "stats": {
+            "chaos_damage_over_time_+%": 12
+          },
+          "stat_text": [
+            "12% increased Chaos Damage over Time"
+          ],
+          "tag": "affliction_chaos_damage_over_time_multiplier"
+        },
+        {
+          "id": "affliction_physical_damage_over_time_multiplier",
+          "name": "Physical Damage over Time",
+          "stats": {
+            "physical_damage_over_time_+%": 12
+          },
+          "stat_text": [
+            "12% increased Physical Damage over Time"
+          ],
+          "tag": "affliction_physical_damage_over_time_multiplier"
+        },
+        {
+          "id": "affliction_cold_damage_over_time_multiplier",
+          "name": "Cold Damage over Time",
+          "stats": {
+            "cold_damage_over_time_+%": 12
+          },
+          "stat_text": [
+            "12% increased Cold Damage over Time"
+          ],
+          "tag": "affliction_cold_damage_over_time_multiplier"
+        },
+        {
+          "id": "affliction_damage_over_time_multiplier",
+          "name": "Damage over Time",
+          "stats": {
+            "damage_over_time_+%": 10
+          },
+          "stat_text": [
+            "10% increased Damage over Time"
+          ],
+          "tag": "affliction_damage_over_time_multiplier"
+        },
+        {
+          "id": "affliction_effect_of_non-damaging_ailments",
+          "name": "Effect of Non-Damaging Ailments",
+          "stats": {
+            "non_damaging_ailment_effect_+%": 10
+          },
+          "stat_text": [
+            "10% increased Effect of Non-Damaging Ailments"
+          ],
+          "tag": "affliction_effect_of_non-damaging_ailments"
+        },
+        {
+          "id": "affliction_aura_effect",
+          "name": "Aura Effect",
+          "stats": {
+            "non_curse_aura_effect_+%": 3
+          },
+          "stat_text": [
+            "3% increased effect of Non-Curse Auras from your Skills"
+          ],
+          "tag": "old_do_not_use_affliction_aura_effect"
+        },
+        {
+          "id": "affliction_curse_effect",
+          "name": "Curse Effect",
+          "stats": {
+            "curse_effect_+%": 2
+          },
+          "stat_text": [
+            "2% increased Effect of your Curses"
+          ],
+          "tag": "old_do_not_use_affliction_curse_effect"
+        },
+        {
+          "id": "affliction_damage_while_you_have_a_herald",
+          "name": "Damage while you have a Herald",
+          "stats": {
+            "damage_+%_while_affected_by_a_herald": 10
+          },
+          "stat_text": [
+            "10% increased Damage while affected by a Herald"
+          ],
+          "tag": "affliction_damage_while_you_have_a_herald"
+        },
+        {
+          "id": "affliction_minion_damage_while_you_have_a_herald",
+          "name": "Minion Damage while you have a Herald",
+          "stats": {
+            "minion_damage_+%_while_affected_by_a_herald": 10
+          },
+          "stat_text": [
+            "Minions deal 10% increased Damage while you are affected by a Herald"
+          ],
+          "tag": "affliction_minion_damage_while_you_have_a_herald"
+        },
+        {
+          "id": "affliction_warcry_buff_effect",
+          "name": "Exerted Attack Damage",
+          "stats": {
+            "empowered_attack_damage_+%": 20
+          },
+          "stat_text": [
+            "Exerted Attacks deal 20% increased Damage"
+          ],
+          "tag": "affliction_warcry_buff_effect"
+        },
+        {
+          "id": "affliction_critical_chance",
+          "name": "Critical Chance",
+          "stats": {
+            "critical_strike_chance_+%": 15
+          },
+          "stat_text": [
+            "15% increased Critical Strike Chance"
+          ],
+          "tag": "affliction_critical_chance"
+        },
+        {
+          "id": "affliction_minion_life",
+          "name": "Minion Life",
+          "stats": {
+            "minion_maximum_life_+%": 12
+          },
+          "stat_text": [
+            "Minions have 12% increased maximum Life"
+          ],
+          "tag": "affliction_minion_life"
+        },
+        {
+          "id": "affliction_area_damage",
+          "name": "Area Damage",
+          "stats": {
+            "area_damage_+%": 10
+          },
+          "stat_text": [
+            "10% increased Area Damage"
+          ],
+          "tag": "affliction_area_damage"
+        },
+        {
+          "id": "affliction_projectile_damage",
+          "name": "Projectile Damage",
+          "stats": {
+            "projectile_damage_+%": 10
+          },
+          "stat_text": [
+            "10% increased Projectile Damage"
+          ],
+          "tag": "affliction_projectile_damage"
+        },
+        {
+          "id": "affliction_trap_and_mine_damage",
+          "name": "Trap and Mine Damage",
+          "stats": {
+            "trap_damage_+%": 12,
+            "mine_damage_+%": 12
+          },
+          "stat_text": [
+            "12% increased Trap Damage",
+            "12% increased Mine Damage"
+          ],
+          "tag": "affliction_trap_and_mine_damage"
+        },
+        {
+          "id": "affliction_totem_damage",
+          "name": "Totem Damage",
+          "stats": {
+            "totem_damage_+%": 12
+          },
+          "stat_text": [
+            "12% increased Totem Damage"
+          ],
+          "tag": "affliction_totem_damage"
+        },
+        {
+          "id": "affliction_brand_damage",
+          "name": "Brand Damage",
+          "stats": {
+            "sigil_damage_+%": 12
+          },
+          "stat_text": [
+            "12% increased Brand Damage"
+          ],
+          "tag": "affliction_brand_damage"
+        },
+        {
+          "id": "affliction_channelling_skill_damage",
+          "name": "Channelling Skill Damage",
+          "stats": {
+            "channelled_skill_damage_+%": 12
+          },
+          "stat_text": [
+            "Channelling Skills deal 12% increased Damage"
+          ],
+          "tag": "affliction_channelling_skill_damage"
+        },
+        {
+          "id": "affliction_flask_duration",
+          "name": "Flask Duration",
+          "stats": {
+            "flask_duration_+%": 6
+          },
+          "stat_text": [
+            "6% increased Flask Effect Duration"
+          ],
+          "tag": "affliction_flask_duration"
+        },
+        {
+          "id": "affliction_life_and_mana_recovery_from_flasks",
+          "name": "Life and Mana recovery from Flasks",
+          "stats": {
+            "flask_life_to_recover_+%": 10,
+            "flask_mana_to_recover_+%": 10
+          },
+          "stat_text": [
+            "10% increased Life Recovery from Flasks",
+            "10% increased Mana Recovery from Flasks"
+          ],
+          "tag": "affliction_life_and_mana_recovery_from_flasks"
+        }
+      ],
+      "size": "Medium",
+      "small_indices": [
+        0,
+        6,
+        8,
+        4,
+        10,
+        2
+      ],
+      "socket_indices": [
+        6
+      ],
+      "total_indices": 12
+    },
+    "Metadata/Items/Jewels/JewelPassiveTreeExpansionSmall": {
+      "max_skills": 3,
+      "min_skills": 2,
+      "name": "Small Cluster Jewel",
+      "notable_indices": [
+        4
+      ],
+      "passive_skills": [
+        {
+          "id": "affliction_maximum_life",
+          "name": "Life",
+          "stats": {
+            "maximum_life_+%": 4
+          },
+          "stat_text": [
+            "4% increased maximum Life"
+          ],
+          "tag": "affliction_maximum_life"
+        },
+        {
+          "id": "affliction_maximum_energy_shield",
+          "name": "Energy Shield",
+          "stats": {
+            "maximum_energy_shield_+%": 6
+          },
+          "stat_text": [
+            "6% increased maximum Energy Shield"
+          ],
+          "tag": "affliction_maximum_energy_shield"
+        },
+        {
+          "id": "affliction_maximum_mana",
+          "name": "Mana",
+          "stats": {
+            "maximum_mana_+%": 6
+          },
+          "stat_text": [
+            "6% increased maximum Mana"
+          ],
+          "tag": "affliction_maximum_mana"
+        },
+        {
+          "id": "affliction_armour",
+          "name": "Armour",
+          "stats": {
+            "physical_damage_reduction_rating_+%": 15
+          },
+          "stat_text": [
+            "15% increased Armour"
+          ],
+          "tag": "affliction_armour"
+        },
+        {
+          "id": "affliction_evasion",
+          "name": "Evasion",
+          "stats": {
+            "evasion_rating_+%": 15
+          },
+          "stat_text": [
+            "15% increased Evasion Rating"
+          ],
+          "tag": "affliction_evasion"
+        },
+        {
+          "id": "affliction_chance_to_block_attack_damage",
+          "name": "Chance to Block Attack Damage",
+          "stats": {
+            "additional_block_%": 2
+          },
+          "stat_text": [
+            "+2% Chance to Block Attack Damage"
+          ],
+          "tag": "affliction_chance_to_block"
+        },
+        {
+          "id": "affliction_chance_to_block_spell_damage",
+          "name": "Chance to Block Spell Damage",
+          "stats": {
+            "base_spell_block_%": 2
+          },
+          "stat_text": [
+            "2% Chance to Block Spell Damage"
+          ],
+          "tag": "affliction_chance_to_block"
+        },
+        {
+          "id": "affliction_fire_resistance",
+          "name": "Fire Resistance",
+          "stats": {
+            "base_fire_damage_resistance_%": 15
+          },
+          "stat_text": [
+            "+15% to Fire Resistance"
+          ],
+          "tag": "affliction_fire_resistance"
+        },
+        {
+          "id": "affliction_cold_resistance",
+          "name": "Cold Resistance",
+          "stats": {
+            "base_cold_damage_resistance_%": 15
+          },
+          "stat_text": [
+            "+15% to Cold Resistance"
+          ],
+          "tag": "affliction_cold_resistance"
+        },
+        {
+          "id": "affliction_lightning_resistance",
+          "name": "Lightning Resistance",
+          "stats": {
+            "base_lightning_damage_resistance_%": 15
+          },
+          "stat_text": [
+            "+15% to Lightning Resistance"
+          ],
+          "tag": "affliction_lightning_resistance"
+        },
+        {
+          "id": "affliction_chaos_resistance",
+          "name": "Chaos Resistance",
+          "stats": {
+            "base_chaos_damage_resistance_%": 12
+          },
+          "stat_text": [
+            "+12% to Chaos Resistance"
+          ],
+          "tag": "affliction_chaos_resistance"
+        },
+        {
+          "id": "affliction_chance_to_dodge_attacks",
+          "name": "Chance to Suppress Spell Damage",
+          "stats": {
+            "base_spell_suppression_chance_%": 4
+          },
+          "stat_text": [
+            "+4% chance to Suppress Spell Damage"
+          ],
+          "tag": "affliction_chance_to_dodge_attacks"
+        },
+        {
+          "id": "affliction_strength",
+          "name": "Strength",
+          "stats": {
+            "base_strength": 10
+          },
+          "stat_text": [
+            "+10 to Strength"
+          ],
+          "tag": "affliction_strength"
+        },
+        {
+          "id": "affliction_dexterity",
+          "name": "Dexterity",
+          "stats": {
+            "base_dexterity": 10
+          },
+          "stat_text": [
+            "+10 to Dexterity"
+          ],
+          "tag": "affliction_dexterity"
+        },
+        {
+          "id": "affliction_intelligence",
+          "name": "Intelligence",
+          "stats": {
+            "base_intelligence": 10
+          },
+          "stat_text": [
+            "+10 to Intelligence"
+          ],
+          "tag": "affliction_intelligence"
+        },
+        {
+          "id": "affliction_reservation_efficiency_small",
+          "name": "Reservation Efficiency",
+          "stats": {
+            "base_mana_reservation_efficiency_+%": 6
+          },
+          "stat_text": [
+            "6% increased Mana Reservation Efficiency of Skills"
+          ],
+          "tag": "affliction_reservation_efficiency_small"
+        },
+        {
+          "id": "affliction_curse_effect_small",
+          "name": "Curse Effect",
+          "stats": {
+            "curse_effect_+%": 2
+          },
+          "stat_text": [
+            "2% increased Effect of your Curses"
+          ],
+          "tag": "affliction_curse_effect_small"
+        }
+      ],
+      "size": "Small",
+      "small_indices": [
+        0,
+        4,
+        2
+      ],
+      "socket_indices": [
+        4
+      ],
+      "total_indices": 6
+    }
+  },
+  "repoe_notables": [
+    {
+      "id": "affliction_keystone_disciple_of_kitava",
+      "jewel_stat": "local_jewel_expansion_keystone_disciple_of_kitava",
+      "name": "Disciple of Kitava"
+    },
+    {
+      "id": "affliction_keystone_lone_messenger",
+      "jewel_stat": "local_jewel_expansion_keystone_lone_messenger",
+      "name": "Lone Messenger"
+    },
+    {
+      "id": "affliction_keystone_nature's_patience",
+      "jewel_stat": "local_jewel_expansion_keystone_natures_patience",
+      "name": "Nature's Patience"
+    },
+    {
+      "id": "affliction_keystone_secrets_of_suffering",
+      "jewel_stat": "local_jewel_expansion_keystone_secrets_of_suffering",
+      "name": "Secrets of Suffering"
+    },
+    {
+      "id": "affliction_keystone_kineticism",
+      "jewel_stat": "local_jewel_expansion_keystone_kineticism",
+      "name": "Kineticism"
+    },
+    {
+      "id": "affliction_keystone_veteran's_awareness",
+      "jewel_stat": "local_jewel_expansion_keystone_veterans_awareness",
+      "name": "Veteran's Awareness"
+    },
+    {
+      "id": "affliction_keystone_dragon_style",
+      "jewel_stat": "local_jewel_expansion_keystone_hollow_palm_technique",
+      "name": "Hollow Palm Technique"
+    },
+    {
+      "id": "affliction_keystone_pitfighter",
+      "jewel_stat": "local_jewel_expansion_keystone_pitfighter",
+      "name": "Pitfighter"
+    },
+    {
+      "id": "affliction_notable_prodigious_defense",
+      "jewel_stat": "local_affliction_notable_prodigious_defense",
+      "name": "Prodigious Defence"
+    },
+    {
+      "id": "affliction_notable_advance_guard",
+      "jewel_stat": "local_affliction_notable_advance_guard",
+      "name": "Advance Guard"
+    },
+    {
+      "id": "affliction_notable_gladiatorial_combat",
+      "jewel_stat": "local_affliction_notable_gladiatorial_combat",
+      "name": "Gladiatorial Combat"
+    },
+    {
+      "id": "affliction_notable_strike_leader",
+      "jewel_stat": "local_affliction_notable_strike_leader",
+      "name": "Strike Leader"
+    },
+    {
+      "id": "affliction_notable_powerful_ward",
+      "jewel_stat": "local_affliction_notable_powerful_ward",
+      "name": "Powerful Ward"
+    },
+    {
+      "id": "affliction_notable_enduring_ward",
+      "jewel_stat": "local_affliction_notable_enduring_ward",
+      "name": "Enduring Ward"
+    },
+    {
+      "id": "affliction_notable_gladiator's_fortitude",
+      "jewel_stat": "local_affliction_notable_gladiators_fortitude",
+      "name": "Gladiator's Fortitude"
+    },
+    {
+      "id": "affliction_notable_precise_retaliation",
+      "jewel_stat": "local_affliction_notable_precise_retaliation",
+      "name": "Precise Retaliation"
+    },
+    {
+      "id": "affliction_notable_veteran_defender",
+      "jewel_stat": "local_affliction_notable_veteran_defender",
+      "name": "Veteran Defender"
+    },
+    {
+      "id": "affliction_notable_iron_breaker",
+      "jewel_stat": "local_affliction_notable_iron_breaker",
+      "name": "Iron Breaker"
+    },
+    {
+      "id": "affliction_notable_deep_cuts",
+      "jewel_stat": "local_affliction_notable_deep_cuts",
+      "name": "Deep Cuts"
+    },
+    {
+      "id": "affliction_notable_master_the_fundamentals",
+      "jewel_stat": "local_affliction_notable_master_the_fundamentals",
+      "name": "Master the Fundamentals"
+    },
+    {
+      "id": "affliction_notable_force_multiplier",
+      "jewel_stat": "local_affliction_notable_force_multiplier",
+      "name": "Force Multiplier"
+    },
+    {
+      "id": "affliction_notable_furious_assault",
+      "jewel_stat": "local_affliction_notable_furious_assault",
+      "name": "Furious Assault"
+    },
+    {
+      "id": "affliction_notable_vicious_skewering",
+      "jewel_stat": "local_affliction_notable_vicious_skewering",
+      "name": "Vicious Skewering"
+    },
+    {
+      "id": "affliction_notable_grim_oath",
+      "jewel_stat": "local_affliction_notable_grim_oath",
+      "name": "Grim Oath"
+    },
+    {
+      "id": "affliction_notable_battle-hardened",
+      "jewel_stat": "local_affliction_notable_battle_hardened",
+      "name": "Battle-Hardened"
+    },
+    {
+      "id": "affliction_notable_replenishing_presence",
+      "jewel_stat": "local_affliction_notable_replenishing_presence",
+      "name": "Replenishing Presence"
+    },
+    {
+      "id": "affliction_notable_master_of_command",
+      "jewel_stat": "local_affliction_notable_master_of_command",
+      "name": "Master of Command"
+    },
+    {
+      "id": "affliction_notable_first_among_equals",
+      "jewel_stat": "local_affliction_notable_first_among_equals",
+      "name": "Spiteful Presence"
+    },
+    {
+      "id": "affliction_notable_purposeful_harbinger",
+      "jewel_stat": "local_affliction_notable_purposeful_harbinger",
+      "name": "Purposeful Harbinger"
+    },
+    {
+      "id": "affliction_notable_precise_commander",
+      "jewel_stat": "local_affliction_notable_precise_commander",
+      "name": "Destructive Aspect"
+    },
+    {
+      "id": "affliction_notable_pure_commander",
+      "jewel_stat": "local_affliction_notable_pure_commander",
+      "name": "Electric Presence"
+    },
+    {
+      "id": "affliction_notable_stalwart_commander",
+      "jewel_stat": "local_affliction_notable_stalwart_commander",
+      "name": "Volatile Presence"
+    },
+    {
+      "id": "affliction_notable_vengeful_commander",
+      "jewel_stat": "local_affliction_notable_vengeful_commander",
+      "name": "Righteous Path"
+    },
+    {
+      "id": "affliction_notable_skullbreaker",
+      "jewel_stat": "local_affliction_notable_skullbreaker",
+      "name": "Skullbreaker"
+    },
+    {
+      "id": "affliction_notable_pressure_points",
+      "jewel_stat": "local_affliction_notable_pressure_points",
+      "name": "Pressure Points"
+    },
+    {
+      "id": "affliction_notable_overwhelming_malice",
+      "jewel_stat": "local_affliction_notable_overwhelming_malice",
+      "name": "Overwhelming Malice"
+    },
+    {
+      "id": "affliction_notable_magnifier",
+      "jewel_stat": "local_affliction_notable_magnifier",
+      "name": "Magnifier"
+    },
+    {
+      "id": "affliction_notable_savage_response",
+      "jewel_stat": "local_affliction_notable_savage_response",
+      "name": "Savage Response"
+    },
+    {
+      "id": "affliction_notable_eye_of_the_storm",
+      "jewel_stat": "local_affliction_notable_eye_of_the_storm",
+      "name": "Eye of the Storm"
+    },
+    {
+      "id": "affliction_notable_basics_of_pain_",
+      "jewel_stat": "local_affliction_notable_basics_of_pain",
+      "name": "Basics of Pain"
+    },
+    {
+      "id": "affliction_notable_quick_getaway",
+      "jewel_stat": "local_affliction_notable_quick_getaway",
+      "name": "Quick Getaway"
+    },
+    {
+      "id": "affliction_notable_assert_dominance",
+      "jewel_stat": "local_affliction_notable_assert_dominance",
+      "name": "Assert Dominance"
+    },
+    {
+      "id": "affliction_notable_vast_power",
+      "jewel_stat": "local_affliction_notable_vast_power",
+      "name": "Vast Power"
+    },
+    {
+      "id": "affliction_notable_powerful_assault",
+      "jewel_stat": "local_affliction_notable_powerful_assault",
+      "name": "Powerful Assault"
+    },
+    {
+      "id": "affliction_notable_intensity",
+      "jewel_stat": "local_affliction_notable_intensity",
+      "name": "Intensity"
+    },
+    {
+      "id": "affliction_notable_titanic_swings",
+      "jewel_stat": "local_affliction_notable_titanic_swings",
+      "name": "Titanic Swings"
+    },
+    {
+      "id": "affliction_notable_towering_threat",
+      "jewel_stat": "local_affliction_notable_towering_threat",
+      "name": "Towering Threat"
+    },
+    {
+      "id": "affliction_notable_ancestral_echo",
+      "jewel_stat": "local_affliction_notable_ancestral_echo",
+      "name": "Ancestral Echo"
+    },
+    {
+      "id": "affliction_notable_ancestral_reach",
+      "jewel_stat": "local_affliction_notable_ancestral_reach",
+      "name": "Ancestral Reach"
+    },
+    {
+      "id": "affliction_notable_ancestral_might",
+      "jewel_stat": "local_affliction_notable_ancestral_might",
+      "name": "Ancestral Might"
+    },
+    {
+      "id": "affliction_notable_ancestral_preservation",
+      "jewel_stat": "local_affliction_notable_ancestral_preservation",
+      "name": "Ancestral Preservation"
+    },
+    {
+      "id": "affliction_notable_snaring_spirits",
+      "jewel_stat": "local_affliction_notable_snaring_spirits",
+      "name": "Snaring Spirits"
+    },
+    {
+      "id": "affliction_notable_sleepless_sentries",
+      "jewel_stat": "local_affliction_notable_sleepless_sentries",
+      "name": "Sleepless Sentries"
+    },
+    {
+      "id": "affliction_notable_ancestral_guidance",
+      "jewel_stat": "local_affliction_notable_ancestral_guidance",
+      "name": "Ancestral Guidance"
+    },
+    {
+      "id": "affliction_notable_ancestral_inspiration",
+      "jewel_stat": "local_affliction_notable_ancestral_inspiration",
+      "name": "Ancestral Inspiration"
+    },
+    {
+      "id": "affliction_notable_vital_focus",
+      "jewel_stat": "local_affliction_notable_vital_focus",
+      "name": "Vital Focus"
+    },
+    {
+      "id": "affliction_notable_rapid_infusion",
+      "jewel_stat": "local_affliction_notable_rapid_infusion",
+      "name": "Unrestrained Focus"
+    },
+    {
+      "id": "affliction_notable_unwavering_focus",
+      "jewel_stat": "local_affliction_notable_unwavering_focus",
+      "name": "Unwavering Focus"
+    },
+    {
+      "id": "affliction_notable_enduring_focus",
+      "jewel_stat": "local_affliction_notable_enduring_focus",
+      "name": "Enduring Focus"
+    },
+    {
+      "id": "affliction_notable_precise_focus",
+      "jewel_stat": "local_affliction_notable_precise_focus",
+      "name": "Precise Focus"
+    },
+    {
+      "id": "affliction_notable_stoic_focus",
+      "jewel_stat": "local_affliction_notable_stoic_focus",
+      "name": "Stoic Focus"
+    },
+    {
+      "id": "affliction_notable_hex_breaker",
+      "jewel_stat": "local_affliction_notable_hex_breaker",
+      "name": "Hex Breaker"
+    },
+    {
+      "id": "affliction_notable_arcane_adept",
+      "jewel_stat": "local_affliction_notable_arcane_focus",
+      "name": "Arcane Adept"
+    },
+    {
+      "id": "affliction_notable_distilled_perfection",
+      "jewel_stat": "local_affliction_notable_distilled_perfection",
+      "name": "Distilled Perfection"
+    },
+    {
+      "id": "affliction_notable_spiked_concoction",
+      "jewel_stat": "local_affliction_notable_spiked_concoction",
+      "name": "Spiked Concoction"
+    },
+    {
+      "id": "affliction_notable_fasting",
+      "jewel_stat": "local_affliction_notable_fasting",
+      "name": "Fasting"
+    },
+    {
+      "id": "affliction_notable_mender's_wellspring",
+      "jewel_stat": "local_affliction_notable_menders_wellspring",
+      "name": "Mender's Wellspring"
+    },
+    {
+      "id": "affliction_notable_special_reserve",
+      "jewel_stat": "local_affliction_notable_special_reserve",
+      "name": "Special Reserve"
+    },
+    {
+      "id": "affliction_notable_numbing_elixir",
+      "jewel_stat": "local_affliction_notable_numbing_elixir",
+      "name": "Numbing Elixir"
+    },
+    {
+      "id": "affliction_notable_mob_mentality",
+      "jewel_stat": "local_affliction_notable_mob_mentality",
+      "name": "Mob Mentality"
+    },
+    {
+      "id": "affliction_notable_cry_wolf",
+      "jewel_stat": "local_affliction_notable_cry_wolf",
+      "name": "Cry Wolf"
+    },
+    {
+      "id": "affliction_notable_haunting_shout",
+      "jewel_stat": "local_affliction_notable_haunting_shout",
+      "name": "Haunting Shout"
+    },
+    {
+      "id": "affliction_notable_lead_by_example",
+      "jewel_stat": "local_affliction_notable_lead_by_example",
+      "name": "Lead By Example"
+    },
+    {
+      "id": "affliction_notable_provocateur_",
+      "jewel_stat": "local_affliction_notable_provocateur",
+      "name": "Provocateur"
+    },
+    {
+      "id": "affliction_notable_warning_call",
+      "jewel_stat": "local_affliction_notable_warning_call",
+      "name": "Warning Call"
+    },
+    {
+      "id": "affliction_notable_rattling_bellow",
+      "jewel_stat": "local_affliction_notable_rattling_bellow",
+      "name": "Rattling Bellow"
+    },
+    {
+      "id": "affliction_notable_bloodscent",
+      "jewel_stat": "local_affliction_notable_bloodscent",
+      "name": "Bloodscent"
+    },
+    {
+      "id": "affliction_notable_run_through",
+      "jewel_stat": "local_affliction_notable_run_through",
+      "name": "Run Through"
+    },
+    {
+      "id": "affliction_notable_wound_aggravation",
+      "jewel_stat": "local_affliction_notable_wound_aggravation",
+      "name": "Wound Aggravation"
+    },
+    {
+      "id": "affliction_notable_overlord",
+      "jewel_stat": "local_affliction_notable_overlord",
+      "name": "Overlord"
+    },
+    {
+      "id": "affliction_notable_expansive_might",
+      "jewel_stat": "local_affliction_notable_expansive_might",
+      "name": "Expansive Might"
+    },
+    {
+      "id": "affliction_notable_weight_advantage",
+      "jewel_stat": "local_affliction_notable_weight_advantage",
+      "name": "Weight Advantage"
+    },
+    {
+      "id": "affliction_notable_wind-up",
+      "jewel_stat": "local_affliction_notable_wind_up",
+      "name": "Wind-up"
+    },
+    {
+      "id": "affliction_notable_fan_of_blades",
+      "jewel_stat": "local_affliction_notable_fan_of_blades",
+      "name": "Fan of Blades"
+    },
+    {
+      "id": "affliction_notable_disease_vector",
+      "jewel_stat": "local_affliction_notable_disease_vector",
+      "name": "Disease Vector"
+    },
+    {
+      "id": "affliction_notable_arcing_shot",
+      "jewel_stat": "local_affliction_notable_arcing_shot",
+      "name": "Arcing Shot"
+    },
+    {
+      "id": "affliction_notable_tempered_arrowheads",
+      "jewel_stat": "local_affliction_notable_tempered_arrowheads",
+      "name": "Tempered Arrowheads"
+    },
+    {
+      "id": "affliction_notable_broadside",
+      "jewel_stat": "local_affliction_notable_broadside",
+      "name": "Broadside"
+    },
+    {
+      "id": "affliction_notable_explosive_force_",
+      "jewel_stat": "local_affliction_notable_explosive_force",
+      "name": "Explosive Force"
+    },
+    {
+      "id": "affliction_notable_opportunistic_fusilade",
+      "jewel_stat": "local_affliction_notable_opportunistic_fusilade",
+      "name": "Opportunistic Fusilade"
+    },
+    {
+      "id": "affliction_notable_storm's_hand",
+      "jewel_stat": "local_affliction_notable_storms_hand",
+      "name": "Storm's Hand"
+    },
+    {
+      "id": "affliction_notable_battlefield_dominator",
+      "jewel_stat": "local_affliction_notable_battlefield_dominator",
+      "name": "Battlefield Dominator"
+    },
+    {
+      "id": "affliction_notable_martial_mastery",
+      "jewel_stat": "local_affliction_notable_martial_mastery",
+      "name": "Martial Mastery"
+    },
+    {
+      "id": "affliction_notable_surefooted_striker",
+      "jewel_stat": "local_affliction_notable_surefooted_striker",
+      "name": "Surefooted Striker"
+    },
+    {
+      "id": "affliction_notable_graceful_execution",
+      "jewel_stat": "local_affliction_notable_graceful_execution",
+      "name": "Graceful Execution"
+    },
+    {
+      "id": "affliction_notable_brutal_infamy",
+      "jewel_stat": "local_affliction_notable_brutal_infamy",
+      "name": "Brutal Infamy"
+    },
+    {
+      "id": "affliction_notable_fearsome_warrior",
+      "jewel_stat": "local_affliction_notable_fearsome_warrior",
+      "name": "Fearsome Warrior"
+    },
+    {
+      "id": "affliction_notable_combat_rhythm",
+      "jewel_stat": "local_affliction_notable_combat_rhythm",
+      "name": "Combat Rhythm"
+    },
+    {
+      "id": "affliction_notable_hit_and_run",
+      "jewel_stat": "local_affliction_notable_hit_and_run",
+      "name": "Hit and Run"
+    },
+    {
+      "id": "affliction_notable_insatiable_killer",
+      "jewel_stat": "local_affliction_notable_insatiable_killer",
+      "name": "Insatiable Killer"
+    },
+    {
+      "id": "affliction_notable_mage_bane",
+      "jewel_stat": "local_affliction_notable_mage_bane",
+      "name": "Mage Bane"
+    },
+    {
+      "id": "affliction_notable_martial_momentum",
+      "jewel_stat": "local_affliction_notable_martial_momentum",
+      "name": "Martial Momentum"
+    },
+    {
+      "id": "affliction_notable_deadly_repartee",
+      "jewel_stat": "local_affliction_notable_deadly_repartee",
+      "name": "Deadly Repartee"
+    },
+    {
+      "id": "affliction_notable_quick_and_deadly",
+      "jewel_stat": "local_affliction_notable_quick_and_deadly",
+      "name": "Quick and Deadly"
+    },
+    {
+      "id": "affliction_notable_smite_the_weak",
+      "jewel_stat": "local_affliction_notable_smite_the_weak",
+      "name": "Smite the Weak"
+    },
+    {
+      "id": "affliction_notable_heavy_hitter",
+      "jewel_stat": "local_affliction_notable_heavy_hitter",
+      "name": "Heavy Hitter"
+    },
+    {
+      "id": "affliction_notable_martial_prowess",
+      "jewel_stat": "local_affliction_notable_martial_prowess",
+      "name": "Martial Prowess"
+    },
+    {
+      "id": "affliction_notable_calamitous",
+      "jewel_stat": "local_affliction_notable_calamitous",
+      "name": "Calamitous"
+    },
+    {
+      "id": "affliction_notable_devastator",
+      "jewel_stat": "local_affliction_notable_devastator",
+      "name": "Devastator"
+    },
+    {
+      "id": "affliction_notable_fuel_the_fight",
+      "jewel_stat": "local_affliction_notable_fuel_the_fight",
+      "name": "Fuel the Fight"
+    },
+    {
+      "id": "affliction_notable_drive_the_destruction",
+      "jewel_stat": "local_affliction_notable_drive_the_destruction",
+      "name": "Drive the Destruction"
+    },
+    {
+      "id": "affliction_notable_feed_the_fury",
+      "jewel_stat": "local_affliction_notable_feed_the_fury",
+      "name": "Feed the Fury"
+    },
+    {
+      "id": "affliction_notable_seal_mender",
+      "jewel_stat": "local_affliction_notable_seal_mender",
+      "name": "Seal Mender"
+    },
+    {
+      "id": "affliction_notable_conjured_wall",
+      "jewel_stat": "local_affliction_notable_conjured_wall",
+      "name": "Conjured Wall"
+    },
+    {
+      "id": "affliction_notable_arcane_heroism",
+      "jewel_stat": "local_affliction_notable_arcane_heroism",
+      "name": "Arcane Heroism"
+    },
+    {
+      "id": "affliction_notable_practiced_caster",
+      "jewel_stat": "local_affliction_notable_practiced_caster",
+      "name": "Practiced Caster"
+    },
+    {
+      "id": "affliction_notable_burden_projection",
+      "jewel_stat": "local_affliction_notable_burden_projection",
+      "name": "Burden Projection"
+    },
+    {
+      "id": "affliction_notable_thaumophage",
+      "jewel_stat": "local_affliction_notable_thaumophage",
+      "name": "Thaumophage"
+    },
+    {
+      "id": "affliction_notable_essence_rush",
+      "jewel_stat": "local_affliction_notable_essence_rush",
+      "name": "Essence Rush"
+    },
+    {
+      "id": "affliction_notable_sap_psyche",
+      "jewel_stat": "local_affliction_notable_sap_psyche",
+      "name": "Sap Psyche"
+    },
+    {
+      "id": "affliction_notable_sadist",
+      "jewel_stat": "local_affliction_notable_sadist",
+      "name": "Sadist"
+    },
+    {
+      "id": "affliction_notable_corrosive_elements",
+      "jewel_stat": "local_affliction_notable_corrosive_elements",
+      "name": "Corrosive Elements"
+    },
+    {
+      "id": "affliction_notable_doryani's_lesson",
+      "jewel_stat": "local_affliction_notable_doryanis_lesson",
+      "name": "Doryani's Lesson"
+    },
+    {
+      "id": "affliction_notable_disorienting_display",
+      "jewel_stat": "local_affliction_notable_disorienting_display",
+      "name": "Disorienting Display"
+    },
+    {
+      "id": "affliction_notable_prismatic_heart",
+      "jewel_stat": "local_affliction_notable_prismatic_heart",
+      "name": "Prismatic Heart"
+    },
+    {
+      "id": "affliction_notable_widespread_destruction",
+      "jewel_stat": "local_affliction_notable_widespread_destruction",
+      "name": "Widespread Destruction"
+    },
+    {
+      "id": "affliction_notable_master_of_fire",
+      "jewel_stat": "local_affliction_notable_master_of_fire",
+      "name": "Master of Fire"
+    },
+    {
+      "id": "affliction_notable_smoking_remains",
+      "jewel_stat": "local_affliction_notable_smoking_remains",
+      "name": "Smoking Remains"
+    },
+    {
+      "id": "affliction_notable_cremator",
+      "jewel_stat": "local_affliction_notable_cremator",
+      "name": "Cremator"
+    },
+    {
+      "id": "affliction_notable_snowstorm",
+      "jewel_stat": "local_affliction_notable_snowstorm",
+      "name": "Snowstorm"
+    },
+    {
+      "id": "affliction_notable_storm_drinker",
+      "jewel_stat": "local_affliction_notable_storm_drinker",
+      "name": "Storm Drinker"
+    },
+    {
+      "id": "affliction_notable_paralysis",
+      "jewel_stat": "local_affliction_notable_paralysis",
+      "name": "Paralysis"
+    },
+    {
+      "id": "affliction_notable_supercharge",
+      "jewel_stat": "local_affliction_notable_supercharge",
+      "name": "Supercharge"
+    },
+    {
+      "id": "affliction_notable_blanketed_snow",
+      "jewel_stat": "local_affliction_notable_blanketed_snow",
+      "name": "Blanketed Snow"
+    },
+    {
+      "id": "affliction_notable_cold_to_the_core",
+      "jewel_stat": "local_affliction_notable_cold_to_the_core",
+      "name": "Cold to the Core"
+    },
+    {
+      "id": "affliction_notable_cold-blooded_killer",
+      "jewel_stat": "local_affliction_notable_cold_blooded_killer",
+      "name": "Cold-Blooded Killer"
+    },
+    {
+      "id": "affliction_notable_touch_of_cruelty",
+      "jewel_stat": "local_affliction_notable_touch_of_cruelty",
+      "name": "Touch of Cruelty"
+    },
+    {
+      "id": "affliction_notable_unwaveringly_evil",
+      "jewel_stat": "local_affliction_notable_unwaveringly_evil",
+      "name": "Unwaveringly Evil"
+    },
+    {
+      "id": "affliction_notable_unspeakable_gifts",
+      "jewel_stat": "local_affliction_notable_unspeakable_gifts",
+      "name": "Unspeakable Gifts"
+    },
+    {
+      "id": "affliction_notable_dark_ideation",
+      "jewel_stat": "local_affliction_notable_dark_ideation",
+      "name": "Dark Ideation"
+    },
+    {
+      "id": "affliction_notable_unholy_grace",
+      "jewel_stat": "local_affliction_notable_unholy_grace",
+      "name": "Unholy Grace"
+    },
+    {
+      "id": "affliction_notable_wicked_pall",
+      "jewel_stat": "local_affliction_notable_wicked_pall",
+      "name": "Wicked Pall"
+    },
+    {
+      "id": "affliction_notable_renewal",
+      "jewel_stat": "local_affliction_notable_renewal",
+      "name": "Renewal"
+    },
+    {
+      "id": "affliction_notable_raze_and_pillage",
+      "jewel_stat": "local_affliction_notable_raze_and_pillage",
+      "name": "Raze and Pillage"
+    },
+    {
+      "id": "affliction_notable_rotten_claws",
+      "jewel_stat": "local_affliction_notable_rotten_claws",
+      "name": "Rotten Claws"
+    },
+    {
+      "id": "affliction_notable_call_to_the_slaughter",
+      "jewel_stat": "local_affliction_notable_call_to_the_slaughter",
+      "name": "Call to the Slaughter"
+    },
+    {
+      "id": "affliction_notable_skeletal_atrophy",
+      "jewel_stat": "local_affliction_notable_skeletal_atrophy",
+      "name": "Skeletal Atrophy"
+    },
+    {
+      "id": "affliction_notable_hulking_corpses",
+      "jewel_stat": "local_affliction_notable_hulking_corpses",
+      "name": "Hulking Corpses"
+    },
+    {
+      "id": "affliction_notable_vicious_bite",
+      "jewel_stat": "local_affliction_notable_vicious_bite",
+      "name": "Vicious Bite"
+    },
+    {
+      "id": "affliction_notable_primordial_bond",
+      "jewel_stat": "local_affliction_notable_primordial_bond",
+      "name": "Primordial Bond"
+    },
+    {
+      "id": "affliction_notable_blowback",
+      "jewel_stat": "local_affliction_notable_blowback",
+      "name": "Blowback"
+    },
+    {
+      "id": "affliction_notable_fan_the_flames",
+      "jewel_stat": "local_affliction_notable_fan_the_flames",
+      "name": "Fan the Flames"
+    },
+    {
+      "id": "affliction_notable_cooked_alive",
+      "jewel_stat": "local_affliction_notable_cooked_alive",
+      "name": "Cooked Alive"
+    },
+    {
+      "id": "affliction_notable_burning_bright",
+      "jewel_stat": "local_affliction_notable_burning_bright",
+      "name": "Burning Bright"
+    },
+    {
+      "id": "affliction_notable_wrapped_in_flame",
+      "jewel_stat": "local_affliction_notable_wrapped_in_flame",
+      "name": "Wrapped in Flame"
+    },
+    {
+      "id": "affliction_notable_vivid_hues",
+      "jewel_stat": "local_affliction_notable_vivid_hues",
+      "name": "Vivid Hues"
+    },
+    {
+      "id": "affliction_notable_rend",
+      "jewel_stat": "local_affliction_notable_rend",
+      "name": "Rend"
+    },
+    {
+      "id": "affliction_notable_disorienting_wounds",
+      "jewel_stat": "local_affliction_notable_disorienting_wounds",
+      "name": "Disorienting Wounds"
+    },
+    {
+      "id": "affliction_notable_compound_injury",
+      "jewel_stat": "local_affliction_notable_compound_injury",
+      "name": "Compound Injury"
+    },
+    {
+      "id": "affliction_notable_blood_artist",
+      "jewel_stat": "local_affliction_notable_blood_artist",
+      "name": "Blood Artist"
+    },
+    {
+      "id": "affliction_notable_phlebotomist",
+      "jewel_stat": "local_affliction_notable_phlebotomist",
+      "name": "Phlebotomist"
+    },
+    {
+      "id": "affliction_notable_septic_spells",
+      "jewel_stat": "local_affliction_notable_septic_spells",
+      "name": "Septic Spells"
+    },
+    {
+      "id": "affliction_notable_low_tolerance",
+      "jewel_stat": "local_affliction_notable_low_tolerance",
+      "name": "Low Tolerance"
+    },
+    {
+      "id": "affliction_notable_steady_torment",
+      "jewel_stat": "local_affliction_notable_steady_torment",
+      "name": "Steady Torment"
+    },
+    {
+      "id": "affliction_notable_eternal_suffering_",
+      "jewel_stat": "local_affliction_notable_eternal_suffering",
+      "name": "Eternal Suffering"
+    },
+    {
+      "id": "affliction_notable_eldritch_inspiration",
+      "jewel_stat": "local_affliction_notable_eldritch_inspiration",
+      "name": "Eldritch Inspiration"
+    },
+    {
+      "id": "affliction_notable_wasting_affliction",
+      "jewel_stat": "local_affliction_notable_wasting_affliction",
+      "name": "Wasting Affliction"
+    },
+    {
+      "id": "affliction_notable_haemorrhage",
+      "jewel_stat": "local_affliction_notable_haemorrhage",
+      "name": "Haemorrhage"
+    },
+    {
+      "id": "affliction_notable_flow_of_life",
+      "jewel_stat": "local_affliction_notable_flow_of_life",
+      "name": "Flow of Life"
+    },
+    {
+      "id": "affliction_notable_exposure_therapy",
+      "jewel_stat": "local_affliction_notable_exposure_therapy",
+      "name": "Exposure Therapy"
+    },
+    {
+      "id": "affliction_notable_brush_with_death",
+      "jewel_stat": "local_affliction_notable_brush_with_death",
+      "name": "Brush with Death"
+    },
+    {
+      "id": "affliction_notable_vile_reinvigoration",
+      "jewel_stat": "local_affliction_notable_vile_reinvigoration",
+      "name": "Vile Reinvigoration"
+    },
+    {
+      "id": "affliction_notable_circling_oblivion",
+      "jewel_stat": "local_affliction_notable_circling_oblivion",
+      "name": "Circling Oblivion"
+    },
+    {
+      "id": "affliction_notable_brewed_for_potency_",
+      "jewel_stat": "local_affliction_notable_brewed_for_potency",
+      "name": "Brewed for Potency"
+    },
+    {
+      "id": "affliction_notable_astonishing_affliction",
+      "jewel_stat": "local_affliction_notable_astonishing_affliction",
+      "name": "Astonishing Affliction"
+    },
+    {
+      "id": "affliction_notable_cold_conduction",
+      "jewel_stat": "local_affliction_notable_cold_conduction",
+      "name": "Cold Conduction"
+    },
+    {
+      "id": "affliction_notable_inspired_oppression",
+      "jewel_stat": "local_affliction_notable_inspired_oppression",
+      "name": "Inspired Oppression"
+    },
+    {
+      "id": "affliction_notable_chilling_presence",
+      "jewel_stat": "local_affliction_notable_chilling_presence",
+      "name": "Chilling Presence"
+    },
+    {
+      "id": "affliction_notable_deep_chill",
+      "jewel_stat": "local_affliction_notable_deep_chill",
+      "name": "Deep Chill"
+    },
+    {
+      "id": "affliction_notable_blast-freeze",
+      "jewel_stat": "local_affliction_notable_blast_freeze",
+      "name": "Blast-Freeze"
+    },
+    {
+      "id": "affliction_notable_thunderstruck",
+      "jewel_stat": "local_affliction_notable_thunderstruck",
+      "name": "Thunderstruck"
+    },
+    {
+      "id": "affliction_notable_stormrider",
+      "jewel_stat": "local_affliction_notable_stormrider",
+      "name": "Stormrider"
+    },
+    {
+      "id": "affliction_notable_overshock",
+      "jewel_stat": "local_affliction_notable_overshock",
+      "name": "Overshock"
+    },
+    {
+      "id": "affliction_notable_evil_eye",
+      "jewel_stat": "local_affliction_notable_evil_eye",
+      "name": "Evil Eye"
+    },
+    {
+      "id": "affliction_notable_whispers_of_death",
+      "jewel_stat": "local_affliction_notable_whispers_of_death",
+      "name": "Evil Eye"
+    },
+    {
+      "id": "affliction_notable_wardbreaker",
+      "jewel_stat": "local_affliction_notable_wardbreaker",
+      "name": "Forbidden Words"
+    },
+    {
+      "id": "affliction_notable_dark_discourse",
+      "jewel_stat": "local_affliction_notable_dark_discourse",
+      "name": "Doedre's Spite"
+    },
+    {
+      "id": "affliction_notable_victim_maker",
+      "jewel_stat": "local_affliction_notable_victim_maker",
+      "name": "Victim Maker"
+    },
+    {
+      "id": "affliction_notable_master_of_fear",
+      "jewel_stat": "local_affliction_notable_master_of_fear",
+      "name": "Master of Fear"
+    },
+    {
+      "id": "affliction_notable_wish_for_death",
+      "jewel_stat": "local_affliction_notable_wish_for_death",
+      "name": "Wish for Death"
+    },
+    {
+      "id": "affliction_notable_heraldry",
+      "jewel_stat": "local_affliction_notable_heraldry",
+      "name": "Heraldry"
+    },
+    {
+      "id": "affliction_notable_endbringer",
+      "jewel_stat": "local_affliction_notable_endbringer",
+      "name": "Endbringer"
+    },
+    {
+      "id": "affliction_notable_cult-leader",
+      "jewel_stat": "local_affliction_notable_cult_leader",
+      "name": "Cult-Leader"
+    },
+    {
+      "id": "affliction_notable_empowered_envoy",
+      "jewel_stat": "local_affliction_notable_empowered_envoy",
+      "name": "Empowered Envoy"
+    },
+    {
+      "id": "affliction_notable_dark_messenger",
+      "jewel_stat": "local_affliction_notable_dark_messenger",
+      "name": "Dark Messenger"
+    },
+    {
+      "id": "affliction_notable_agent_of_destruction",
+      "jewel_stat": "local_affliction_notable_agent_of_destruction",
+      "name": "Agent of Destruction"
+    },
+    {
+      "id": "affliction_notable_lasting_impression",
+      "jewel_stat": "local_affliction_notable_lasting_impression",
+      "name": "Lasting Impression"
+    },
+    {
+      "id": "affliction_notable_self-fulfilling_prophecy",
+      "jewel_stat": "local_affliction_notable_self_fulfilling_prophecy",
+      "name": "Self-Fulfilling Prophecy"
+    },
+    {
+      "id": "affliction_notable_invigorating_portents",
+      "jewel_stat": "local_affliction_notable_invigorating_portents",
+      "name": "Invigorating Portents"
+    },
+    {
+      "id": "affliction_notable_pure_agony",
+      "jewel_stat": "local_affliction_notable_pure_agony",
+      "name": "Pure Agony"
+    },
+    {
+      "id": "affliction_notable_disciples",
+      "jewel_stat": "local_affliction_notable_disciples",
+      "name": "Disciples"
+    },
+    {
+      "id": "affliction_notable_dread_march",
+      "jewel_stat": "local_affliction_notable_dread_march",
+      "name": "Dread March"
+    },
+    {
+      "id": "affliction_notable_blessed_rebirth",
+      "jewel_stat": "local_affliction_notable_blessed_rebirth",
+      "name": "Blessed Rebirth"
+    },
+    {
+      "id": "affliction_notable_life_from_death",
+      "jewel_stat": "local_affliction_notable_life_from_death",
+      "name": "Life from Death"
+    },
+    {
+      "id": "affliction_notable_feasting_fiends",
+      "jewel_stat": "local_affliction_notable_feasting_fiends",
+      "name": "Feasting Fiends"
+    },
+    {
+      "id": "affliction_notable_bodyguards",
+      "jewel_stat": "local_affliction_notable_bodyguards",
+      "name": "Bodyguards"
+    },
+    {
+      "id": "affliction_notable_follow-through",
+      "jewel_stat": "local_affliction_notable_follow_through",
+      "name": "Follow-Through"
+    },
+    {
+      "id": "affliction_notable_streamlined",
+      "jewel_stat": "local_affliction_notable_streamlined",
+      "name": "Streamlined"
+    },
+    {
+      "id": "affliction_notable_shrieking_bolts",
+      "jewel_stat": "local_affliction_notable_shrieking_bolts",
+      "name": "Shrieking Bolts"
+    },
+    {
+      "id": "affliction_notable_eye_to_eye",
+      "jewel_stat": "local_affliction_notable_eye_to_eye",
+      "name": "Eye to Eye"
+    },
+    {
+      "id": "affliction_notable_repeater",
+      "jewel_stat": "local_affliction_notable_repeater",
+      "name": "Repeater"
+    },
+    {
+      "id": "affliction_notable_aerodynamics",
+      "jewel_stat": "local_affliction_notable_aerodynamics",
+      "name": "Aerodynamics"
+    },
+    {
+      "id": "affliction_notable_chip_away_",
+      "jewel_stat": "local_affliction_notable_chip_away",
+      "name": "Chip Away"
+    },
+    {
+      "id": "affliction_notable_seeker_runes",
+      "jewel_stat": "local_affliction_notable_seeker_runes",
+      "name": "Seeker Runes"
+    },
+    {
+      "id": "affliction_notable_remarkable",
+      "jewel_stat": "local_affliction_notable_remarkable",
+      "name": "Remarkable"
+    },
+    {
+      "id": "affliction_notable_brand_loyalty",
+      "jewel_stat": "local_affliction_notable_brand_loyalty",
+      "name": "Brand Loyalty"
+    },
+    {
+      "id": "affliction_notable_holy_conquest",
+      "jewel_stat": "local_affliction_notable_holy_conquest",
+      "name": "Holy Conquest"
+    },
+    {
+      "id": "affliction_notable_grand_design",
+      "jewel_stat": "local_affliction_notable_grand_design",
+      "name": "Grand Design"
+    },
+    {
+      "id": "affliction_notable_set_and_forget",
+      "jewel_stat": "local_affliction_notable_set_and_forget",
+      "name": "Set and Forget"
+    },
+    {
+      "id": "affliction_notable_expert_sabotage",
+      "jewel_stat": "local_affliction_notable_expert_sabotage",
+      "name": "Expert Sabotage"
+    },
+    {
+      "id": "affliction_notable_guerilla_tactics",
+      "jewel_stat": "local_affliction_notable_guerilla_tactics",
+      "name": "Guerilla Tactics"
+    },
+    {
+      "id": "affliction_notable_expendability",
+      "jewel_stat": "local_affliction_notable_expendability",
+      "name": "Expendability"
+    },
+    {
+      "id": "affliction_notable_arcane_pyrotechnics",
+      "jewel_stat": "local_affliction_notable_arcane_pyrotechnics",
+      "name": "Arcane Pyrotechnics"
+    },
+    {
+      "id": "affliction_notable_surprise_sabotage",
+      "jewel_stat": "local_affliction_notable_surprise_sabotage",
+      "name": "Surprise Sabotage"
+    },
+    {
+      "id": "affliction_notable_careful_handling",
+      "jewel_stat": "local_affliction_notable_careful_handling",
+      "name": "Careful Handling"
+    },
+    {
+      "id": "affliction_notable_peak_vigour",
+      "jewel_stat": "local_affliction_notable_peak_vigour",
+      "name": "Peak Vigour"
+    },
+    {
+      "id": "affliction_notable_fettle",
+      "jewel_stat": "local_affliction_notable_fettle",
+      "name": "Fettle"
+    },
+    {
+      "id": "affliction_notable_feast_of_flesh",
+      "jewel_stat": "local_affliction_notable_feast_of_flesh",
+      "name": "Feast of Flesh"
+    },
+    {
+      "id": "affliction_notable_sublime_sensation",
+      "jewel_stat": "local_affliction_notable_sublime_sensation",
+      "name": "Sublime Sensation"
+    },
+    {
+      "id": "affliction_notable_surging_vitality",
+      "jewel_stat": "local_affliction_notable_surging_vitality",
+      "name": "Surging Vitality"
+    },
+    {
+      "id": "affliction_notable_peace_amidst_chaos",
+      "jewel_stat": "local_affliction_notable_peace_amidst_chaos",
+      "name": "Peace Amidst Chaos"
+    },
+    {
+      "id": "affliction_notable_adrenaline",
+      "jewel_stat": "local_affliction_notable_adrenaline",
+      "name": "Adrenaline"
+    },
+    {
+      "id": "affliction_notable_wall_of_muscle",
+      "jewel_stat": "local_affliction_notable_wall_of_muscle",
+      "name": "Wall of Muscle"
+    },
+    {
+      "id": "affliction_notable_mindfulness",
+      "jewel_stat": "local_affliction_notable_mindfulness",
+      "name": "Mindfulness"
+    },
+    {
+      "id": "affliction_notable_liquid_inspiration",
+      "jewel_stat": "local_affliction_notable_liquid_inspiration",
+      "name": "Liquid Inspiration"
+    },
+    {
+      "id": "affliction_notable_openness",
+      "jewel_stat": "local_affliction_notable_openness",
+      "name": "Openness"
+    },
+    {
+      "id": "affliction_notable_daring_ideas",
+      "jewel_stat": "local_affliction_notable_daring_ideas",
+      "name": "Daring Ideas"
+    },
+    {
+      "id": "affliction_notable_clarity_of_purpose",
+      "jewel_stat": "local_affliction_notable_clarity_of_purpose",
+      "name": "Clarity of Purpose"
+    },
+    {
+      "id": "affliction_notable_scintillating_idea",
+      "jewel_stat": "local_affliction_notable_scintillating_idea",
+      "name": "Scintillating Idea"
+    },
+    {
+      "id": "affliction_notable_holistic_health",
+      "jewel_stat": "local_affliction_notable_holistic_health",
+      "name": "Holistic Health"
+    },
+    {
+      "id": "affliction_notable_genius",
+      "jewel_stat": "local_affliction_notable_genius",
+      "name": "Genius"
+    },
+    {
+      "id": "affliction_notable_improvisor",
+      "jewel_stat": "local_affliction_notable_improvisor",
+      "name": "Improvisor"
+    },
+    {
+      "id": "affliction_notable_stubborn_student",
+      "jewel_stat": "local_affliction_notable_stubborn_student",
+      "name": "Stubborn Student"
+    },
+    {
+      "id": "affliction_notable_savour_the_moment",
+      "jewel_stat": "local_affliction_notable_savour_the_moment",
+      "name": "Savour the Moment"
+    },
+    {
+      "id": "affliction_notable_energy_from_naught",
+      "jewel_stat": "local_affliction_notable_energy_from_naught",
+      "name": "Energy From Naught"
+    },
+    {
+      "id": "affliction_notable_will_shaper",
+      "jewel_stat": "local_affliction_notable_will_shaper",
+      "name": "Will Shaper"
+    },
+    {
+      "id": "affliction_notable_spring_back",
+      "jewel_stat": "local_affliction_notable_spring_back",
+      "name": "Spring Back"
+    },
+    {
+      "id": "affliction_notable_conservation_of_energy",
+      "jewel_stat": "local_affliction_notable_conservation_of_energy",
+      "name": "Conservation of Energy"
+    },
+    {
+      "id": "affliction_notable_heart_of_iron",
+      "jewel_stat": "local_affliction_notable_heart_of_iron",
+      "name": "Heart of Iron"
+    },
+    {
+      "id": "affliction_notable_prismatic_carapace",
+      "jewel_stat": "local_affliction_notable_prismatic_carapace",
+      "name": "Prismatic Carapace"
+    },
+    {
+      "id": "affliction_notable_militarism",
+      "jewel_stat": "local_affliction_notable_militarism",
+      "name": "Militarism"
+    },
+    {
+      "id": "affliction_notable_second_skin",
+      "jewel_stat": "local_affliction_notable_second_skin",
+      "name": "Second Skin"
+    },
+    {
+      "id": "affliction_notable_dragon_hunter",
+      "jewel_stat": "local_affliction_notable_dragon_hunter",
+      "name": "Dragon Hunter"
+    },
+    {
+      "id": "affliction_notable_enduring_composure",
+      "jewel_stat": "local_affliction_notable_enduring_composure",
+      "name": "Enduring Composure"
+    },
+    {
+      "id": "affliction_notable_prismatic_dance",
+      "jewel_stat": "local_affliction_notable_prismatic_dance",
+      "name": "Prismatic Dance"
+    },
+    {
+      "id": "affliction_notable_natural_vigour",
+      "jewel_stat": "local_affliction_notable_natural_vigour",
+      "name": "Natural Vigour"
+    },
+    {
+      "id": "affliction_notable_untouchable",
+      "jewel_stat": "local_affliction_notable_untouchable",
+      "name": "Untouchable"
+    },
+    {
+      "id": "affliction_notable_shifting_shadow",
+      "jewel_stat": "local_affliction_notable_shifting_shadow",
+      "name": "Shifting Shadow"
+    },
+    {
+      "id": "affliction_notable_readiness",
+      "jewel_stat": "local_affliction_notable_readiness",
+      "name": "Readiness"
+    },
+    {
+      "id": "affliction_notable_confident_combatant",
+      "jewel_stat": "local_affliction_notable_confident_combatant",
+      "name": "Confident Combatant"
+    },
+    {
+      "id": "affliction_notable_flexible_sentry",
+      "jewel_stat": "local_affliction_notable_flexible_sentry",
+      "name": "Flexible Sentry"
+    },
+    {
+      "id": "affliction_notable_vicious_guard_",
+      "jewel_stat": "local_affliction_notable_vicious_guard_",
+      "name": "Vicious Guard"
+    },
+    {
+      "id": "affliction_notable_mystical_ward",
+      "jewel_stat": "local_affliction_notable_mystical_ward",
+      "name": "Mystical Ward"
+    },
+    {
+      "id": "affliction_notable_rote_reinforcement",
+      "jewel_stat": "local_affliction_notable_rote_reinforcement",
+      "name": "Rote Reinforcement"
+    },
+    {
+      "id": "affliction_notable_mage_hunter",
+      "jewel_stat": "local_affliction_notable_mage_hunter",
+      "name": "Mage Hunter"
+    },
+    {
+      "id": "affliction_notable_riot_queller",
+      "jewel_stat": "local_affliction_notable_riot_queller",
+      "name": "Riot Queller"
+    },
+    {
+      "id": "affliction_notable_one_with_the_shield",
+      "jewel_stat": "local_affliction_notable_one_with_the_shield",
+      "name": "One with the Shield"
+    },
+    {
+      "id": "affliction_notable_aerialist",
+      "jewel_stat": "local_affliction_notable_aerialist",
+      "name": "Aerialist"
+    },
+    {
+      "id": "affliction_notable_elegant_form",
+      "jewel_stat": "local_affliction_notable_elegant_form",
+      "name": "Elegant Form"
+    },
+    {
+      "id": "affliction_notable_darting_movements",
+      "jewel_stat": "local_affliction_notable_darting_movements",
+      "name": "Darting Movements"
+    },
+    {
+      "id": "affliction_notable_no_witnesses",
+      "jewel_stat": "local_affliction_notable_no_witnesses",
+      "name": "No Witnesses"
+    },
+    {
+      "id": "affliction_notable_molten_one's_mark",
+      "jewel_stat": "local_affliction_notable_molten_ones_mark",
+      "name": "Molten One's Mark"
+    },
+    {
+      "id": "affliction_notable_fire_attunement",
+      "jewel_stat": "local_affliction_notable_fire_attunement",
+      "name": "Fire Attunement"
+    },
+    {
+      "id": "affliction_notable_pure_might",
+      "jewel_stat": "local_affliction_notable_pure_might",
+      "name": "Pure Might"
+    },
+    {
+      "id": "affliction_notable_blacksmith",
+      "jewel_stat": "local_affliction_notable_blacksmith",
+      "name": "Blacksmith"
+    },
+    {
+      "id": "affliction_notable_non-flammable",
+      "jewel_stat": "local_affliction_notable_non_flammable",
+      "name": "Non-Flammable"
+    },
+    {
+      "id": "affliction_notable_winter_prowler",
+      "jewel_stat": "local_affliction_notable_winter_prowler",
+      "name": "Winter Prowler"
+    },
+    {
+      "id": "affliction_notable_hibernator",
+      "jewel_stat": "local_affliction_notable_hibernator",
+      "name": "Hibernator"
+    },
+    {
+      "id": "affliction_notable_pure_guile",
+      "jewel_stat": "local_affliction_notable_pure_guile",
+      "name": "Pure Guile"
+    },
+    {
+      "id": "affliction_notable_alchemist",
+      "jewel_stat": "local_affliction_notable_alchemist",
+      "name": "Alchemist"
+    },
+    {
+      "id": "affliction_notable_antifreeze",
+      "jewel_stat": "local_affliction_notable_antifreeze",
+      "name": "Antifreeze"
+    },
+    {
+      "id": "affliction_notable_wizardry",
+      "jewel_stat": "local_affliction_notable_wizardry",
+      "name": "Wizardry"
+    },
+    {
+      "id": "affliction_notable_capacitor",
+      "jewel_stat": "local_affliction_notable_capacitor",
+      "name": "Capacitor"
+    },
+    {
+      "id": "affliction_notable_pure_aptitude",
+      "jewel_stat": "local_affliction_notable_pure_aptitude",
+      "name": "Pure Aptitude"
+    },
+    {
+      "id": "affliction_notable_sage",
+      "jewel_stat": "local_affliction_notable_sage",
+      "name": "Sage"
+    },
+    {
+      "id": "affliction_notable_insulated",
+      "jewel_stat": "local_affliction_notable_insulated",
+      "name": "Insulated"
+    },
+    {
+      "id": "affliction_notable_born_of_chaos_",
+      "jewel_stat": "local_affliction_notable_born_of_chaos",
+      "name": "Born of Chaos"
+    },
+    {
+      "id": "affliction_notable_antivenom",
+      "jewel_stat": "local_affliction_notable_antivenom",
+      "name": "Antivenom"
+    },
+    {
+      "id": "affliction_notable_rot-resistant",
+      "jewel_stat": "local_affliction_notable_rot_resistant",
+      "name": "Rot-Resistant"
+    },
+    {
+      "id": "affliction_notable_blessed",
+      "jewel_stat": "local_affliction_notable_blessed",
+      "name": "Blessed"
+    },
+    {
+      "id": "affliction_notable_student_of_decay",
+      "jewel_stat": "local_affliction_notable_student_of_decay",
+      "name": "Student of Decay"
+    },
+    {
+      "id": "affliction_notable_flaming_doom",
+      "jewel_stat": "local_affliction_notable_flaming_doom",
+      "name": "Lord of Drought"
+    },
+    {
+      "id": "affliction_notable_frost_breath",
+      "jewel_stat": "local_affliction_notable_frost_breath",
+      "name": "Blizzard Caller"
+    },
+    {
+      "id": "affliction_notable_lightnings_call",
+      "jewel_stat": "local_affliction_notable_lightnings_call",
+      "name": "Tempt the Storm"
+    },
+    {
+      "id": "affliction_notable_depression",
+      "jewel_stat": "local_affliction_notable_depression",
+      "name": "Misery Everlasting"
+    },
+    {
+      "id": "affliction_notable_heavy_trauma",
+      "jewel_stat": "local_affliction_notable_heavy_trauma",
+      "name": "Exploit Weakness"
+    },
+    {
+      "id": "affliction_notable_disciplined_preparation",
+      "jewel_stat": "local_affliction_notable_disciplined_preparation",
+      "name": "Self-Control"
+    },
+    {
+      "id": "affliction_notable_determined_preparation",
+      "jewel_stat": "local_affliction_notable_determined_preparation",
+      "name": "Uncompromising"
+    },
+    {
+      "id": "affliction_notable_graceful_preparation",
+      "jewel_stat": "local_affliction_notable_graceful_preparation",
+      "name": "Sublime Form"
+    },
+    {
+      "id": "affliction_notable_fiery_commander",
+      "jewel_stat": "local_affliction_notable_summer_commander",
+      "name": "Mortifying Aspect"
+    },
+    {
+      "id": "affliction_notable_icy_commander",
+      "jewel_stat": "local_affliction_notable_winter_commander",
+      "name": "Frantic Aspect"
+    },
+    {
+      "id": "affliction_notable_shocking_commander",
+      "jewel_stat": "local_affliction_notable_grounded_commander",
+      "name": "Introspection"
+    },
+    {
+      "id": "affliction_notable_hounds_mark",
+      "jewel_stat": "local_affliction_notable_hounds_mark",
+      "name": "Hound's Mark"
+    },
+    {
+      "id": "affliction_notable_doedres_gluttony",
+      "jewel_stat": "local_affliction_notable_doedres_gluttony",
+      "name": "Doedre's Gluttony"
+    },
+    {
+      "id": "affliction_notable_doedres_apathy",
+      "jewel_stat": "local_affliction_notable_doedres_apathy",
+      "name": "Doedre's Apathy"
+    },
+    {
+      "id": "affliction_notable_master_of_the_maelstrom",
+      "jewel_stat": "local_affliction_notable_master_of_the_maelstrom",
+      "name": "Master of the Maelstrom"
+    },
+    {
+      "id": "affliction_notable_aggressive_defence",
+      "jewel_stat": "local_affliction_notable_aggressive_defence",
+      "name": "Aggressive Defence"
+    },
+    {
+      "id": "affliction_notable_holy_word__",
+      "jewel_stat": "local_affliction_notable_holy_word",
+      "name": "Holy Word"
+    },
+    {
+      "id": "affliction_notable_fiery_aegis_",
+      "jewel_stat": "local_affliction_notable_fiery_aegis",
+      "name": "Fiery Aegis"
+    }
+  ]
+}

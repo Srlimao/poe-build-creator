@@ -1,0 +1,1440 @@
+[
+  {
+    "name": "Hardwood Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear1",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 5,
+      "PhysicalMax": 9
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Seaglass Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 29,
+      "dex": 71,
+      "int": 50
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 29,
+      "PhysicalMax": 53
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Akoyan Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear10Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 78,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "str": 50,
+      "dex": 127,
+      "int": 90
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 39,
+      "PhysicalMax": 72
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sword Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear11",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 29,
+      "dex": 72
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 30,
+      "PhysicalMax": 56
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Striking Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear12",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 31,
+      "dex": 76
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "LightningMin": 11,
+      "LightningMax": 45,
+      "PhysicalMin": 11,
+      "PhysicalMax": 45
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Helix Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear13",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 36,
+      "dex": 89
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 37,
+      "PhysicalMax": 68
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ironhead Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 5,
+      "dex": 10
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 9,
+      "PhysicalMax": 12
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Steelhead Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2Cruel",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 26,
+      "dex": 63
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 33,
+      "PhysicalMax": 44
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Orichalcum Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear2Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 67,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 67,
+      "str": 41,
+      "dex": 104
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 46,
+      "PhysicalMax": 62
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hunting Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 10,
+      "str": 9,
+      "dex": 17
+    },
+    "implicits": "Grants Skill: Spear Throw\n(15-25)% chance to Maim on Hit",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 15,
+      "PhysicalMin": 10,
+      "PhysicalMax": 17
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Coursing Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3Cruel",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 27,
+      "dex": 67
+    },
+    "implicits": "Grants Skill: Spear Throw\n(15-25)% chance to Maim on Hit",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 15,
+      "PhysicalMin": 31,
+      "PhysicalMax": 52
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stalking Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear3Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 77,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "str": 50,
+      "dex": 127
+    },
+    "implicits": "Grants Skill: Spear Throw\n(15-25)% chance to Maim on Hit",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 15,
+      "PhysicalMin": 47,
+      "PhysicalMax": 79
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Winged Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 12,
+      "dex": 25
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.7,
+      "Range": 15,
+      "PhysicalMin": 12,
+      "PhysicalMax": 22
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Soaring Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear4Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 41,
+      "dex": 115
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.7,
+      "Range": 15,
+      "PhysicalMin": 35,
+      "PhysicalMax": 65
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "War Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 21,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 21,
+      "str": 14,
+      "dex": 31
+    },
+    "implicits": "Grants Skill: Spear Throw\n(25-35)% increased Projectile Speed with this Weapon",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 16,
+      "PhysicalMax": 27
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Swift Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Cruel",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 29,
+      "dex": 71
+    },
+    "implicits": "Grants Skill: Spear Throw\n(25-35)% increased Projectile Speed with this Weapon",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 32,
+      "PhysicalMax": 53
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Flying Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear5Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 78,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "str": 50,
+      "dex": 127
+    },
+    "implicits": "Grants Skill: Spear Throw\n(25-35)% increased Projectile Speed with this Weapon",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 46,
+      "PhysicalMax": 77
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Forked Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 17,
+      "dex": 38
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 15,
+      "PhysicalMin": 13,
+      "PhysicalMax": 38
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Branched Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6Cruel",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 30,
+      "dex": 75
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 15,
+      "PhysicalMin": 23,
+      "PhysicalMax": 69
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pronged Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear6Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 72,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 72,
+      "str": 46,
+      "dex": 115
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 15,
+      "PhysicalMin": 30,
+      "PhysicalMax": 89
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Barbed Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 20,
+      "dex": 47
+    },
+    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals Damage (10-20)% faster",
+    "implicit_mod_types": [
+      [
+        "bleed",
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 6,
+      "AttackRateBase": 1.5,
+      "Range": 15,
+      "PhysicalMin": 20,
+      "PhysicalMax": 38
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jagged Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7Cruel",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 33,
+      "dex": 81
+    },
+    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals Damage (10-20)% faster",
+    "implicit_mod_types": [
+      [
+        "bleed",
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 6,
+      "AttackRateBase": 1.5,
+      "Range": 15,
+      "PhysicalMin": 33,
+      "PhysicalMax": 61
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spiked Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear7Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 77,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "str": 50,
+      "dex": 127
+    },
+    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals Damage (10-20)% faster",
+    "implicit_mod_types": [
+      [
+        "bleed",
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 6,
+      "AttackRateBase": 1.5,
+      "Range": 15,
+      "PhysicalMin": 41,
+      "PhysicalMax": 76
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Broad Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 26,
+      "dex": 55
+    },
+    "implicits": "Grants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 15,
+      "PhysicalMin": 32,
+      "PhysicalMax": 48
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Massive Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Cruel",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 62,
+      "str": 40,
+      "dex": 80
+    },
+    "implicits": "Grants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 15,
+      "PhysicalMin": 46,
+      "PhysicalMax": 69
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grand Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear8Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 79,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 79,
+      "str": 68,
+      "dex": 109
+    },
+    "implicits": "Grants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 15,
+      "PhysicalMin": 56,
+      "PhysicalMax": 84
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Crossblade Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 26,
+      "dex": 63
+    },
+    "implicits": "Grants Skill: Spear Throw\nPrevent +(3-7)% of Damage from Deflected Hits",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 25,
+      "PhysicalMax": 52
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Guardian Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear9Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 50,
+      "dex": 127
+    },
+    "implicits": "Grants Skill: Spear Throw\nPrevent +(3-7)% of Damage from Deflected Hits",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 15,
+      "PhysicalMin": 38,
+      "PhysicalMax": 79
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hardwood Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium1",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "runeforged",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 23,
+      "dex": 56
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 24,
+      "PhysicalMax": 45
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ironhead Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium2a",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "runeforged",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 23,
+      "dex": 54
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 40,
+      "PhysicalMax": 54
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Ironhead Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium2b",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "runeforged",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 31,
+      "dex": 76
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 15,
+      "PhysicalMin": 94,
+      "PhysicalMax": 127
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hunting Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium3",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "runeforged",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 23,
+      "dex": 54
+    },
+    "implicits": "Grants Skill: Spear Throw\n(15-25)% chance to Maim on Hit",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 15,
+      "PhysicalMin": 65,
+      "PhysicalMax": 108
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Winged Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium4",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "runeforged",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 23,
+      "dex": 56
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.7,
+      "Range": 15,
+      "LightningMin": 0,
+      "LightningMax": 125
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged War Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium5",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "runeforged",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 23,
+      "dex": 56
+    },
+    "implicits": "Grants Skill: Spear Throw\n(25-35)% increased Projectile Speed with this Weapon",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 59,
+      "PhysicalMax": 98
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Forked Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium6",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "runeforged",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 31,
+      "dex": 76
+    },
+    "implicits": "Grants Skill: Spear Throw",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6,
+      "Range": 15,
+      "PhysicalMin": 8,
+      "PhysicalMax": 57
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Barbed Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpearVerisium7",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "runeforged",
+      "spear",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 31,
+      "dex": 76
+    },
+    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals Damage (10-20)% faster",
+    "implicit_mod_types": [
+      [
+        "bleed",
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 6,
+      "AttackRateBase": 1.5,
+      "Range": 15,
+      "PhysicalMin": 26,
+      "FireMin": 51,
+      "FireMax": 95,
+      "PhysicalMax": 49
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

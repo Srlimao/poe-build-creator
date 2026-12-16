@@ -1,0 +1,2490 @@
+[
+  {
+    "name": "Abyssal Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe13",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 55,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "dex": 60,
+      "str": 128
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13,
+      "PhysicalMin": 81,
+      "PhysicalMax": 121
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Apex Cleaver",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxeE3",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 70,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 65,
+      "str": 139
+    },
+    "implicits": "Hits with this Weapon ignore Enemy Physical Damage Reduction",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 13,
+      "PhysicalMin": 78,
+      "PhysicalMax": 121
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Arming Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe6",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 25,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 25,
+      "dex": 33,
+      "str": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11,
+      "PhysicalMin": 14,
+      "PhysicalMax": 42
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Boarding Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe3",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 11,
+      "dex": 19,
+      "str": 28
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 11,
+      "PhysicalMin": 11,
+      "PhysicalMax": 21
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Broad Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe5",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 21,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 21,
+      "dex": 25,
+      "str": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 11,
+      "PhysicalMin": 19,
+      "PhysicalMax": 34
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Butcher Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe19",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 63,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 63,
+      "dex": 76,
+      "str": 149
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 47,
+      "PhysicalMax": 87
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ceremonial Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe14",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 51,
+      "dex": 39,
+      "str": 134
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 11,
+      "PhysicalMin": 45,
+      "PhysicalMax": 83
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Chest Splitter",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe13",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 48,
+      "dex": 60,
+      "str": 105
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11,
+      "PhysicalMin": 24,
+      "PhysicalMax": 71
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cleaver",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe4",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 16,
+      "dex": 14,
+      "str": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 12,
+      "PhysicalMax": 35
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Dagger Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxeM1",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 36,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "dex": 43,
+      "str": 89
+    },
+    "implicits": "50% increased Critical Strike Chance",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "critical"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 13,
+      "PhysicalMin": 53,
+      "PhysicalMax": 83
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Decorative Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe7",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 29,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 29,
+      "dex": 23,
+      "str": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 11,
+      "PhysicalMin": 27,
+      "PhysicalMax": 50
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Despot Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe18",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 66,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "top_tier_base_item_type",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 66,
+      "dex": 86,
+      "str": 140
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 13,
+      "PhysicalMin": 90,
+      "PhysicalMax": 122
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Disapprobation Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxeE2",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "dex": 54,
+      "str": 124
+    },
+    "implicits": "Gain 4 Rage on Melee Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 29,
+      "PhysicalMax": 60
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Double Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe5",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 23,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 23,
+      "dex": 27,
+      "str": 62
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13,
+      "PhysicalMin": 36,
+      "PhysicalMax": 60
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Engraved Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxeM2",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 56,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 56,
+      "dex": 66,
+      "str": 143
+    },
+    "implicits": "8% increased Global Physical Damage",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 11,
+      "PhysicalMin": 40,
+      "PhysicalMax": 71
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Etched Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxeM1",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 35,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 35,
+      "dex": 43,
+      "str": 93
+    },
+    "implicits": "8% increased Global Physical Damage",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 11,
+      "PhysicalMin": 26,
+      "PhysicalMax": 46
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ezomyte Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe16",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 62,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "top_tier_base_item_type",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "dex": 86,
+      "str": 140
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5.7,
+      "AttackRateBase": 1.35,
+      "Range": 13,
+      "PhysicalMin": 87,
+      "PhysicalMax": 131
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fleshripper",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxeM3",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 70,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 84,
+      "str": 156
+    },
+    "implicits": "50% increased Critical Strike Chance",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "critical"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 13,
+      "PhysicalMin": 97,
+      "PhysicalMax": 152
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gilded Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe6",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 28,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 28,
+      "dex": 37,
+      "str": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13,
+      "PhysicalMin": 43,
+      "PhysicalMax": 58
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Headsman Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe10",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 45,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "dex": 57,
+      "str": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13,
+      "PhysicalMin": 61,
+      "PhysicalMax": 92
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Honed Cleaver",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxeE2",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 50,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "dex": 54,
+      "str": 117
+    },
+    "implicits": "Hits with this Weapon have 50% chance to ignore Enemy Physical Damage Reduction",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 13,
+      "PhysicalMin": 60,
+      "PhysicalMax": 95
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Infernal Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe22",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 69,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "dex": 76,
+      "str": 158
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 51,
+      "PhysicalMax": 85
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jade Chopper",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe2",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 9,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 9,
+      "dex": 9,
+      "str": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13,
+      "PhysicalMin": 19,
+      "PhysicalMax": 30
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jade Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe2",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 6,
+      "dex": 10,
+      "str": 21
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.45,
+      "Range": 11,
+      "PhysicalMin": 10,
+      "PhysicalMax": 15
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jasper Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe9",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "dex": 40,
+      "str": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 32,
+      "PhysicalMax": 50
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jasper Chopper",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe8",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 37,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 37,
+      "dex": 29,
+      "str": 100
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 13,
+      "PhysicalMin": 58,
+      "PhysicalMax": 91
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Karui Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe16",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 57,
+      "dex": 62,
+      "str": 132
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 49,
+      "PhysicalMax": 77
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Karui Chopper",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe14",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 58,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "dex": 43,
+      "str": 151
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.05,
+      "Range": 13,
+      "PhysicalMin": 121,
+      "PhysicalMax": 189
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Labrys",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe11",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 49,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 49,
+      "dex": 53,
+      "str": 122
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 13,
+      "PhysicalMin": 74,
+      "PhysicalMax": 123
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Maltreatment Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxeE1",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "dex": 34,
+      "str": 78
+    },
+    "implicits": "Gain 3 Rage on Melee Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 19,
+      "PhysicalMax": 39
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Noble Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe12",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 52,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 52,
+      "dex": 65,
+      "str": 113
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13,
+      "PhysicalMin": 76,
+      "PhysicalMax": 103
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Poleaxe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe4",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 18,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 18,
+      "dex": 25,
+      "str": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13,
+      "PhysicalMin": 29,
+      "PhysicalMax": 43
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Prime Cleaver",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxeE1",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 30,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "dex": 34,
+      "str": 73
+    },
+    "implicits": "Hits with this Weapon have 30% chance to ignore Enemy Physical Damage Reduction",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 13,
+      "PhysicalMin": 39,
+      "PhysicalMax": 61
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Psychotic Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxeE3",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 84,
+      "str": 163
+    },
+    "implicits": "Gain 5 Rage on Melee Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 34,
+      "PhysicalMax": 71
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Reaver Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe18",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 61,
+      "dex": 57,
+      "str": 167
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 11,
+      "PhysicalMin": 38,
+      "PhysicalMax": 114
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Royal Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe21",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 67,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 67,
+      "dex": 57,
+      "str": 167
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 11,
+      "PhysicalMin": 54,
+      "PhysicalMax": 100
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxeM3",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 71,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 71,
+      "dex": 82,
+      "str": 163
+    },
+    "implicits": "12% increased Global Physical Damage",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 11,
+      "PhysicalMin": 44,
+      "PhysicalMax": 79
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rusted Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe1",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 2,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "dex": 6,
+      "str": 12
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 11,
+      "PhysicalMin": 6,
+      "PhysicalMax": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Shadow Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe7",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 33,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 33,
+      "dex": 37,
+      "str": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13,
+      "PhysicalMin": 49,
+      "PhysicalMax": 73
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Siege Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe17",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "dex": 82,
+      "str": 119
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 11,
+      "PhysicalMin": 38,
+      "PhysicalMax": 70
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spectral Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe8",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 33,
+      "dex": 37,
+      "str": 85
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 29,
+      "PhysicalMax": 48
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Stone Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe1",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 4,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "dex": 8,
+      "str": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13,
+      "PhysicalMin": 12,
+      "PhysicalMax": 20
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sundering Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe15",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 60,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 60,
+      "dex": 76,
+      "str": 149
+    },
+    "implicits": "+20% to Damage over Time Multiplier for Bleeding",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "bleed",
+        "damage",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13,
+      "PhysicalMin": 74,
+      "PhysicalMax": 155
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Talon Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxeM2",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 59,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "dex": 67,
+      "str": 140
+    },
+    "implicits": "50% increased Critical Strike Chance",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "critical"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 13,
+      "PhysicalMin": 88,
+      "PhysicalMax": 138
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Timber Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe9",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 41,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 41,
+      "dex": 45,
+      "str": 97
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13,
+      "PhysicalMin": 48,
+      "PhysicalMax": 99
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tomahawk",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe10",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 39,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 39,
+      "dex": 56,
+      "str": 81
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 11,
+      "PhysicalMin": 25,
+      "PhysicalMax": 46
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe17",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 64,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "top_tier_base_item_type",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 64,
+      "dex": 76,
+      "str": 158
+    },
+    "implicits": "25% chance to Maim on Hit",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 13,
+      "PhysicalMin": 104,
+      "PhysicalMax": 174
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe20",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 65,
+      "dex": 86,
+      "str": 140
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11,
+      "PhysicalMin": 30,
+      "PhysicalMax": 90
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Void Axe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe19",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 68,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "top_tier_base_item_type",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "dex": 76,
+      "str": 149
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 6,
+      "AttackRateBase": 1.25,
+      "Range": 13,
+      "PhysicalMin": 96,
+      "PhysicalMax": 144
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "War Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe12",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "dex": 49,
+      "str": 106
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 35,
+      "PhysicalMax": 65
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Woodsplitter",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/TwoHandAxe3",
+    "slot": "axe",
+    "type": "Two Handed Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 13,
+    "socket_limit": 6,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_axe_tangle",
+      "adjudicator": "2h_axe_adjudicator",
+      "cleansing": "2h_axe_cleansing",
+      "basilisk": "2h_axe_basilisk",
+      "eyrie": "2h_axe_eyrie",
+      "shaper": "2h_axe_shaper",
+      "crusader": "2h_axe_crusader",
+      "elder": "2h_axe_elder"
+    },
+    "requirements": {
+      "level": 13,
+      "dex": 17,
+      "str": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13,
+      "PhysicalMin": 19,
+      "PhysicalMax": 39
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wraith Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe15",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 54,
+      "dex": 59,
+      "str": 134
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11,
+      "PhysicalMin": 45,
+      "PhysicalMax": 75
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wrist Chopper",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/OneHandAxe11",
+    "slot": "axe",
+    "type": "One Handed Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 42,
+    "socket_limit": 3,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "axe_tangle",
+      "adjudicator": "axe_adjudicator",
+      "cleansing": "axe_cleansing",
+      "basilisk": "axe_basilisk",
+      "eyrie": "axe_eyrie",
+      "shaper": "axe_shaper",
+      "crusader": "axe_crusader",
+      "elder": "axe_elder"
+    },
+    "requirements": {
+      "level": 42,
+      "dex": 32,
+      "str": 112
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 11,
+      "PhysicalMin": 26,
+      "PhysicalMax": 79
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

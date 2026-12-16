@@ -1,0 +1,492 @@
+[
+  {
+    "name": "Splintered Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail1",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 6,
+      "PhysicalMax": 9,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.45,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Icicle Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail10",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 47,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 47,
+      "str": 66,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "ColdMin": 24,
+      "ColdMax": 55,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.45,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tearing Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail11",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 72,
+      "int": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 27,
+      "PhysicalMax": 56,
+      "CritChanceBase": 12.5,
+      "AttackRateBase": 1.4,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Great Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail12",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 58,
+      "str": 80,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 35,
+      "PhysicalMax": 58,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.45,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Abyssal Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail13",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 89,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 36,
+      "PhysicalMax": 66,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.45,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Chain Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail2",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 6,
+      "str": 12
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 8,
+      "PhysicalMax": 14,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.45,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Holy Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail3",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 11,
+      "str": 18,
+      "int": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 10,
+      "PhysicalMax": 17,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.45,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail4",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "int": 12
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 14,
+      "PhysicalMax": 23,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.45,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Twin Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail5",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 20,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 20,
+      "str": 30,
+      "int": 14
+    },
+    "implicits": "Bifurcates Critical Hits",
+    "implicit_mod_types": [
+      [
+        "critical"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 8,
+      "PhysicalMax": 18,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Slender Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail6",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 38,
+      "int": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 19,
+      "PhysicalMax": 32,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.5,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stone Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail7",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 47,
+      "int": 20
+    },
+    "implicits": "Unblockable",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 23,
+      "PhysicalMax": 38,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.45,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ring Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail8",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 54,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 23,
+      "PhysicalMax": 44,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.45,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Guarded Flail",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Flails/FourFlail9",
+    "slot": "flail",
+    "type": "Flail",
+    "sub_type": "",
+    "item_class": "Flail",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flail",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 63,
+      "int": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 31,
+      "PhysicalMax": 57,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

@@ -1,0 +1,995 @@
+[
+  {
+    "name": "Dull Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 10,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 4
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fury Cleaver",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe10",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 67,
+      "dex": 27
+    },
+    "implicits": "10% increased Damage taken",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 62,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 13,
+      "PhysicalMin": 30
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Battle Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe11",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 72,
+      "dex": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 65,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 28
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Profane Cleaver",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe12",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 75,
+      "dex": 30
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 69,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 26
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dread Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe13",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 89,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 79,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 34
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hook Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe2",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 4,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "str": 9
+    },
+    "implicits": "Grants 1 Rage on Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 14,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.45,
+      "Range": 13,
+      "PhysicalMin": 5
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bearded Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe3",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 10,
+      "str": 17,
+      "dex": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 21,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.45,
+      "Range": 13,
+      "PhysicalMin": 8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Extended Cleaver",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe4",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "dex": 12
+    },
+    "implicits": "Has no Accuracy Penalty from Range",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 25,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bandit Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe5",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 20,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 20,
+      "str": 30,
+      "dex": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 31,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Crescent Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe6",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 38,
+      "dex": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 37,
+      "CritChanceBase": 6.5,
+      "AttackRateBase": 1.4,
+      "Range": 13,
+      "PhysicalMin": 18
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Carving Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe7",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 47,
+      "dex": 20
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 44,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 19
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sacrificial Axe",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe8",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 37,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 37,
+      "str": 52,
+      "dex": 22
+    },
+    "implicits": "Gain (28-35) Mana per enemy killed",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMax": 42,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 20
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Boarding Hatchet",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe9",
+    "slot": "axe",
+    "type": "One Hand Axe",
+    "sub_type": "",
+    "item_class": "One Hand Axe",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 63,
+      "dex": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 55,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 13,
+      "PhysicalMin": 24
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Splitting Greataxe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe1",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "ezomyte_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 20,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "PhysicalMin": 8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ember Greataxe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe10",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 50,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 50,
+      "str": 70,
+      "dex": 28
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "FireMin": 58,
+      "FireMax": 154
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ceremonial Halberd",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe11",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 72,
+      "dex": 29
+    },
+    "implicits": "Cannot use Projectile Attacks",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 123,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "PhysicalMin": 53
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Monument Greataxe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe12",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 58,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 57,
+      "str": 79,
+      "dex": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 143,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "PhysicalMin": 48
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vile Greataxe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe13",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 61,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 89,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 155,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "PhysicalMin": 59
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Light Halberd",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe2",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 4,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "ezomyte_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "str": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 25,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 15,
+      "PhysicalMin": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Executioner Greataxe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe3",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 10,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "ezomyte_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 10,
+      "str": 17,
+      "dex": 9
+    },
+    "implicits": "Culling Strike",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 41,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "PhysicalMin": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Arched Greataxe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe4",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 16,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 25,
+      "dex": 12
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 59,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 15,
+      "PhysicalMin": 17
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elegant Glaive",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe5",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 20,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 20,
+      "str": 30,
+      "dex": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 64,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "PhysicalMin": 19
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Savage Greataxe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe6",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 27,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "maraketh_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 27,
+      "str": 39,
+      "dex": 17
+    },
+    "implicits": "Gain (34-43) Life per enemy killed",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMax": 70,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "PhysicalMin": 23
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rending Halberd",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe7",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 33,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 47,
+      "dex": 20
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 91,
+      "CritChanceBase": 6.5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "PhysicalMin": 27
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jagged Greataxe",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe8",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 56,
+      "dex": 23
+    },
+    "implicits": "(15-25)% chance to cause Bleeding on Hit",
+    "implicit_mod_types": [
+      [
+        "bleed",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMax": 99,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 15,
+      "PhysicalMin": 43
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Reaver Glaive",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandAxes/FourTwoHandAxe9",
+    "slot": "axe",
+    "type": "Two Hand Axe",
+    "sub_type": "",
+    "item_class": "Two Hand Axe",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "axe",
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 63,
+      "dex": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 113,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 15,
+      "PhysicalMin": 43
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

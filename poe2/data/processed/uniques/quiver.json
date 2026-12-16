@@ -1,0 +1,203 @@
+[
+  {
+    "name": "Asphyxia's Wrath",
+    "base_type": "Broadhead Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [
+      "Adds 1 to 3 Physical Damage to Attacks"
+    ],
+    "explicits": [
+      "{variant:2}Adds (3-4) to (5-8) Cold damage to Attacks",
+      "Attacks Gain (5-10)% of Damage as Extra Cold Damage",
+      "(5-10)% increased Attack Speed",
+      "+(5-10)% to Cold Resistance",
+      "Enemies Chilled by your Hits increase damage taken by Chill Magnitude"
+    ],
+    "tags": [],
+    "raw_text": "Asphyxia's Wrath\nBroadhead Quiver\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 1\nAdds 1 to 3 Physical Damage to Attacks\n{variant:2}Adds (3-4) to (5-8) Cold damage to Attacks\nAttacks Gain (5-10)% of Damage as Extra Cold Damage\n(5-10)% increased Attack Speed\n+(5-10)% to Cold Resistance\nEnemies Chilled by your Hits increase damage taken by Chill Magnitude",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Beyond Reach",
+    "base_type": "Visceral Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "Drops from unique{Xesht, We That Are One} in normal{Twisted Domain}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "(20-30)% increased Critical Hit Chance for Attacks"
+    ],
+    "explicits": [
+      "(10-15)% reduced Attack Speed",
+      "Attacks Gain (10-20)% of Physical Damage as extra Chaos Damage",
+      "Chaos Damage from Hits also Contributes to Freeze Buildup",
+      "Chaos Damage from Hits also Contributes to Electrocute Buildup"
+    ],
+    "tags": [],
+    "raw_text": "Beyond Reach\nVisceral Quiver\nSource: Drops from unique{Xesht, We That Are One} in normal{Twisted Domain}\nImplicits: 1\n(20-30)% increased Critical Hit Chance for Attacks\n(10-15)% reduced Attack Speed\nAttacks Gain (10-20)% of Physical Damage as extra Chaos Damage\nChaos Damage from Hits also Contributes to Freeze Buildup\nChaos Damage from Hits also Contributes to Electrocute Buildup",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Blackgleam",
+    "base_type": "Fire Quiver",
+    "slot": "quiver",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [
+      "Adds 3 to 5 Fire damage to Attacks"
+    ],
+    "explicits": [
+      "{variant:2}Adds (3-5) to (6-9) Fire damage to Attacks",
+      "Attacks Gain (5-10)% of Damage as Extra Fire Damage",
+      "+(30-50) to maximum Mana",
+      "50% increased Flammability Magnitude",
+      "Projectiles Pierce all Ignited enemies"
+    ],
+    "tags": [],
+    "raw_text": "Blackgleam\nFire Quiver\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 1\nAdds 3 to 5 Fire damage to Attacks\n{variant:2}Adds (3-5) to (6-9) Fire damage to Attacks\nAttacks Gain (5-10)% of Damage as Extra Fire Damage\n+(30-50) to maximum Mana\n50% increased Flammability Magnitude\nProjectiles Pierce all Ignited enemies",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Cadiro's Gambit",
+    "base_type": "Primed Quiver",
+    "slot": "quiver",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 66,
+    "variants": [],
+    "implicits": [
+      "(7-10)% increased Attack Speed"
+    ],
+    "explicits": [
+      "Each Arrow fired is a Crescendo, Splinter, Reversing, Diamond, Covetous, or Blunt Arrow"
+    ],
+    "tags": [],
+    "raw_text": "Cadiro's Gambit\nPrimed Quiver\nLeague: Dawn of the Hunt\nRequires Level 66\nImplicits: 1\n(7-10)% increased Attack Speed\nEach Arrow fired is a Crescendo, Splinter, Reversing, Diamond, Covetous, or Blunt Arrow",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Drillneck",
+    "base_type": "Penetrating Quiver",
+    "slot": "quiver",
+    "league": "Fate of the Vaal",
+    "source": "Drops from unique{Atziri's Vault} in normal{Vaal Temple}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "100% chance to Pierce an Enemy"
+    ],
+    "explicits": [
+      "+(60-90) to maximum Life",
+      "(8-12)% increased Attack Speed",
+      "Gain Deflection Rating equal to (24-32)% of Evasion Rating",
+      "Attack Projectiles Return if they Pierced at least (2-4) times",
+      "Projectiles deal (42-64)% increased Damage with Hits for each time they have Pierced",
+      "Projectiles have (42-64)% increased Critical Hit chance for each time they have Pierced"
+    ],
+    "tags": [],
+    "raw_text": "Drillneck\nPenetrating Quiver\nSource: Drops from unique{Atziri's Vault} in normal{Vaal Temple}\nLeague: Fate of the Vaal\nImplicits: 1\n100% chance to Pierce an Enemy\n+(60-90) to maximum Life\n(8-12)% increased Attack Speed\nGain Deflection Rating equal to (24-32)% of Evasion Rating\nAttack Projectiles Return if they Pierced at least (2-4) times\nProjectiles deal (42-64)% increased Damage with Hits for each time they have Pierced\nProjectiles have (42-64)% increased Critical Hit chance for each time they have Pierced",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "The Lethal Draw",
+    "base_type": "Sacral Quiver",
+    "slot": "quiver",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [
+      "Gain (2-3) Life per Enemy Hit with Attacks"
+    ],
+    "explicits": [
+      "(5-10)% increased Attack Speed",
+      "Gain 5 Life per Enemy Hit with Attacks",
+      "(15-25)% chance to Pierce an Enemy",
+      "{variant:1}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to 5% of Flask's Life Recovery amount",
+      "{variant:2}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to (5-10)% of Flask's Life Recovery amount"
+    ],
+    "tags": [],
+    "raw_text": "The Lethal Draw\nSacral Quiver\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGain (2-3) Life per Enemy Hit with Attacks\n(5-10)% increased Attack Speed\nGain 5 Life per Enemy Hit with Attacks\n(15-25)% chance to Pierce an Enemy\n{variant:1}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to 5% of Flask's Life Recovery amount\n{variant:2}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to (5-10)% of Flask's Life Recovery amount",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Murkshaft",
+    "base_type": "Toxic Quiver",
+    "slot": "quiver",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Bursting Fen Toad",
+      "(20-30)% chance to Poison on Hit with Attacks"
+    ],
+    "explicits": [
+      "Adds (6-10) to (13-17) Physical Damage to Attacks",
+      "Gain (10-15) Mana per enemy killed",
+      "(10-20)% increased Poison Duration",
+      "(20-30)% chance to Poison on Hit with Attacks",
+      "Blind Targets when you Poison them"
+    ],
+    "tags": [],
+    "raw_text": "Murkshaft\nToxic Quiver\nLeague: Dawn of the Hunt\nImplicits: 2\nGrants Skill: Level (1-20) Bursting Fen Toad\n(20-30)% chance to Poison on Hit with Attacks\nAdds (6-10) to (13-17) Physical Damage to Attacks\nGain (10-15) Mana per enemy killed\n(10-20)% increased Poison Duration\n(20-30)% chance to Poison on Hit with Attacks\nBlind Targets when you Poison them",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  },
+  {
+    "name": "Rearguard",
+    "base_type": "Blunt Quiver",
+    "slot": "quiver",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}(25-40)% increased Stun Buildup",
+      "{variant:1}(20-30)% increased Stun Buildup"
+    ],
+    "explicits": [
+      "Adds (7-11) to (14-20) Physical Damage to Attacks",
+      "+(150-200) to Armour",
+      "(20-30)% increased Projectile Speed",
+      "+(15-25)% to Block chance"
+    ],
+    "tags": [],
+    "raw_text": "Rearguard\nBlunt Quiver\nVariant: Pre 0.3.0\nVariant: Current\nLeague: Dawn of the Hunt\nImplicits: 2\n{variant:2}(25-40)% increased Stun Buildup\n{variant:1}(20-30)% increased Stun Buildup\nAdds (7-11) to (14-20) Physical Damage to Attacks\n+(150-200) to Armour\n(20-30)% increased Projectile Speed\n+(15-25)% to Block chance",
+    "item_class": "Quiver",
+    "inventory_width": 2,
+    "inventory_height": 3
+  }
+]

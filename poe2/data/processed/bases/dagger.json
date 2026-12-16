@@ -1,0 +1,536 @@
+[
+  {
+    "name": "Ethereal Blade",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/EtherealBlade1",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 5,
+      "PhysicalMax": 10,
+      "CritChanceBase": 6,
+      "AttackRateBase": 1.5,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Glass Shank",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger1",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 3,
+      "PhysicalMax": 10,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.55,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Kris Knife",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 49,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 49,
+      "dex": 49,
+      "int": 49
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 16,
+      "PhysicalMax": 48,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.65,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Parrying Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger11",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 51,
+      "int": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 16,
+      "PhysicalMax": 55,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.55,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Arcane Dirk",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 56,
+      "dex": 55,
+      "int": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 22,
+      "PhysicalMax": 52,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.55,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cinquedea",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger13",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 63,
+      "int": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 21,
+      "PhysicalMax": 62,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.55,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Crone Knife",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 6,
+      "dex": 9,
+      "int": 9
+    },
+    "implicits": "Leeches 4% of Physical Damage as Mana",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 4,
+      "PhysicalMax": 15,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.55,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Simple Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 12,
+      "dex": 15,
+      "int": 15
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 8,
+      "PhysicalMax": 19,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.55,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Skinning Knife",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger4",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 19,
+      "int": 19
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 8,
+      "PhysicalMax": 22,
+      "CritChanceBase": 13.5,
+      "AttackRateBase": 1.65,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Moon Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 20,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 20,
+      "dex": 22,
+      "int": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "ColdMin": 11,
+      "ColdMax": 26,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.55,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Engraved Knife",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 27,
+      "dex": 29,
+      "int": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 11,
+      "PhysicalMax": 34,
+      "CritChanceBase": 13.5,
+      "AttackRateBase": 1.55,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Obsidian Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 13,
+      "PhysicalMax": 39,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.55,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bloodletting Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 39,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 39,
+      "dex": 39,
+      "int": 39
+    },
+    "implicits": "25% of Spell Mana Cost Converted to Life Cost",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 18,
+      "PhysicalMax": 42,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.5,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Mail Breaker",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 45,
+      "int": 45
+    },
+    "implicits": "Breaks (400-500) Armour on Critical Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 19,
+      "PhysicalMax": 44,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.5,
+      "Range": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

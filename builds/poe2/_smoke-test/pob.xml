@@ -1,0 +1,97 @@
+<PathOfBuilding2>
+  <Build level="90" targetVersion="0_1" className="Warrior" ascendClassName="Titan" mainSocketGroup="1" characterLevelAutoMode="false" />
+  <Tree activeSpec="1">
+    <Spec title="Smoke Test Rolling Slam Titan" treeVersion="0_5" classId="6" ascendClassId="1" nodes="47175,38646,23570,41031,54232,44659,36629,16725,54811,57703,26725,52298,4527,44017,32534,29323,30115,56842,24807,19424,12000" />
+  </Tree>
+  <Skills activeSkillSet="1">
+    <SkillSet id="1">
+      <Skill enabled="true" includeInFullDPS="true" label="Main Rolling Slam" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Rolling Slam" skillId="RollingSlamPlayer" gemId="Metadata/Items/Gems/SkillGemRollingSlam" variantId="RollingSlam" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Heavy Swing" skillId="SupportMeleePhysicalDamagePlayer" gemId="Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport" variantId="MeleePhysicalDamageSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality III" skillId="SupportBrutalityPlayerThree" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportThree" variantId="BrutalitySupportThree" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Fist of War III" skillId="FistOfWarSupportPlayerThree" gemId="Metadata/Items/Gems/SkillGemFistOfWarSupportThree" variantId="FistOfWarSupportThree" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Aftershock II" skillId="SupportAftershockChancePlayerTwo" gemId="Metadata/Items/Gems/SkillGemAftershockChanceSupportTwo" variantId="AftershockChanceSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Spirit Buffs" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Herald of Ash" skillId="HeraldOfAshPlayer" gemId="Metadata/Items/Gems/SkillGemHeraldOfAsh" variantId="HeraldOfAsh" level="20" quality="0" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Items activeItemSet="1">
+    <ItemSet id="1" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="1" />
+      <Slot name="Body Armour" itemId="2" />
+      <Slot name="Boots" itemId="3" />
+      <Slot name="Amulet" itemId="4" />
+      <Slot name="Ring 1" itemId="5" />
+    </ItemSet>
+    <Item id="1">
+Rarity: RARE
+Titan Breaker
+Massive Greathammer
+Quality: 20
+Item Level: 82
+Implicits: 0
+160% increased Physical Damage
+Adds 35 to 65 Physical Damage
+22% increased Attack Speed
+</Item>
+    <Item id="2">
+Rarity: RARE
+Stone Bastion
+Conqueror Plate
+Quality: 20
+Item Level: 82
+Implicits: 1
+(30-40)% increased Stun Threshold
++185 to maximum Life
+100% increased Armour
++42% to Fire Resistance
++42% to Cold Resistance
++42% to Lightning Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Titan Treads
+Stone Greaves
+Quality: 20
+Item Level: 82
+Implicits: 0
+30% increased Movement Speed
++110 to maximum Life
++42% to Fire Resistance
++45% to Cold Resistance
++30 to Strength
+</Item>
+    <Item id="4">
+Rarity: RARE
+Sun Charm
+Solar Amulet
+Item Level: 82
+Implicits: 1
++15 to Spirit
++40 to Spirit
++120 to maximum Life
++42% to Lightning Resistance
++45% to Cold Resistance
+</Item>
+    <Item id="5">
+Rarity: RARE
+Iron Band
+Iron Ring
+Item Level: 82
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
++100 to maximum Life
++42% to Fire Resistance
++42% to Lightning Resistance
++30% to Chaos Resistance
++30 to Strength
+</Item>
+  </Items>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1">
+      <Input name="enemyIsBoss" string="Pinnacle" />
+    </ConfigSet>
+  </Config>
+</PathOfBuilding2>

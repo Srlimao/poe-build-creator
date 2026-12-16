@@ -1,0 +1,114 @@
+[
+  {
+    "name": "The Battle Within",
+    "base_type": "Oakbranch Tincture",
+    "slot": "tincture",
+    "league": "Settlers of Kalguur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Gain 3 Rage on Melee Weapon Hit"
+    ],
+    "explicits": [
+      "Does not inflict Mana Burn over time",
+      "Inflicts Mana Burn on you when you Hit an Enemy with a Melee Weapon",
+      "+(1-5)% to Item Rarity per Mana Burn, up to a maximum of 100%",
+      "Melee Weapon Attacks have Culling Strike"
+    ],
+    "tags": [],
+    "raw_text": "The Battle Within\nOakbranch Tincture\nLeague: Settlers of Kalguur\nImplicits: 1\nGain 3 Rage on Melee Weapon Hit\nDoes not inflict Mana Burn over time\nInflicts Mana Burn on you when you Hit an Enemy with a Melee Weapon\n+(1-5)% to Item Rarity per Mana Burn, up to a maximum of 100%\nMelee Weapon Attacks have Culling Strike",
+    "item_class": "Tincture",
+    "inventory_width": 1,
+    "inventory_height": 2
+  },
+  {
+    "name": "Grasping Nightshade",
+    "base_type": "Sporebloom Tincture",
+    "slot": "tincture",
+    "league": "Settlers of Kalguur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "25% chance to Blind Enemies on Hit with Melee Weapons",
+      "(25-35)% increased Effect of Blind from Melee Weapons"
+    ],
+    "explicits": [
+      "Melee Weapon Hits Inflict (2-3) Withered Debuffs for 2 seconds",
+      "(20-30)% chance to inflict a Grasping Vine on Melee Weapon Hit"
+    ],
+    "tags": [],
+    "raw_text": "Grasping Nightshade\nSporebloom Tincture\nLeague: Settlers of Kalguur\nImplicits: 2\n25% chance to Blind Enemies on Hit with Melee Weapons\n(25-35)% increased Effect of Blind from Melee Weapons\nMelee Weapon Hits Inflict (2-3) Withered Debuffs for 2 seconds\n(20-30)% chance to inflict a Grasping Vine on Melee Weapon Hit",
+    "item_class": "Tincture",
+    "inventory_width": 1,
+    "inventory_height": 2
+  },
+  {
+    "name": "Mightblood Ire",
+    "base_type": "Ironwood Tincture",
+    "slot": "tincture",
+    "league": "Settlers of Kalguur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "40% reduced Enemy Stun Threshold with Melee Weapons",
+      "(15-25)% increased Stun Duration with Melee Weapons"
+    ],
+    "explicits": [
+      "Melee Strike Skills deal Splash Damage to surrounding targets",
+      "(15-25)% reduced Mana Burn rate"
+    ],
+    "tags": [],
+    "raw_text": "Mightblood Ire\nIronwood Tincture\nLeague: Settlers of Kalguur\nImplicits: 2\n40% reduced Enemy Stun Threshold with Melee Weapons\n(15-25)% increased Stun Duration with Melee Weapons\nMelee Strike Skills deal Splash Damage to surrounding targets\n(15-25)% reduced Mana Burn rate",
+    "item_class": "Tincture",
+    "inventory_width": 1,
+    "inventory_height": 2
+  },
+  {
+    "name": "Sap of the Seasons",
+    "base_type": "Prismatic Tincture",
+    "slot": "tincture",
+    "league": "Settlers of Kalguur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "(70-100)% increased Elemental Damage with Melee Weapons"
+    ],
+    "explicits": [
+      "Melee Weapon Damage Penetrates 1% Elemental Resistances per Mana Burn, up to a maximum of 200%",
+      "(20-40)% increased Cooldown Recovery Rate",
+      "(35--35)% increased Mana Burn rate"
+    ],
+    "tags": [],
+    "raw_text": "Sap of the Seasons\nPrismatic Tincture\nLeague: Settlers of Kalguur\nImplicits: 1\n(70-100)% increased Elemental Damage with Melee Weapons\nMelee Weapon Damage Penetrates 1% Elemental Resistances per Mana Burn, up to a maximum of 200%\n(20-40)% increased Cooldown Recovery Rate\n(35--35)% increased Mana Burn rate",
+    "item_class": "Tincture",
+    "inventory_width": 1,
+    "inventory_height": 2
+  },
+  {
+    "name": "Wildfire Phloem",
+    "base_type": "Ashbark Tincture",
+    "slot": "tincture",
+    "league": "Settlers of Kalguur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "25% chance to Ignite with Melee Weapons",
+      "(60-90)% increased Damage with Ignite from Melee Weapons"
+    ],
+    "explicits": [
+      "-1 Fire Damage taken from Hits per Mana Burn",
+      "(15-25)% chance to refresh Ignite Duration on Melee Weapon Hit",
+      "Cover Full Life Enemies in Ash for (4-10) seconds on Melee Weapon Hit"
+    ],
+    "tags": [],
+    "raw_text": "Wildfire Phloem\nAshbark Tincture\nLeague: Settlers of Kalguur\nImplicits: 2\n25% chance to Ignite with Melee Weapons\n(60-90)% increased Damage with Ignite from Melee Weapons\n-1 Fire Damage taken from Hits per Mana Burn\n(15-25)% chance to refresh Ignite Duration on Melee Weapon Hit\nCover Full Life Enemies in Ash for (4-10) seconds on Melee Weapon Hit",
+    "item_class": "Tincture",
+    "inventory_width": 1,
+    "inventory_height": 2
+  }
+]

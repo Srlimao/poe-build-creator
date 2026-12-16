@@ -1,0 +1,3464 @@
+[
+  {
+    "name": "Agate Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet9",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "+(16-24) to Strength and Intelligence",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Amber Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 7,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 5
+    },
+    "implicits": "+(20-30) to Strength",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ape Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanMonkey",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ashscale Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(20-30)% increased Fire Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Astrolabe Amulet",
+    "base_id": "Metadata/Items/Amulets/AmuletE1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 75,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "experimental_base",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 69
+    },
+    "implicits": "Implicit Modifiers Cannot Be Changed\nHas Elder, Shaper and all Conqueror Influences",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Avian Twins Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_6_6",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "50% of Lightning Damage from Hits taken as Fire Damage",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "lightning"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Avian Twins Talisman (Cold-To-Fire)",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_6_4",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "50% of Cold Damage from Hits taken as Lightning Damage",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "cold",
+        "lightning"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Avian Twins Talisman (Cold-To-Lightning)",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_6_3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "50% of Cold Damage from Hits taken as Fire Damage",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "cold"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Avian Twins Talisman (Fire-To-Cold)",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_6_1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "50% of Fire Damage from Hits taken as Cold Damage",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "cold"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Avian Twins Talisman (Fire-To-Lightning)",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_6_2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "50% of Fire Damage from Hits taken as Lightning Damage",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "lightning"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Avian Twins Talisman (Lightning-To-Cold)",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_6_5",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "50% of Lightning Damage from Hits taken as Cold Damage",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "cold",
+        "lightning"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Black Maw Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanBlackMaw",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Black Widow Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanSpider",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Blood Viper Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanSandSnake",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Blue Pearl Amulet",
+    "base_id": "Metadata/Items/Amulet/AmuletAtlas1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 77,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "amuletatlas1",
+      "atlas_base_type",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 77
+    },
+    "implicits": "(48-56)% increased Mana Regeneration Rate",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bonespire Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(20-30)% increased maximum Mana",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Breakrib Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_6",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(20-30)% increased Global Physical Damage",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Carrion Queen Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanCarrionQueen",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Chieftain Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanChieftain",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Chimeral Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanIguana",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Chrysalis Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_11",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 35,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(20-30)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Citrine Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet10",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "+(16-24) to Strength and Dexterity",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Clutching Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_5",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(15-25)% increased Global Defences",
+    "implicit_mod_types": [
+      [
+        "defences"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cobra Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanForestSnake",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Coral Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 3,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "Regenerate (2-4) Life per second",
+    "implicit_mod_types": [
+      [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Craicic Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanBossCrab",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Croaker Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanGemFrog",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 36,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Deadhand Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_7",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(19-31)% increased Chaos Damage",
+    "implicit_mod_types": [
+      [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Deep One Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_5",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(20-30)% increased Cold Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Devourer Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanDevourer",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fangjaw Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_7",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(8-12)% increased maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Farric Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanBossTiger",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fenumal Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanBossSpider",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Flame Hellion Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanHellionFire",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Focused Amulet",
+    "base_id": "Metadata/Items/Amulets/AmuletE3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 80,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "experimental_base",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "-1 Prefix Modifier allowed\n-2 Suffix Modifiers allowed\nImplicit Modifiers Cannot Be Changed\n100% increased Explicit Modifier magnitudes",
+    "implicit_mod_types": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Frost Hellion Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanHellionIce",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gargantuan Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanBeast",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Goatman Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanGoatman",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gold Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet6",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 15,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "+(12-20)% to Item Rarity",
+    "implicit_mod_types": [
+      [
+        "drop"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Goliath Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanSpiker",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Great Maw Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanFrog",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 36,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Greatwolf Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanGreatwolf",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Hexclaw Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(40-50)% increased Global Critical Strike Chance",
+    "implicit_mod_types": [
+      [
+        "critical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Horned Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_8",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "Projectiles Pierce 2 additional Targets",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Hybrid Arachnid Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanPlatedSpider",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 36,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jade Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet4",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 7,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 5
+    },
+    "implicits": "+(20-30) to Dexterity",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jet Amulet",
+    "base_id": "Metadata/Items/Amulet/AmuletVictor1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "demigods",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(8-12)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lapis Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet5",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 7,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 5
+    },
+    "implicits": "+(20-30) to Intelligence",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lone Antler Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_4",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(20-30)% increased Lightning Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Longtooth Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman3_4",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(4-6)% additional Physical Damage Reduction",
+    "implicit_mod_types": [
+      [
+        "physical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lynx Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanLynx",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Magma Hound Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanHound",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mandible Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_10",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(6-10)% increased Attack and Cast Speed",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "caster",
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Marble Amulet",
+    "base_id": "Metadata/Items/Amulet/AmuletAtlas2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 74,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "amuletatlas2",
+      "atlas_base_type",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 74
+    },
+    "implicits": "Regenerate (1.4-2)% of Life per second",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Monkey Paw Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman3_6_3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "10% chance to gain an Endurance Charge on Kill",
+    "implicit_mod_types": [
+      [
+        "endurance_charge"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Monkey Paw Talisman (Frenzy)",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman3_6_2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "10% chance to gain a Frenzy Charge on Kill",
+    "implicit_mod_types": [
+      [
+        "frenzy_charge"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Monkey Paw Talisman (Power)",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman3_6_1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "10% chance to gain a Power Charge on Kill",
+    "implicit_mod_types": [
+      [
+        "power_charge"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Monkey Twins Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman3_3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(5-8)% increased Area of Effect",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Octopus Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanParasiticSquid",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 36,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Onyx Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet7",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "+(10-16) to all Attributes",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Paua Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 3,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(20-30)% increased Mana Regeneration Rate",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Pearlescent Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet13",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 10,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "+(8-10)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Pitbull Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanPitbull",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Plagued Arachnid Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanPlagueSpider",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Primal Skull Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "Regenerate 2% of Life per second",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Retch Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanKiweth",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rhex Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanRhex",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 36,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rhoa Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanRhoa",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rot Head Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_9",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(30-40)% increased Fish Bite Sensitivity",
+    "implicit_mod_types": [
+      [
+        "green_herring"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rotfeather Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman3_5",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(25-35)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "damage"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ruby Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet11",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 50,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "+(20-30)% to Fire Resistance",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sand Spitter Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanSandSpitter",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Saqawine Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanBossBird",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Savage Crab Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanCrab",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Scorpion Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanScorpion",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Scrabbler Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanSandLeaper",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Seaglass Amulet",
+    "base_id": "Metadata/Items/Amulet/AmuletAtlas3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 74,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "amuletatlas3",
+      "atlas_base_type",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 74
+    },
+    "implicits": "(20-30)% faster start of Energy Shield Recharge",
+    "implicit_mod_types": [
+      [
+        "defences",
+        "energy_shield"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Shield Crab Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanShieldCrab",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Simplex Amulet",
+    "base_id": "Metadata/Items/Amulets/AmuletE2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 80,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "experimental_base",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "-2 Prefix Modifiers allowed\n-1 Suffix Modifier allowed\nImplicit Modifiers Cannot Be Changed\n100% increased Explicit Modifier magnitudes",
+    "implicit_mod_types": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spider Crab Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanCrab2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 36,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spinefuse Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman3_1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "+(12-18)% to Damage over Time Multiplier",
+    "implicit_mod_types": [
+      [
+        "dot_multi",
+        "damage"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Splitnewt Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_4",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(4-6)% chance to Freeze, Shock and Ignite",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Squid Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanSirenSpawn",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Taurus Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanBull",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Three Hands Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman3_7",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "Gain (6-12)% of Physical Damage as Extra Damage of a random Element",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "elemental_damage",
+        "damage",
+        "physical",
+        "elemental"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Three Rat Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman3_2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(12-16)% increased Attributes",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tiger Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanTiger",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 36,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Turquoise Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet8",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "+(16-24) to Dexterity and Intelligence",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Undying Flesh Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_8",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "+1 to maximum number of Raised Zombies",
+    "implicit_mod_types": [
+      [
+        "minion"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Unset Amulet",
+    "base_id": "Metadata/Items/Amulets/Amulet12",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {
+      "level": 5
+    },
+    "implicits": "Has 1 Socket",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ursa Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanUrsa",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vulture Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanVulture",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 36,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Watcher Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanSquid",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wereclaw Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman2_3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "+(24-36)% to Global Critical Strike Multiplier",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "critical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wolf Alpha Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/TalismanWolf",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 28,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Writhing Talisman",
+    "base_id": "Metadata/Items/Amulets/Talismans/Talisman1_12",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "Talisman",
+    "item_class": "Amulet",
+    "drop_level": 35,
+    "socket_limit": 0,
+    "tags": [
+      "amulet",
+      "default",
+      "talisman"
+    ],
+    "influence_tags": {
+      "tangle": "amulet_tangle",
+      "adjudicator": "amulet_adjudicator",
+      "cleansing": "amulet_cleansing",
+      "basilisk": "amulet_basilisk",
+      "eyrie": "amulet_eyrie",
+      "shaper": "amulet_shaper",
+      "crusader": "amulet_crusader",
+      "elder": "amulet_elder"
+    },
+    "requirements": {},
+    "implicits": "(20-30)% increased Attack Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

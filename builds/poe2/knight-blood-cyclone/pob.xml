@@ -1,0 +1,1128 @@
+<PathOfBuilding2>
+  <Build level="90" targetVersion="0_1" className="Duelist" ascendClassName="Knight" mainSocketGroup="1" characterLevelAutoMode="false" />
+  <Tree activeSpec="4">
+    <Spec title="Stage 1 (Lv 1-22)" treeVersion="1_0" classId="3" ascendClassId="2" nodes="50986,59779,97,52442,34061,56910,28510,45969,25374,16168,55478,48006,53589,48670,41646,55231,9857,54990,7628,26520,37190,35855">
+      <Overrides>
+        <AttributeOverride strNodes="28510,45969,25374,16168,53589,48670,41646,7628" dexNodes="" intNodes="" />
+      </Overrides>
+    </Spec>
+    <Spec title="Stage 2 (Lv 23-40)" treeVersion="1_0" classId="3" ascendClassId="2" nodes="50986,39383,59779,97,52442,34061,56910,28510,45969,25374,16168,55478,48006,53589,48670,41646,55231,9857,54990,7628,26520,37190,35855,51299,44419,29788,46060,28370,63526,49657,58109,14340,26786,18882,29941,28268,61104,42250,16484,18923,9085,48635,21755,56608,54282,52125,21721,62194,19129,9290,55066,19796,18308,15395,52006">
+      <Overrides>
+        <AttributeOverride strNodes="28510,45969,25374,16168,53589,48670,41646,7628,51299,28370,63526,16484,48635,56608,54282" dexNodes="49657,58109,14340,26786,18882,42250,18923,21755,52125" intNodes="" />
+      </Overrides>
+    </Spec>
+    <Spec title="Stage 3 (Lv 41-65)" treeVersion="1_0" classId="3" ascendClassId="2" nodes="50986,39383,59779,97,52442,34061,56910,28510,45969,25374,16168,55478,48006,53589,48670,41646,55231,9857,54990,7628,26520,37190,35855,51299,44419,29788,46060,28370,63526,49657,58109,14340,26786,18882,29941,28268,61104,42250,16484,18923,9085,48635,21755,56608,54282,52125,21721,62194,19129,9290,55066,19796,18308,15395,52006,35265,31903,37258,18221,23643,15435,19223,25213,21871,37872,8789,63182,29930,37266,28304,21762,32314,34291,976,55958,28175,64471,33065,16210,43834,4560,665,59740,48026,10835,53367,20785,4661,3731,36189,55891,39210">
+      <Overrides>
+        <AttributeOverride strNodes="28510,45969,25374,16168,53589,48670,41646,7628,51299,28370,63526,16484,48635,56608,54282,35265,31903,21762,28175,64471" dexNodes="49657,58109,14340,26786,18882,42250,18923,21755,52125,37258,28304" intNodes="" />
+      </Overrides>
+    </Spec>
+    <Spec title="Stage 4 (Lv 66-100)" treeVersion="1_0" classId="3" ascendClassId="2" nodes="50986,39383,59779,97,52442,34061,56910,28510,45969,25374,16168,55478,48006,53589,48670,41646,55231,9857,54990,7628,26520,37190,35855,51299,44419,29788,46060,28370,63526,49657,58109,14340,26786,18882,29941,28268,61104,42250,16484,18923,9085,48635,21755,56608,54282,52125,21721,62194,19129,9290,55066,19796,18308,15395,52006,35265,31903,37258,18221,23643,15435,19223,25213,21871,37872,8789,63182,29930,37266,28304,21762,32314,34291,976,55958,28175,64471,33065,16210,43834,4560,665,59740,48026,10835,53367,20785,4661,3731,36189,55891,39210,15182,54818,21468,39274,2119,10772,2847,55802,58814,51048,30910,18519,17600,59647,8791,2864,61657,17750,658,1861,17118,38814,43431,20779,50239,32555,9535,51850,51561,62498,3446,8171,34305,40736,15606,60949,7040">
+      <Overrides>
+        <AttributeOverride strNodes="28510,45969,25374,16168,53589,48670,41646,7628,51299,28370,63526,16484,48635,56608,54282,35265,31903,21762,28175,64471,15182,54818,2847,58814,51561,62498,3446" dexNodes="49657,58109,14340,26786,18882,42250,18923,21755,52125,37258,28304,55802,51048,2864,17118,38814" intNodes="" />
+      </Overrides>
+    </Spec>
+  </Tree>
+  <Skills activeSkillSet="4" sortGemsByDPS="true" defaultGemLevel="normalMaximum" defaultGemQuality="20">
+    <SkillSet id="1" title="Stage 1 (Lv 1-22)">
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 1-3 Blood Stance Opener - Use through Act 3 before dropping Buckler/Parry. " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Bloodied Blade" skillId="ChannelledBloodiedBladePlayer" gemId="Metadata/Items/Gems/SkillGemBloodiedBlade" level="6" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks I" skillId="SupportRapidAttacksPlayer" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupport" variantId="RapidAttacksSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Open Wound" skillId="SupportOpenWoundPlayer" gemId="Metadata/Items/Gems/SupportGemOpenWound" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area I" skillId="SupportMagnifiedAreaPlayer" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 2-4 Main Campaign Carrier, then Socket into Summon Squire at L36-41+ - Dril" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Perforate" skillId="PerforatePlayer" gemId="Metadata/Items/Gems/SkillGemPerforate" level="6" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Open Wound" skillId="SupportOpenWoundPlayer" gemId="Metadata/Items/Gems/SupportGemOpenWound" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 2 Hiltless Blood Ground Opener - Bind Blade Plunge to Weapon Set 2 wi" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Blade Plunge" skillId="BladePlungePlayer" gemId="Metadata/Items/Gems/SkillGemBladePlunge" level="6" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area I" skillId="SupportMagnifiedAreaPlayer" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration I" skillId="ProlongedDurationSupportPlayer" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupport" variantId="ProlongedDurationSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Mobility, Culling, Frenzy &amp; Permanent Blood-Soaked - Maintains Ready Stance, cul" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Rending Dash" skillId="RendingDashPlayer" gemId="Metadata/Items/Gems/SkillGemRendingDash" level="6" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks I" skillId="SupportRapidAttacksPlayer" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupport" variantId="RapidAttacksSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Execute I" skillId="SupportExecutePlayer" gemId="Metadata/Items/Gems/SkillGemExecuteSupport" variantId="ExecuteSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Mana Leech" skillId="SupportManaLeechPlayer" gemId="Metadata/Items/Gems/SkillGemManaLeechSupport" variantId="ManaLeechSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 1-2 Finisher, then Socket into Summon Squire at L23+ - Squire stacks up to " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Haemorrhage" skillId="HaemorrhagePlayer" gemId="Metadata/Items/Gems/SkillGemHaemorrhage" level="6" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks I" skillId="SupportRapidAttacksPlayer" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupport" variantId="RapidAttacksSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Maim" skillId="SupportMaimPlayer" gemId="Metadata/Items/Gems/SkillGemMaimSupport" variantId="MaimSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Core Spirit Buff (30 Spirit) - Grants increased Bleeding Magnitude and Blood Los" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Herald of Blood" skillId="HeraldOfBloodPlayer" gemId="Metadata/Items/Gems/SkillGemHeraldOfBlood" variantId="HeraldOfBlood" level="6" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area I" skillId="SupportMagnifiedAreaPlayer" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Vitality I" skillId="SupportVitalityPlayer" gemId="Metadata/Items/Gems/SkillGemVitalitySupport" variantId="VitalitySupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+    <SkillSet id="2" title="Stage 2 (Lv 23-40)">
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 1-3 Blood Stance Opener - Use through Act 3 before dropping Buckler/Parry. " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Bloodied Blade" skillId="ChannelledBloodiedBladePlayer" gemId="Metadata/Items/Gems/SkillGemBloodiedBlade" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks I" skillId="SupportRapidAttacksPlayer" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupport" variantId="RapidAttacksSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Open Wound" skillId="SupportOpenWoundPlayer" gemId="Metadata/Items/Gems/SupportGemOpenWound" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area I" skillId="SupportMagnifiedAreaPlayer" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 2-4 Main Campaign Carrier, then Socket into Summon Squire at L36-41+ - Dril" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Perforate" skillId="PerforatePlayer" gemId="Metadata/Items/Gems/SkillGemPerforate" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Open Wound" skillId="SupportOpenWoundPlayer" gemId="Metadata/Items/Gems/SupportGemOpenWound" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deep Cuts I" skillId="SupportDeepCutsPlayer" gemId="Metadata/Items/Gems/SkillGemDeepCutsSupport" variantId="DeepCutsSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Close Combat I" skillId="SupportCloseCombatPlayer" gemId="Metadata/Items/Gems/SkillGemCloseCombatSupport" variantId="CloseCombatSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 2 Hiltless Blood Ground Opener - Bind Blade Plunge to Weapon Set 2 wi" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Blade Plunge" skillId="BladePlungePlayer" gemId="Metadata/Items/Gems/SkillGemBladePlunge" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area I" skillId="SupportMagnifiedAreaPlayer" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration I" skillId="ProlongedDurationSupportPlayer" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupport" variantId="ProlongedDurationSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deep Cuts I" skillId="SupportDeepCutsPlayer" gemId="Metadata/Items/Gems/SkillGemDeepCutsSupport" variantId="DeepCutsSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 1 Main Clear &amp; Bleed Spinner (L36-41+) - Bind to Weapon Set 1 (high-D" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Cyclone" skillId="CyclonePlayer" gemId="Metadata/Items/Gem/SkillGemCyclone" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks I" skillId="SupportRapidAttacksPlayer" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupport" variantId="RapidAttacksSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deep Cuts I" skillId="SupportDeepCutsPlayer" gemId="Metadata/Items/Gems/SkillGemDeepCutsSupport" variantId="DeepCutsSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Life Leech I" skillId="SupportLifeLeechPlayer" gemId="Metadata/Items/Gems/SkillGemLifeLeechSupport" variantId="LifeLeechSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Mobility, Culling, Frenzy &amp; Permanent Blood-Soaked - Maintains Ready Stance, cul" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Rending Dash" skillId="RendingDashPlayer" gemId="Metadata/Items/Gems/SkillGemRendingDash" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks I" skillId="SupportRapidAttacksPlayer" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupport" variantId="RapidAttacksSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Execute I" skillId="SupportExecutePlayer" gemId="Metadata/Items/Gems/SkillGemExecuteSupport" variantId="ExecuteSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Sharpened Blades" skillId="SupportSharpenedBladesPlayer" gemId="Metadata/Items/Gems/SupportGemSharpenedBlades" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Mana Leech" skillId="SupportManaLeechPlayer" gemId="Metadata/Items/Gems/SkillGemManaLeechSupport" variantId="ManaLeechSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 1-2 Finisher, then Socket into Summon Squire at L23+ - Squire stacks up to " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Haemorrhage" skillId="HaemorrhagePlayer" gemId="Metadata/Items/Gems/SkillGemHaemorrhage" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks I" skillId="SupportRapidAttacksPlayer" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupport" variantId="RapidAttacksSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Maim" skillId="SupportMaimPlayer" gemId="Metadata/Items/Gems/SkillGemMaimSupport" variantId="MaimSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Close Combat I" skillId="SupportCloseCombatPlayer" gemId="Metadata/Items/Gems/SkillGemCloseCombatSupport" variantId="CloseCombatSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Core Spirit Buff (30 Spirit) - Grants increased Bleeding Magnitude and Blood Los" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Herald of Blood" skillId="HeraldOfBloodPlayer" gemId="Metadata/Items/Gems/SkillGemHeraldOfBlood" variantId="HeraldOfBlood" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area I" skillId="SupportMagnifiedAreaPlayer" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality I" skillId="SupportBrutalityPlayer" gemId="Metadata/Items/Gems/SkillGemBrutalitySupport" variantId="BrutalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Vitality I" skillId="SupportVitalityPlayer" gemId="Metadata/Items/Gems/SkillGemVitalitySupport" variantId="VitalitySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cannibalism I" skillId="SupportCannibalismPlayer" gemId="Metadata/Items/Gems/SkillGemCannibalismSupport" variantId="CannibalismSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Core Glory &amp; Vaal Standard Banner (30 Spirit) - Fits in 60 campaign Spirit with " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="War Banner" skillId="WarBannerReservationPlayer" gemId="Metadata/Items/Gems/SkillGemWarBanner" variantId="WarBanner" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Glorious Carnage" skillId="SupportGloryOnKillPlayer" gemId="Metadata/Items/Gems/SupportGemGloriousCarnage" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area I" skillId="SupportMagnifiedAreaPlayer" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration I" skillId="ProlongedDurationSupportPlayer" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupport" variantId="ProlongedDurationSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Clarity I" skillId="SupportClarityPlayer" gemId="Metadata/Items/Gems/SkillGemClaritySupport" variantId="ClaritySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Precision I" skillId="SupportPrecisionPlayer" gemId="Metadata/Items/Gems/SkillGemPrecisionSupport" variantId="PrecisionSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Socket into Summon Squire! - Squire Intimidates nearby enemies for 8s and stacks" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Intimidate" skillId="IntimidatePlayer" gemId="Metadata/Items/Gems/SkillGemIntimidate" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area I" skillId="SupportMagnifiedAreaPlayer" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupport" variantId="MagnifiedAreaSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cooldown Recovery I" skillId="SupportCooldownRecoveryPlayer" gemId="Metadata/Items/Gems/SkillGemCooldownRecoverySupport" variantId="CooldownRecoverySupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Socket into Summon Squire! - Squire marks rares/bosses so your Bleed/Blood Loss " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Bloodhound's Mark" skillId="BloodhoundsMarkPlayer" gemId="Metadata/Items/Gems/SkillGemBloodhoundsMark" variantId="BloodhoundsMark" level="10" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cooldown Recovery I" skillId="SupportCooldownRecoveryPlayer" gemId="Metadata/Items/Gems/SkillGemCooldownRecoverySupport" variantId="CooldownRecoverySupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration I" skillId="ProlongedDurationSupportPlayer" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupport" variantId="ProlongedDurationSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+    <SkillSet id="3" title="Stage 3 (Lv 41-65)">
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 2-4 Main Campaign Carrier, then Socket into Summon Squire at L36-41+ - Dril" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Perforate" skillId="PerforatePlayer" gemId="Metadata/Items/Gems/SkillGemPerforate" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Open Wound II" skillId="SupportOpenWoundPlayerTwo" gemId="Metadata/Items/Gems/SupportGemOpenWoundTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deep Cuts II" skillId="SupportDeepCutsPlayerTwo" gemId="Metadata/Items/Gems/SkillGemDeepCutsSupportTwo" variantId="DeepCutsSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Close Combat II" skillId="SupportCloseCombatPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCloseCombatSupportTwo" variantId="CloseCombatSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Heft" skillId="SupportHeftPlayer" gemId="Metadata/Items/Gems/SkillGemHeftSupport" variantId="HeftSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 2 Hiltless Blood Ground Opener - Bind Blade Plunge to Weapon Set 2 wi" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Blade Plunge" skillId="BladePlungePlayer" gemId="Metadata/Items/Gems/SkillGemBladePlunge" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration II" skillId="ProlongedDurationSupportPlayerTwo" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo" variantId="ProlongedDurationSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deep Cuts II" skillId="SupportDeepCutsPlayerTwo" gemId="Metadata/Items/Gems/SkillGemDeepCutsSupportTwo" variantId="DeepCutsSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Swift Affliction II" skillId="SupportSwiftAfflictionPlayerTwo" gemId="Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 1 Main Clear &amp; Bleed Spinner (L36-41+) - Bind to Weapon Set 1 (high-D" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Cyclone" skillId="CyclonePlayer" gemId="Metadata/Items/Gem/SkillGemCyclone" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo" variantId="RapidAttacksSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deep Cuts II" skillId="SupportDeepCutsPlayerTwo" gemId="Metadata/Items/Gems/SkillGemDeepCutsSupportTwo" variantId="DeepCutsSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Life Leech II" skillId="SupportLifeLeechPlayerTwo" gemId="Metadata/Items/Gems/SkillGemLifeLeechSupportTwo" variantId="LifeLeechSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Close Combat II" skillId="SupportCloseCombatPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCloseCombatSupportTwo" variantId="CloseCombatSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Heavy Cleave &amp; 8s Blood Ground Boss Setup - Worldcutter does NOT natively inflic" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Worldcutter" skillId="WorldcutterPlayer" gemId="Metadata/Items/Gems/SkillGemWorldcutter" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Heavy Swing" skillId="SupportMeleePhysicalDamagePlayer" gemId="Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport" variantId="MeleePhysicalDamageSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Vampirism" skillId="SupportVampirismPlayer" gemId="Metadata/Items/Gems/SupportGemVampirism" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Heft" skillId="SupportHeftPlayer" gemId="Metadata/Items/Gems/SkillGemHeftSupport" variantId="HeftSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Mobility, Culling, Frenzy &amp; Permanent Blood-Soaked - Maintains Ready Stance, cul" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Rending Dash" skillId="RendingDashPlayer" gemId="Metadata/Items/Gems/SkillGemRendingDash" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo" variantId="RapidAttacksSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Execute II" skillId="SupportExecutePlayerTwo" gemId="Metadata/Items/Gems/SkillGemExecuteSupportTwo" variantId="ExecuteSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Sharpened Blades" skillId="SupportSharpenedBladesPlayer" gemId="Metadata/Items/Gems/SupportGemSharpenedBlades" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Blood Reave" skillId="SupportBloodCoatingPlayer" gemId="Metadata/Items/Gems/SupportGemBloodReave" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 1-2 Finisher, then Socket into Summon Squire at L23+ - Squire stacks up to " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Haemorrhage" skillId="HaemorrhagePlayer" gemId="Metadata/Items/Gems/SkillGemHaemorrhage" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo" variantId="RapidAttacksSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Maim" skillId="SupportMaimPlayer" gemId="Metadata/Items/Gems/SkillGemMaimSupport" variantId="MaimSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Close Combat II" skillId="SupportCloseCombatPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCloseCombatSupportTwo" variantId="CloseCombatSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Impale" skillId="SupportImpalePlayer" gemId="Metadata/Items/Gems/SkillGemImpaleSupport" variantId="ImpaleSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Core Spirit Buff (30 Spirit) - Grants increased Bleeding Magnitude and Blood Los" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Herald of Blood" skillId="HeraldOfBloodPlayer" gemId="Metadata/Items/Gems/SkillGemHeraldOfBlood" variantId="HeraldOfBlood" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Vitality II" skillId="SupportVitalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemVitalitySupportTwo" variantId="VitalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cannibalism II" skillId="SupportCannibalismPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCannibalismSupportTwo" variantId="CannibalismSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Core Glory &amp; Vaal Standard Banner (30 Spirit) - Fits in 60 campaign Spirit with " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="War Banner" skillId="WarBannerReservationPlayer" gemId="Metadata/Items/Gems/SkillGemWarBanner" variantId="WarBanner" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Glorious Carnage" skillId="SupportGloryOnKillPlayer" gemId="Metadata/Items/Gems/SupportGemGloriousCarnage" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration II" skillId="ProlongedDurationSupportPlayerTwo" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo" variantId="ProlongedDurationSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Clarity II" skillId="SupportClarityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemClaritySupportTwo" variantId="ClaritySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Precision II" skillId="SupportPrecisionPlayerTwo" gemId="Metadata/Items/Gems/SkillGemPrecisionSupportTwo" variantId="PrecisionSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Socket into Summon Squire! - Squire Intimidates nearby enemies for 8s and stacks" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Intimidate" skillId="IntimidatePlayer" gemId="Metadata/Items/Gems/SkillGemIntimidate" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cooldown Recovery II" skillId="SupportCooldownRecoveryPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo" variantId="CooldownRecoverySupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Socket into Summon Squire! - Squire marks rares/bosses so your Bleed/Blood Loss " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Bloodhound's Mark" skillId="BloodhoundsMarkPlayer" gemId="Metadata/Items/Gems/SkillGemBloodhoundsMark" variantId="BloodhoundsMark" level="17" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cooldown Recovery II" skillId="SupportCooldownRecoveryPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo" variantId="CooldownRecoverySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration II" skillId="ProlongedDurationSupportPlayerTwo" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo" variantId="ProlongedDurationSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+    <SkillSet id="4" title="Stage 4 (Lv 66-100)">
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 2-4 Main Campaign Carrier, then Socket into Summon Squire at L36-41+ - Dril" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Perforate" skillId="PerforatePlayer" gemId="Metadata/Items/Gems/SkillGemPerforate" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Open Wound II" skillId="SupportOpenWoundPlayerTwo" gemId="Metadata/Items/Gems/SupportGemOpenWoundTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deep Cuts II" skillId="SupportDeepCutsPlayerTwo" gemId="Metadata/Items/Gems/SkillGemDeepCutsSupportTwo" variantId="DeepCutsSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Close Combat II" skillId="SupportCloseCombatPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCloseCombatSupportTwo" variantId="CloseCombatSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Heft" skillId="SupportHeftPlayer" gemId="Metadata/Items/Gems/SkillGemHeftSupport" variantId="HeftSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 2 Hiltless Blood Ground Opener - Bind Blade Plunge to Weapon Set 2 wi" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Blade Plunge" skillId="BladePlungePlayer" gemId="Metadata/Items/Gems/SkillGemBladePlunge" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration II" skillId="ProlongedDurationSupportPlayerTwo" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo" variantId="ProlongedDurationSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deep Cuts II" skillId="SupportDeepCutsPlayerTwo" gemId="Metadata/Items/Gems/SkillGemDeepCutsSupportTwo" variantId="DeepCutsSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Swift Affliction II" skillId="SupportSwiftAfflictionPlayerTwo" gemId="Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 1 Main Clear &amp; Bleed Spinner (L36-41+) - Bind to Weapon Set 1 (high-D" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Cyclone" skillId="CyclonePlayer" gemId="Metadata/Items/Gem/SkillGemCyclone" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo" variantId="RapidAttacksSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deep Cuts II" skillId="SupportDeepCutsPlayerTwo" gemId="Metadata/Items/Gems/SkillGemDeepCutsSupportTwo" variantId="DeepCutsSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Life Leech II" skillId="SupportLifeLeechPlayerTwo" gemId="Metadata/Items/Gems/SkillGemLifeLeechSupportTwo" variantId="LifeLeechSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Close Combat II" skillId="SupportCloseCombatPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCloseCombatSupportTwo" variantId="CloseCombatSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Heavy Cleave &amp; 8s Blood Ground Boss Setup - Worldcutter does NOT natively inflic" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Worldcutter" skillId="WorldcutterPlayer" gemId="Metadata/Items/Gems/SkillGemWorldcutter" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Heavy Swing" skillId="SupportMeleePhysicalDamagePlayer" gemId="Metadata/Items/Gems/SkillGemMeleePhysicalDamageSupport" variantId="MeleePhysicalDamageSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Vampirism" skillId="SupportVampirismPlayer" gemId="Metadata/Items/Gems/SupportGemVampirism" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Heft" skillId="SupportHeftPlayer" gemId="Metadata/Items/Gems/SkillGemHeftSupport" variantId="HeftSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Mobility, Culling, Frenzy &amp; Permanent Blood-Soaked - Maintains Ready Stance, cul" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Rending Dash" skillId="RendingDashPlayer" gemId="Metadata/Items/Gems/SkillGemRendingDash" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo" variantId="RapidAttacksSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Execute II" skillId="SupportExecutePlayerTwo" gemId="Metadata/Items/Gems/SkillGemExecuteSupportTwo" variantId="ExecuteSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Sharpened Blades" skillId="SupportSharpenedBladesPlayer" gemId="Metadata/Items/Gems/SupportGemSharpenedBlades" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Blood Reave" skillId="SupportBloodCoatingPlayer" gemId="Metadata/Items/Gems/SupportGemBloodReave" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Acts 1-2 Finisher, then Socket into Summon Squire at L23+ - Squire stacks up to " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Haemorrhage" skillId="HaemorrhagePlayer" gemId="Metadata/Items/Gems/SkillGemHaemorrhage" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo" variantId="RapidAttacksSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Maim" skillId="SupportMaimPlayer" gemId="Metadata/Items/Gems/SkillGemMaimSupport" variantId="MaimSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Close Combat II" skillId="SupportCloseCombatPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCloseCombatSupportTwo" variantId="CloseCombatSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Impale" skillId="SupportImpalePlayer" gemId="Metadata/Items/Gems/SkillGemImpaleSupport" variantId="ImpaleSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Core Spirit Buff (30 Spirit) - Grants increased Bleeding Magnitude and Blood Los" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Herald of Blood" skillId="HeraldOfBloodPlayer" gemId="Metadata/Items/Gems/SkillGemHeraldOfBlood" variantId="HeraldOfBlood" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Brutality II" skillId="SupportBrutalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemBrutalitySupportTwo" variantId="BrutalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Vitality II" skillId="SupportVitalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemVitalitySupportTwo" variantId="VitalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cannibalism II" skillId="SupportCannibalismPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCannibalismSupportTwo" variantId="CannibalismSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Core Glory &amp; Vaal Standard Banner (30 Spirit) - Fits in 60 campaign Spirit with " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="War Banner" skillId="WarBannerReservationPlayer" gemId="Metadata/Items/Gems/SkillGemWarBanner" variantId="WarBanner" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Glorious Carnage" skillId="SupportGloryOnKillPlayer" gemId="Metadata/Items/Gems/SupportGemGloriousCarnage" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration II" skillId="ProlongedDurationSupportPlayerTwo" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo" variantId="ProlongedDurationSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Clarity II" skillId="SupportClarityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemClaritySupportTwo" variantId="ClaritySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Precision II" skillId="SupportPrecisionPlayerTwo" gemId="Metadata/Items/Gems/SkillGemPrecisionSupportTwo" variantId="PrecisionSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Optional 90-Spirit Endgame Defensive Buff (30 Spirit) - Add once you have 90+ to" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Wind Dancer" skillId="WindDancerPlayer" gemId="Metadata/Items/Gems/SkillGemWindDancer" variantId="WindDancer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Herbalism II" skillId="SupportHerbalismPlayerTwo" gemId="Metadata/Items/Gems/SkillGemHerbalismSupportTwo" variantId="HerbalismSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Warm Blooded" skillId="SupportWarmbloodedPlayer" gemId="Metadata/Items/Gems/SkillGemWarmBloodedSupport" variantId="WarmBloodedSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Socket into Summon Squire! - Squire Intimidates nearby enemies for 8s and stacks" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Intimidate" skillId="IntimidatePlayer" gemId="Metadata/Items/Gems/SkillGemIntimidate" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cooldown Recovery II" skillId="SupportCooldownRecoveryPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo" variantId="CooldownRecoverySupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Socket into Summon Squire! - Squire marks rares/bosses so your Bleed/Blood Loss " mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Bloodhound's Mark" skillId="BloodhoundsMarkPlayer" gemId="Metadata/Items/Gems/SkillGemBloodhoundsMark" variantId="BloodhoundsMark" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Cooldown Recovery II" skillId="SupportCooldownRecoveryPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo" variantId="CooldownRecoverySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration II" skillId="ProlongedDurationSupportPlayerTwo" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupportTwo" variantId="ProlongedDurationSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Items activeItemSet="4" useSecondWeaponSet="false">
+    <ItemSet id="1" title="Stage 1 (Lv 1-22)" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="1" />
+      <Slot name="Helmet" itemId="2" />
+      <Slot name="Body Armour" itemId="3" />
+      <Slot name="Gloves" itemId="4" />
+      <Slot name="Boots" itemId="5" />
+      <Slot name="Amulet" itemId="6" />
+      <Slot name="Ring 1" itemId="7" />
+      <Slot name="Ring 2" itemId="8" />
+      <Slot name="Belt" itemId="9" />
+    </ItemSet>
+    <Item id="1">
+Rarity: RARE
+Stage 1 Rippled Longsword
+Rippled Longsword
+Quality: 0
+Item Level: 22
+Implicits: 0
+74% increased Physical Damage
+Adds 10 to 18 Physical Damage
+12% increased Attack Speed
+</Item>
+    <Item id="2">
+Rarity: RARE
+Stage 1 Visored Helm
+Visored Helm
+Quality: 0
+Item Level: 22
+Implicits: 0
++34 to maximum Life
++13% to Fire Resistance
++13% to Cold Resistance
++13% to Lightning Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Stage 1 Vagabond Armour
+Vagabond Armour
+Quality: 0
+Item Level: 22
+Implicits: 0
++34 to maximum Life
++32 to Spirit
++11 to Armour
++9 to Evasion Rating
+17% increased Armour and Evasion
++13% to Fire Resistance
++13% to Cold Resistance
++13% to Lightning Resistance
+</Item>
+    <Item id="4">
+Rarity: RARE
+Stage 1 Layered Gauntlets
+Layered Gauntlets
+Quality: 0
+Item Level: 22
+Implicits: 0
+Adds 3 to 6 Physical Damage to Attacks
++34 to maximum Life
+9% increased Attack Speed
++13% to Fire Resistance
++13% to Cold Resistance
+</Item>
+    <Item id="5">
+Rarity: RARE
+Stage 1 Braced Sabatons
+Braced Sabatons
+Quality: 0
+Item Level: 22
+Implicits: 0
+15% increased Movement Speed
++34 to maximum Life
++13% to Fire Resistance
++13% to Cold Resistance
++13% to Lightning Resistance
+</Item>
+    <Item id="6">
+Rarity: RARE
+Stage 1 Jade Amulet
+Jade Amulet
+Quality: 0
+Item Level: 22
+Implicits: 1
++12 to Dexterity
++32 to Spirit
++34 to maximum Life
++1 to Level of all Melee Skills
++13% to Fire Resistance
++13% to Cold Resistance
+</Item>
+    <Item id="7">
+Rarity: RARE
+Stage 1 Iron Ring
+Iron Ring
+Quality: 0
+Item Level: 22
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
+Adds 3 to 6 Physical Damage to Attacks
++34 to maximum Life
++13% to Fire Resistance
++13% to Cold Resistance
++13% to Lightning Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Stage 1 Iron Ring
+Iron Ring
+Quality: 0
+Item Level: 22
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
+Adds 3 to 6 Physical Damage to Attacks
++34 to maximum Life
+Leech 5.5% of Physical Attack Damage as Mana
++13% to Fire Resistance
++13% to Cold Resistance
+</Item>
+    <Item id="9">
+Rarity: RARE
+Stage 1 Long Belt
+Long Belt
+Quality: 0
+Item Level: 22
+Implicits: 2
+18% increased Charm Effect Duration
+Has 2 Charm Slot
++34 to maximum Life
++13% to Fire Resistance
++13% to Cold Resistance
++13% to Lightning Resistance
+</Item>
+    <ItemSet id="2" title="Stage 2 (Lv 23-40)" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="10" />
+      <Slot name="Helmet" itemId="11" />
+      <Slot name="Body Armour" itemId="12" />
+      <Slot name="Gloves" itemId="13" />
+      <Slot name="Boots" itemId="14" />
+      <Slot name="Amulet" itemId="15" />
+      <Slot name="Ring 1" itemId="16" />
+      <Slot name="Ring 2" itemId="17" />
+      <Slot name="Belt" itemId="18" />
+    </ItemSet>
+    <Item id="10">
+Rarity: RARE
+Stage 2 Saw Blade
+Saw Blade
+Quality: 0
+Item Level: 40
+Implicits: 0
+97% increased Physical Damage
+Adds 14 to 25 Physical Damage
+18% increased Attack Speed
++3 to Level of all Melee Skills
+</Item>
+    <Item id="11">
+Rarity: RARE
+Stage 2 Closed Helm
+Closed Helm
+Quality: 0
+Item Level: 40
+Implicits: 0
++77 to maximum Life
++10% to Chaos Resistance
++23% to Fire Resistance
++23% to Cold Resistance
+</Item>
+    <Item id="12">
+Rarity: RARE
+Stage 2 Knight Armour
+Knight Armour
+Quality: 0
+Item Level: 40
+Implicits: 0
++77 to maximum Life
++20 to Armour
++18 to Evasion Rating
+24% increased Armour and Evasion
++10% to Chaos Resistance
++23% to Fire Resistance
++23% to Cold Resistance
+</Item>
+    <Item id="13">
+Rarity: RARE
+Stage 2 Plate Gauntlets
+Plate Gauntlets
+Quality: 0
+Item Level: 40
+Implicits: 0
+Adds 5 to 10 Physical Damage to Attacks
++77 to maximum Life
+12% increased Attack Speed
++23% to Fire Resistance
++23% to Cold Resistance
+</Item>
+    <Item id="14">
+Rarity: RARE
+Stage 2 Covered Sabatons
+Covered Sabatons
+Quality: 0
+Item Level: 40
+Implicits: 0
+20% increased Movement Speed
++77 to maximum Life
++10% to Chaos Resistance
++23% to Fire Resistance
++23% to Cold Resistance
+</Item>
+    <Item id="15">
+Rarity: RARE
+Stage 2 Solar Amulet
+Solar Amulet
+Quality: 0
+Item Level: 40
+Implicits: 2
++12 to Spirit
+Allocates Barbed Head
++40 to Spirit
++77 to maximum Life
++1 to Level of all Melee Skills
++10% to all Elemental Resistances
++23% to Fire Resistance
+</Item>
+    <Item id="16">
+Rarity: RARE
+Stage 2 Sapphire Ring
+Sapphire Ring
+Quality: 0
+Item Level: 40
+Implicits: 1
++25% to Cold Resistance
+Adds 5 to 10 Physical Damage to Attacks
++77 to maximum Life
++10% to Chaos Resistance
++23% to Fire Resistance
++23% to Cold Resistance
+</Item>
+    <Item id="17">
+Rarity: RARE
+Stage 2 Iron Ring
+Iron Ring
+Quality: 0
+Item Level: 40
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
+Adds 5 to 10 Physical Damage to Attacks
++77 to maximum Life
++23% to Fire Resistance
++23% to Cold Resistance
++23% to Lightning Resistance
+</Item>
+    <Item id="18">
+Rarity: RARE
+Stage 2 Utility Belt
+Utility Belt
+Quality: 0
+Item Level: 40
+Implicits: 2
+Has 2 Charm Slot
+20% of Flask Recovery applied Instantly
++77 to maximum Life
++23% to Fire Resistance
++23% to Cold Resistance
++23% to Lightning Resistance
+</Item>
+    <ItemSet id="3" title="Stage 3 (Lv 41-65)" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="19" />
+      <Slot name="Helmet" itemId="20" />
+      <Slot name="Body Armour" itemId="21" />
+      <Slot name="Gloves" itemId="22" />
+      <Slot name="Boots" itemId="23" />
+      <Slot name="Amulet" itemId="24" />
+      <Slot name="Ring 1" itemId="25" />
+      <Slot name="Ring 2" itemId="26" />
+      <Slot name="Belt" itemId="27" />
+    </ItemSet>
+    <Item id="19">
+Rarity: RARE
+Stage 3 Dread Longsword
+Dread Longsword
+Quality: 20
+Item Level: 65
+Implicits: 0
+144% increased Physical Damage
+Adds 36 to 62 Physical Damage
+24% increased Attack Speed
++4 to Level of all Melee Skills
+</Item>
+    <Item id="20">
+Rarity: RARE
+Stage 3 Ancient Visor
+Ancient Visor
+Quality: 20
+Item Level: 65
+Implicits: 0
++162 to maximum Life
++18% to Chaos Resistance
++33% to Fire Resistance
++33% to Cold Resistance
+</Item>
+    <Item id="21">
+Rarity: RARE
+Stage 3 Dastard Armour
+Dastard Armour
+Quality: 20
+Item Level: 65
+Implicits: 1
++70 to maximum Life
++162 to maximum Life
++37 to Armour
++34 to Evasion Rating
+36% increased Armour and Evasion
++18% to Chaos Resistance
++33% to Fire Resistance
++33% to Cold Resistance
+</Item>
+    <Item id="22">
+Rarity: RARE
+Stage 3 Steelmail Gauntlets
+Steelmail Gauntlets
+Quality: 20
+Item Level: 65
+Implicits: 0
+Adds 12 to 22 Physical Damage to Attacks
++134 to maximum Life
+15% increased Attack Speed
++33% to Fire Resistance
++33% to Cold Resistance
+</Item>
+    <Item id="23">
+Rarity: RARE
+Stage 3 Veteran Sabatons
+Veteran Sabatons
+Quality: 20
+Item Level: 65
+Implicits: 0
+30% increased Movement Speed
++134 to maximum Life
++18% to Chaos Resistance
++33% to Fire Resistance
++33% to Cold Resistance
+</Item>
+    <Item id="24">
+Rarity: RARE
+Stage 3 Solar Amulet
+Solar Amulet
+Quality: 0
+Item Level: 65
+Implicits: 2
++12 to Spirit
+Allocates Barbed Head
++48 to Spirit
++134 to maximum Life
++2 to Level of all Melee Skills
++13% to all Elemental Resistances
++33% to Fire Resistance
+</Item>
+    <Item id="25">
+Rarity: RARE
+Stage 3 Sapphire Ring
+Sapphire Ring
+Quality: 0
+Item Level: 65
+Implicits: 1
++25% to Cold Resistance
+Adds 12 to 22 Physical Damage to Attacks
++110 to maximum Life
++18% to Chaos Resistance
++33% to Fire Resistance
++33% to Cold Resistance
+</Item>
+    <Item id="26">
+Rarity: RARE
+Stage 3 Iron Ring
+Iron Ring
+Quality: 0
+Item Level: 65
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
+Adds 12 to 22 Physical Damage to Attacks
++110 to maximum Life
++33% to Fire Resistance
++33% to Cold Resistance
++33% to Lightning Resistance
+</Item>
+    <Item id="27">
+Rarity: RARE
+Stage 3 Fine Belt
+Fine Belt
+Quality: 0
+Item Level: 65
+Implicits: 2
+Has 2 Charm Slot
+Flasks gain 0.17 charges per Second
++162 to maximum Life
++33% to Fire Resistance
++33% to Cold Resistance
++33% to Lightning Resistance
+</Item>
+    <ItemSet id="4" title="Stage 4 (Lv 66-100)" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="28" />
+      <Slot name="Helmet" itemId="29" />
+      <Slot name="Body Armour" itemId="30" />
+      <Slot name="Gloves" itemId="31" />
+      <Slot name="Boots" itemId="32" />
+      <Slot name="Amulet" itemId="33" />
+      <Slot name="Ring 1" itemId="34" />
+      <Slot name="Ring 2" itemId="35" />
+      <Slot name="Belt" itemId="36" />
+    </ItemSet>
+    <Item id="28">
+Rarity: RARE
+Stage 4 Balanced Longsword
+Balanced Longsword
+Quality: 20
+Item Level: 82
+Implicits: 0
+77% increased Physical Damage
++188 to Accuracy Rating
+174% increased Physical Damage
+Adds 46 to 78 Physical Damage
+27% increased Attack Speed
++5 to Level of all Melee Skills
+Leeches 9.4% of Physical Damage as Life
+</Item>
+    <Item id="29">
+Rarity: RARE
+Stage 4 Gladiatorial Helm
+Gladiatorial Helm
+Quality: 20
+Item Level: 82
+Implicits: 0
++162 to maximum Life
++26% to Chaos Resistance
++43% to Fire Resistance
++43% to Cold Resistance
+</Item>
+    <Item id="30">
+Rarity: RARE
+Stage 4 Thane Mail
+Thane Mail
+Quality: 20
+Item Level: 82
+Implicits: 1
+Hits against you have 20% reduced Critical Damage Bonus
++207 to maximum Life
++47 to Armour
++45 to Evasion Rating
+40% increased Armour and Evasion
++59 to Spirit
++26% to Chaos Resistance
+</Item>
+    <Item id="31">
+Rarity: RARE
+Stage 4 Blacksteel Gauntlets
+Blacksteel Gauntlets
+Quality: 20
+Item Level: 82
+Implicits: 0
+Adds 16 to 27 Physical Damage to Attacks
++134 to maximum Life
+15% increased Attack Speed
++2 to Level of all Melee Skills
++26% to Chaos Resistance
+</Item>
+    <Item id="32">
+Rarity: RARE
+Stage 4 Blacksteel Sabatons
+Blacksteel Sabatons
+Quality: 20
+Item Level: 82
+Implicits: 0
+35% increased Movement Speed
++134 to maximum Life
++26% to Chaos Resistance
++43% to Fire Resistance
++43% to Cold Resistance
+</Item>
+    <Item id="33">
+Rarity: RARE
+Stage 4 Solar Amulet
+Solar Amulet
+Quality: 0
+Item Level: 82
+Implicits: 2
++12 to Spirit
+Allocates Barbed Head
++134 to maximum Life
++48 to Spirit
++3 to Level of all Melee Skills
++18% to all Elemental Resistances
++43% to Fire Resistance
+</Item>
+    <Item id="34">
+Rarity: RARE
+Stage 4 Iron Ring
+Iron Ring
+Quality: 0
+Item Level: 82
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
+Adds 16 to 27 Physical Damage to Attacks
++110 to maximum Life
++26% to Chaos Resistance
++43% to Fire Resistance
++43% to Cold Resistance
+</Item>
+    <Item id="35">
+Rarity: RARE
+Stage 4 Iron Ring
+Iron Ring
+Quality: 0
+Item Level: 82
+Implicits: 1
+Adds 1 to 4 Physical Damage to Attacks
+Adds 16 to 27 Physical Damage to Attacks
++110 to maximum Life
+Leech 6.5% of Physical Attack Damage as Mana
++43% to Fire Resistance
++43% to Cold Resistance
+</Item>
+    <Item id="36">
+Rarity: RARE
+Stage 4 Fine Belt
+Fine Belt
+Quality: 0
+Item Level: 82
+Implicits: 2
+Has 2 Charm Slot
+Flasks gain 0.17 charges per Second
++162 to maximum Life
++43% to Fire Resistance
++43% to Cold Resistance
++43% to Lightning Resistance
+</Item>
+  </Items>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="Default" />
+  </Config>
+  <Notes>Knight Blood Cyclone (1.0)
+PoE2 1.0 Duelist (Knight) Two-Hand Sword Bleed, Vaal Standard Blood Ground &amp; Cyclone build with Summon Squire (Esteemed Mentor), Bannerlord, Honourbound, and Blood-Soaked tech.
+
+=== Progression Milestones ===
+Stage 1 (Lv 1-22):
+  + Skill: Bloodied Blade (Lv 1-40)
+  + Skill: Perforate (Lv 14-100)
+  + Skill: Blade Plunge (Lv 14-100)
+  + Skill: Rending Dash (Lv 14-100)
+  + Skill: Haemorrhage (Lv 6-100)
+  + Skill: Herald of Blood (Lv 10-100)
+Stage 2 (Lv 23-40):
+  + Skill: Cyclone (Lv 36-100)
+  + Skill: War Banner (Lv 23-100)
+  + Skill: Intimidate (Lv 23-100)
+  + Skill: Bloodhound's Mark (Lv 31-100)
+  + Passive (Crimson Assault): Core Cyclone Bleed Keystone - Always Aggravated + 50% more Magnitude, 1s base duration (ideal for continuous Cyclone Blood Waves; do NOT run Haemocrystals). Endgame pivot: drop Crimson Assault if using Beetlebite boots for 8s Perforate/Haemorrhage Rupture bossing.
+  + Passive (Coagulation): Blood Ground Scaling - Bleed Magnitude also scales Blood Ground DoT + 20% more Ground AoE.
+  + Passive (Esteemed Mentor): Ascendancy 1 (Already Taken) - Grants Summon Squire. Socket Intimidate (Cooldown Recovery), Bloodhound's Mark (Cooldown Recovery), Haemorrhage (Impale + Maim) &amp; Perforate. Gear: Kaom's Heart, Leer Cast or Blood Price, high-MS boots, capped Res, hand-me-down 2H Sword or Sadist's Mercy, Loyalty to Romira's Requital.
+Stage 3 (Lv 41-65):
+  + Skill: Worldcutter (Lv 41-100)
+  + Passive (Perpetual Motion): Smooth Channelling - 50% Stun Avoidance while Channelling + 25% Mana Cost Efficiency for Cyclone &amp; Blade Plunge.
+  + Passive (Presence Present): Squire Synergy - +35% Attack Damage while your Squire is in Presence + Allies gain +100 Accuracy.
+  + Passive (Sanguinic Corruption): Corrupted Blood Ground - Blood Ground inflicts Blood Fever (2% enemy max Life as Corrupted Blood/sec).
+  + Passive (Rivers of Blood): Blood Ground Clear - Enemies killed on Blood Ground have 10% chance to explode for 10% max Life Physical.
+  + Passive (Symbol of Defiance): Banner Sustain - Recover 8% maximum Life and 8% maximum Mana whenever you place War Banner or Liberator's Chariot.
+  + Passive (Inspiring Leader): Banner Defences - War Banner and Liberator's Chariot grant +25% to all Elemental Resistances to you and your Squire.
+  + Passive (Bannerlord): Ascendancy 2 - Pick Vaal Standard - Placed Banners (War Banner and Liberator's Chariot) spawn Blood Ground fields (scaled by Coagulation, 30% Recoup as Life) that automatically refresh Blood-Enhanced Cyclone.
+  + Passive (Honourbound): Ascendancy 3 - Consuming 100 Glory via War Banner or Liberator's Chariot instantly grants 40 Valour (40% more Armour/Evasion) and triggers Wave of Justice on Strikes/Cyclone. Skip Rage buffs once taken.
+Stage 4 (Lv 66-100):
+  + Skill: Wind Dancer (Lv 66-100)
+  + Passive (Thrill of the Fight): Glory Burst - Consuming Glory via War Banner or Liberator's Chariot grants +60% increased Attack Damage for 6 seconds.
+  + Passive (Glorious Entrance): Ascendancy 4 - Grants Liberator's Chariot (counts as a placed Banner, doubles Vaal Standard Blood Ground spawn rate, and spends 100 Glory to trigger Honourbound). Alternative: Oathsworn for 20s Shrine buffs on War Banner drops.
+
+=== Skills Overview ===
+- [Lv 1-40] Bloodied Blade: Acts 1-3 Blood Stance Opener - Use through Act 3 before dropping Buckler/Parry. Once Hiltless (Weapon Set 2 Blade Plunge), Blood Reave, and Vaal Standard are online at L36-41+, you can retire Bloodied Blade completely.
+- [Lv 14-100] Perforate: Acts 2-4 Main Campaign Carrier, then Socket into Summon Squire at L36-41+ - Drill has 100% Bleed + 400% more Bleeding Magnitude and Blood Waves deal 265% weapon damage. Use Perforate to level cleanly until Cyclone sustain and Blood-Soaked come online.
+- [Lv 14-100] Blade Plunge: Weapon Set 2 Hiltless Blood Ground Opener - Bind Blade Plunge to Weapon Set 2 with Hiltless for instant Blood-Soaked Blood Ground (536.9 base Phys DoT/s, scaled by Coagulation) with ZERO Buckler, Parry, or Frenzy Charges, then auto-swap back to Weapon Set 1 Cyclone.
+- [Lv 36-100] Cyclone: Weapon Set 1 Main Clear &amp; Bleed Spinner (L36-41+) - Bind to Weapon Set 1 (high-DPS rare 2H Sword). Spin across Set 2 Hiltless Blade Plunge or Vaal Standard Blood Ground to auto-refresh 6s Blood-Enhanced waves (218% dmg + 100% Bleed) while Rending Dash (Blood Reave) maintains Blood-Soaked on clear.
+- [Lv 41-100] Worldcutter: Heavy Cleave &amp; 8s Blood Ground Boss Setup - Worldcutter does NOT natively inflict Bleeding, so scale pure Physical Hit damage (+150% more per stage) with Vampirism (30% more Phys + 30% Leech every 6s) and Heft, while dropping 8s Blood Ground from Blood Stance or Blood-Soaked.
+- [Lv 14-100] Rending Dash: Mobility, Culling, Frenzy &amp; Permanent Blood-Soaked - Maintains Ready Stance, culls low-life foes, pops Blood Loss, grants Frenzy Charges, triggers Sharpened Blades (+30% Phys as extra Phys on Dismember), and Blood Reave grants Blood-Soaked on killing Bleeding enemies for zero-clunk Blood-Enhanced Cyclone.
+- [Lv 6-100] Haemorrhage: Acts 1-2 Finisher, then Socket into Summon Squire at L23+ - Squire stacks up to 20 Impales (extracted by your Cyclone/Worldcutter hits to boost base Physical and Bleed damage), applies Maim, and triggers gore explosions without overwriting your Bleeds. Put Loyalty (upgrade to Romira's Requital in endgame) on Summon Squire.
+- [Lv 10-100] Herald of Blood: Core Spirit Buff (30 Spirit) - Grants increased Bleeding Magnitude and Blood Loss pack explosions.
+- [Lv 23-100] War Banner: Core Glory &amp; Vaal Standard Banner (30 Spirit) - Fits in 60 campaign Spirit with Herald of Blood. Placing War Banner grants 25% more Attack Damage, +25% Attack Speed, +50% Accuracy, triggers Vaal Standard Blood Ground (590+ base Phys DoT/s + 30% Recoup), and spends 100 Glory to instantly fill 40 Valour for Honourbound!
+- [Lv 66-100] Wind Dancer: Optional 90-Spirit Endgame Defensive Buff (30 Spirit) - Add once you have 90+ total Spirit (Solar Amulet or Body Armour +Spirit) alongside Herald of Blood and War Banner for up to 30% more Evasion.
+- [Lv 23-100] Intimidate: Socket into Summon Squire! - Squire Intimidates nearby enemies for 8s and stacks its +20% more damage per unique skill used. Uses Cooldown Recovery instead of Second Wind (which only works on self-cast skills).
+- [Lv 31-100] Bloodhound's Mark: Socket into Summon Squire! - Squire marks rares/bosses so your Bleed/Blood Loss builds Heavy Stun and triggers Blood Explosions. Uses Cooldown Recovery instead of Second Wind.
+
+=== Gear Priorities ===
+--- Lv 1-35 ---
+[Weapon 1]
+Two-Hand Sword (Vampiric Longsword L9 / Rippled Longsword L16 / Ritual Sword L23 / Hiltless L27 / Flourished Longsword L33)
+
+Stat Priority (pass hand-me-downs to Squire!)
+-------------------
+1. Unique Chase: Hiltless (L27 Arced Blade - put on Weapon Set 2 for Blade Plunge and drop your Buckler permanently!)
+2. High % Physical + Flat Physical Damage + Attack Speed
+3. Flourished Longsword (L33) or 1H Parry only if you do not have Hiltless yet
+Runes: Iron Runes
+[Helmet]
+STR+DEX Helmet (Guarded Helm L11 / Visored Helm L16 / Cowled Helm L26)
+
+Stat Priority
+-------------------
+1. Maximum Life
+2. Elemental Resistances
+3. Armour &amp; Evasion Rating
+[Body Armour]
+STR+DEX Body Armour (Rogue Armour L11 / Vagabond Armour L16 / Explorer Armour L33)
+
+Stat Priority
+-------------------
+1. Maximum Life
+2. Elemental Resistances
+3. Armour &amp; Evasion Rating (+Spirit optional for extra buffs)
+[Gloves]
+STR+DEX Gloves (Ringmail Gauntlets L6 / Layered Gauntlets L16)
+
+Stat Priority
+-------------------
+1. Flat Physical Damage to Attacks
+2. Attack Speed
+3. Maximum Life &amp; Resistances
+[Boots]
+STR+DEX Boots (Mail Sabatons L6 / Braced Sabatons L16)
+
+Stat Priority
+-------------------
+1. 15-25% Movement Speed
+2. Maximum Life
+3. Elemental Resistances
+[Amulet]
+Solar Amulet (+Spirit) or Amber / Jade Amulet
+
+Stat Priority
+-------------------
+1. +Spirit (goal: 60+ total Spirit for Herald of Blood + Wind Dancer)
+2. +Level of Melee Skills
+3. Maximum Life, Resistances &amp; Attributes
+[Ring 1]
+Iron Ring or Resistance Ring
+
+Stat Priority
+-------------------
+1. Flat Physical Damage to Attacks
+2. Maximum Life
+3. Fire / Cold / Lightning Resistance
+[Ring 2]
+Iron Ring or Resistance Ring
+
+Stat Priority
+-------------------
+1. Physical Attack Damage Leeched as Mana
+2. Flat Physical Damage to Attacks
+3. Maximum Life &amp; Resistances
+[Belt]
+Any Belt (Charm Slots)
+
+Stat Priority
+-------------------
+1. Maximum Life
+2. Strength &amp; Elemental Resistances
+3. Extra Charm Slots
+Flasks: Instant Life Flask + Mana Flask
+Charms: Thawing (Freeze) + Staunching (Bleed)
+--- Lv 36-65 ---
+[Weapon 1]
+Two-Hand Sword (Saw Blade L37 / Claymore L51 / Montante L56 / Dread Longsword L61)
+
+Stat Priority (Weapon Set 1 - upgrade every ~10 levels!)
+-------------------
+1. High % Physical + Flat Physical Damage
+2. Increased Attack Speed (scales Cyclone wave rate)
+3. +2-3 to Level of Melee Skills
+Runes: Greater Iron Runes
+[Weapon 1 Swap]
+Hiltless (Weapon Set 2 - Bind Blade Plunge Here!)
+
+Zero-Buckler Blood Ground Enabler (L27+ / Runeforged L48)
+-------------------
+1. Always Blood-Soaked on Weapon Set 2
+2. Tap Blade Plunge to auto-swap and drop Blood Ground, then auto-swap back to Weapon Set 1 Cyclone
+3. Drop Buckler, Parry, and Bloodied Blade completely!
+[Helmet]
+STR+DEX Helmet (Closed Helm L45 / Cassis Helm L59 / Ancient Visor L65)
+
+Stat Priority
+-------------------
+1. Maximum Life (110+)
+2. Cap 75% Elemental Resistances + Chaos Res
+3. High Armour &amp; Evasion Rating
+[Body Armour]
+STR+DEX Body Armour (Knight Armour L45 / Gladiator Armour L58 / Dastard Armour L65)
+
+Stat Priority
+-------------------
+1. Maximum Life (140+)
+2. High Armour &amp; Evasion (scales with Honourbound Valour!)
+3. Dual/Tri Elemental &amp; Chaos Resistances
+[Gloves]
+STR+DEX Gloves (Plate Gauntlets L45 / Zealot Gauntlets L59 / Steelmail Gauntlets L65)
+
+Stat Priority
+-------------------
+1. Adds Physical Damage to Attacks
+2. 12-16% Attack Speed
+3. Maximum Life, Accuracy &amp; Resistances
+[Boots]
+STR+DEX Boots (Covered Sabatons L45 / Bastion Sabatons L59 / Veteran Sabatons L65)
+
+Stat Priority
+-------------------
+1. 25-30% Movement Speed
+2. Maximum Life &amp; Armour/Evasion
+3. Elemental &amp; Chaos Resistances
+[Amulet]
+Solar Amulet (+Spirit) or Amber / Jade Amulet
+
+Stat Priority
+-------------------
+1. +2 to Level of Melee Skills
+2. Maximum Life &amp; +Spirit (60 total for Herald of Blood + War Banner)
+3. All Elemental Resistances &amp; Accuracy
+Anoint: Barbed Head (12% faster Bleed) or Strike Fast
+[Ring 1]
+Iron Ring or Topaz/Ruby/Sapphire Ring
+
+Stat Priority
+-------------------
+1. Adds Physical Damage to Attacks
+2. Maximum Life &amp; Accuracy
+3. Elemental &amp; Chaos Resistances
+[Ring 2]
+Iron Ring or Resistance Ring
+
+Stat Priority
+-------------------
+1. Leech Physical Attack Damage as Mana
+2. Adds Physical Damage to Attacks
+3. Maximum Life &amp; Chaos/Elemental Resistances
+[Belt]
+Fine Belt / Utility Belt
+
+Stat Priority
+-------------------
+1. 2-3 Charm Slots
+2. Maximum Life (120+)
+3. Strength &amp; Resistances
+Flasks: Instant Low-Life Flask + High-Recovery Mana Flask
+Charms: Thawing (Freeze), Staunching (Bleed), Stone (Stun)
+--- Lv 66-100 ---
+[Weapon 1]
+Endgame Two-Hand Sword (Flamberge L71 / Greatsword L73 / Balanced Longsword L79)
+
+Stat Priority (ilvl 82)
+-------------------
+1. T1 % Physical + Hybrid % Physical + Flat Physical (Flamberge refreshes Bleed; Greatsword max hit; Balanced Longsword grants Parry)
+2. Increased Attack Speed (scales Cyclone wave rate)
+3. +3-4 to Level of Melee Skills
+4. Physical Attack Damage Leeched as Life/Mana
+Runes: Greater Iron Runes / Soul Cores
+[Weapon 1 Swap]
+Hiltless / Runeforged Hiltless (Weapon Set 2 - Bind Blade Plunge Here!)
+
+Endgame Zero-Buckler Boss Opener
+-------------------
+1. Instant Blood-Soaked Blade Plunge Blood Ground on bosses before War Banner is ready
+2. Spin across Blood Ground with Weapon Set 1 rare 2H Sword for full-DPS Blood-Enhanced Cyclone
+3. Only triggers one 8% Life self-hit per Blade Plunge cast (never on Cyclone)
+[Helmet]
+STR+DEX Helmet (Champion Helm L75 / Gladiatorial Helm L80)
+
+Stat Priority (ilvl 82)
+-------------------
+1. +(150+) Maximum Life
+2. High Armour &amp; Evasion Rating
+3. Fire / Cold / Lightning / Chaos Resistance
+[Body Armour]
+STR+DEX Body Armour (Death Mail L75 / Thane Mail L80) or Couture of Crimson
+
+Stat Priority (ilvl 82)
+-------------------
+1. +(200+) Maximum Life + High % Armour/Evasion
+2. +Spirit (reach 90 total Spirit to add Wind Dancer alongside Herald of Blood + War Banner)
+3. Physical Damage Reduction &amp; Elemental/Chaos Res
+Unique Alt: Couture of Crimson (Life Leech overflows Max Life)
+[Gloves]
+STR+DEX Gloves (Commander Gauntlets L70 / Blacksteel Gauntlets L80) or Atziri's Acuity (v3)
+
+Stat Priority (ilvl 82)
+-------------------
+1. High Flat Physical Damage to Attacks
+2. (14-16)% Attack Speed
+3. Maximum Life, +Melee Skills &amp; Chaos Res
+Chase Unique: Atziri's Acuity Variant 3 (10% Phys Leech + 10% Phys Hit Blood Loss + Vaal Pact)
+[Boots]
+STR+DEX Boots (Fortress Sabatons L75 / Blacksteel Sabatons L80) or Beetlebite
+
+Stat Priority (ilvl 82)
+-------------------
+1. 35% Increased Movement Speed
+2. Maximum Life + High Armour/Evasion
+3. Elemental &amp; Chaos Resistances
+Pivot Unique: Beetlebite (Aggravates Bleeding in Presence - lets you drop Crimson Assault for 8s Bleed/Rupture bossing)
+[Amulet]
+Solar Amulet (+15 Spirit) or Amber/Jade Amulet
+
+Stat Priority (ilvl 82)
+-------------------
+1. +3 to Level of Melee Skills
+2. Maximum Life + % Armour/Evasion
+3. +Spirit (90 total goal for Herald of Blood + War Banner + Wind Dancer) &amp; All Elemental Res
+Anoint: Barbed Head (12% faster Bleed), Strike Fast, or Agonising Calamity
+[Ring 1]
+Iron Ring or Resistance Ring
+
+Stat Priority (ilvl 82)
+-------------------
+1. High Flat Physical Damage to Attacks
+2. Maximum Life + Accuracy
+3. Elemental &amp; Chaos Resistances
+[Ring 2]
+Iron Ring or Resistance Ring
+
+Stat Priority (ilvl 82)
+-------------------
+1. Physical Attack Damage Leeched as Mana
+2. High Flat Physical Damage to Attacks
+3. Maximum Life &amp; Chaos/Elemental Resistances
+[Belt]
+Fine Belt / Utility Belt
+
+Stat Priority (ilvl 82)
+-------------------
+1. +(150+) Maximum Life
+2. 3+ Charm Slots &amp; Flask Charges/Recovery
+3. Strength &amp; Dual/Tri Resistances
+Flasks: Instant Low-Life Flask + Mana Flask
+Charms: Thawing, Staunching, Stone, Grounding</Notes>
+</PathOfBuilding2>

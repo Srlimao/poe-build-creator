@@ -1,0 +1,945 @@
+[
+  {
+    "name": "Iron Ring",
+    "base_id": "Metadata/Items/Rings/FourRing1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "Adds 1 to 4 Physical Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gold Ring",
+    "base_id": "Metadata/Items/Rings/FourRing10",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "(6-15)% increased Rarity of Items found",
+    "implicit_mod_types": [
+      [
+        "drop"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Unset Ring",
+    "base_id": "Metadata/Items/Rings/FourRing11",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 44,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 44
+    },
+    "implicits": "Grants 1 additional Skill Slot",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Abyssal Signet",
+    "base_id": "Metadata/Items/Rings/FourRing12",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "Inflict Abyssal Wasting on Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Stone Ring",
+    "base_id": "Metadata/Items/Rings/FourRing13a",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 35,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "+(12-16)% to Fire and Cold Resistances",
+    "implicit_mod_types": [
+      [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Stone Ring",
+    "base_id": "Metadata/Items/Rings/FourRing13b",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 35,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "+(12-16)% to Fire and Lightning Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Stone Ring",
+    "base_id": "Metadata/Items/Rings/FourRing13c",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 35,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "+(12-16)% to Cold and Lightning Resistances",
+    "implicit_mod_types": [
+      [
+        "cold_resistance",
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "cold",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lazuli Ring",
+    "base_id": "Metadata/Items/Rings/FourRing2",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "+(20-30) to maximum Mana",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ruby Ring",
+    "base_id": "Metadata/Items/Rings/FourRing3",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 8,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "+(20-30)% to Fire Resistance",
+    "implicit_mod_types": [
+      [
+        "elemental_resistance",
+        "fire_resistance",
+        "elemental",
+        "fire",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sapphire Ring",
+    "base_id": "Metadata/Items/Rings/FourRing4",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 12,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(20-30)% to Cold Resistance",
+    "implicit_mod_types": [
+      [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Topaz Ring",
+    "base_id": "Metadata/Items/Rings/FourRing5",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "+(20-30)% to Lightning Resistance",
+    "implicit_mod_types": [
+      [
+        "elemental_resistance",
+        "lightning_resistance",
+        "elemental",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Amethyst Ring",
+    "base_id": "Metadata/Items/Rings/FourRing6",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "+(7-13)% to Chaos Resistance",
+    "implicit_mod_types": [
+      [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Emerald Ring",
+    "base_id": "Metadata/Items/Rings/FourRing7",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 26,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 26
+    },
+    "implicits": "+(120-160) to Accuracy Rating",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pearl Ring",
+    "base_id": "Metadata/Items/Rings/FourRing8",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 32,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "(7-10)% increased Cast Speed",
+    "implicit_mod_types": [
+      [
+        "caster_speed",
+        "caster",
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Prismatic Ring",
+    "base_id": "Metadata/Items/Rings/FourRing9",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 35,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 35
+    },
+    "implicits": "+(7-10)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Biostatic Ring",
+    "base_id": "Metadata/Items/Rings/FourRingB1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 52,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 52
+    },
+    "implicits": "+1% to all maximum Resistances",
+    "implicit_mod_types": [
+      [
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vitalic Ring",
+    "base_id": "Metadata/Items/Rings/FourRingB2",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "(4-6)% increased maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Mnemonic Ring",
+    "base_id": "Metadata/Items/Rings/FourRingB3",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "(4-6)% increased maximum Mana",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Kinetic Ring",
+    "base_id": "Metadata/Items/Rings/FourRingB4",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "Adds (6-9) to (11-15) Physical Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Oneiric Ring",
+    "base_id": "Metadata/Items/Rings/FourRingB5",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 47,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 47
+    },
+    "implicits": "(11-23)% increased Chaos Damage",
+    "implicit_mod_types": [
+      [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grasping Ring",
+    "base_id": "Metadata/Items/Rings/FourRingB6",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "This item gains bonuses from Socketed Items as though it was Gloves",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ring",
+    "base_id": "Metadata/Items/Rings/FourRingBase",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Breach Ring",
+    "base_id": "Metadata/Items/Rings/FourRingBreach",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "+20% to Maximum Quality",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Refined Breach Ring",
+    "base_id": "Metadata/Items/Rings/FourRingBreach2",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "+25% to Maximum Quality",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dusk Ring",
+    "base_id": "Metadata/Items/Rings/FourRingLake1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "+1 Prefix Modifier allowed\n-1 Suffix Modifier allowed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gloam Ring",
+    "base_id": "Metadata/Items/Rings/FourRingLake2",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "-1 Prefix Modifier allowed\n+1 Suffix Modifier allowed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Penumbra Ring",
+    "base_id": "Metadata/Items/Rings/FourRingLake3",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "+2 Prefix Modifiers allowed\n-2 Suffix Modifiers allowed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tenebrous Ring",
+    "base_id": "Metadata/Items/Rings/FourRingLake4",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "ring"
+    ],
+    "requirements": {},
+    "implicits": "-2 Prefix Modifiers allowed\n+2 Suffix Modifiers allowed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Hoop",
+    "base_id": "Metadata/Items/Rings/RingDemigods1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 12,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "demigods",
+      "genesis_tree_caster",
+      "genesis_tree_minion",
+      "not_for_sale",
+      "ring"
+    ],
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(8-12) to all Attributes",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

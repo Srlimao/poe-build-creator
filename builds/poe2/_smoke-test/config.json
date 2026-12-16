@@ -1,0 +1,42 @@
+{
+  "name": "Smoke Test Rolling Slam Titan",
+  "class": "Warrior",
+  "ascendancy": "Titan",
+  "level": 90,
+  "tree_version": "0_5",
+  "nodes": [
+    47175, 38646, 23570, 41031, 54232, 44659, 36629, 16725, 54811, 57703, 26725, 52298, 4527, 44017,
+    32534, 29323, 30115, 56842, 24807, 19424, 12000
+  ],
+  "main_socket_group": 1,
+  "skills": [
+    {
+      "label": "Main Rolling Slam",
+      "enabled": true,
+      "gems": [
+        { "name": "Rolling Slam", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Heavy Swing", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Brutality III", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Fist of War III", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Aftershock II", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Spirit Buffs",
+      "enabled": true,
+      "gems": [
+        { "name": "Herald of Ash", "level": 20, "quality": 0, "enabled": true }
+      ]
+    }
+  ],
+  "items": {
+    "Weapon 1": "Rarity: RARE\nTitan Breaker\nMassive Greathammer\nQuality: 20\nItem Level: 82\nImplicits: 0\n160% increased Physical Damage\nAdds 35 to 65 Physical Damage\n22% increased Attack Speed",
+    "Body Armour": "Rarity: RARE\nStone Bastion\nConqueror Plate\nQuality: 20\nItem Level: 82\nImplicits: 1\n(30-40)% increased Stun Threshold\n+185 to maximum Life\n100% increased Armour\n+42% to Fire Resistance\n+42% to Cold Resistance\n+42% to Lightning Resistance",
+    "Boots": "Rarity: RARE\nTitan Treads\nStone Greaves\nQuality: 20\nItem Level: 82\nImplicits: 0\n30% increased Movement Speed\n+110 to maximum Life\n+42% to Fire Resistance\n+45% to Cold Resistance\n+30 to Strength",
+    "Amulet": "Rarity: RARE\nSun Charm\nSolar Amulet\nItem Level: 82\nImplicits: 1\n+15 to Spirit\n+40 to Spirit\n+120 to maximum Life\n+42% to Lightning Resistance\n+45% to Cold Resistance",
+    "Ring 1": "Rarity: RARE\nIron Band\nIron Ring\nItem Level: 82\nImplicits: 1\nAdds 1 to 4 Physical Damage to Attacks\n+100 to maximum Life\n+42% to Fire Resistance\n+42% to Lightning Resistance\n+30% to Chaos Resistance\n+30 to Strength"
+  },
+  "config": {
+    "enemyIsBoss": "Pinnacle"
+  }
+}

@@ -1,0 +1,108 @@
+"""Fetch or update Path of Building Community source into poe1/engine/pob-src."""
+
+from __future__ import annotations
+
+import re
+import shutil
+import subprocess
+from pathlib import Path
+
+import httpx
+
+from poe1_vault.paths import POB_SRC_ROOT, get_local_pob_install
+
+POB_REPO_URL = "https://github.com/PathOfBuildingCommunity/PathOfBuilding.git"
+RAW_BASE = "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding/master"
+
+
+def _copy_local_fallback(dest: Path) -> bool:
+    local_pob = get_local_pob_install()
+    if not local_pob:
+        return False
+    src_dir = dest / "src"
+    rt_lua = dest / "runtime" / "lua"
+    src_dir.mkdir(parents=True, exist_ok=True)
+    rt_lua.mkdir(parents=True, exist_ok=True)
+
+    for folder in ("Modules", "Classes", "Data", "TreeData"):
+        target = src_dir / folder
+        if (local_pob / folder).is_dir():
+            shutil.copytree(local_pob / folder, target, dirs_exist_ok=True)
+    for fname in ("Launch.lua", "GameVersions.lua", "manifest.xml"):
+        if (local_pob / fname).is_file():
+            shutil.copy2(local_pob / fname, src_dir / fname)
+    if (local_pob / "lua").is_dir():
+        shutil.copytree(local_pob / "lua", rt_lua, dirs_exist_ok=True)
+
+    for headless_file in ("HeadlessWrapper.lua", "_SimpleGraphic.def.lua"):
+        target = src_dir / headless_file
+        if not target.is_file():
+            try:
+                resp = httpx.get(f"{RAW_BASE}/src/{headless_file}", timeout=20.0)
+                if resp.status_code == 200:
+                    target.write_text(resp.text, encoding="utf-8")
+            except httpx.HTTPError:
+                pass
+    return True
+
+
+def _detect_versions(pob_src: Path) -> dict[str, str]:
+    info = {"pob_version": "unknown", "latest_tree_version": "3_30", "commit": "local"}
+    gv_path = pob_src / "src" / "GameVersions.lua"
+    if gv_path.is_file():
+        text = gv_path.read_text(encoding="utf-8", errors="replace")
+        m_list = re.search(r"treeVersionList\s*=\s*\{([^}]+)\}", text, re.S)
+        if m_list:
+            versions = re.findall(r'"([^"]+)"', m_list.group(1))
+            if versions:
+                info["latest_tree_version"] = versions[-1]
+    manifest_path = pob_src / "manifest.xml"
+    if not manifest_path.is_file():
+        manifest_path = pob_src / "src" / "manifest.xml"
+    if manifest_path.is_file():
+        mtext = manifest_path.read_text(encoding="utf-8", errors="replace")
+        m_ver = re.search(r'number="([^"]+)"', mtext)
+        if m_ver:
+            info["pob_version"] = m_ver.group(1)
+    if (pob_src / ".git").is_dir():
+        res = subprocess.run(
+            ["git", "-C", str(pob_src), "rev-parse", "--short", "HEAD"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode == 0:
+            info["commit"] = res.stdout.strip()
+    return info
+
+
+def sync_pob_source() -> dict[str, str]:
+    """Clone or update PoB Community into `poe1/engine/pob-src`, with local fallback."""
+    POB_SRC_ROOT.parent.mkdir(parents=True, exist_ok=True)
+    source_mode = "github"
+    if (POB_SRC_ROOT / ".git").is_dir():
+        res = subprocess.run(
+            ["git", "-C", str(POB_SRC_ROOT), "pull", "--ff-only"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode != 0:
+            source_mode = "github-cached"
+    elif not (POB_SRC_ROOT / "src" / "Modules").is_dir():
+        res = subprocess.run(
+            ["git", "clone", "--depth", "1", POB_REPO_URL, str(POB_SRC_ROOT)],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if res.returncode != 0:
+            if not _copy_local_fallback(POB_SRC_ROOT):
+                raise RuntimeError(f"Failed to clone PoB and no local install found: {res.stderr}")
+            source_mode = "local-appdata"
+    else:
+        source_mode = "local-cached"
+
+    versions = _detect_versions(POB_SRC_ROOT)
+    versions["source_mode"] = source_mode
+    return versions

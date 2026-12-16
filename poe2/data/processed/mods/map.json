@@ -1,0 +1,16 @@
+[
+  {
+    "id": "AffixData",
+    "pool": "map",
+    "generation_type": "",
+    "affix": "",
+    "text": "",
+    "lines": [],
+    "level": 1,
+    "mod_group": "",
+    "mod_tags": [],
+    "weights": [],
+    "allowed_types": [],
+    "groups": []
+  }
+]

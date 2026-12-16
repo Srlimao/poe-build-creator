@@ -1,0 +1,844 @@
+[
+  {
+    "name": "Chernobog's Pillar",
+    "base_type": "Blacksteel Tower Shield",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "(100-150)% increased Armour",
+      "+(30-40)% to Fire Resistance",
+      "+(23-29)% to Chaos Resistance",
+      "+(150-200) to Stun Threshold",
+      "Gain 1% of damage as Fire damage per 1% Chance to Block"
+    ],
+    "tags": [],
+    "raw_text": "Chernobog's Pillar\nBlacksteel Tower Shield\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Raise Shield\n(100-150)% increased Armour\n+(30-40)% to Fire Resistance\n+(23-29)% to Chaos Resistance\n+(150-200) to Stun Threshold\nGain 1% of damage as Fire damage per 1% Chance to Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Dionadair",
+    "base_type": "Splintered Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "(60-80)% increased Armour",
+      "+(10-15) to Strength",
+      "{variant:2}(3-5) Life Regeneration per second",
+      "{variant:1}30% increased Stun Threshold",
+      "{variant:2}20% reduced Stun Threshold",
+      "Double Stun Threshold while Shield is Raised"
+    ],
+    "tags": [],
+    "raw_text": "Dionadair\nSplintered Tower Shield\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 1\nGrants Skill: Raise Shield\n(60-80)% increased Armour\n+(10-15) to Strength\n{variant:2}(3-5) Life Regeneration per second\n{variant:1}30% increased Stun Threshold\n{variant:2}20% reduced Stun Threshold\nDouble Stun Threshold while Shield is Raised",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Doomgate",
+    "base_type": "Braced Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "{variant:1,2}80% increased Block chance",
+      "{variant:3}(80-100)% increased Block chance",
+      "(100-150)% increased Armour",
+      "{variant:2,3}+(13-17)% to Chaos Resistance",
+      "{variant:1,2}You take 20% of damage from Blocked Hits",
+      "{variant:3}You take (25-40)% of damage from Blocked Hits",
+      "Enemies are Culled on Block"
+    ],
+    "tags": [],
+    "raw_text": "Doomgate\nBraced Tower Shield\nVariant: Pre 0.1.1\nVariant: Pre 0.3.0\nVariant: Current\nImplicits: 1\nGrants Skill: Raise Shield\n{variant:1,2}80% increased Block chance\n{variant:3}(80-100)% increased Block chance\n(100-150)% increased Armour\n{variant:2,3}+(13-17)% to Chaos Resistance\n{variant:1,2}You take 20% of damage from Blocked Hits\n{variant:3}You take (25-40)% of damage from Blocked Hits\nEnemies are Culled on Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Lycosidae",
+    "base_type": "Rampart Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "{variant:1,2}(30-40)% increased Block chance",
+      "{variant:3}(10-15)% increased Block chance",
+      "(60-100)% increased Armour",
+      "Accuracy Rating is Doubled",
+      "{variant:1}Blocking Damage Poisons the Enemy as though dealing 100 Base Chaos Damage",
+      "{variant:2,3}Blocking Damage Poisons the Enemy as though dealing 200 Base Chaos Damage"
+    ],
+    "tags": [],
+    "raw_text": "Lycosidae\nRampart Tower Shield\nVariant: Pre 0.1.1\nVariant: Pre 0.3.0\nVariant: Current\nImplicits: 1\nGrants Skill: Raise Shield\n{variant:1,2}(30-40)% increased Block chance\n{variant:3}(10-15)% increased Block chance\n(60-100)% increased Armour\nAccuracy Rating is Doubled\n{variant:1}Blocking Damage Poisons the Enemy as though dealing 100 Base Chaos Damage\n{variant:2,3}Blocking Damage Poisons the Enemy as though dealing 200 Base Chaos Damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Nightfall",
+    "base_type": "Fortress Tower Shield",
+    "slot": "shield",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "+150 Strength Requirement",
+      "(10-20)% increased Block chance",
+      "(350-450)% increased Armour",
+      "+(30-40)% to Cold Resistance",
+      "(10-20)% of Fire damage taken as Cold damage",
+      "(10-20)% of Lightning damage taken as Cold damage"
+    ],
+    "tags": [],
+    "raw_text": "Nightfall\nFortress Tower Shield\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Raise Shield\n+150 Strength Requirement\n(10-20)% increased Block chance\n(350-450)% increased Armour\n+(30-40)% to Cold Resistance\n(10-20)% of Fire damage taken as Cold damage\n(10-20)% of Lightning damage taken as Cold damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Redblade Banner",
+    "base_type": "Heraldric Tower Shield",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "{variant:1}(20-30)% increased Block chance",
+      "{variant:2}(10-15)% increased Block chance",
+      "(60-100)% increased Armour",
+      "+(20-30) to Strength",
+      "+(100-150) to Stun Threshold",
+      "Enemies in your Presence count as having double Power"
+    ],
+    "tags": [],
+    "raw_text": "Redblade Banner\nHeraldric Tower Shield\nVariant: Pre 0.3.0\nVariant: Current\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Raise Shield\n{variant:1}(20-30)% increased Block chance\n{variant:2}(10-15)% increased Block chance\n(60-100)% increased Armour\n+(20-30) to Strength\n+(100-150) to Stun Threshold\nEnemies in your Presence count as having double Power",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Surrender",
+    "base_type": "{variant:1}Stone Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}Vaal Tower Shield"
+    ],
+    "explicits": [
+      "Grants Skill: Raise Shield",
+      "(40-60)% increased Block chance",
+      "(150-200)% increased Armour",
+      "+(150-200) to Stun Threshold",
+      "Recover 4% of maximum Life when you Block"
+    ],
+    "tags": [],
+    "raw_text": "The Surrender\n{variant:1}Stone Tower Shield\n{variant:2}Vaal Tower Shield\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGrants Skill: Raise Shield\n(40-60)% increased Block chance\n(150-200)% increased Armour\n+(150-200) to Stun Threshold\nRecover 4% of maximum Life when you Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Svalinn",
+    "base_type": "Crucible Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Drops from unique{Olroth, Origin of the Fall}",
+    "requires_level": 60,
+    "variants": [
+      "Pre 0.3.0",
+      "Pre 0.4.0",
+      "Pre 0.5.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield",
+      "Grants Skill: Level (1-20) Cast on Block"
+    ],
+    "explicits": [
+      "{variant:4}+(50-100) to maximum Runic Ward",
+      "{variant:1}(100-150)% increased Armour",
+      "{variant:2}(150-200)% increased Armour",
+      "{variant:3,4}(200-300)% increased Armour",
+      "{variant:1}-(20-10)% to maximum Block chance",
+      "Chance to Block Damage is Lucky",
+      "{variant:2}You take (15-20)% of damage from Blocked Hits",
+      "{variant:3,4}You take (0-20)% of damage from Blocked Hits"
+    ],
+    "tags": [],
+    "raw_text": "Svalinn\nCrucible Tower Shield\nVariant: Pre 0.3.0\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\nSource: Drops from unique{Olroth, Origin of the Fall}\nRequires Level 60\nImplicits: 2\nGrants Skill: Raise Shield\nGrants Skill: Level (1-20) Cast on Block\n{variant:4}+(50-100) to maximum Runic Ward\n{variant:1}(100-150)% increased Armour\n{variant:2}(150-200)% increased Armour\n{variant:3,4}(200-300)% increased Armour\n{variant:1}-(20-10)% to maximum Block chance\nChance to Block Damage is Lucky\n{variant:2}You take (15-20)% of damage from Blocked Hits\n{variant:3,4}You take (0-20)% of damage from Blocked Hits",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Wailing Wall",
+    "base_type": "Effigial Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "10% reduced Movement Speed",
+      "(100-150)% increased Armour",
+      "+(100-150) to Stun Threshold",
+      "Cannot use Shield Skills"
+    ],
+    "tags": [],
+    "raw_text": "The Wailing Wall\nEffigial Tower Shield\nSource: No longer obtainable\nImplicits: 1\nGrants Skill: Raise Shield\n10% reduced Movement Speed\n(100-150)% increased Armour\n+(100-150) to Stun Threshold\nCannot use Shield Skills",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Window to Paradise",
+    "base_type": "Barricade Tower Shield",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "(60-120)% increased Armour",
+      "+(60-100) to maximum Mana",
+      "+(10-15)% to all Elemental Resistances",
+      "Inflict Elemental Exposure to Enemies 3 metres in front of you",
+      "for 4 seconds, every 0.25 seconds while raised"
+    ],
+    "tags": [],
+    "raw_text": "Window to Paradise\nBarricade Tower Shield\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Raise Shield\n(60-120)% increased Armour\n+(60-100) to maximum Mana\n+(10-15)% to all Elemental Resistances\nInflict Elemental Exposure to Enemies 3 metres in front of you\nfor 4 seconds, every 0.25 seconds while raised",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Wulfsbane",
+    "base_type": "Painted Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Version: Pre 0.3.0"
+    ],
+    "explicits": [
+      "Version: Current",
+      "Grants Skill: Raise Shield",
+      "+(40-60) to maximum Life",
+      "+(10-15) to Strength",
+      "+(60-80) to Stun Threshold",
+      "{version:2}Intimidate Enemies on Block for 8 seconds",
+      "{version:1}Permanently Intimidate enemies on Block"
+    ],
+    "tags": [],
+    "raw_text": "Wulfsbane\nPainted Tower Shield\nVersion: Pre 0.3.0\nVersion: Current\nImplicits: 1\nGrants Skill: Raise Shield\n+(40-60) to maximum Life\n+(10-15) to Strength\n+(60-80) to Stun Threshold\n{version:2}Intimidate Enemies on Block for 8 seconds\n{version:1}Permanently Intimidate enemies on Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Bloodbarrier",
+    "base_type": "Iron Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Parry"
+    ],
+    "explicits": [
+      "{variant:1}(20-30)% increased Block chance",
+      "{variant:2}(10-15)% increased Block chance",
+      "+(13-17)% to Chaos Resistance",
+      "(5-10) Life Regeneration per second",
+      "Inflict Corrupted Blood for 5 seconds on Block, dealing 50% of",
+      "your maximum Life as Physical damage per second"
+    ],
+    "tags": [],
+    "raw_text": "Bloodbarrier\nIron Buckler\nVariant: Pre 0.3.0\nVariant: Current\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Parry\n{variant:1}(20-30)% increased Block chance\n{variant:2}(10-15)% increased Block chance\n+(13-17)% to Chaos Resistance\n(5-10) Life Regeneration per second\nInflict Corrupted Blood for 5 seconds on Block, dealing 50% of\nyour maximum Life as Physical damage per second",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Calgyra's Arc",
+    "base_type": "Ornate Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Parry"
+    ],
+    "explicits": [
+      "(60-100)% increased Evasion Rating",
+      "+(60-100) to maximum Mana",
+      "+(10-20) to Intelligence",
+      "Infinite Parry Range",
+      "50% increased Parried Debuff Duration"
+    ],
+    "tags": [],
+    "raw_text": "Calgyra's Arc\nOrnate Buckler\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Parry\n(60-100)% increased Evasion Rating\n+(60-100) to maximum Mana\n+(10-20) to Intelligence\nInfinite Parry Range\n50% increased Parried Debuff Duration",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Dunkelhalt",
+    "base_type": "Leather Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Parry"
+    ],
+    "explicits": [
+      "{variant:1}(30-50)% increased Block chance",
+      "{variant:2}(20-30)% increased Block chance",
+      "+(20-30) to Evasion Rating",
+      "You take 50% of damage from Blocked Hits",
+      "50% increased Parried Debuff Magnitude"
+    ],
+    "tags": [],
+    "raw_text": "Dunkelhalt\nLeather Buckler\nVariant: Pre 0.3.0\nVariant: Current\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Parry\n{variant:1}(30-50)% increased Block chance\n{variant:2}(20-30)% increased Block chance\n+(20-30) to Evasion Rating\nYou take 50% of damage from Blocked Hits\n50% increased Parried Debuff Magnitude",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Kaltenhalt",
+    "base_type": "Ridged Buckler",
+    "slot": "shield",
+    "league": "Rise of the Abyssal",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Parry"
+    ],
+    "explicits": [
+      "(80-120)% increased Evasion Rating",
+      "+5% to Maximum Cold Resistance",
+      "+40% to Cold Resistance",
+      "Modifiers to Stun Buildup apply to Freeze Buildup instead for Parry",
+      "100% of Parry Physical Damage Converted to Cold Damage",
+      "25 to 35 Cold Thorns damage"
+    ],
+    "tags": [],
+    "raw_text": "Kaltenhalt\nRidged Buckler\nLeague: Rise of the Abyssal\nImplicits: 1\nGrants Skill: Parry\n(80-120)% increased Evasion Rating\n+5% to Maximum Cold Resistance\n+40% to Cold Resistance\nModifiers to Stun Buildup apply to Freeze Buildup instead for Parry\n100% of Parry Physical Damage Converted to Cold Damage\n25 to 35 Cold Thorns damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Nocturne",
+    "base_type": "Wooden Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Parry"
+    ],
+    "explicits": [
+      "+(60-80) to maximum Mana",
+      "+(10-15)% to all Elemental Resistances",
+      "20% increased Accuracy Rating",
+      "Parried enemies take more Spell Damage instead of more Attack Damage",
+      "100% increased Parried Debuff Duration"
+    ],
+    "tags": [],
+    "raw_text": "Nocturne\nWooden Buckler\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Parry\n+(60-80) to maximum Mana\n+(10-15)% to all Elemental Resistances\n20% increased Accuracy Rating\nParried enemies take more Spell Damage instead of more Attack Damage\n100% increased Parried Debuff Duration",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Rondel de Ezo",
+    "base_type": "Plated Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Parry"
+    ],
+    "explicits": [
+      "(50-150)% increased Evasion Rating",
+      "+(10-20) to Dexterity",
+      "5 Life Regeneration per second",
+      "100% increased Block chance against Projectiles",
+      "Curse Enemies with Enfeeble on Block"
+    ],
+    "tags": [],
+    "raw_text": "Rondel de Ezo\nPlated Buckler\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Parry\n(50-150)% increased Evasion Rating\n+(10-20) to Dexterity\n5 Life Regeneration per second\n100% increased Block chance against Projectiles\nCurse Enemies with Enfeeble on Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Silverthorne",
+    "base_type": "Spiked Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Parry"
+    ],
+    "explicits": [
+      "(60-100)% increased Evasion Rating",
+      "+(10-15)% to all Elemental Resistances",
+      "Parrying applies 10 Stacks of Critical Weakness",
+      "100% increased Parry Damage"
+    ],
+    "tags": [],
+    "raw_text": "Silverthorne\nSpiked Buckler\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Parry\n(60-100)% increased Evasion Rating\n+(10-15)% to all Elemental Resistances\nParrying applies 10 Stacks of Critical Weakness\n100% increased Parry Damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Sunsplinter",
+    "base_type": "Array Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Max Res: 1 Fire, 2 Cold, 3 Lightning",
+      "Max Res: 1 Fire, 3 Cold, 2 Lightning",
+      "Max Res: 2 Fire, 1 Cold, 3 Lightning",
+      "Max Res: 2 Fire, 3 Cold, 1 Lightning",
+      "Max Res: 3 Fire, 1 Cold, 2 Lightning",
+      "Max Res: 3 Fire, 2 Cold, 1 Lightning",
+      "Level: 2 Cold, 1 Fire, 3 Lightning",
+      "Level: 3 Cold, 1 Fire, 2 Lightning",
+      "Level: 1 Cold, 2 Fire, 3 Lightning",
+      "Level: 3 Cold, 2 Fire, 1 Lightning",
+      "Level: 1 Cold, 3 Fire, 2 Lightning",
+      "Level: 2 Cold, 3 Fire, 1 Lightning"
+    ],
+    "implicits": [
+      "Has Alt Variant: true"
+    ],
+    "explicits": [
+      "Selected Variant: 1",
+      "Selected Alt Variant: 7",
+      "Grants Skill: Parry",
+      "(100-300)% increased Evasion Rating",
+      "{variant:7}+1 to Level of all Fire Skills",
+      "{variant:8}+1 to Level of all Fire Skills",
+      "{variant:9}+2 to Level of all Fire Skills",
+      "{variant:10}+2 to Level of all Fire Skills",
+      "{variant:11}+3 to Level of all Fire Skills",
+      "{variant:12}+3 to Level of all Fire Skills",
+      "{variant:7}+2 to Level of all Cold Skills",
+      "{variant:8}+3 to Level of all Cold Skills",
+      "{variant:9}+1 to Level of all Cold Skills",
+      "{variant:10}+3 to Level of all Cold Skills",
+      "{variant:11}+1 to Level of all Cold Skills",
+      "{variant:12}+2 to Level of all Cold Skills",
+      "{variant:7}+3 to Level of all Lightning Skills",
+      "{variant:8}+2 to Level of all Lightning Skills",
+      "{variant:9}+3 to Level of all Lightning Skills",
+      "{variant:10}+1 to Level of all Lightning Skills",
+      "{variant:11}+2 to Level of all Lightning Skills",
+      "{variant:12}+1 to Level of all Lightning Skills",
+      "{variant:1}+1% to Maximum Fire Resistance",
+      "{variant:2}+1% to Maximum Fire Resistance",
+      "{variant:3}+2% to Maximum Fire Resistance",
+      "{variant:4}+2% to Maximum Fire Resistance",
+      "{variant:5}+3% to Maximum Fire Resistance",
+      "{variant:6}+3% to Maximum Fire Resistance",
+      "{variant:1}+2% to Maximum Cold Resistance",
+      "{variant:2}+3% to Maximum Cold Resistance",
+      "{variant:3}+1% to Maximum Cold Resistance",
+      "{variant:4}+3% to Maximum Cold Resistance",
+      "{variant:5}+1% to Maximum Cold Resistance",
+      "{variant:6}+2% to Maximum Cold Resistance",
+      "{variant:1}+3% to Maximum Lightning Resistance",
+      "{variant:2}+2% to Maximum Lightning Resistance",
+      "{variant:3}+3% to Maximum Lightning Resistance",
+      "{variant:4}+1% to Maximum Lightning Resistance",
+      "{variant:5}+2% to Maximum Lightning Resistance",
+      "{variant:6}+1% to Maximum Lightning Resistance"
+    ],
+    "tags": [],
+    "raw_text": "Sunsplinter\nArray Buckler\nLeague: Dawn of the Hunt\nHas Alt Variant: true\nSelected Variant: 1\nSelected Alt Variant: 7\nVariant: Max Res: 1 Fire, 2 Cold, 3 Lightning\nVariant: Max Res: 1 Fire, 3 Cold, 2 Lightning\nVariant: Max Res: 2 Fire, 1 Cold, 3 Lightning\nVariant: Max Res: 2 Fire, 3 Cold, 1 Lightning\nVariant: Max Res: 3 Fire, 1 Cold, 2 Lightning\nVariant: Max Res: 3 Fire, 2 Cold, 1 Lightning\nVariant: Level: 2 Cold, 1 Fire, 3 Lightning\nVariant: Level: 3 Cold, 1 Fire, 2 Lightning\nVariant: Level: 1 Cold, 2 Fire, 3 Lightning\nVariant: Level: 3 Cold, 2 Fire, 1 Lightning\nVariant: Level: 1 Cold, 3 Fire, 2 Lightning\nVariant: Level: 2 Cold, 3 Fire, 1 Lightning\nImplicits: 1\nGrants Skill: Parry\n(100-300)% increased Evasion Rating\n{variant:7}+1 to Level of all Fire Skills\n{variant:8}+1 to Level of all Fire Skills\n{variant:9}+2 to Level of all Fire Skills\n{variant:10}+2 to Level of all Fire Skills\n{variant:11}+3 to Level of all Fire Skills\n{variant:12}+3 to Level of all Fire Skills\n{variant:7}+2 to Level of all Cold Skills\n{variant:8}+3 to Level of all Cold Skills\n{variant:9}+1 to Level of all Cold Skills\n{variant:10}+3 to Level of all Cold Skills\n{variant:11}+1 to Level of all Cold Skills\n{variant:12}+2 to Level of all Cold Skills\n{variant:7}+3 to Level of all Lightning Skills\n{variant:8}+2 to Level of all Lightning Skills\n{variant:9}+3 to Level of all Lightning Skills\n{variant:10}+1 to Level of all Lightning Skills\n{variant:11}+2 to Level of all Lightning Skills\n{variant:12}+1 to Level of all Lightning Skills\n{variant:1}+1% to Maximum Fire Resistance\n{variant:2}+1% to Maximum Fire Resistance\n{variant:3}+2% to Maximum Fire Resistance\n{variant:4}+2% to Maximum Fire Resistance\n{variant:5}+3% to Maximum Fire Resistance\n{variant:6}+3% to Maximum Fire Resistance\n{variant:1}+2% to Maximum Cold Resistance\n{variant:2}+3% to Maximum Cold Resistance\n{variant:3}+1% to Maximum Cold Resistance\n{variant:4}+3% to Maximum Cold Resistance\n{variant:5}+1% to Maximum Cold Resistance\n{variant:6}+2% to Maximum Cold Resistance\n{variant:1}+3% to Maximum Lightning Resistance\n{variant:2}+2% to Maximum Lightning Resistance\n{variant:3}+3% to Maximum Lightning Resistance\n{variant:4}+1% to Maximum Lightning Resistance\n{variant:5}+2% to Maximum Lightning Resistance\n{variant:6}+1% to Maximum Lightning Resistance",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Arvil's Wheel",
+    "base_type": "Hardwood Targe",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "{variant:1}(40-60)% increased Block chance",
+      "(60-100)% increased Armour and Evasion",
+      "{variant:2}+(40-60) to maximum Life",
+      "{variant:2}+(40-60) to maximum Mana",
+      "Lose 1% of maximum Life on Kill",
+      "Lose 1% of maximum Mana on Kill",
+      "(30-50)% increased Skill Effect Duration"
+    ],
+    "tags": [],
+    "raw_text": "Arvil's Wheel\nHardwood Targe\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 1\nGrants Skill: Raise Shield\n{variant:1}(40-60)% increased Block chance\n(60-100)% increased Armour and Evasion\n{variant:2}+(40-60) to maximum Life\n{variant:2}+(40-60) to maximum Mana\nLose 1% of maximum Life on Kill\nLose 1% of maximum Mana on Kill\n(30-50)% increased Skill Effect Duration",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Eyes of the Runefather",
+    "base_type": "Venerable Defender",
+    "slot": "shield",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "(300-400)% increased Armour and Evasion",
+      "+(40-50)% to Cold Resistance",
+      "Off-hand Hits inflict Runefather's Challenge",
+      "Inflicts Runefather's Challenge on enemies 6 metres in front of you when raised, no more than once every 2 seconds",
+      "Gain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill"
+    ],
+    "tags": [],
+    "raw_text": "Eyes of the Runefather\nVenerable Defender\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Raise Shield\n(300-400)% increased Armour and Evasion\n+(40-50)% to Cold Resistance\nOff-hand Hits inflict Runefather's Challenge\nInflicts Runefather's Challenge on enemies 6 metres in front of you when raised, no more than once every 2 seconds\nGain 1 Runefather's Boast per Power of targets affected by Runefather's Challenge you kill",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Feathered Fortress",
+    "base_type": "Crescent Targe",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "{variant:1}+(10-20) to Strength",
+      "{variant:2}+(20-30) to Strength",
+      "{variant:1}+(10-20) to Dexterity",
+      "{variant:2}+(20-30) to Dexterity",
+      "{variant:1}+(10-20)% to Fire Resistance",
+      "{variant:2}+(20-30)% to Fire Resistance",
+      "{variant:1}+(10-20)% to Cold Resistance",
+      "{variant:2}+(20-30)% to Cold Resistance",
+      "No Movement Speed Penalty while Shield is Raised"
+    ],
+    "tags": [],
+    "raw_text": "Feathered Fortress\nCrescent Targe\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 1\nGrants Skill: Raise Shield\n{variant:1}+(10-20) to Strength\n{variant:2}+(20-30) to Strength\n{variant:1}+(10-20) to Dexterity\n{variant:2}+(20-30) to Dexterity\n{variant:1}+(10-20)% to Fire Resistance\n{variant:2}+(20-30)% to Fire Resistance\n{variant:1}+(10-20)% to Cold Resistance\n{variant:2}+(20-30)% to Cold Resistance\nNo Movement Speed Penalty while Shield is Raised",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Merit of Service",
+    "base_type": "Pelage Targe",
+    "slot": "shield",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "{variant:1}(30-50)% increased Block chance",
+      "{variant:2}(20-25)% increased Block chance",
+      "(60-80)% increased Armour and Evasion",
+      "+(60-80) to Stun Threshold",
+      "Allies in your Presence have Block Chance equal to yours"
+    ],
+    "tags": [],
+    "raw_text": "Merit of Service\nPelage Targe\nSource: No longer obtainable\nVariant: Pre 0.3.0\nVariant: Current\nImplicits: 1\nGrants Skill: Raise Shield\n{variant:1}(30-50)% increased Block chance\n{variant:2}(20-25)% increased Block chance\n(60-80)% increased Armour and Evasion\n+(60-80) to Stun Threshold\nAllies in your Presence have Block Chance equal to yours",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Alkem Eira",
+    "base_type": "Blazon Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "{variant:1,2}(30-40)% increased Block chance",
+      "{variant:3}(15-20)% increased Block chance",
+      "(30-50)% increased Armour and Energy Shield",
+      "{variant:1}+(15-30) to maximum Mana",
+      "{variant:2,3}+(50-70) to maximum Mana",
+      "Damage Blocked is Recouped as Mana"
+    ],
+    "tags": [],
+    "raw_text": "Alkem Eira\nBlazon Crest Shield\nVariant: Pre 0.1.1\nVariant: Pre 0.3.0\nVariant: Current\nImplicits: 1\nGrants Skill: Raise Shield\n{variant:1,2}(30-40)% increased Block chance\n{variant:3}(15-20)% increased Block chance\n(30-50)% increased Armour and Energy Shield\n{variant:1}+(15-30) to maximum Mana\n{variant:2,3}+(50-70) to maximum Mana\nDamage Blocked is Recouped as Mana",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Crest of Ardura",
+    "base_type": "Jingling Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "(60-100)% increased Armour and Energy Shield",
+      "+(10-20) to Intelligence",
+      "(30-50)% increased Mana Regeneration Rate",
+      "(30-50)% increased Cooldown Recovery Rate"
+    ],
+    "tags": [],
+    "raw_text": "Crest of Ardura\nJingling Crest Shield\nImplicits: 1\nGrants Skill: Raise Shield\n(60-100)% increased Armour and Energy Shield\n+(10-20) to Intelligence\n(30-50)% increased Mana Regeneration Rate\n(30-50)% increased Cooldown Recovery Rate",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Mahuxotl's Machination",
+    "base_type": "Omen Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Drops from unique{Trialmaster} in normal{The Trial of Chaos}",
+    "requires_level": 48,
+    "variants": [
+      "Pre 0.2.0",
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "{variant:1}(333-666)% increased effect of Socketed Soul Cores",
+      "{variant:2}100% increased effect of Socketed Soul Cores",
+      "{variant:3}(66-333)% increased effect of Socketed Soul Cores",
+      "(333-666)% increased Armour and Energy Shield",
+      "{variant:2,3}Everlasting Sacrifice"
+    ],
+    "tags": [],
+    "raw_text": "Mahuxotl's Machination\nOmen Crest Shield\nVariant: Pre 0.2.0\nVariant: Pre 0.4.0\nVariant: Current\nSource: Drops from unique{Trialmaster} in normal{The Trial of Chaos}\nRequires Level 48\nImplicits: 1\nGrants Skill: Raise Shield\n{variant:1}(333-666)% increased effect of Socketed Soul Cores\n{variant:2}100% increased effect of Socketed Soul Cores\n{variant:3}(66-333)% increased effect of Socketed Soul Cores\n(333-666)% increased Armour and Energy Shield\n{variant:2,3}Everlasting Sacrifice",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Oaksworn",
+    "base_type": "Variant: Pre 0.2.0",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "Sigil Crest Shield"
+    ],
+    "explicits": [
+      "Grants Skill: Raise Shield",
+      "{variant:1,2}(40-60)% increased Block chance",
+      "{variant:3}(20-30)% increased Block chance",
+      "(80-120)% increased Armour and Energy Shield",
+      "{variant:1}+50 to Spirit",
+      "+(17-23)% to Chaos Resistance",
+      "{variant:2,3}50% increased Life Regeneration rate"
+    ],
+    "tags": [],
+    "raw_text": "Oaksworn\nVariant: Pre 0.2.0\nVariant: Pre 0.3.0\nVariant: Current\nSigil Crest Shield\nImplicits: 1\nGrants Skill: Raise Shield\n{variant:1,2}(40-60)% increased Block chance\n{variant:3}(20-30)% increased Block chance\n(80-120)% increased Armour and Energy Shield\n{variant:1}+50 to Spirit\n+(17-23)% to Chaos Resistance\n{variant:2,3}50% increased Life Regeneration rate",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Prism Guardian",
+    "base_type": "Sectarian Crest Shield",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.2.1",
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "(150-200)% increased Armour and Energy Shield",
+      "{variant:3}+50 to Spirit",
+      "+(20-30) to Dexterity",
+      "+(10-20)% to all Elemental Resistances",
+      "{variant:3}1% increased Spirit Reservation Efficiency of Buff Skills per 100 Maximum Life",
+      "{variant:1}+1 to Maximum Spirit per 50 Maximum Life",
+      "{variant:2}+1 to Maximum Spirit per 25 Maximum Life"
+    ],
+    "tags": [],
+    "raw_text": "Prism Guardian\nSectarian Crest Shield\nLeague: Dawn of the Hunt\nVariant: Pre 0.2.1\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGrants Skill: Raise Shield\n(150-200)% increased Armour and Energy Shield\n{variant:3}+50 to Spirit\n+(20-30) to Dexterity\n+(10-20)% to all Elemental Resistances\n{variant:3}1% increased Spirit Reservation Efficiency of Buff Skills per 100 Maximum Life\n{variant:1}+1 to Maximum Spirit per 50 Maximum Life\n{variant:2}+1 to Maximum Spirit per 25 Maximum Life",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Rise of the Phoenix",
+    "base_type": "Omen Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "+5% to Maximum Fire Resistance",
+      "+(20-25)% to Fire Resistance",
+      "+25% to Fire Resistance while on Low Life",
+      "Regenerate 3% of maximum Life per second",
+      "Regenerate 3% of maximum Life per second while on Low Life"
+    ],
+    "tags": [],
+    "raw_text": "Rise of the Phoenix\nOmen Crest Shield\nImplicits: 1\nGrants Skill: Raise Shield\n+5% to Maximum Fire Resistance\n+(20-25)% to Fire Resistance\n+25% to Fire Resistance while on Low Life\nRegenerate 3% of maximum Life per second\nRegenerate 3% of maximum Life per second while on Low Life",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Saffell's Frame",
+    "base_type": "Emblem Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Raise Shield"
+    ],
+    "explicits": [
+      "+(15-25)% to Fire Resistance",
+      "+(15-25)% to Cold Resistance",
+      "+(15-25)% to Lightning Resistance",
+      "Cannot Block",
+      "Modifiers to Maximum Block Chance instead apply to Maximum Resistances"
+    ],
+    "tags": [],
+    "raw_text": "Saffell's Frame\nEmblem Crest Shield\nImplicits: 1\nGrants Skill: Raise Shield\n+(15-25)% to Fire Resistance\n+(15-25)% to Cold Resistance\n+(15-25)% to Lightning Resistance\nCannot Block\nModifiers to Maximum Block Chance instead apply to Maximum Resistances",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  }
+]

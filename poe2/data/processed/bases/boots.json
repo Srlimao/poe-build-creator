@@ -1,0 +1,6424 @@
+[
+  {
+    "name": "Golden Caligae",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDemigods1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "",
+    "item_class": "Boots",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "demigods",
+      "not_for_sale"
+    ],
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(8-16)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {},
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rawhide Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Rawhide Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex1Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "runeforged"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 15,
+      "Ward": 14
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Laced Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype"
+    ],
+    "requirements": {
+      "level": 11,
+      "dex": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 47
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bound Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex2Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 157
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cinched Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex2Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 222
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cinched Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex2EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 209,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Cinched Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex2EndgameVerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 178,
+      "Ward": 74
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Laced Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex2Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 11,
+      "dex": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 47,
+      "Ward": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Laced Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex2VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 51
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Evasion": 54,
+      "Ward": 81
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Embossed Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 63
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sleek Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex3Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "dex": 68
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 177
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Embossed Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex3Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 63,
+      "Ward": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Embossed Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex3VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 51
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Evasion": 94,
+      "Ward": 41
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Steeltoe Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 28,
+      "dex": 39
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 102
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Studded Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 72
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 186
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Studded Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4CruelVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 72
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 179,
+      "Ward": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cavalry Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 93
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 233
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cavalry Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 93
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 146,
+      "Ward": 116
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Steeltoe Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 28,
+      "dex": 39
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 102,
+      "Ward": 32
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Steeltoe Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 113,
+      "Ward": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lizardscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 118
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Serpentscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex5Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 203
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Serpentscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex5CruelVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 170,
+      "Ward": 68
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dragonscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex5Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 244
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Dragonscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex5EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 222,
+      "Ward": 53
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Lizardscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex5Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 118,
+      "Ward": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Lizardscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex5VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 99,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Flared Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 157
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Drakeskin Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex6Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 108
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 255
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Drakeskin Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex6EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 108
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 124,
+      "Ward": 169
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Flared Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex6Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 157,
+      "Ward": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Leatherplate Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex7",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 180
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Leatherplate Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex7Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 175
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Embroidered Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex8",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 222
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Embroidered Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDex8Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 211
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Frayed Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype"
+    ],
+    "requirements": {
+      "level": 5,
+      "dex": 7,
+      "int": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 15,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wayfarer Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt1Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 86,
+      "EnergyShield": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wanderer Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt1Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 47,
+      "int": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 122,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Wanderer Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt1EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 47,
+      "int": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 115,
+      "EnergyShield": 35,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Frayed Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt1Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 5,
+      "dex": 7,
+      "int": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 15,
+      "EnergyShield": 10,
+      "Ward": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Threaded Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 14,
+      "int": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 35,
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Silverbuckled Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt2Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "dex": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 97,
+      "EnergyShield": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Charmed Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt2Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 51,
+      "int": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 128,
+      "EnergyShield": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Charmed Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt2EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 51,
+      "int": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 81,
+      "EnergyShield": 25,
+      "Ward": 116
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Threaded Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt2Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 14,
+      "int": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 35,
+      "EnergyShield": 15,
+      "Ward": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Threaded Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt2VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 29,
+      "int": 29
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Evasion": 55,
+      "EnergyShield": 19,
+      "Ward": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hunting Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 26,
+      "int": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 65,
+      "EnergyShield": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Treerunner Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt3Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 111,
+      "EnergyShield": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Treerunner Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt3CruelVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 98,
+      "EnergyShield": 30,
+      "Ward": 58
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Quickslip Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt3Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 56,
+      "int": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 134,
+      "EnergyShield": 41
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Quickslip Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt3EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 56,
+      "int": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 132,
+      "EnergyShield": 40,
+      "Ward": 32
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hunting Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt3Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 26,
+      "int": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 65,
+      "EnergyShield": 22,
+      "Ward": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Hunting Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt3VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 30,
+      "int": 30
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 70,
+      "EnergyShield": 23,
+      "Ward": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Steelpoint Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 86,
+      "EnergyShield": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Daggerfoot Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt4Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 140,
+      "EnergyShield": 43
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Daggerfoot Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt4EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 56,
+      "EnergyShield": 17,
+      "Ward": 194
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Steelpoint Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt4Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 86,
+      "EnergyShield": 28,
+      "Ward": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Velour Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 99,
+      "EnergyShield": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Velour Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt5Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 175
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Velour Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt5VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 47,
+      "int": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 85,
+      "EnergyShield": 26,
+      "Ward": 63
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bladed Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 47,
+      "int": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 122,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bladed Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexInt6Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 47,
+      "int": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 211
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Straw Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "int_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 14
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Straw Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt1Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 14,
+      "Ward": 14
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Straw Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt1VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 51
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 45,
+      "Ward": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wrapped Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 11,
+      "int": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Laced Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt2Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 51
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bound Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt2Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 68
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bound Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt2EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 64,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Wrapped Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt2Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 11,
+      "int": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 22,
+      "Ward": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Wrapped Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt2VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 51
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 41,
+      "Ward": 41
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lattice Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bangled Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt3Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "int": 68
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Lattice Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt3Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 27,
+      "Ward": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Lattice Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt3VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 51
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 34,
+      "Ward": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Silk Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 27,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elegant Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt4Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "int": 72
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 58
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Elegant Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt4CruelVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 54,
+      "int": 72
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 51,
+      "Ward": 54
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Luxurious Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt4Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "int": 93
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 73
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Luxurious Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt4EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "int": 93
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 45,
+      "Ward": 116
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Silk Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt4Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 27,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 36,
+      "Ward": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Silk Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt4VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 36,
+      "Ward": 54
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Feathered Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 41
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dunerunner Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt5Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "int": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 63
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Dunerunner Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt5CruelVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "int": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 58,
+      "Ward": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sandsworn Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt5Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 78
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sandsworn Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt5EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 69,
+      "Ward": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Feathered Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt5Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 41,
+      "Ward": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Feathered Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt5VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 40,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 33,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Flax Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 51
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sekhema Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt6Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "int": 108
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 83
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sekhema Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt6EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "int": 108
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 34,
+      "Ward": 184
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Flax Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt6Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 51,
+      "Ward": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Studded Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt7",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 57
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Studded Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt7Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 175
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elaborate Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt8",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 68
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Elaborate Sandals",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsInt8Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 211
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rough Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "str_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Rough Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr1Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 22,
+      "Ward": 14
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Rough Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr1VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 51
+    },
+    "implicits": "10% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Armour": 150,
+      "Ward": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 11,
+      "str": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 57
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Plated Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr2Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 174
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bulwark Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr2Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 244
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bulwark Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr2EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 229,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Iron Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr2Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 11,
+      "str": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 57,
+      "Ward": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Iron Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr2VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 51
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Armour": 120,
+      "Ward": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bronze Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 74
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lionheart Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr3Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 68
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 195
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bronze Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr3Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 74,
+      "Ward": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Bronze Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr3VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 51
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Armour": 135,
+      "Ward": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Trimmed Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 27,
+      "str": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 112
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elegant Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr4Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 72
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 206
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Elegant Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr4CruelVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 72
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 189,
+      "Ward": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr4Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 93
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 256
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ornate Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr4EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 93
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 161,
+      "Ward": 116
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Trimmed Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr4Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 27,
+      "str": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 112,
+      "Ward": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Trimmed Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr4VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 54
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Armour": 79,
+      "Ward": 71
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stone Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 133
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Carved Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr5Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 223
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Carved Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr5CruelVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 178,
+      "Ward": 78
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr5Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 268
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Vaal Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr5EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 253,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Stone Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr5Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 133,
+      "Ward": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Stone Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr5VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 157,
+      "Ward": 46
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Reefsteel Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 174
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tasalian Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr6Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 108
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 280
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Tasalian Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr6EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 108
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 127,
+      "Ward": 180
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Reefsteel Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr6Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 174,
+      "Ward": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Monument Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr7",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 199
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Monument Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr7Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 175
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Totemic Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr8",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 244
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Totemic Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStr8Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 211
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Mail Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 6,
+      "str": 7,
+      "dex": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 22,
+      "Evasion": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Soldiering Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex1Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "dex": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 96,
+      "Evasion": 86
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Veteran Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex1Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 134,
+      "Evasion": 122
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Veteran Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex1EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 121,
+      "Armour": 133,
+      "Ward": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Mail Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex1Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 6,
+      "str": 7,
+      "dex": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 17,
+      "Armour": 22,
+      "Ward": 18
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Mail Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex1VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 29,
+      "dex": 29
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Evasion": 44,
+      "Armour": 50,
+      "Ward": 54
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Braced Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 14,
+      "dex": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 41,
+      "Evasion": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Goldwork Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex2Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 38,
+      "dex": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 107,
+      "Evasion": 97
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Noble Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex2Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 51,
+      "dex": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 141,
+      "Evasion": 128
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Noble Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex2EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 51,
+      "dex": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 87,
+      "Armour": 95,
+      "Ward": 116
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Braced Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex2Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 14,
+      "dex": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 35,
+      "Armour": 41,
+      "Ward": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Braced Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex2VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 29,
+      "dex": 29
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Evasion": 59,
+      "Armour": 66,
+      "Ward": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stacked Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 26,
+      "dex": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 73,
+      "Evasion": 65
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bastion Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex3Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 44,
+      "dex": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 123,
+      "Evasion": 111
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bastion Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex3CruelVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 44,
+      "dex": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 107,
+      "Armour": 118,
+      "Ward": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fortress Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex3Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 56,
+      "dex": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 147,
+      "Evasion": 134
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Fortress Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex3EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 56,
+      "dex": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 117,
+      "Armour": 129,
+      "Ward": 63
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Stacked Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex3Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 26,
+      "dex": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 65,
+      "Armour": 73,
+      "Ward": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Stacked Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex3VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 30,
+      "dex": 30
+    },
+    "implicits": "10% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Evasion": 155,
+      "Armour": 173,
+      "Ward": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Covered Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "dex": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 96,
+      "Evasion": 86
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Blacksteel Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex4Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 59,
+      "dex": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 154,
+      "Evasion": 140
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Blacksteel Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex4EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 59,
+      "dex": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 59,
+      "Armour": 64,
+      "Ward": 190
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Covered Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex4Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "dex": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 86,
+      "Armour": 96,
+      "Ward": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Covered Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex4VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 41,
+      "dex": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 63,
+      "Armour": 69,
+      "Ward": 73
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Flexile Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 38,
+      "dex": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 109,
+      "Evasion": 99
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Flexile Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex5Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 38,
+      "dex": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 175
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bold Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 134,
+      "Evasion": 122
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bold Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDex6Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "dex": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 211
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grand Cuisses",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDexInt1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 34,
+      "dex": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 81,
+      "Armour": 89,
+      "EnergyShield": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Grand Cuisses",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDexInt1Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 34,
+      "dex": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 61,
+      "Ward": 53,
+      "Armour": 67,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Grand Cuisses",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrDexInt1VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 34,
+      "dex": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 41,
+      "Ward": 106,
+      "Armour": 45,
+      "EnergyShield": 12
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Padded Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "int": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 20,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Adherent Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt1Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 96,
+      "EnergyShield": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Faithful Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt1Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "int": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 134,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Faithful Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt1EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "int": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 42,
+      "Armour": 126,
+      "EnergyShield": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Padded Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt1Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 5,
+      "str": 7,
+      "int": 7
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 17,
+      "Armour": 20,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Secured Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 14,
+      "int": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 41,
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bound Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt2Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 107,
+      "EnergyShield": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Apostle Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt2Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 51,
+      "int": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 134,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Apostle Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt2EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 51,
+      "int": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 116,
+      "Armour": 88,
+      "EnergyShield": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Secured Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt2Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 14,
+      "int": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 26,
+      "Armour": 41,
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Secured Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt2VerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 29,
+      "int": 29
+    },
+    "implicits": "5% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Ward": 41,
+      "Armour": 58,
+      "EnergyShield": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pelt Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 26,
+      "int": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 73,
+      "EnergyShield": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Shamanistic Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt3Cruel",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 123,
+      "EnergyShield": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Shamanistic Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt3CruelVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 49,
+      "Armour": 113,
+      "EnergyShield": 32
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Warlock Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt3Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 56,
+      "int": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 134,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Warlock Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt3EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 56,
+      "int": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 42,
+      "Armour": 139,
+      "EnergyShield": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Pelt Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt3Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 26,
+      "int": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 34,
+      "Armour": 73,
+      "EnergyShield": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Weaver Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 96,
+      "EnergyShield": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cryptic Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt4Endgame",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 134,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cryptic Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt4EndgameVerisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 59,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 201,
+      "Armour": 59,
+      "EnergyShield": 16
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Weaver Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt4Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 34,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 39,
+      "Armour": 96,
+      "EnergyShield": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gilt Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 109,
+      "EnergyShield": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gilt Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt5Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 175
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pious Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "int": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 134,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Pious Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrInt6Verisium",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 47,
+      "int": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 211
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrIntUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 56,
+      "int": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 134,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Ancient Leggings",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsStrIntVerisiumUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 56,
+      "int": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 53,
+      "Armour": 107,
+      "EnergyShield": 30
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

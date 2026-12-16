@@ -1,0 +1,391 @@
+{
+  "presets": [
+    {
+      "id": "None",
+      "label": "Standard Enemy",
+      "ele_res": 0,
+      "chaos_res": 0,
+      "curse_effect_mult": 1.0
+    },
+    {
+      "id": "Boss",
+      "label": "Standard Boss",
+      "ele_res": 40,
+      "chaos_res": 25,
+      "curse_effect_mult": 0.67
+    },
+    {
+      "id": "Pinnacle",
+      "label": "Guardian / Pinnacle Boss",
+      "ele_res": 50,
+      "chaos_res": 30,
+      "curse_effect_mult": 0.34
+    },
+    {
+      "id": "Uber",
+      "label": "Uber Pinnacle Boss",
+      "ele_res": 50,
+      "chaos_res": 30,
+      "curse_effect_mult": 0.34,
+      "damage_taken_mult": 0.3
+    }
+  ],
+  "bosses": {
+    "Venarius": {
+      "armourMult": 50,
+      "evasionMult": 0,
+      "isUber": true
+    },
+    "EaterOfWorlds": {
+      "armourMult": 0,
+      "evasionMult": 0,
+      "isUber": true
+    },
+    "SearingExarch": {
+      "armourMult": 0,
+      "evasionMult": 50,
+      "isUber": true
+    },
+    "Maven": {
+      "armourMult": 25,
+      "evasionMult": 0,
+      "isUber": true
+    },
+    "Sirus": {
+      "armourMult": 100,
+      "evasionMult": 0,
+      "isUber": true
+    },
+    "Shaper": {
+      "armourMult": 0,
+      "evasionMult": 33,
+      "isUber": true
+    },
+    "Elder": {
+      "armourMult": 0,
+      "evasionMult": 33,
+      "isUber": true
+    },
+    "BlackStar": {
+      "armourMult": 0,
+      "evasionMult": 50,
+      "isUber": false
+    },
+    "InfiniteHunger": {
+      "armourMult": 0,
+      "evasionMult": 0,
+      "isUber": false
+    },
+    "Atziri": {
+      "armourMult": 25,
+      "evasionMult": 50,
+      "isUber": false
+    },
+    "Phoenix": {
+      "armourMult": 50,
+      "evasionMult": 50,
+      "isUber": false
+    },
+    "Hydra": {
+      "armourMult": 50,
+      "evasionMult": 100,
+      "isUber": false
+    },
+    "Minotaur": {
+      "armourMult": 100,
+      "evasionMult": 0,
+      "isUber": false
+    },
+    "Chimera": {
+      "armourMult": 50,
+      "evasionMult": 50,
+      "isUber": false
+    },
+    "Enslaver": {
+      "armourMult": 75,
+      "evasionMult": 33,
+      "isUber": false
+    },
+    "Eradicator": {
+      "armourMult": 0,
+      "evasionMult": 33,
+      "isUber": false
+    },
+    "Constrictor": {
+      "armourMult": 100,
+      "evasionMult": 33,
+      "isUber": false
+    },
+    "Purifier": {
+      "armourMult": 75,
+      "evasionMult": 33,
+      "isUber": false
+    },
+    "Baran": {
+      "armourMult": 100,
+      "evasionMult": 0,
+      "isUber": false
+    },
+    "Veritania": {
+      "armourMult": 100,
+      "evasionMult": 0,
+      "isUber": false
+    },
+    "AlHezmin": {
+      "armourMult": 100,
+      "evasionMult": 0,
+      "isUber": false
+    },
+    "Drox": {
+      "armourMult": 100,
+      "evasionMult": 0,
+      "isUber": false
+    }
+  },
+  "boss_skills": {
+    "bossSkillsList": [
+      {
+        "val": "None",
+        "label": "None"
+      },
+      {
+        "val": "Atziri Flameblast",
+        "label": "Atziri Flameblast"
+      },
+      {
+        "val": "Shaper Ball",
+        "label": "Shaper Ball"
+      },
+      {
+        "val": "Shaper Slam",
+        "label": "Shaper Slam"
+      },
+      {
+        "val": "Shaper Beam",
+        "label": "Shaper Beam"
+      },
+      {
+        "val": "Sirus Meteor",
+        "label": "Sirus Meteor"
+      },
+      {
+        "val": "Cortex Ground Degen",
+        "label": "Cortex Ground Degen"
+      },
+      {
+        "val": "Exarch Ball",
+        "label": "Exarch Ball"
+      },
+      {
+        "val": "Eater Beam",
+        "label": "Eater Beam"
+      },
+      {
+        "val": "Maven Fireball",
+        "label": "Maven Fireball"
+      },
+      {
+        "val": "Maven Memory Game",
+        "label": "Maven Memory Game"
+      }
+    ],
+    "bossSkills": {
+      "Sirus Meteor": {
+        "DamageMultipliers": {
+          "Physical": [
+            28.179207951973,
+            0.14090638379039
+          ]
+        },
+        "speed": 1500,
+        "UberDamageMultiplier": 1.52,
+        "tooltip": "Earlier ones with less walls do less damage. Allocating The Perfect Storm increases Damage by a further 50% (Applied on Uber)",
+        "additionalStats": {
+          "base": {
+            "PhysicalDamageSkillConvertToFire": 25,
+            "PhysicalDamageSkillConvertToLightning": 25,
+            "PhysicalDamageSkillConvertToChaos": 25
+          },
+          "uber": {
+            "PhysicalDamageSkillConvertToFire": 25,
+            "PhysicalDamageSkillConvertToLightning": 25,
+            "PhysicalDamageSkillConvertToChaos": 25
+          }
+        },
+        "DamageType": "Spell"
+      },
+      "Shaper Slam": {
+        "DamageMultipliers": {
+          "Physical": [
+            12.358683281257,
+            0.061793416406285
+          ]
+        },
+        "tooltip": "Cannot be Evaded.  Allocating Cosmic Wounds increases Damage by a further 100% (Applied on Uber) and cannot be blocked or dodged",
+        "additionalStats": {
+          "uber": {
+            "CannotBeEvaded": "flag",
+            "CannotBeBlocked": "flag",
+            "CannotBeSuppressed": "flag",
+            "CannotBeDodged": "flag"
+          }
+        },
+        "speed": 3510,
+        "UberDamageMultiplier": 1.6666666666667,
+        "UberSpeed": 1755,
+        "critChance": 0,
+        "DamageType": "Melee"
+      },
+      "Cortex Ground Degen": {
+        "DamageMultipliers": {
+          "Physical": [
+            5.3012106087214,
+            0
+          ]
+        },
+        "speed": 1630,
+        "tooltip": "Damage Over Time skill",
+        "critChance": 0,
+        "DamageType": "DamageOverTime"
+      },
+      "Exarch Ball": {
+        "DamageMultipliers": {
+          "Fire": [
+            14.924946784635,
+            0.074624733923175
+          ]
+        },
+        "speed": 1000,
+        "additionalStats": {
+          "base": {
+            "CannotBeBlocked": "flag",
+            "CannotBeSuppressed": "flag",
+            "CannotBeDodged": "flag"
+          },
+          "uber": {
+            "CannotBeBlocked": "flag",
+            "CannotBeSuppressed": "flag",
+            "CannotBeDodged": "flag"
+          }
+        },
+        "tooltip": "Spawns 8-18 waves of balls depending on which fight and which ball phase, Cannot be Blocked, Dodged, or Suppressed",
+        "critChance": 0,
+        "DamageType": "Spell"
+      },
+      "Eater Beam": {
+        "DamageMultipliers": {
+          "Lightning": [
+            12.164923902598,
+            0.24329847805197
+          ]
+        },
+        "tooltip": "Allocating Insatiable Appetite causes the beam to always shock for at least 30%",
+        "speed": 2500,
+        "DamageType": "Spell"
+      },
+      "Maven Memory Game": {
+        "DamageMultipliers": {
+          "Physical": [
+            26.072726362104,
+            0.13036363181052
+          ]
+        },
+        "speed": 7500,
+        "UberDamageMultiplier": 1.0086206896552,
+        "tooltip": "Cannot be Blocked, Dodged, or Suppressed. \n\tIt is three separate hits, and has a large DoT effect.  Neither is taken into account here.  \n\t\ti.e. Hits before death should be more than 3 to survive",
+        "additionalStats": {
+          "base": {
+            "CannotBeBlocked": "flag",
+            "CannotBeDodged": "flag",
+            "PhysicalDamageSkillConvertToFire": 100,
+            "CannotBeSuppressed": "flag",
+            "PhysicalDamageSkillConvertToLightning": 100,
+            "PhysicalDamageSkillConvertToCold": 100
+          },
+          "uber": {
+            "CannotBeBlocked": "flag",
+            "CannotBeDodged": "flag",
+            "PhysicalDamageSkillConvertToFire": 100,
+            "CannotBeSuppressed": "flag",
+            "PhysicalDamageSkillConvertToLightning": 100,
+            "PhysicalDamageSkillConvertToCold": 100
+          }
+        },
+        "DamageType": "Spell"
+      },
+      "Maven Fireball": {
+        "DamageMultipliers": {
+          "Fire": [
+            14.977416270256,
+            0.074887081351278
+          ]
+        },
+        "DamagePenetrations": {
+          "FirePen": ""
+        },
+        "UberDamagePenetrations": {
+          "FirePen": 30
+        },
+        "speed": 3000,
+        "UberDamageMultiplier": 2.0273275862069,
+        "tooltip": "Allocating Throw the Gauntlet increases Damage by a further 100% (Applied on Uber) and causes the fireball to have 30 ^xB97123Fire^7 penetration (Applied on Uber)",
+        "DamageType": "SpellProjectile"
+      },
+      "Shaper Beam": {
+        "DamageMultipliers": {
+          "Cold": [
+            9.1363649598343,
+            0
+          ],
+          "Lightning": [
+            12.58958162968,
+            0
+          ],
+          "Fire": [
+            11.141451836499,
+            0
+          ]
+        },
+        "speed": 1000,
+        "tooltip": "Damage Over Time skill",
+        "critChance": 0,
+        "DamageType": "DamageOverTime"
+      },
+      "Atziri Flameblast": {
+        "DamageMultipliers": {
+          "Fire": [
+            69.748225526961,
+            0.34874112763481
+          ]
+        },
+        "DamagePenetrations": {
+          "FirePen": 8
+        },
+        "UberDamagePenetrations": {
+          "FirePen": 10
+        },
+        "speed": 25000,
+        "earlierUber": true,
+        "tooltip": "The Uber variant has 10 ^xB97123Fire^7 penetration (Applied on Pinnacle And Uber)",
+        "DamageType": "Spell"
+      },
+      "Shaper Ball": {
+        "DamageMultipliers": {
+          "Cold": [
+            11.668066430448,
+            0.058340332152239
+          ]
+        },
+        "DamagePenetrations": {
+          "ColdPen": 25
+        },
+        "UberDamagePenetrations": {
+          "ColdPen": 40
+        },
+        "speed": 1400,
+        "tooltip": "Allocating Cosmic Wounds increases the penetration to 40% (Applied on Uber) and adds 2 projectiles",
+        "DamageType": "SpellProjectile"
+      }
+    }
+  }
+}

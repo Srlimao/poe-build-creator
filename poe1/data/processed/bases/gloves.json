@@ -1,0 +1,3437 @@
+[
+  {
+    "name": "Aetherwind Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesIntRitual2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "int": 59
+    },
+    "implicits": "30% reduced maximum Mana\n(25-30)% chance when you pay a Skill's Cost to gain that much Mana",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ],
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 28,
+      "EnergyShieldBaseMax": 32
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ambush Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "int": 35,
+      "dex": 35
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 91,
+      "EnergyShieldBaseMax": 19,
+      "EnergyShieldBaseMin": 17,
+      "EvasionBaseMin": 81
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 47,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 47,
+      "str": 68
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 173,
+      "ArmourBaseMin": 154
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Antique Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 39,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 39,
+      "str": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 154,
+      "ArmourBaseMin": 129
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Apothecary's Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesAtlasStrInt",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "atlas_base_type",
+      "default",
+      "gloves",
+      "glovesatlasstrint",
+      "not_for_sale",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 59,
+      "str": 46
+    },
+    "implicits": "+(14-18)% to Damage over Time Multiplier",
+    "implicit_mod_types": [
+      [
+        "dot_multi",
+        "damage"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 29,
+      "ArmourBaseMin": 108,
+      "ArmourBaseMax": 124,
+      "EnergyShieldBaseMax": 33
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Apprentice Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexRitual2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "dex": 59
+    },
+    "implicits": "30% reduced Cooldown Recovery Rate for throwing Traps\nTrap Skills have (15-20)% increased Skill Effect Duration",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 152,
+      "EvasionBaseMin": 132
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Arcanist Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt8",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 60,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 60,
+      "int": 95
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 45,
+      "EnergyShieldBaseMax": 52
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Assassin's Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt7",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 58,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "int": 45,
+      "dex": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 123,
+      "EnergyShieldBaseMax": 25,
+      "EnergyShieldBaseMin": 21,
+      "EvasionBaseMin": 104
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bronze Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 23,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 23,
+      "str": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 96,
+      "ArmourBaseMin": 77
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bronzescale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 27,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 27,
+      "dex": 22,
+      "str": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 62,
+      "ArmourBaseMin": 50,
+      "ArmourBaseMax": 62,
+      "EvasionBaseMin": 50
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Carnal Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 50,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "int": 39,
+      "dex": 39
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 101,
+      "EnergyShieldBaseMax": 21,
+      "EnergyShieldBaseMin": 19,
+      "EvasionBaseMin": 90
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Chain Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 7,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 7,
+      "int": 8,
+      "str": 8
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 4,
+      "ArmourBaseMin": 14,
+      "ArmourBaseMax": 20,
+      "EnergyShieldBaseMax": 6
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Chimerascale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex9",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "dex": 70,
+      "str": 70
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 203,
+      "ArmourBaseMin": 176,
+      "ArmourBaseMax": 203,
+      "EvasionBaseMin": 176
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Clasped Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 31,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 31,
+      "int": 25,
+      "dex": 25
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 65,
+      "EnergyShieldBaseMax": 14,
+      "EnergyShieldBaseMin": 12,
+      "EvasionBaseMin": 57
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Conjurer Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt7",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "int": 79
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 37,
+      "EnergyShieldBaseMax": 44
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crusader Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt8",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 66,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 66,
+      "int": 51,
+      "str": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 25,
+      "ArmourBaseMin": 121,
+      "ArmourBaseMax": 139,
+      "EnergyShieldBaseMax": 28
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Deerskin Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 21,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 21,
+      "dex": 33
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 88,
+      "EvasionBaseMin": 71
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Dragonscale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex8",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 67,
+      "dex": 51,
+      "str": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 139,
+      "ArmourBaseMin": 121,
+      "ArmourBaseMax": 139,
+      "EvasionBaseMin": 121
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Eelskin Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 38,
+      "dex": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 148,
+      "EvasionBaseMin": 125
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Embroidered Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 36,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 25,
+      "EnergyShieldBaseMax": 28
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fingerless Silk Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesAtlasInt",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "atlas_base_type",
+      "default",
+      "gloves",
+      "glovesatlasint",
+      "int_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 95
+    },
+    "implicits": "(20-26)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 45,
+      "EnergyShieldBaseMax": 52
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fishscale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 4,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "dex": 5,
+      "str": 5
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 12,
+      "ArmourBaseMin": 9,
+      "ArmourBaseMax": 12,
+      "EvasionBaseMin": 9
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Goathide Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 9,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 9,
+      "dex": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 42,
+      "EvasionBaseMin": 32
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDemigods1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "",
+    "item_class": "Gloves",
+    "drop_level": 12,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "demigods",
+      "gloves",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(20-30) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {},
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Goliath Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr7",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 53,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 53,
+      "str": 77
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 200,
+      "ArmourBaseMin": 174
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gripped Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesAtlasDex",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "atlas_base_type",
+      "default",
+      "dex_armour",
+      "gloves",
+      "glovesatlasdex",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 95
+    },
+    "implicits": "(22-28)% increased Projectile Attack Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 253,
+      "EvasionBaseMin": 220
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Guarding Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrRitual2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "str": 59
+    },
+    "implicits": "+(4-5)% Chance to Block Attack Damage\nYou take 10% of Damage from Blocked Hits",
+    "implicit_mod_types": [
+      [
+        "block"
+      ],
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 152,
+      "ArmourBaseMin": 132
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Harpyskin Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex10",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "dex": 125
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 353,
+      "EvasionBaseMin": 307
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Hydrascale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex7",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "dex": 45,
+      "str": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 122,
+      "ArmourBaseMin": 106,
+      "ArmourBaseMax": 122,
+      "EvasionBaseMin": 106
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Infiltrator Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt9",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "int": 70,
+      "dex": 70
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 203,
+      "EnergyShieldBaseMax": 41,
+      "EnergyShieldBaseMin": 35,
+      "EvasionBaseMin": 176
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "str": 6
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 9,
+      "ArmourBaseMin": 6
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ironscale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 15,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 15,
+      "dex": 14,
+      "str": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 37,
+      "ArmourBaseMin": 28,
+      "ArmourBaseMax": 37,
+      "EvasionBaseMin": 28
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Legion Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt7",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 57,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 57,
+      "int": 44,
+      "str": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 21,
+      "ArmourBaseMin": 103,
+      "ArmourBaseMax": 121,
+      "EnergyShieldBaseMax": 25
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Leviathan Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr11",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "str": 144
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 413,
+      "ArmourBaseMin": 359
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Leyline Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesIntRitual1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 10,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 10,
+      "int": 18
+    },
+    "implicits": "30% reduced maximum Mana\n(25-30)% chance when you pay a Skill's Cost to gain that much Mana",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ],
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 9,
+      "EnergyShieldBaseMax": 10
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Martyr Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt9",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "int": 70,
+      "str": 70
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 35,
+      "ArmourBaseMin": 176,
+      "ArmourBaseMax": 203,
+      "EnergyShieldBaseMax": 41
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mesh Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 32,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 32,
+      "int": 26,
+      "str": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 12,
+      "ArmourBaseMin": 58,
+      "ArmourBaseMax": 67,
+      "EnergyShieldBaseMax": 14
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Murder Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt8",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 67,
+      "int": 51,
+      "dex": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 139,
+      "EnergyShieldBaseMax": 28,
+      "EnergyShieldBaseMin": 25,
+      "EvasionBaseMin": 121
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Nexus Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesIntRitual3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 101
+    },
+    "implicits": "30% reduced maximum Mana\n(25-30)% chance when you pay a Skill's Cost to gain that much Mana",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ],
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 47,
+      "EnergyShieldBaseMax": 54
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Nubuck Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 33,
+      "dex": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 122,
+      "EvasionBaseMin": 109
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Paladin Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt10",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "int": 80,
+      "str": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 41,
+      "ArmourBaseMin": 205,
+      "ArmourBaseMax": 236,
+      "EnergyShieldBaseMax": 47
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Phantom Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt10",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "int": 80,
+      "dex": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 236,
+      "EnergyShieldBaseMax": 47,
+      "EnergyShieldBaseMin": 41,
+      "EvasionBaseMin": 205
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Plated Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 11,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 11,
+      "str": 20
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 50,
+      "ArmourBaseMin": 39
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Precursor Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr10",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "str": 125
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 353,
+      "ArmourBaseMin": 307
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Preserving Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrRitual1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 10,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 16,
+      "str": 18
+    },
+    "implicits": "+(3-4)% Chance to Block Attack Damage\nYou take 10% of Damage from Blocked Hits",
+    "implicit_mod_types": [
+      [
+        "block"
+      ],
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 41,
+      "ArmourBaseMin": 35
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rawhide Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 3,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "dex": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 18,
+      "EvasionBaseMin": 13
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ringmail Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 19,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 19,
+      "int": 16,
+      "str": 16
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 8,
+      "ArmourBaseMin": 35,
+      "ArmourBaseMax": 46,
+      "EnergyShieldBaseMax": 10
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Riveted Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 37,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 37,
+      "int": 29,
+      "str": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 14,
+      "ArmourBaseMin": 67,
+      "ArmourBaseMax": 77,
+      "EnergyShieldBaseMax": 16
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Gages",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesExpedition2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Ward",
+    "item_class": "Gloves",
+    "drop_level": 48,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "ward_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 48,
+      "dex": 31,
+      "int": 31,
+      "str": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "WardBaseMax": 71,
+      "WardBaseMin": 62
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesExpedition3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Ward",
+    "item_class": "Gloves",
+    "drop_level": 69,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "ward_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "dex": 38,
+      "int": 38,
+      "str": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "WardBaseMax": 117,
+      "WardBaseMin": 102
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesExpedition1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Ward",
+    "item_class": "Gloves",
+    "drop_level": 24,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "ward_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 24,
+      "dex": 16,
+      "int": 16,
+      "str": 16
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "WardBaseMax": 28,
+      "WardBaseMin": 24
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sage Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt10",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "int": 125
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 62,
+      "EnergyShieldBaseMax": 71
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Samite Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 47,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 47,
+      "int": 68
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 32,
+      "EnergyShieldBaseMax": 37
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Satin Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 41,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 41,
+      "int": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 28,
+      "EnergyShieldBaseMax": 33
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Serpentscale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 43,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 43,
+      "dex": 34,
+      "str": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 87,
+      "ArmourBaseMin": 78,
+      "ArmourBaseMax": 87,
+      "EvasionBaseMin": 78
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Shagreen Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex7",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 54,
+      "dex": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 212,
+      "EvasionBaseMin": 177
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sharkskin Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "dex": 66
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 163,
+      "EvasionBaseMin": 148
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Silk Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 25,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 25,
+      "int": 39
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 18,
+      "EnergyShieldBaseMax": 23
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Slink Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex9",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 95
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 278,
+      "EvasionBaseMin": 242
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Soldier Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 51,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 51,
+      "int": 40,
+      "str": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 19,
+      "ArmourBaseMin": 92,
+      "ArmourBaseMax": 103,
+      "EnergyShieldBaseMax": 21
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sorcerer Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt9",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 69,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "int": 97
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 49,
+      "EnergyShieldBaseMax": 57
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spiked Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesAtlasStr",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "atlas_base_type",
+      "default",
+      "gloves",
+      "glovesatlasstr",
+      "not_for_sale",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "str": 95
+    },
+    "implicits": "(24-30)% increased Melee Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 253,
+      "ArmourBaseMin": 220
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Stealth Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex8",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 62,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "dex": 97
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 265,
+      "EvasionBaseMin": 231
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Steel Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 35,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 35,
+      "str": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 127,
+      "ArmourBaseMin": 116
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Steelscale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 36,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "dex": 29,
+      "str": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 75,
+      "ArmourBaseMin": 65,
+      "ArmourBaseMax": 75,
+      "EvasionBaseMin": 65
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Strapped Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 16,
+      "int": 14,
+      "dex": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 39,
+      "EnergyShieldBaseMax": 9,
+      "EnergyShieldBaseMin": 7,
+      "EvasionBaseMin": 30
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Thwarting Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrRitual3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "str": 101
+    },
+    "implicits": "+(5-6)% Chance to Block Attack Damage\nYou take 10% of Damage from Blocked Hits",
+    "implicit_mod_types": [
+      [
+        "block"
+      ],
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 271,
+      "ArmourBaseMin": 236
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tinker Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexRitual1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 10,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 10,
+      "dex": 18
+    },
+    "implicits": "30% reduced Cooldown Recovery Rate for throwing Traps\nTrap Skills have (10-15)% increased Skill Effect Duration",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 41,
+      "EvasionBaseMin": 35
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Titan Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr9",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 69,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "str": 98
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 278,
+      "ArmourBaseMin": 242
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Trapper Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 36,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "int": 29,
+      "dex": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 77,
+      "EnergyShieldBaseMax": 16,
+      "EnergyShieldBaseMin": 14,
+      "EvasionBaseMin": 65
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Trapsetter Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexRitual3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 101
+    },
+    "implicits": "30% reduced Cooldown Recovery Rate for throwing Traps\nTrap Skills have (20-25)% increased Skill Effect Duration",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 271,
+      "EvasionBaseMin": 236
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStr8",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 63,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 63,
+      "str": 100
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 266,
+      "ArmourBaseMin": 232
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Velour Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDex11",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "dex": 144
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 413,
+      "EvasionBaseMin": 359
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Velvet Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 12,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 12,
+      "int": 21
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 10,
+      "EnergyShieldBaseMax": 13
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Warlock Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt11",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "int": 144
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 72,
+      "EnergyShieldBaseMax": 83
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wool Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesInt1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 3,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "int": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 5,
+      "EnergyShieldBaseMax": 7
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wrapped Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDexInt1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 5,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 5,
+      "int": 6,
+      "dex": 6
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 15,
+      "EnergyShieldBaseMax": 5,
+      "EnergyShieldBaseMin": 3,
+      "EvasionBaseMin": 11
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wyrmscale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 49,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 49,
+      "dex": 38,
+      "str": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 104,
+      "ArmourBaseMin": 88,
+      "ArmourBaseMax": 104,
+      "EvasionBaseMin": 88
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wyvernscale Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrDex10",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "not_for_sale",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "dex": 80,
+      "str": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 236,
+      "ArmourBaseMin": 205,
+      "ArmourBaseMax": 236,
+      "EvasionBaseMin": 205
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Zealot Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesStrInt5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 43,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "gloves_tangle",
+      "adjudicator": "gloves_adjudicator",
+      "cleansing": "gloves_cleansing",
+      "basilisk": "gloves_basilisk",
+      "eyrie": "gloves_eyrie",
+      "shaper": "gloves_shaper",
+      "crusader": "gloves_crusader",
+      "elder": "gloves_elder"
+    },
+    "requirements": {
+      "level": 43,
+      "int": 34,
+      "str": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 16,
+      "ArmourBaseMin": 78,
+      "ArmourBaseMax": 92,
+      "EnergyShieldBaseMax": 19
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

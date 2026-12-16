@@ -1,0 +1,468 @@
+{
+  "Metadata/Items/Currency/DistilledEmotionTimeLost7": {
+    "tierLevel": 1,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Suffix": "JewelRadiusSpellCriticalChance"
+      },
+      "Ruby": {
+        "Suffix": "JewelRadiusRageonHit"
+      },
+      "Emerald": {
+        "Suffix": "JewelRadiusAttackCriticalChance"
+      }
+    },
+    "name": "Ancient Liquid Despair"
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost1": {
+    "tierLevel": 65,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {
+        "Prefix": "CraftedJewelRadiusExtraLargeSize"
+      },
+      "Sapphire": {
+        "Prefix": "CraftedJewelRadiusExtraLargeSize"
+      },
+      "Ruby": {
+        "Prefix": "CraftedJewelRadiusExtraLargeSize"
+      },
+      "Emerald": {
+        "Prefix": "CraftedJewelRadiusExtraLargeSize"
+      }
+    },
+    "name": "Ancient Potent Liquid Melancholy"
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost1": {
+    "tierLevel": 1,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelRadiusEnergyShield"
+      },
+      "Ruby": {
+        "Prefix": "JewelRadiusArmour"
+      },
+      "Emerald": {
+        "Prefix": "JewelRadiusEvasion"
+      }
+    },
+    "name": "Ancient Diluted Liquid Ire"
+  },
+  "Metadata/Items/Currency/DistilledEmotion5": {
+    "tierLevel": 1,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelSpellDamage"
+      },
+      "Ruby": {
+        "Suffix": "JewelLifeCost"
+      },
+      "Emerald": {
+        "Suffix": "JewelCooldownSpeed"
+      }
+    },
+    "name": "Liquid Envy"
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost8": {
+    "tierLevel": 69,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Suffix": "JewelRadiusSpellCriticalDamage"
+      },
+      "Ruby": {
+        "Suffix": "JewelRadiusWarcrySpeed"
+      },
+      "Emerald": {
+        "Suffix": "JewelRadiusAttackCriticalDamage"
+      }
+    },
+    "name": "Ancient Concentrated Liquid Fear"
+  },
+  "Metadata/Items/Currency/DistilledEmotion2": {
+    "tierLevel": 1,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelColdDamage"
+      },
+      "Ruby": {
+        "Prefix": "JewelFireDamage"
+      },
+      "Emerald": {
+        "Prefix": "JewelLightningDamage"
+      }
+    },
+    "name": "Diluted Liquid Guilt"
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost2": {
+    "tierLevel": 1,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelRadiusColdDamage"
+      },
+      "Ruby": {
+        "Prefix": "JewelRadiusFireDamage"
+      },
+      "Emerald": {
+        "Prefix": "JewelRadiusLightningDamage"
+      }
+    },
+    "name": "Ancient Diluted Liquid Guilt"
+  },
+  "Metadata/Items/Currency/DistilledEmotion6": {
+    "tierLevel": 1,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Suffix": "JewelManaonKill"
+      },
+      "Ruby": {
+        "Suffix": "JewelLifeRegeneration"
+      },
+      "Emerald": {
+        "Suffix": "JewelLifeonKill"
+      }
+    },
+    "name": "Liquid Disgust"
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost9": {
+    "tierLevel": 73,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelRadiusAreaofEffect"
+      },
+      "Ruby": {
+        "Prefix": "JewelRadiusMaximumRage"
+      },
+      "Emerald": {
+        "Suffix": "JewelRadiusMovementSpeed"
+      }
+    },
+    "name": "Ancient Concentrated Liquid Suffering"
+  },
+  "Metadata/Items/Currency/DistilledEmotion3": {
+    "tierLevel": 1,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelChaosDamage"
+      },
+      "Ruby": {
+        "Prefix": "JewelPhysicalDamage"
+      },
+      "Emerald": {
+        "Prefix": "JewelElementalDamage"
+      }
+    },
+    "name": "Diluted Liquid Greed"
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost3": {
+    "tierLevel": 1,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelRadiusChaosDamage"
+      },
+      "Ruby": {
+        "Prefix": "JewelRadiusPhysicalDamage"
+      },
+      "Emerald": {
+        "Prefix": "JewelRadiusElementalDamage"
+      }
+    },
+    "name": "Ancient Diluted Liquid Greed"
+  },
+  "Metadata/Items/Currency/DistilledEmotion7": {
+    "tierLevel": 1,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Suffix": "JewelSpellCriticalChance"
+      },
+      "Ruby": {
+        "Suffix": "JewelRageonHit"
+      },
+      "Emerald": {
+        "Suffix": "JewelAttackCriticalChance"
+      }
+    },
+    "name": "Liquid Despair"
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost10": {
+    "tierLevel": 77,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelRadiusIncLightningFireToCold"
+      },
+      "Ruby": {
+        "Prefix": "JewelRadiusIncLightningColdToFire"
+      },
+      "Emerald": {
+        "Prefix": "JewelRadiusIncColdFreToLightning"
+      }
+    },
+    "name": "Ancient Concentrated Liquid Isolation"
+  },
+  "Metadata/Items/Currency/DistilledEmotion4": {
+    "tierLevel": 1,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Suffix": "JewelCastSpeed"
+      },
+      "Ruby": {
+        "Prefix": "JewelAttackDamage"
+      },
+      "Emerald": {
+        "Suffix": "JewelAttackSpeed"
+      }
+    },
+    "name": "Liquid Paranoia"
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost4": {
+    "tierLevel": 1,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Suffix": "JewelRadiusCastSpeed"
+      },
+      "Ruby": {
+        "Prefix": "JewelRadiusAttackDamage"
+      },
+      "Emerald": {
+        "Suffix": "JewelRadiusAttackSpeed"
+      }
+    },
+    "name": "Ancient Liquid Paranoia"
+  },
+  "Metadata/Items/Currency/DistilledEmotion8": {
+    "tierLevel": 69,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Suffix": "JewelSpellCriticalDamage"
+      },
+      "Ruby": {
+        "Suffix": "JewelWarcrySpeed"
+      },
+      "Emerald": {
+        "Suffix": "JewelAttackCriticalDamage"
+      }
+    },
+    "name": "Concentrated Liquid Fear"
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotion1": {
+    "tierLevel": 65,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Suffix": "CraftedJewelExposureOnHitWhileRubyEmeraldSocketed"
+      },
+      "Ruby": {
+        "Suffix": "CraftedJewelDebilitateOnHitWhileEmeraldSapphireSocketed"
+      },
+      "Emerald": {
+        "Suffix": "CraftedJewelBlindOnHitWhileRubySapphireSocketed"
+      }
+    },
+    "name": "Potent Liquid Melancholy"
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost5": {
+    "tierLevel": 1,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelRadiusSpellDamage"
+      },
+      "Ruby": {
+        "Suffix": "JewelRadiusLifeCost"
+      },
+      "Emerald": {
+        "Suffix": "JewelRadiusCooldownSpeed"
+      }
+    },
+    "name": "Ancient Liquid Envy"
+  },
+  "Metadata/Items/Currency/DistilledEmotion9": {
+    "tierLevel": 73,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelAreaofEffect"
+      },
+      "Ruby": {
+        "Prefix": "JewelMaximumRage"
+      },
+      "Emerald": {
+        "Suffix": "JewelMovementSpeed"
+      }
+    },
+    "name": "Concentrated Liquid Suffering"
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotion2": {
+    "tierLevel": 65,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {
+        "Suffix": "CraftedJewelPrefixEffect",
+        "Prefix": "CraftedJewelSuffixEffect"
+      },
+      "Sapphire": {
+        "Suffix": "CraftedJewelPrefixEffect",
+        "Prefix": "CraftedJewelSuffixEffect"
+      },
+      "Ruby": {
+        "Suffix": "CraftedJewelPrefixEffect",
+        "Prefix": "CraftedJewelSuffixEffect"
+      },
+      "Emerald": {
+        "Suffix": "CraftedJewelPrefixEffect",
+        "Prefix": "CraftedJewelSuffixEffect"
+      }
+    },
+    "name": "Potent Liquid Ferocity"
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost3": {
+    "tierLevel": 65,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {
+        "Suffix": "CraftedJewelAdditionalPrefixAllowed",
+        "Prefix": "CraftedJewelAdditionalSuffixAllowed"
+      },
+      "Sapphire": {
+        "Suffix": "CraftedJewelAdditionalPrefixAllowed",
+        "Prefix": "CraftedJewelAdditionalSuffixAllowed"
+      },
+      "Ruby": {
+        "Suffix": "CraftedJewelAdditionalPrefixAllowed",
+        "Prefix": "CraftedJewelAdditionalSuffixAllowed"
+      },
+      "Emerald": {
+        "Suffix": "CraftedJewelAdditionalPrefixAllowed",
+        "Prefix": "CraftedJewelAdditionalSuffixAllowed"
+      }
+    },
+    "name": "Ancient Potent Liquid Contempt"
+  },
+  "Metadata/Items/Currency/DistilledEmotionTimeLost6": {
+    "tierLevel": 1,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Suffix": "JewelRadiusManaonKill"
+      },
+      "Ruby": {
+        "Suffix": "JewelRadiusLifeRegeneration"
+      },
+      "Emerald": {
+        "Suffix": "JewelRadiusLifeonKill"
+      }
+    },
+    "name": "Ancient Liquid Disgust"
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotionTimeLost2": {
+    "tierLevel": 65,
+    "radiusJewel": true,
+    "mods": {
+      "Diamond": {
+        "Suffix": "CraftedJewelRadiusChaosResistance"
+      },
+      "Sapphire": {
+        "Suffix": "CraftedJewelRadiusColdResistance"
+      },
+      "Ruby": {
+        "Suffix": "CraftedJewelRadiusFireResistance"
+      },
+      "Emerald": {
+        "Suffix": "CraftedJewelRadiusLightningResistance"
+      }
+    },
+    "name": "Ancient Potent Liquid Ferocity"
+  },
+  "Metadata/Items/Currency/DistilledEmotion10": {
+    "tierLevel": 77,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {
+        "Suffix": "CraftedJewelMaximumChaosResistance"
+      },
+      "Sapphire": {
+        "Suffix": "JewelMaximumColdResistance"
+      },
+      "Ruby": {
+        "Suffix": "JewelMaximumFireResistance"
+      },
+      "Emerald": {
+        "Suffix": "JewelMaximumLightningResistance"
+      }
+    },
+    "name": "Concentrated Liquid Isolation"
+  },
+  "Metadata/Items/Currency/EndgameDistilledEmotion3": {
+    "tierLevel": 65,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {
+        "Suffix": "CraftedJewelAdditionalPrefixAllowed",
+        "Prefix": "CraftedJewelAdditionalSuffixAllowed"
+      },
+      "Sapphire": {
+        "Suffix": "CraftedJewelAdditionalPrefixAllowed",
+        "Prefix": "CraftedJewelAdditionalSuffixAllowed"
+      },
+      "Ruby": {
+        "Suffix": "CraftedJewelAdditionalPrefixAllowed",
+        "Prefix": "CraftedJewelAdditionalSuffixAllowed"
+      },
+      "Emerald": {
+        "Suffix": "CraftedJewelAdditionalPrefixAllowed",
+        "Prefix": "CraftedJewelAdditionalSuffixAllowed"
+      }
+    },
+    "name": "Potent Liquid Contempt"
+  },
+  "Metadata/Items/Currency/DistilledEmotion1": {
+    "tierLevel": 1,
+    "radiusJewel": false,
+    "mods": {
+      "Diamond": {},
+      "Sapphire": {
+        "Prefix": "JewelEnergyShield"
+      },
+      "Ruby": {
+        "Prefix": "JewelArmour"
+      },
+      "Emerald": {
+        "Prefix": "JewelEvasion"
+      }
+    },
+    "name": "Diluted Liquid Ire"
+  }
+}

@@ -1,0 +1,7302 @@
+[
+  {
+    "name": "Leather Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "shield"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 10,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pearl Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "karui_basetype",
+      "shield"
+    ],
+    "requirements": {
+      "level": 50,
+      "dex": 71
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 116,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Pearl Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex10Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "karui_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 50,
+      "dex": 71
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 29,
+      "BlockChance": 20,
+      "Evasion": 116
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 74
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 120,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ornate Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex11Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 74
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 117,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Ornate Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex11VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 78
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 12,
+      "BlockChance": 20,
+      "Evasion": 114
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Array Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex12",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 78
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 126,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Array Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex12Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 78
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 122,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Array Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex12VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 60,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 60,
+      "dex": 85
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 33,
+      "BlockChance": 20,
+      "Evasion": 103
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Aegis Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex13",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 148,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Aegis Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex13Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 141,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Leather Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex1Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 10,
+      "BlockChance": 20,
+      "Evasion": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Leather Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex1VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 36,
+      "BlockChance": 20,
+      "Evasion": 108
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wooden Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "shield"
+    ],
+    "requirements": {
+      "level": 5,
+      "dex": 10
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 18,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Oak Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex2Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 64
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 105,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Wooden Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex2Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 5,
+      "dex": 10
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 11,
+      "BlockChance": 20,
+      "Evasion": 18
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Wooden Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex2VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 18,
+      "BlockChance": 20,
+      "Evasion": 90
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Plated Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "shield"
+    ],
+    "requirements": {
+      "level": 11,
+      "dex": 18
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 31,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Painted Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex3Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 48,
+      "dex": 69
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 111,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex3Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 148,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ornate Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex3EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 35,
+      "BlockChance": 20,
+      "Evasion": 141
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Plated Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex3Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 11,
+      "dex": 18
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 14,
+      "BlockChance": 20,
+      "Evasion": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Plated Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex3VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 23,
+      "BlockChance": 20,
+      "Evasion": 67
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "shield"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 25
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 42,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Iron Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex4Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 25
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 17,
+      "BlockChance": 20,
+      "Evasion": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Iron Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex4VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 45,
+      "BlockChance": 20,
+      "Evasion": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ridged Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 22,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "shield"
+    ],
+    "requirements": {
+      "level": 22,
+      "dex": 33
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 55,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Coiled Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex5Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 51,
+      "dex": 73
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 118,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ridged Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex5Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 22,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 22,
+      "dex": 33
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 21,
+      "BlockChance": 20,
+      "Evasion": 55
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Ridged Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex5VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 58
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 28,
+      "BlockChance": 20,
+      "Evasion": 66
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spiked Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "shield"
+    ],
+    "requirements": {
+      "level": 26,
+      "dex": 38
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 64,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spikeward Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex6Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 77
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 124,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Spikeward Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex6CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 77
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 42,
+      "BlockChance": 20,
+      "Evasion": 104
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gutspike Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex6Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 99
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 163,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gutspike Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex6EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 99
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 85,
+      "BlockChance": 20,
+      "Evasion": 114
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Spiked Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex6Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 26,
+      "dex": 38
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 20,
+      "BlockChance": 20,
+      "Evasion": 64
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Spiked Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex6VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "maraketh_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 58
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 33,
+      "BlockChance": 20,
+      "Evasion": 61
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ringed Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 48
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 79,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jingling Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex7Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 83
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 135,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Jingling Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex7CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 83
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 32,
+      "BlockChance": 20,
+      "Evasion": 124
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ringed Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex7Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 48
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 24,
+      "BlockChance": 20,
+      "Evasion": 79
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Edged Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 39,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 39,
+      "dex": 56
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 92,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bladeguard Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex8Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 61,
+      "dex": 86
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 139,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bladeguard Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex8CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 61,
+      "dex": 86
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 47,
+      "BlockChance": 20,
+      "Evasion": 111
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex8Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 107
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 178,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ancient Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex8EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 107
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 35,
+      "BlockChance": 20,
+      "Evasion": 155
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Edged Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex8Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 39,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "runeforged",
+      "shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 39,
+      "dex": 56
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 28,
+      "BlockChance": 20,
+      "Evasion": 92
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Laminate Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "karui_basetype",
+      "shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 64
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 105,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Desert Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex9Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "karui_basetype",
+      "shield"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 115
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 192,
+      "BlockChance": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Desert Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex9EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "karui_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 115
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 134,
+      "BlockChance": 20,
+      "Evasion": 87
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Laminate Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDex9Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Buckler",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "karui_basetype",
+      "runeforged",
+      "shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 64
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 29,
+      "BlockChance": 20,
+      "Evasion": 105
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Splintered Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 18,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ancestor Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 50,
+      "str": 71
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 160,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tawhoan Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr10Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 115
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 264,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Tawhoan Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr10EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 115
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 176,
+      "BlockChance": 26,
+      "Armour": 112,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ancestor Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr10Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 50,
+      "str": 71
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 148,
+      "BlockChance": 26,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Phalanx Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 74
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 166,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Phalanx Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr11Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 74
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 146,
+      "BlockChance": 26,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Defiant Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr12",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 58,
+      "str": 82
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 183,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Defiant Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr12Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 58,
+      "str": 82
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 160,
+      "BlockChance": 26,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Blacksteel Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr13",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 203,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Blacksteel Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr13Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 176,
+      "BlockChance": 26,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Blacksteel Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr13VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 88,
+      "BlockChance": 26,
+      "Armour": 102,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Splintered Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr1Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 12,
+      "BlockChance": 26,
+      "Armour": 18,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Splintered Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr1VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 54
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 23,
+      "BlockChance": 26,
+      "Armour": 100,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Painted Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 6,
+      "str": 11
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 33,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Aged Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr2Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 64
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 145,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Painted Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr2Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 6,
+      "str": 11
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 15,
+      "BlockChance": 26,
+      "Armour": 33,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Painted Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr2VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 54
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 57,
+      "BlockChance": 26,
+      "Armour": 63,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Braced Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 12,
+      "str": 19
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 50,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Metalworked Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr3Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 69
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 154,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Royal Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr3Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 203,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Royal Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr3EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 44,
+      "BlockChance": 26,
+      "Armour": 193,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Braced Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr3Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 12,
+      "str": 19
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 18,
+      "BlockChance": 26,
+      "Armour": 50,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Braced Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr3VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 54
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 34,
+      "BlockChance": 26,
+      "Armour": 88,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Barricade Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 25
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 62,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Barricade Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr4Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 25
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 22,
+      "BlockChance": 26,
+      "Armour": 62,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Barricade Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr4VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 54
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 28,
+      "BlockChance": 26,
+      "Armour": 94,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Effigial Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 21,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 21,
+      "str": 32
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 76,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cultist Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr5Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 73
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 163,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Effigial Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr5Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 21,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 21,
+      "str": 32
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 25,
+      "BlockChance": 26,
+      "Armour": 76,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Effigial Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr5VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 54
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 113,
+      "BlockChance": 26,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rampart Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 28,
+      "str": 42
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 96,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bulwark Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr6Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 77
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 171,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bulwark Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr6CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 77
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 53,
+      "BlockChance": 26,
+      "Armour": 144,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fortress Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr6Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 99
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 223,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Fortress Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr6EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 99
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 106,
+      "BlockChance": 26,
+      "Armour": 156,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Rampart Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr6Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 28,
+      "str": 42
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 27,
+      "BlockChance": 26,
+      "Armour": 96,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Rampart Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr6VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 58
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 29,
+      "BlockChance": 26,
+      "Armour": 98,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Heraldric Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 48
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 111,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Noble Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr7Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 83
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 186,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Noble Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr7CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 83
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 41,
+      "BlockChance": 26,
+      "Armour": 171,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Heraldric Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr7Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 48
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 30,
+      "BlockChance": 26,
+      "Armour": 111,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Heraldric Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr7VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 50,
+      "str": 71
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 42,
+      "BlockChance": 26,
+      "Armour": 96,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stone Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 36,
+      "str": 52
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 119,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Goldworked Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr8Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 61,
+      "str": 86
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 192,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Goldworked Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr8CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 61,
+      "str": 86
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 58,
+      "BlockChance": 26,
+      "Armour": 153,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr8Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 107
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 244,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Vaal Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 107
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 35,
+      "BlockChance": 26,
+      "Armour": 221,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Vaal Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr8EndgameVerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 107
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 70,
+      "BlockChance": 26,
+      "Armour": 203,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Stone Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr8Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 36,
+      "str": 52
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 33,
+      "BlockChance": 26,
+      "Armour": 119,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Crucible Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 64
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 145,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Crucible Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr9Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 64
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 36,
+      "BlockChance": 26,
+      "Armour": 145,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Crucible Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 250,
+      "BlockChance": 26,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Crucible Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "Recover (15-25) Runic Ward when you Block\nGrants Skill: Raise Shield",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "Ward": 100,
+      "BlockChance": 26,
+      "Armour": 100,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Crucible Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 91
+    },
+    "implicits": "Grants Skill: Parry",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 35,
+      "BlockChance": 26,
+      "Evasion": 148,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Crucible Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStr9VerisiumUnique4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 91
+    },
+    "implicits": "(15-25)% of Damage is taken from Mana before Life\nGrants Skill: Raise Shield",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "Ward": 35,
+      "BlockChance": 26,
+      "Armour": 162,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hardwood Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 10,
+      "Evasion": 7
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Aureate Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 57,
+      "str": 45,
+      "dex": 45
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 99,
+      "Evasion": 90
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex10Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": 63
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 145,
+      "Evasion": 132
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Golden Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex10EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "dex": 63
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 57,
+      "Ward": 185,
+      "Evasion": 52,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Aureate Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex10Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 57,
+      "str": 45,
+      "dex": 45
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 157,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grand Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 112,
+      "Evasion": 102
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Grand Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex11Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 176,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ironwood Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex1Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "dex": 36
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 80,
+      "Evasion": 72
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hardwood Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex1Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 10,
+      "Ward": 12,
+      "Evasion": 7,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Hardwood Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex1VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 55,
+      "Ward": 23,
+      "Evasion": 49,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pelage Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 8,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 8,
+      "str": 9,
+      "dex": 9
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 21,
+      "Evasion": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fur-lined Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex2Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "dex": 38
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 85,
+      "Evasion": 76
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Mammoth Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex2Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 112,
+      "Evasion": 102
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Mammoth Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex2EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 106,
+      "Ward": 44,
+      "Evasion": 97,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Pelage Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex2Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 8,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 8,
+      "str": 9,
+      "dex": 9
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 21,
+      "Ward": 17,
+      "Evasion": 17,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Studded Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": 15
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 34,
+      "Evasion": 29
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Mercenary Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex3Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": 40
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 89,
+      "Evasion": 81
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Studded Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex3Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "dex": 15
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 34,
+      "Ward": 22,
+      "Evasion": 29,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Crescent Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 22,
+      "dex": 22
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 50,
+      "Evasion": 44
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Polished Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex4Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": 42
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 94,
+      "Evasion": 85
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Polished Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex4CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "dex": 42
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 79,
+      "Ward": 53,
+      "Evasion": 72,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Baroque Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex4Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": 54
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 123,
+      "Evasion": 112
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Baroque Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex4EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "dex": 54
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 86,
+      "Ward": 106,
+      "Evasion": 78,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Crescent Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex4Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 22,
+      "dex": 22
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 50,
+      "Ward": 30,
+      "Evasion": 44,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Crescent Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex4VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "dex": 31
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 52,
+      "Ward": 28,
+      "Evasion": 46,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Chiseled Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": 27
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 61,
+      "Evasion": 54
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stone Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex5Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": 46
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 102,
+      "Evasion": 93
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Stone Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex5CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "dex": 46
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 94,
+      "Ward": 41,
+      "Evasion": 85,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Chiseled Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex5Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "dex": 27
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 61,
+      "Ward": 33,
+      "Evasion": 54,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Feathered Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 37,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 37,
+      "str": 30,
+      "dex": 30
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 67,
+      "Evasion": 60
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Avian Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex6Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 62,
+      "str": 48,
+      "dex": 48
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 107,
+      "Evasion": 97
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Avian Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex6CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 62,
+      "str": 48,
+      "dex": 48
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 86,
+      "Ward": 59,
+      "Evasion": 78,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Soaring Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex6Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": 59
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 134,
+      "Evasion": 122
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Soaring Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex6EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "dex": 59
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 113,
+      "Ward": 53,
+      "Evasion": 103,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Feathered Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex6Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 37,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 37,
+      "str": 30,
+      "dex": 30
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 67,
+      "Ward": 34,
+      "Evasion": 60,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stratified Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 46,
+      "str": 37,
+      "dex": 37
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 82,
+      "Evasion": 74
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Stratified Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex7Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 46,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 46,
+      "str": 37,
+      "dex": 37
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 82,
+      "Ward": 38,
+      "Evasion": 74,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Carved Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": 40
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 89,
+      "Evasion": 81
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Carved Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex8Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "dex": 40
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 89,
+      "Ward": 40,
+      "Evasion": 81,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Mosaic Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": 41
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 91,
+      "Evasion": 82
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Mosaic Targe",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDex9Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "dex": 41
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 146,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Venerable Defender",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 62,
+      "str": 64,
+      "dex": 64
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 28,
+      "Armour": 107,
+      "Evasion": 97
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Venerable Defender",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 107
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 53,
+      "BlockChance": 26,
+      "Armour": 203,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Venerable Defender",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 107
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 53,
+      "BlockChance": 25,
+      "EnergyShield": 135
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Venerable Defender",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "buckler",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 107
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 42,
+      "BlockChance": 20,
+      "Evasion": 148
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Venerable Defender",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrDexUnique1VerisiumUnique4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Targe",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 67,
+      "dex": 67
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 112,
+      "Ward": 53,
+      "Evasion": 102,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Blazon Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 10,
+      "EnergyShield": 6
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Empyreal Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 57,
+      "str": 45,
+      "int": 45
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 99,
+      "EnergyShield": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Empyreal Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt10Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 57,
+      "str": 45,
+      "int": 45
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 157,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Deified Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 112,
+      "EnergyShield": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Deified Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt11Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 176,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Painted Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt1Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "int": 36
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 80,
+      "EnergyShield": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Blazon Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt1Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 10,
+      "Ward": 12,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 6
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Blazon Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt1VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 32,
+      "int": 32
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 43,
+      "Ward": 47,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 13
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sigil Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 7,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 7,
+      "str": 8,
+      "int": 8
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 20,
+      "EnergyShield": 9
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Engraved Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt2Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "int": 38
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 85,
+      "EnergyShield": 24
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Intricate Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt2Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 112,
+      "EnergyShield": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Intricate Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 106,
+      "Ward": 44,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 29
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Intricate Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt2EndgameVerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 50,
+      "int": 50
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 78,
+      "Ward": 62,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sigil Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt2Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 7,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 7,
+      "str": 8,
+      "int": 8
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 20,
+      "Ward": 16,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 9
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Sigil Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt2VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 32,
+      "int": 32
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 65,
+      "Ward": 12,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Emblem Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "int": 15
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 34,
+      "EnergyShield": 12
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Descry Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt3Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 40,
+      "int": 40
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 89,
+      "EnergyShield": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Emblem Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt3Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 15,
+      "int": 15
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 34,
+      "Ward": 22,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 12
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Emblem Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt3VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "int": 31
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 48,
+      "Ward": 34,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 14
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jingling Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 28,
+      "str": 23,
+      "int": 23
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 53,
+      "EnergyShield": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dekharan Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt4Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "int": 42
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 94,
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Dekharan Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt4CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 42,
+      "int": 42
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 79,
+      "Ward": 53,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sekheman Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt4Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "int": 54
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 123,
+      "EnergyShield": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sekheman Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt4EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 54,
+      "int": 54
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 86,
+      "Ward": 106,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 24
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Jingling Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt4Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 28,
+      "str": 23,
+      "int": 23
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 53,
+      "Ward": 31,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Jingling Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt4VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 31,
+      "int": 31
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 41,
+      "Ward": 45,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 12
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sectarian Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "int": 27
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 61,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Quartered Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt5Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "int": 46
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 102,
+      "EnergyShield": 29
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Quartered Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt5CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 46,
+      "int": 46
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 94,
+      "Ward": 41,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sectarian Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt5Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 27,
+      "int": 27
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 61,
+      "Ward": 33,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Omen Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 36,
+      "str": 30,
+      "int": 30
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 66,
+      "EnergyShield": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Glowering Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt6Cruel",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 62,
+      "str": 48,
+      "int": 48
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 107,
+      "EnergyShield": 30
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Glowering Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt6CruelVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 62,
+      "str": 48,
+      "int": 48
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 86,
+      "Ward": 59,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 24
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt6Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "int": 59
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 134,
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Vaal Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt6EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 59,
+      "int": 59
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 126,
+      "Ward": 26,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Omen Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt6Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 36,
+      "str": 30,
+      "int": 30
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 66,
+      "Ward": 34,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Omen Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt6VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 38,
+      "int": 38
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 42,
+      "Ward": 82,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 12
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wayward Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "int": 36
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 80,
+      "EnergyShield": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Blacksteel Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt7Endgame",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "int": 63
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 145,
+      "EnergyShield": 40
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Blacksteel Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt7EndgameVerisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 63,
+      "int": 63
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 52,
+      "Ward": 194,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Wayward Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt7Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 36,
+      "int": 36
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 80,
+      "Ward": 38,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Seer Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 50,
+      "str": 39,
+      "int": 39
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 88,
+      "EnergyShield": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Seer Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt8Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "karui_basetype",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 50,
+      "str": 39,
+      "int": 39
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "Armour": 88,
+      "Ward": 40,
+      "MovementPenalty": 0.015,
+      "EnergyShield": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stoic Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "int": 41
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Armour": 91,
+      "EnergyShield": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Stoic Crest Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrInt9Verisium",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "CrestShield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 41,
+      "int": 41
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 146,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Glacial Fortress",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 99
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 26,
+      "Armour": 223,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Glacial Fortress",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldStrUnique1VerisiumUnique1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "TowerShield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "runeforged",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 99
+    },
+    "implicits": "Grants Skill: Raise Shield",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 53,
+      "BlockChance": 26,
+      "Armour": 203,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Flame",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDemigods",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "",
+    "item_class": "TowerShield",
+    "drop_level": 15,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "demigods",
+      "not_for_sale",
+      "shield"
+    ],
+    "requirements": {
+      "level": 15
+    },
+    "implicits": "+(11-19)% to Chaos Resistance",
+    "implicit_mod_types": [
+      [
+        "chaos_resistance",
+        "chaos",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

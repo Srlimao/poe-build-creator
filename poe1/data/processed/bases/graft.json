@@ -1,0 +1,495 @@
+[
+  {
+    "name": "Aegis Tulgraft",
+    "base_id": "Metadata/Items/Chayula/TulGraft4",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_tul",
+      "graft_tul_aegis"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "+(3-6)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Battering Uulgraft",
+    "base_id": "Metadata/Items/Chayula/UulNetolGraft1",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_uulnetol",
+      "graft_uulnetol_hand_slam"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(4-12)% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Draining Eshgraft",
+    "base_id": "Metadata/Items/Chayula/EshGraft3",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_esh",
+      "graft_esh_lightning_hands"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "Spell Skills have (5-10)% increased Area of Effect",
+    "implicit_mod_types": [
+      [
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Erupting Xophgraft",
+    "base_id": "Metadata/Items/Chayula/XophGraft2",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_xoph",
+      "graft_xoph_cremations"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(8-16)% increased Area Damage",
+    "implicit_mod_types": [
+      [
+        "damage"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Flamecaller Xophgraft",
+    "base_id": "Metadata/Items/Chayula/XophGraft3",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_xoph",
+      "graft_xoph_flame_pillars"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(8-16)% increased Elemental Damage with Attack Skills",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Freezing Tulgraft",
+    "base_id": "Metadata/Items/Chayula/TulGraft2",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_tul",
+      "graft_tul_ice_mortars"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(8-12)% chance to Freeze",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "cold",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Hardening Uulgraft",
+    "base_id": "Metadata/Items/Chayula/UulNetolGraft4",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_uulnetol",
+      "graft_uulnetol_low_life_buff"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(1-3)% additional Physical Damage Reduction",
+    "implicit_mod_types": [
+      [
+        "physical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Impaling Uulgraft",
+    "base_id": "Metadata/Items/Chayula/UulNetolGraft3",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_uulnetol",
+      "graft_uulnetol_impale_buff"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(4-12)% chance to Impale Enemies on Hit with Attacks",
+    "implicit_mod_types": [
+      [
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jolting Eshgraft",
+    "base_id": "Metadata/Items/Chayula/EshGraft4",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_esh",
+      "graft_esh_jolt_buff"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(4-12)% increased Global Critical Strike Chance",
+    "implicit_mod_types": [
+      [
+        "critical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Molten Xophgraft",
+    "base_id": "Metadata/Items/Chayula/XophGraft1",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_xoph",
+      "graft_xoph_molten_shell"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(10-20)% increased Armour",
+    "implicit_mod_types": [
+      [
+        "defences",
+        "armour"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Replicating Eshgraft",
+    "base_id": "Metadata/Items/Chayula/EshGraft2",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_esh",
+      "graft_esh_lightning_clones"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(3-5)% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spiking Uulgraft",
+    "base_id": "Metadata/Items/Chayula/UulNetolGraft2",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_uulnetol",
+      "graft_uulnetol_bone_spires"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "Attacks have (4-12)% chance to cause Bleeding",
+    "implicit_mod_types": [
+      [
+        "bleed",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Squalling Tulgraft",
+    "base_id": "Metadata/Items/Chayula/TulGraft1",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_tul",
+      "graft_tul_tornado"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(8-16)% increased Projectile Damage",
+    "implicit_mod_types": [
+      [
+        "damage"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Stoking Xophgraft",
+    "base_id": "Metadata/Items/Chayula/XophGraft4",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_xoph",
+      "graft_xoph_ailment_buff"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "(5-10)% increased Duration of Elemental Ailments on Enemies",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Storming Eshgraft",
+    "base_id": "Metadata/Items/Chayula/EshGraft1",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_damaging_skill",
+      "graft_esh",
+      "graft_esh_bolt_ring"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "Adds (1-4) to (18-20) Lightning Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Summoning Tulgraft",
+    "base_id": "Metadata/Items/Chayula/TulGraft3",
+    "slot": "graft",
+    "type": "Graft",
+    "sub_type": "",
+    "item_class": "RemovedItem",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "graft",
+      "graft_tul",
+      "graft_tul_summon"
+    ],
+    "influence_tags": {},
+    "requirements": {},
+    "implicits": "Minions have (4-8)% increased Attack and Cast Speed",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "caster",
+        "speed",
+        "minion"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

@@ -1,0 +1,236 @@
+[
+  {
+    "name": "Ashes of the Sun",
+    "base_type": "Driftwood Club",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Sockets: W-W-W"
+    ],
+    "explicits": [
+      "10% reduced Enemy Stun Threshold",
+      "Adds 3 to 6 Fire Damage",
+      "20% increased Attack Speed",
+      "500% increased Ignite Duration on Enemies",
+      "25% increased Burning Damage",
+      "30% chance to Ignite"
+    ],
+    "tags": [],
+    "raw_text": "Ashes of the Sun\nDriftwood Club\nLeague: Race Events\nSockets: W-W-W\nImplicits: 1\n10% reduced Enemy Stun Threshold\nAdds 3 to 6 Fire Damage\n20% increased Attack Speed\n500% increased Ignite Duration on Enemies\n25% increased Burning Damage\n30% chance to Ignite"
+  },
+  {
+    "name": "Blood of Summer",
+    "base_type": "Rusted Sword",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Sockets: W-W-W"
+    ],
+    "explicits": [
+      "40% increased Global Accuracy Rating",
+      "Adds 2 to 6 Physical Damage",
+      "2% increased Movement Speed per Frenzy Charge",
+      "+1 to Maximum Frenzy Charges",
+      "20% increased Area of Effect",
+      "33% chance to gain a Frenzy Charge on Kill"
+    ],
+    "tags": [],
+    "raw_text": "Blood of Summer\nRusted Sword\nLeague: Race Events\nSockets: W-W-W\nImplicits: 1\n40% increased Global Accuracy Rating\nAdds 2 to 6 Physical Damage\n2% increased Movement Speed per Frenzy Charge\n+1 to Maximum Frenzy Charges\n20% increased Area of Effect\n33% chance to gain a Frenzy Charge on Kill"
+  },
+  {
+    "name": "Fragment of Eternity",
+    "base_type": "Glass Shank",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Sockets: W-W-W"
+    ],
+    "explicits": [
+      "30% increased Global Critical Strike Chance",
+      "Adds 1 to 4 Physical Damage",
+      "10% increased Attack Speed",
+      "100% increased Critical Strike Chance",
+      "+45% to Global Critical Strike Multiplier",
+      "15% chance to gain a Power Charge on Kill"
+    ],
+    "tags": [],
+    "raw_text": "Fragment of Eternity\nGlass Shank\nLeague: Race Events\nSockets: W-W-W\nImplicits: 1\n30% increased Global Critical Strike Chance\nAdds 1 to 4 Physical Damage\n10% increased Attack Speed\n100% increased Critical Strike Chance\n+45% to Global Critical Strike Multiplier\n15% chance to gain a Power Charge on Kill"
+  },
+  {
+    "name": "Relic of the Cycle",
+    "base_type": "Crude Bow",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Sockets: W-W-W",
+      "100% increased Physical Damage",
+      "10% increased Attack Speed",
+      "+30 to Accuracy Rating",
+      "Projectiles Return to you from final target"
+    ],
+    "tags": [],
+    "raw_text": "Relic of the Cycle\nCrude Bow\nLeague: Race Events\nSockets: W-W-W\nImplicits: 0\n100% increased Physical Damage\n10% increased Attack Speed\n+30 to Accuracy Rating\nProjectiles Return to you from final target"
+  },
+  {
+    "name": "Remnant of Empires",
+    "base_type": "Goathide Buckler",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Sockets: W-W-W"
+    ],
+    "explicits": [
+      "3% increased Movement Speed",
+      "30% Chance to Block Spell Damage",
+      "+15 to maximum Life",
+      "+3% to all Elemental Resistances per Endurance Charge",
+      "50% chance to gain an Endurance Charge when you Block",
+      "+3% Chance to Block",
+      "Reflects 4 to 8 Physical Damage to Attackers on Block"
+    ],
+    "tags": [],
+    "raw_text": "Remnant of Empires\nGoathide Buckler\nLeague: Race Events\nSockets: W-W-W\nImplicits: 1\n3% increased Movement Speed\n30% Chance to Block Spell Damage\n+15 to maximum Life\n+3% to all Elemental Resistances per Endurance Charge\n50% chance to gain an Endurance Charge when you Block\n+3% Chance to Block\nReflects 4 to 8 Physical Damage to Attackers on Block"
+  },
+  {
+    "name": "Rust of Winter",
+    "base_type": "Rusted Hatchet",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Sockets: W-W-W",
+      "Adds 2 to 4 Physical Damage",
+      "Adds 2 to 4 Cold Damage",
+      "50% chance to Avoid being Chilled",
+      "Your Physical Damage can Chill"
+    ],
+    "tags": [],
+    "raw_text": "Rust of Winter\nRusted Hatchet\nLeague: Race Events\nSockets: W-W-W\nImplicits: 0\nAdds 2 to 4 Physical Damage\nAdds 2 to 4 Cold Damage\n50% chance to Avoid being Chilled\nYour Physical Damage can Chill"
+  },
+  {
+    "name": "Scar of Fate",
+    "base_type": "Nailed Fist",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Sockets: W-W-W"
+    ],
+    "explicits": [
+      "Grants 3 Life per Enemy Hit",
+      "Socketed Gems have 50% reduced Mana Cost",
+      "Grants Level 20 Hatred Skill",
+      "Adds 2 to 6 Physical Damage",
+      "Gain 3 Life per Enemy Hit with Spells"
+    ],
+    "tags": [],
+    "raw_text": "Scar of Fate\nNailed Fist\nLeague: Race Events\nSockets: W-W-W\nImplicits: 1\nGrants 3 Life per Enemy Hit\nSocketed Gems have 50% reduced Mana Cost\nGrants Level 20 Hatred Skill\nAdds 2 to 6 Physical Damage\nGain 3 Life per Enemy Hit with Spells"
+  },
+  {
+    "name": "Slivers of Providence",
+    "base_type": "Serrated Arrow Quiver",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "LevelReq: 0"
+    ],
+    "explicits": [
+      "1 to 4 Added Physical Damage with Bow Attacks",
+      "+10% to all Elemental Resistances",
+      "50% increased Duration of Elemental Ailments on Enemies",
+      "10% chance to Freeze, Shock and Ignite",
+      "Gain 25% of Weapon Physical Damage as Extra Damage of a random Element"
+    ],
+    "tags": [],
+    "raw_text": "Slivers of Providence\nSerrated Arrow Quiver\nLeague: Race Events\nLevelReq: 0\nImplicits: 1\n1 to 4 Added Physical Damage with Bow Attacks\n+10% to all Elemental Resistances\n50% increased Duration of Elemental Ailments on Enemies\n10% chance to Freeze, Shock and Ignite\nGain 25% of Weapon Physical Damage as Extra Damage of a random Element"
+  },
+  {
+    "name": "Splinter of the Moon",
+    "base_type": "Driftwood Wand",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Sockets: W-W-W"
+    ],
+    "explicits": [
+      "(8-12)% increased Spell Damage",
+      "20% increased Spell Damage",
+      "12% increased Cast Speed",
+      "Regenerate 2 Mana per second",
+      "4% chance to Freeze, Shock and Ignite"
+    ],
+    "tags": [],
+    "raw_text": "Splinter of the Moon\nDriftwood Wand\nLeague: Race Events\nSockets: W-W-W\nImplicits: 1\n(8-12)% increased Spell Damage\n20% increased Spell Damage\n12% increased Cast Speed\nRegenerate 2 Mana per second\n4% chance to Freeze, Shock and Ignite"
+  },
+  {
+    "name": "Thunder of the Dawn",
+    "base_type": "Corroded Blade",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Sockets: W-W-W"
+    ],
+    "explicits": [
+      "40% increased Global Accuracy Rating",
+      "Adds 1 to 9 Lightning Damage",
+      "+40% to Lightning Resistance",
+      "9% chance to Shock",
+      "50% of Physical Damage from Hits taken as Lightning Damage",
+      "When you Kill a Shocked Enemy, inflict an equivalent Shock on each nearby Enemy"
+    ],
+    "tags": [],
+    "raw_text": "Thunder of the Dawn\nCorroded Blade\nLeague: Race Events\nSockets: W-W-W\nImplicits: 1\n40% increased Global Accuracy Rating\nAdds 1 to 9 Lightning Damage\n+40% to Lightning Resistance\n9% chance to Shock\n50% of Physical Damage from Hits taken as Lightning Damage\nWhen you Kill a Shocked Enemy, inflict an equivalent Shock on each nearby Enemy"
+  },
+  {
+    "name": "Vestige of Divinity",
+    "base_type": "Gnarled Branch",
+    "slot": "special_race",
+    "league": "Race Events",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Sockets: W-W-W"
+    ],
+    "explicits": [
+      "+18% Chance to Block Attack Damage while wielding a Staff",
+      "16% Chance to Block Attack Damage",
+      "Adds 2 to 4 Physical Damage",
+      "15% increased Area of Effect",
+      "Reflects 8 to 14 Physical Damage to Attackers on Block",
+      "+2 to Weapon Range"
+    ],
+    "tags": [],
+    "raw_text": "Vestige of Divinity\nGnarled Branch\nLeague: Race Events\nSockets: W-W-W\nImplicits: 1\n+18% Chance to Block Attack Damage while wielding a Staff\n16% Chance to Block Attack Damage\nAdds 2 to 4 Physical Damage\n15% increased Area of Effect\nReflects 8 to 14 Physical Damage to Attackers on Block\n+2 to Weapon Range"
+  }
+]

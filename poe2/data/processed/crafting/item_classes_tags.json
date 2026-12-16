@@ -1,0 +1,7386 @@
+{
+  "item_classes": {
+    "LifeFlask": {
+      "category": "[Flask]",
+      "category_id": "Flask",
+      "name": "Life Flasks"
+    },
+    "ManaFlask": {
+      "category": "[Flask]",
+      "category_id": "Flask",
+      "name": "Mana Flasks"
+    },
+    "DONOTUSE5": {
+      "name": ""
+    },
+    "Currency": {
+      "category": "Currency",
+      "category_id": "Currency",
+      "name": "Currency"
+    },
+    "Amulet": {
+      "category": "Amulet",
+      "category_id": "Amulet",
+      "name": "Amulets"
+    },
+    "Ring": {
+      "category": "Ring",
+      "category_id": "Ring",
+      "name": "Rings"
+    },
+    "Claw": {
+      "category": "[Claw]",
+      "category_id": "Claw",
+      "name": "Claws"
+    },
+    "Dagger": {
+      "category": "[Dagger]",
+      "category_id": "Dagger",
+      "name": "Daggers"
+    },
+    "Wand": {
+      "category": "[Wand]",
+      "category_id": "Wand",
+      "name": "Wands"
+    },
+    "One Hand Sword": {
+      "category": "[Sword|One Hand Sword]",
+      "category_id": "One Hand Sword",
+      "name": "One Hand Swords"
+    },
+    "DONOTUSE6": {
+      "name": ""
+    },
+    "One Hand Axe": {
+      "category": "[Axe|One Hand Axe]",
+      "category_id": "One Hand Axe",
+      "name": "One Hand Axes"
+    },
+    "One Hand Mace": {
+      "category": "[Mace|One Hand Mace]",
+      "category_id": "One Hand Mace",
+      "name": "One Hand Maces"
+    },
+    "Bow": {
+      "category": "[Bow]",
+      "category_id": "Bow",
+      "name": "Bows"
+    },
+    "Staff": {
+      "category": "[Staff]",
+      "category_id": "Staff",
+      "name": "Staves"
+    },
+    "Two Hand Sword": {
+      "category": "[Sword|Two Hand Sword]",
+      "category_id": "Two Hand Sword",
+      "name": "Two Hand Swords"
+    },
+    "Two Hand Axe": {
+      "category": "[Axe|Two Hand Axe]",
+      "category_id": "Two Hand Axe",
+      "name": "Two Hand Axes"
+    },
+    "Two Hand Mace": {
+      "category": "[Mace|Two Hand Mace]",
+      "category_id": "Two Hand Mace",
+      "name": "Two Hand Maces"
+    },
+    "Active Skill Gem": {
+      "category": "Skill Gem",
+      "category_id": "Active Skill Gem",
+      "name": "Skill Gems"
+    },
+    "Support Skill Gem": {
+      "category": "Support Gem",
+      "category_id": "Support Skill Gem",
+      "name": "Support Gems"
+    },
+    "Quiver": {
+      "category": "[Quiver]",
+      "category_id": "Quiver",
+      "name": "Quivers"
+    },
+    "Belt": {
+      "category": "Belt",
+      "category_id": "Belt",
+      "name": "Belts"
+    },
+    "Gloves": {
+      "category": "Gloves",
+      "category_id": "Gloves",
+      "name": "Gloves"
+    },
+    "Boots": {
+      "category": "Boots",
+      "category_id": "Boots",
+      "name": "Boots"
+    },
+    "Body Armour": {
+      "category": "Body Armour",
+      "category_id": "Body Armour",
+      "name": "Body Armours"
+    },
+    "Helmet": {
+      "category": "Helmet",
+      "category_id": "Helmet",
+      "name": "Helmets"
+    },
+    "TowerShield": {
+      "category": "[TowerShield|Tower Shield]",
+      "category_id": "Shield",
+      "name": "Tower Shields"
+    },
+    "SmallRelic": {
+      "name": "Small Relics"
+    },
+    "MediumRelic": {
+      "name": "Medium Relics"
+    },
+    "LargeRelic": {
+      "name": "Large Relics"
+    },
+    "StackableCurrency": {
+      "category": "Currency",
+      "category_id": "Currency",
+      "name": "Stackable Currency"
+    },
+    "QuestItem": {
+      "category": "[QuestItem|Quest Item]",
+      "category_id": "QuestItem",
+      "name": "Quest Items"
+    },
+    "Sceptre": {
+      "category": "[Sceptre]",
+      "category_id": "Sceptre",
+      "name": "Sceptres"
+    },
+    "UtilityFlask": {
+      "category": "Charm",
+      "category_id": "Charm",
+      "name": "Charms"
+    },
+    "DONOTUSE7": {
+      "name": ""
+    },
+    "Map": {
+      "category": "Waystone",
+      "category_id": "Map",
+      "name": "Waystones"
+    },
+    "Unarmed": {
+      "category": "[Unarmed]",
+      "category_id": "Unarmed",
+      "name": ""
+    },
+    "FishingRod": {
+      "category": "Fishing Rod",
+      "category_id": "FishingRod",
+      "name": "Fishing Rods"
+    },
+    "MapFragment": {
+      "category": "Map Fragment",
+      "category_id": "MapFragment",
+      "name": "Map Fragments"
+    },
+    "AtlasCurrency": {
+      "category": "Map Fragment",
+      "category_id": "MapFragment",
+      "name": "Map Fragments"
+    },
+    "HideoutDoodad": {
+      "name": "Hideout Doodads"
+    },
+    "Microtransaction": {
+      "name": "Microtransactions"
+    },
+    "Jewel": {
+      "category": "[Jewel]",
+      "category_id": "Jewel",
+      "name": "Jewels"
+    },
+    "DivinationCard": {
+      "category": "Divination Card",
+      "category_id": "DivinationCard",
+      "name": "Divination Cards"
+    },
+    "DONOTUSE8": {
+      "name": ""
+    },
+    "DONOTUSE9": {
+      "name": ""
+    },
+    "DONOTUSE10": {
+      "name": ""
+    },
+    "MiscMapItem": {
+      "category": "",
+      "category_id": "MiscMapItem",
+      "name": "Misc Map Items"
+    },
+    "Leaguestone": {
+      "category": "Leaguestone",
+      "category_id": "Leaguestone",
+      "name": "Leaguestones"
+    },
+    "PantheonSoul": {
+      "category": "Captured Soul",
+      "category_id": "PantheonSoul",
+      "name": "Pantheon Souls"
+    },
+    "UniqueFragment": {
+      "category": "Unique Piece",
+      "category_id": "UniqueFragment",
+      "name": "Pieces"
+    },
+    "AbyssJewel": {
+      "category": "Abyss Jewel",
+      "category_id": "AbyssJewel",
+      "name": "Abyss Jewels"
+    },
+    "IncursionItem": {
+      "category": "Incursion Item",
+      "category_id": "IncursionItem",
+      "name": "Incursion Items"
+    },
+    "DelveSocketableCurrency": {
+      "category": "Resonator",
+      "category_id": "DelveSocketableCurrency",
+      "name": "Delve Socketable Currency"
+    },
+    "Incubator": {
+      "category": "Incubator",
+      "category_id": "Incubator",
+      "name": "Incubators"
+    },
+    "UniqueShard": {
+      "name": "Shards"
+    },
+    "UniqueShardBase": {
+      "name": "Shard Hearts"
+    },
+    "DONOTUSE11": {
+      "name": ""
+    },
+    "Warstaff": {
+      "category": "[Quarterstaff]",
+      "category_id": "Warstaff",
+      "name": "Quarterstaves"
+    },
+    "DelveStackableSocketableCurrency": {
+      "category": "Resonator",
+      "category_id": "DelveSocketableCurrency",
+      "name": "Delve Stackable Socketable Currency"
+    },
+    "AtlasUpgradeItem": {
+      "category": "Watchstone",
+      "category_id": "AtlasUpgradeItem",
+      "name": "Atlas Upgrade Items"
+    },
+    "DONOTUSE4": {
+      "name": ""
+    },
+    "HiddenItem": {
+      "name": "Hidden Items"
+    },
+    "DONOTUSE1": {
+      "name": ""
+    },
+    "DONOTUSE2": {
+      "name": ""
+    },
+    "DONOTUSE3": {
+      "name": ""
+    },
+    "HeistContract": {
+      "category": "Contract",
+      "category_id": "HeistContract",
+      "name": "Contracts"
+    },
+    "HeistEquipmentWeapon": {
+      "category": "Heist Gear",
+      "category_id": "HeistEquipmentWeapon",
+      "name": "Heist Gear"
+    },
+    "HeistEquipmentTool": {
+      "category": "Heist Tool",
+      "category_id": "HeistEquipmentTool",
+      "name": "Heist Tools"
+    },
+    "HeistEquipmentUtility": {
+      "category": "Heist Cloak",
+      "category_id": "HeistEquipmentUtility",
+      "name": "Heist Cloaks"
+    },
+    "HeistEquipmentReward": {
+      "category": "Heist Brooch",
+      "category_id": "HeistEquipmentReward",
+      "name": "Heist Brooches"
+    },
+    "HeistBlueprint": {
+      "category": "Blueprint",
+      "category_id": "HeistBlueprint",
+      "name": "Blueprints"
+    },
+    "Trinket": {
+      "category": "Trinket",
+      "category_id": "Trinket",
+      "name": "Trinkets"
+    },
+    "HeistObjective": {
+      "category": "Heist Target",
+      "category_id": "HeistObjective",
+      "name": "Heist Targets"
+    },
+    "ExpeditionLogbook": {
+      "category": "Expedition Logbook",
+      "category_id": "ExpeditionLogbook",
+      "name": "Expedition Logbooks"
+    },
+    "Expedition2Logbooks": {
+      "category": "Map Fragment",
+      "category_id": "MapFragment",
+      "name": "Expedition Logbook"
+    },
+    "IncubatorStackable": {
+      "category": "Incubator",
+      "category_id": "Incubator",
+      "name": "Incubators"
+    },
+    "ArchnemesisMod": {
+      "name": "Archnemesis Mods"
+    },
+    "Meta Skill Gem": {
+      "category": "",
+      "category_id": "MetaSkillGem",
+      "name": ""
+    },
+    "Spear": {
+      "category": "[Spear]",
+      "category_id": "Spear",
+      "name": "Spears"
+    },
+    "Crossbow": {
+      "category": "[Crossbow]",
+      "category_id": "Crossbow",
+      "name": "Crossbows"
+    },
+    "Focus": {
+      "category": "[Focus]",
+      "category_id": "Focus",
+      "name": "Foci"
+    },
+    "InstanceLocalItem": {
+      "category": "Instance Local Item",
+      "category_id": "InstanceLocalItem",
+      "name": "Instance Local Items"
+    },
+    "SentinelDrone": {
+      "category": "Sentinel Drone",
+      "category_id": "SentinelDrone",
+      "name": "Sentinels"
+    },
+    "MemoryLine": {
+      "category": "Memory",
+      "category_id": "MemoryLine",
+      "name": "Memories"
+    },
+    "Flail": {
+      "category": "[Flail]",
+      "category_id": "Flail",
+      "name": "Flails"
+    },
+    "Relic": {
+      "category": "Relic",
+      "category_id": "Relic",
+      "name": "Relics"
+    },
+    "SanctumSpecialRelic": {
+      "category": "Relic",
+      "category_id": "Relic",
+      "name": "Sanctified Relics"
+    },
+    "Breachstone": {
+      "category": "Breachstone",
+      "category_id": "Breachstone",
+      "name": "Breachstones"
+    },
+    "GiftBox": {
+      "name": ""
+    },
+    "VaultKey": {
+      "category": "Vault Key",
+      "category_id": "VaultKey",
+      "name": "Vault Keys"
+    },
+    "ItemisedSanctum": {
+      "category": "",
+      "category_id": "MiscMapItem",
+      "name": "Trial Coins"
+    },
+    "Any": {
+      "name": ""
+    },
+    "UncutSkillGem_OLD": {
+      "category": "",
+      "category_id": "UncutSkillGem",
+      "name": ""
+    },
+    "Buckler": {
+      "category": "[Buckler]",
+      "category_id": "Buckler",
+      "name": "Bucklers"
+    },
+    "Thrown One Hand Axe": {
+      "name": ""
+    },
+    "Thrown Two Hand Axe": {
+      "name": ""
+    },
+    "ConventionTreasure": {
+      "name": ""
+    },
+    "TrapTool": {
+      "category": "[Trap]",
+      "category_id": "TrapTool",
+      "name": "Traps"
+    },
+    "Crossbow Attachment REMOVE": {
+      "name": ""
+    },
+    "SkillGemToken": {
+      "category": "Currency",
+      "category_id": "Currency",
+      "name": "Currency"
+    },
+    "Nothing": {
+      "name": ""
+    },
+    "UltimatumKey": {
+      "category": "",
+      "category_id": "MiscMapItem",
+      "name": "Inscribed Ultimatum"
+    },
+    "UncutSupportGem_OLD": {
+      "category": "",
+      "category_id": "UncutSkillGem",
+      "name": ""
+    },
+    "UncutReservationGem_OLD": {
+      "category": "",
+      "category_id": "UncutSkillGem",
+      "name": ""
+    },
+    "Thrown Shield": {
+      "name": ""
+    },
+    "SoulCore": {
+      "category": "[Augment]",
+      "category_id": "SoulCore",
+      "name": "Augment"
+    },
+    "TowerAugmentation": {
+      "category": "Tablet",
+      "category_id": "TowerAugment",
+      "name": "Tablet"
+    },
+    "Omen": {
+      "category": "Omen",
+      "category_id": "Omen",
+      "name": "Omen"
+    },
+    "PinnacleKey_OLD": {
+      "category": "Pinnacle Key",
+      "category_id": "PinnacleKey",
+      "name": ""
+    },
+    "Talisman": {
+      "category": "[Talisman]",
+      "category_id": "Talisman",
+      "name": "Talismans"
+    },
+    "UncutSkillGemStackable": {
+      "category": "",
+      "category_id": "UncutSkillGem",
+      "name": "Uncut Skill Gems"
+    },
+    "UncutSupportGemStackable": {
+      "category": "",
+      "category_id": "UncutSkillGem",
+      "name": "Uncut Support Gems"
+    },
+    "UncutReservationGemStackable": {
+      "category": "",
+      "category_id": "UncutSkillGem",
+      "name": "Uncut Spirit Gems"
+    },
+    "IncursionArm": {
+      "category": "Transcendent Limb",
+      "category_id": "IncursionLimb",
+      "name": "Transcendent Arm"
+    },
+    "IncursionLeg": {
+      "category": "Transcendent Limb",
+      "category_id": "IncursionLimb",
+      "name": "Transcendent Leg"
+    },
+    "Targe": {
+      "category": "[Targe]",
+      "category_id": "Targe",
+      "name": "Targes"
+    },
+    "CrestShield": {
+      "category": "[CrestShield|Crest Shield]",
+      "category_id": "CrestShield",
+      "name": "Crest Shields"
+    },
+    "BrequelFruit": {
+      "category": "Wombgift",
+      "category_id": "BrequelFruit",
+      "name": "Wombgifts"
+    },
+    "PinnacleKeyStackable": {
+      "category": "Pinnacle Key",
+      "category_id": "PinnacleKey",
+      "name": "Pinnacle Keys"
+    },
+    "VisualBowArrow": {
+      "name": ""
+    },
+    "VisualCrossbowBolt": {
+      "name": ""
+    },
+    "AssassinCoin": {
+      "category": "[AssassinCoin|Coin]",
+      "category_id": "AssassinCoin",
+      "name": "Coin"
+    },
+    "VisualTrapDetonator": {
+      "name": ""
+    }
+  },
+  "tags": [
+    "default",
+    "shield",
+    "ring",
+    "amulet",
+    "boots",
+    "bow",
+    "equipment",
+    "armour",
+    "weapon",
+    "wand",
+    "staff",
+    "mace",
+    "sword",
+    "dagger",
+    "claw",
+    "axe",
+    "body_armour",
+    "life_flask",
+    "mana_flask",
+    "hybrid_flask",
+    "flask",
+    "quiver",
+    "gloves",
+    "onehand",
+    "twohand",
+    "helmet",
+    "belt",
+    "gem",
+    "relic",
+    "not_str",
+    "not_dex",
+    "not_int",
+    "ranged",
+    "not_for_sale",
+    "caster",
+    "magic",
+    "rare",
+    "sceptre",
+    "str_armour",
+    "dex_armour",
+    "int_armour",
+    "str_dex_armour",
+    "str_int_armour",
+    "dex_int_armour",
+    "str_dex_int_armour",
+    "focus",
+    "utility_flask",
+    "critical_utility_flask",
+    "humanoid",
+    "mammal_beast",
+    "reptile_beast",
+    "skeleton",
+    "zombie",
+    "ghost",
+    "earth_elemental",
+    "water_elemental",
+    "demon",
+    "map",
+    "rapier",
+    "necromancer_raisable",
+    "lots_of_life",
+    "indoors_area",
+    "beach",
+    "dungeon",
+    "cave",
+    "forest",
+    "swamp",
+    "mountain",
+    "temple",
+    "urban",
+    "high_level_map",
+    "human",
+    "beast",
+    "undead",
+    "construct",
+    "insect",
+    "spider",
+    "undying",
+    "goatman",
+    "stone_construct",
+    "fishing_rod",
+    "one_hand_weapon",
+    "two_hand_weapon",
+    "atziri1",
+    "atziri2",
+    "drops_no_mods",
+    "drops_no_rares",
+    "drops_no_quality",
+    "drops_no_sockets",
+    "drops_not_dupeable",
+    "shore",
+    "darkshore",
+    "inland",
+    "prison",
+    "axis",
+    "cavern",
+    "southernforest",
+    "southernforest2",
+    "church",
+    "sins",
+    "forestdark",
+    "weavers",
+    "inca",
+    "city1",
+    "city2",
+    "city3",
+    "crematorium",
+    "catacombs",
+    "solaris",
+    "docks",
+    "sewers",
+    "barracks",
+    "lunaris",
+    "gardens",
+    "library",
+    "scepter",
+    "secret_area",
+    "limited_strongbox_benefits",
+    "red_blood",
+    "ghost_blood",
+    "mud_blood",
+    "insect_blood",
+    "bones",
+    "water",
+    "noblood",
+    "unusable_corpse",
+    "hidden_monster",
+    "devourer",
+    "wb_basic",
+    "wb_support",
+    "wb_elite",
+    "wb_leader",
+    "rare_minion",
+    "undeletable_corpse",
+    "jewel",
+    "strjewel",
+    "dexjewel",
+    "intjewel",
+    "gladiator",
+    "karui",
+    "flying",
+    "large_model",
+    "specific_weapon",
+    "two_handed_mod",
+    "dual_wielding_mod",
+    "shield_mod",
+    "one_handed_mod",
+    "melee_mod",
+    "twostonering",
+    "poison_zombie",
+    "divination_card",
+    "currency",
+    "no_divine",
+    "unique_map",
+    "low_tier_map",
+    "mid_tier_map",
+    "top_tier_map",
+    "map_key_highest",
+    "old_map",
+    "act_boss_area",
+    "no_tempests",
+    "cannot_be_twinned",
+    "no_shroud_walker",
+    "no_echo",
+    "immobile",
+    "limited_tempests",
+    "small_staff",
+    "support_gem",
+    "level_capped_gem",
+    "no_effect_flask_mod",
+    "area_with_water",
+    "no_bloodlines",
+    "has_caster_mod",
+    "has_attack_mod",
+    "maraketh",
+    "uses_suicide_explode",
+    "cannot_be_monolith",
+    "no_zana_quests",
+    "atlas_base_type",
+    "ringatlas1",
+    "ringatlas2",
+    "amuletatlas1",
+    "amuletatlas2",
+    "beltatlas1",
+    "beltatlas2",
+    "helmetatlas1",
+    "bootsatlas1",
+    "bootsatlas2",
+    "bootsatlas3",
+    "glovesatlasstr",
+    "glovesatlasdex",
+    "glovesatlasint",
+    "shaped_map",
+    "no_boss",
+    "no_monster_packs",
+    "no_strongboxes",
+    "hall_of_grandmasters",
+    "vaults_of_atziri",
+    "cowards_trial",
+    "breach_map",
+    "breach_commander",
+    "breach_leaguestone",
+    "breachstone",
+    "breachstone_splinter",
+    "essence_leaguestone",
+    "prophecy_leaguestone",
+    "perandus_leaguestone",
+    "talisman_leaguestone",
+    "warbands_leaguestone",
+    "torment_leaguestone",
+    "rampage_leaguestone",
+    "domination_leaguestone",
+    "tempest_leaguestone",
+    "bloodlines_leaguestone",
+    "beyond_leaguestone",
+    "ambush_leaguestone",
+    "invasion_leaguestone",
+    "nemesis_leaguestone",
+    "anarchy_leaguestone",
+    "onslaught_leaguestone",
+    "god",
+    "unset_ring",
+    "no_leaguestone",
+    "chaos_warband",
+    "templar",
+    "cultist",
+    "female",
+    "str_shield",
+    "dex_shield",
+    "str_dex_shield",
+    "str_int_shield",
+    "dex_int_shield",
+    "currency_shard",
+    "harbinger_orb_shard",
+    "not_harbinger_minion",
+    "abyss_jewel_melee",
+    "abyss_jewel_ranged",
+    "abyss_jewel_caster",
+    "abyss_jewel_summoner",
+    "abyss_jewel",
+    "abyssal",
+    "unarmed",
+    "worlds_map",
+    "shaper_item",
+    "elder_item",
+    "boots_shaper",
+    "boots_elder",
+    "sword_shaper",
+    "sword_elder",
+    "gloves_shaper",
+    "gloves_elder",
+    "helmet_shaper",
+    "helmet_elder",
+    "body_armour_shaper",
+    "body_armour_elder",
+    "amulet_shaper",
+    "amulet_elder",
+    "ring_shaper",
+    "ring_elder",
+    "belt_shaper",
+    "belt_elder",
+    "quiver_shaper",
+    "quiver_elder",
+    "shield_shaper",
+    "shield_elder",
+    "2h_sword_shaper",
+    "2h_sword_elder",
+    "axe_shaper",
+    "axe_elder",
+    "mace_shaper",
+    "mace_elder",
+    "claw_shaper",
+    "claw_elder",
+    "bow_shaper",
+    "bow_elder",
+    "dagger_shaper",
+    "dagger_elder",
+    "2h_axe_shaper",
+    "2h_axe_elder",
+    "2h_mace_shaper",
+    "2h_mace_elder",
+    "staff_shaper",
+    "staff_elder",
+    "sceptre_shaper",
+    "sceptre_elder",
+    "wand_shaper",
+    "wand_elder",
+    "rune_dagger_shaper",
+    "rune_dagger_elder",
+    "warstaff_shaper",
+    "warstaff_elder",
+    "grants_crit_chance_support",
+    "no_legacy_of_zeal",
+    "bestiary_beast_boss",
+    "elder_occupied_map",
+    "bestiary_wilds",
+    "bestiary_sands",
+    "bestiary_caverns",
+    "bestiary_deep",
+    "no_cannot_die_aura",
+    "bestiary_net",
+    "up_to_level_2_gem",
+    "up_to_level_8_gem",
+    "essence",
+    "talisman",
+    "idol",
+    "armour_divination",
+    "weapon_divination",
+    "jewellery_divination",
+    "delve_chest",
+    "incursion_monster",
+    "fire",
+    "cold",
+    "lightning",
+    "chaos",
+    "physical",
+    "poison",
+    "bleed",
+    "life",
+    "defences",
+    "elemental",
+    "attack",
+    "minion",
+    "aura",
+    "vaal",
+    "mana",
+    "speed",
+    "flat_life_regen",
+    "einharbeast",
+    "einharmonkey",
+    "einharcavespiders",
+    "einhardropbear",
+    "einharsnake",
+    "einharthornspiders",
+    "einharrhoa",
+    "einharbonerhoa",
+    "einharinsectspawner",
+    "einharspiker",
+    "einharkiweth",
+    "einharchimeral",
+    "einharvultureparasite",
+    "einharsandleaper",
+    "einharfuryhound",
+    "einharbull",
+    "einhargoatman",
+    "einharmountaingoat",
+    "einharshieldcrab",
+    "einharcrabparasite",
+    "einharparasite",
+    "einharscorpion",
+    "quality_currency",
+    "einharmaps",
+    "rusted_scarab",
+    "old_map_series",
+    "map_not_on_atlas",
+    "warehouse_area",
+    "act6_karui_area",
+    "kaom_area",
+    "daresso_area",
+    "library_area",
+    "marketplace_area",
+    "belly_area",
+    "solaris_area",
+    "prison_area",
+    "fields_area",
+    "chamber_of_sins_area",
+    "has_road_area",
+    "garden_area",
+    "dock_area",
+    "sewer_area",
+    "crossroad_area",
+    "catacomb_area",
+    "lunaris_outer_area",
+    "crypt_area",
+    "vaal_pyramid_area",
+    "forest_map_area",
+    "urban_sarn_area",
+    "aqueduct_area",
+    "thicket_area",
+    "bandit_area",
+    "pitfight_area",
+    "slums_area",
+    "lunaris_area",
+    "vaal_ruin_area",
+    "reef_area",
+    "mine_area",
+    "has_foxes_area",
+    "flooded_area",
+    "fetid_area",
+    "necropolis_area",
+    "sceptre_of_god_area",
+    "graveyard_area",
+    "den_area",
+    "river_area",
+    "ship_graveyard_area",
+    "tower_area",
+    "relic_area",
+    "dark_forest_area",
+    "parapet_area",
+    "cave_area",
+    "desert_area",
+    "arena_area",
+    "lightning_area",
+    "rain_area",
+    "snow_area",
+    "fire_area",
+    "mausoleum_area",
+    "wealthy_area",
+    "otherworldly_story_area",
+    "harvest_area",
+    "triple_boss_map",
+    "lighthouse_area",
+    "lunaris_blood_area",
+    "ruined_vaal_city_area",
+    "coast_boat_area",
+    "snow_mountain_area",
+    "synthesised_monster",
+    "polished_scarab",
+    "gilded_scarab",
+    "high_gardens_area",
+    "crystal_ore_area",
+    "tropical_island_area",
+    "jungle_valley_area",
+    "wasteland_area",
+    "desert_map_area",
+    "mud_geyser_area",
+    "southern_forest_area",
+    "northern_forest_area",
+    "dried_lake_area",
+    "labyrinth_end_area",
+    "old_fields_area",
+    "archives_area",
+    "labyrinth_OH_area",
+    "temple_of_decay_area",
+    "arachnid_tomb_map_area",
+    "cemetery_map_area",
+    "quay_area",
+    "synthesised_monster2",
+    "core_map_area",
+    "breachstone2",
+    "breachstone3",
+    "breachstone4",
+    "breach_blessing",
+    "corrupted_vaal",
+    "shaper_divination",
+    "elder_divination",
+    "fire_prison_area",
+    "synthesis_area",
+    "attack_staff",
+    "attack_dagger",
+    "legion_monster",
+    "ringatlas3",
+    "ringatlas4",
+    "rare_monster_pack",
+    "rare_monster_pack_empowered",
+    "weapon_can_roll_minion_modifiers",
+    "wandatlas1",
+    "has_atlas_mission",
+    "legion_splinter",
+    "unique_shard",
+    "unique_shard_base",
+    "infected_map",
+    "can_be_infected_map",
+    "mushrune",
+    "blight_death_fire",
+    "blight_death_cold",
+    "blight_death_lightning",
+    "blight_death_physical",
+    "blight_death_chaos",
+    "blight_doesnt_engage",
+    "map_area_with_open_water",
+    "vile_areas",
+    "no_frenzy_charge_on_death",
+    "no_soul_conduit",
+    "no_fractured",
+    "boots_crusader",
+    "boots_adjudicator",
+    "boots_eyrie",
+    "boots_basilisk",
+    "gloves_crusader",
+    "gloves_adjudicator",
+    "gloves_eyrie",
+    "gloves_basilisk",
+    "helmet_crusader",
+    "helmet_adjudicator",
+    "helmet_eyrie",
+    "helmet_basilisk",
+    "body_armour_crusader",
+    "body_armour_adjudicator",
+    "body_armour_eyrie",
+    "body_armour_basilisk",
+    "shield_crusader",
+    "shield_adjudicator",
+    "shield_eyrie",
+    "shield_basilisk",
+    "belt_crusader",
+    "belt_adjudicator",
+    "belt_eyrie",
+    "belt_basilisk",
+    "amulet_crusader",
+    "amulet_adjudicator",
+    "amulet_eyrie",
+    "amulet_basilisk",
+    "ring_crusader",
+    "ring_adjudicator",
+    "ring_eyrie",
+    "ring_basilisk",
+    "quiver_crusader",
+    "quiver_adjudicator",
+    "quiver_eyrie",
+    "quiver_basilisk",
+    "claw_crusader",
+    "dagger_crusader",
+    "wand_crusader",
+    "sword_crusader",
+    "axe_crusader",
+    "mace_crusader",
+    "sceptre_crusader",
+    "bow_crusader",
+    "staff_crusader",
+    "2h_sword_crusader",
+    "2h_axe_crusader",
+    "2h_mace_crusader",
+    "rune_dagger_crusader",
+    "warstaff_crusader",
+    "claw_eyrie",
+    "dagger_eyrie",
+    "wand_eyrie",
+    "sword_eyrie",
+    "axe_eyrie",
+    "mace_eyrie",
+    "sceptre_eyrie",
+    "bow_eyrie",
+    "staff_eyrie",
+    "2h_sword_eyrie",
+    "2h_axe_eyrie",
+    "2h_mace_eyrie",
+    "rune_dagger_eyrie",
+    "warstaff_eyrie",
+    "claw_basilisk",
+    "dagger_basilisk",
+    "wand_basilisk",
+    "sword_basilisk",
+    "axe_basilisk",
+    "mace_basilisk",
+    "sceptre_basilisk",
+    "bow_basilisk",
+    "staff_basilisk",
+    "2h_sword_basilisk",
+    "2h_axe_basilisk",
+    "2h_mace_basilisk",
+    "rune_dagger_basilisk",
+    "warstaff_basilisk",
+    "claw_adjudicator",
+    "dagger_adjudicator",
+    "wand_adjudicator",
+    "sword_adjudicator",
+    "axe_adjudicator",
+    "mace_adjudicator",
+    "sceptre_adjudicator",
+    "bow_adjudicator",
+    "staff_adjudicator",
+    "2h_sword_adjudicator",
+    "2h_axe_adjudicator",
+    "2h_mace_adjudicator",
+    "rune_dagger_adjudicator",
+    "warstaff_adjudicator",
+    "grants_2h_support",
+    "no_prophecies",
+    "warstaff",
+    "expansion_jewel_large",
+    "expansion_jewel_medium",
+    "expansion_jewel_small",
+    "map_device",
+    "jewelled_scarab",
+    "critical",
+    "heist_contract",
+    "evasion",
+    "energy_shield",
+    "power_charge",
+    "frenzy_charge",
+    "endurance_charge",
+    "damage",
+    "resistance",
+    "attribute",
+    "strength",
+    "dexterity",
+    "intelligence",
+    "block",
+    "ailment",
+    "blue_herring",
+    "skill",
+    "support",
+    "curse",
+    "green_herring",
+    "red_herring",
+    "heist_coin",
+    "heist_equipment_utility",
+    "heist_equipment_reward",
+    "heist_equipment_weapon",
+    "heist_equipment_lockpick",
+    "heist_equipment_bruteforce",
+    "heist_equipment_perception",
+    "heist_equipment_demolition",
+    "heist_equipment_counterthaumaturge",
+    "heist_equipment_trapdisarmament",
+    "heist_equipment_agility",
+    "heist_equipment_deception",
+    "heist_equipment_engineering",
+    "trinket",
+    "heist_equipment_tool",
+    "elemental_damage",
+    "physical_damage",
+    "resource",
+    "caster_damage",
+    "heist_equipment_melee",
+    "heist_equipment_ranged",
+    "heist_equipment_caster",
+    "heist_blueprint",
+    "affliction_orb",
+    "affliction_splinter",
+    "catalyst",
+    "sextant",
+    "heist_job_level_1",
+    "heist_job_level_2",
+    "heist_job_level_3",
+    "heist_job_level_4",
+    "heist_job_level_5",
+    "heist_guard",
+    "heist_equipment",
+    "watchstone_item",
+    "watchstone_league",
+    "watchstone_environment",
+    "watchstone",
+    "no_maven",
+    "allow_maven",
+    "no_tangle",
+    "no_cleansing_fire",
+    "shaper_monster",
+    "elder_monster",
+    "eyrie_monster",
+    "basilisk_monster",
+    "crusader_monster",
+    "adjudicator_monster",
+    "maven_map",
+    "maven_void_map",
+    "maven_void_map_feared",
+    "abyss_monster",
+    "influence_monster",
+    "blight_boss",
+    "no_possessed_foe",
+    "vaal_gem",
+    "weapon_can_roll_totem_modifiers",
+    "staffatlas1",
+    "quiveratlas1",
+    "ringatlas5",
+    "amuletatlas3",
+    "glovesatlasstrint",
+    "bootsatlasdexint",
+    "chaos_damage",
+    "no_proximity_shield",
+    "no_final_gasp",
+    "demigods",
+    "dot_multi",
+    "no_forced_item_drops",
+    "unveiled_mod",
+    "ultimatum_trial",
+    "expedition_templar_remnant",
+    "expedition_vaal_remnant",
+    "expedition_vaal_remnant2",
+    "expedition_karui_remnant",
+    "expedition_eternalempire_remnant",
+    "expedition_eternalempire_remnant2",
+    "expedition_eternalempire_remnant3",
+    "expedition_eternalempire_remnant4",
+    "expedition_maraketh_remnant",
+    "expedition_maraketh_remnant2",
+    "expedition_sirens_remnant",
+    "expedition_monkeytribe_remnant",
+    "expedition_lostmen_remnant",
+    "expedition_logbook",
+    "ward_armour",
+    "adaptation_armour",
+    "disallowed_in_generic_currency_stash_slots",
+    "expedition_atoll_remnant_logbook",
+    "expedition_tundra_remnant_logbook",
+    "expedition_tropical_remnant_logbook",
+    "expedition_peninsula_remnant_logbook",
+    "expedition_flask",
+    "expedition_currency_faction1",
+    "expedition_currency_faction2",
+    "expedition_currency_faction3",
+    "expedition_currency_faction4",
+    "expedition_monster",
+    "expedition_faction_druids_of_the_broken_circle",
+    "expedition_faction_black_scythe",
+    "expedition_faction_order_of_the_chalice",
+    "expedition_faction_knights_of_the_sun",
+    "expedition_faction_runes_of_aldur",
+    "map_has_blight_encounter",
+    "breachstone5",
+    "no_delve_nodes",
+    "delve_city_biome",
+    "fake_currency",
+    "bandit",
+    "military",
+    "eldritch",
+    "exile",
+    "crustacean_beast",
+    "avian_beast",
+    "canine_beast",
+    "feline_beast",
+    "amphibian_beast",
+    "rodent_beast",
+    "primate_beast",
+    "ursine_beast",
+    "golem",
+    "rodent",
+    "melee",
+    "physical_affinity",
+    "fire_affinity",
+    "cold_affinity",
+    "lightning_affinity",
+    "chaos_affinity",
+    "aura_bearer",
+    "cursing_monster",
+    "summoner",
+    "raises_dead",
+    "allows_additional_projectiles",
+    "allows_inc_aoe",
+    "has_one_handed_melee",
+    "has_dual_wield_melee",
+    "has_two_handed_melee",
+    "has_one_hand_sword",
+    "has_thrusting_one_hand_sword",
+    "has_two_hand_sword",
+    "has_one_hand_mace",
+    "has_two_hand_mace",
+    "has_sceptre",
+    "has_wand",
+    "has_one_hand_axe",
+    "has_two_hand_axe",
+    "has_bow",
+    "has_dagger",
+    "has_staff",
+    "has_claw",
+    "has_shield",
+    "is_unarmed",
+    "extra_extra_small_height",
+    "extra_small_height",
+    "small_height",
+    "medium_small_height",
+    "medium_height",
+    "large_height",
+    "extra_large_height",
+    "extra_extra_large_height",
+    "kitava_height",
+    "very_slow_movement",
+    "slow_movement",
+    "medium_movement",
+    "fast_movement",
+    "very_fast_movement",
+    "flesh_armour",
+    "light_armour",
+    "hard_armour",
+    "mail_armour",
+    "plate_armour",
+    "stone_armour",
+    "energy_armour",
+    "bone_armour",
+    "ghost_armour",
+    "metal_armour",
+    "liquid_armour",
+    "wood_armour",
+    "is_daemon",
+    "cleaving_weapon",
+    "slashing_weapon",
+    "bludgeoning_weapon",
+    "puncturing_weapon",
+    "animal_claw_weapon",
+    "unique_map_boss",
+    "non_unique_map_boss",
+    "standalone_map_boss",
+    "elder_map_boss",
+    "rogue_exile",
+    "is_clone",
+    "non_attacking",
+    "no_tier_1_eldritch_implicit",
+    "no_tier_2_eldritch_implicit",
+    "no_tier_3_eldritch_implicit",
+    "no_tier_4_eldritch_implicit",
+    "no_tier_5_eldritch_implicit",
+    "no_tier_6_eldritch_implicit",
+    "scarab",
+    "alira_area",
+    "ocean_area",
+    "voll_monster_story",
+    "voll_monster_map",
+    "military_area",
+    "thaumaturgy_area",
+    "piety_area",
+    "summoner_area",
+    "gold_pile_area",
+    "undying_boss_area",
+    "merveil_area",
+    "sea_witch_boss_area",
+    "golem_boss_area",
+    "chaos_golem_boss_area",
+    "windy_area",
+    "templar_boss_area",
+    "doedre_monster_story",
+    "doedre_monster_map",
+    "shavronne_monster_story",
+    "shavronne_monster_map",
+    "maligaro_monster_story",
+    "maligaro_monste_map",
+    "unholy_trio_monster_story",
+    "unholy_trio_monster_map",
+    "voll_area",
+    "doedre_area",
+    "shavronne_area",
+    "maligaro_area",
+    "unholy_trio_area",
+    "kitava_area",
+    "atziri_area",
+    "trap_exile",
+    "kraityn_area",
+    "toxic_pool_area",
+    "dominus_monster_story",
+    "dominus_monster_map",
+    "dominus_area",
+    "necromancer_boss",
+    "necromancer_area",
+    "bestiary_spirit_boss",
+    "archer_boss",
+    "archer_boss_area",
+    "bameth",
+    "dishonoured_queen",
+    "rigwald_area",
+    "ruined_area",
+    "spider_boss_area",
+    "beyond_demon",
+    "female_rogue_exile",
+    "scavenger_boss_area",
+    "goatman_boss_area",
+    "totem_boss_area",
+    "kitava_cultist_area",
+    "abyss_commander_monster",
+    "solaris_boss_story",
+    "solaris_boss_map",
+    "elder_portal_monster",
+    "shaper_void_entity_monster",
+    "abaxoth_monster",
+    "beyond_commander_monster",
+    "unholy_trio_combined_boss_story",
+    "unholy_trio_combined_boss_map",
+    "crystalline_area",
+    "rogue_exile_boss_area",
+    "shaper_guardian_boss",
+    "trio_soul_area",
+    "abyss_lich_boss",
+    "elder_guardian_boss",
+    "chayula_boss",
+    "harbinger_portal_monster",
+    "harbinger_portal_monster_memory_line",
+    "invasion_boss",
+    "screeching_boss",
+    "king_boss_story",
+    "king_boss_map",
+    "king_boss_area",
+    "labyrinth_tileset_area",
+    "betrayal_syndicate_member",
+    "betrayal_janus",
+    "necromancer_exile",
+    "innocence_story",
+    "innocence_map",
+    "betrayal_catarina",
+    "bridge_area",
+    "incursion_architect_breach",
+    "god_boss_map_area",
+    "betrayal_breach",
+    "kitava_map_boss",
+    "vaal_architect_incursion",
+    "vaal_architect_temple",
+    "elder_boss",
+    "betrayal_cameria",
+    "crusader_conqueror_boss",
+    "breachlord_boss_domain",
+    "argus_labyrinth",
+    "rigwald_map_boss",
+    "warlord_conqueror_boss",
+    "betrayal_guff",
+    "hunter_conqueror_boss",
+    "shaper_boss",
+    "betrayal_haku",
+    "betrayal_thane_jorgin",
+    "betrayal_riker_maloney",
+    "metamorph_boss",
+    "nature_boss",
+    "atziri_boss",
+    "delve_protovaal_boss",
+    "delve_vaal_boss",
+    "delve_lich_boss",
+    "heist_science_miniboss_monster",
+    "chaos_breachlord",
+    "elder_lightning_guardian",
+    "redeemer_conqueror_boss",
+    "incursion_architect_card_sharp",
+    "malachai_boss_map",
+    "simulacrum_boss",
+    "incursion_temple_boss",
+    "oshabi_boss",
+    "exile_molten_shell",
+    "rhoa_map_boss",
+    "incursion_temple_area",
+    "vaal_flesh_merchant",
+    "primordial_map",
+    "cleansing_fire_altar",
+    "tangle_altar",
+    "primordial_altar_upside",
+    "primordial_altar_downside",
+    "cannot_be_archnemesis",
+    "pinnacle_boss",
+    "great_tangle_currency",
+    "cleansing_fire_currency",
+    "all_eldritch_currency",
+    "cannot_be_map_archnemesis",
+    "drops_in_maps_only",
+    "eldritch_ember",
+    "eldritch_ichor",
+    "not_part_of_pack",
+    "no_strider_mod",
+    "trade_market_legacy_item",
+    "blight_monster",
+    "sentinel_drone",
+    "sentinel_a",
+    "sentinel_b",
+    "sentinel_c",
+    "cortex_boss",
+    "vaalsidearea_boss",
+    "special_sentinel_mod",
+    "inventing_area",
+    "elderslayer",
+    "peaceful_map",
+    "blood_mage_boss_map",
+    "city_home_map",
+    "karui_map",
+    "sentinel_power_core",
+    "cannot_possess_boss",
+    "delve_monster",
+    "memory_line_kirac",
+    "memory_line_alva",
+    "memory_line_niko",
+    "memory_line_einhar",
+    "all_sentinels",
+    "no_common_monster_mods",
+    "essence_monster",
+    "hellscape_demon_boss",
+    "hellscape_pale_boss",
+    "hellscape_flesh_boss",
+    "focus_can_roll_minion_modifiers",
+    "ring_can_roll_minion_modifiers",
+    "bear_boss_map",
+    "dishonoured_queen_map",
+    "no_spirit_walkers_archnemesis",
+    "uber_elder",
+    "infinite_hunger",
+    "brute_boss",
+    "uber_atziri_boss",
+    "mirrored_monster",
+    "sanctum_guard",
+    "unique_divination",
+    "unique_weapon_divination",
+    "unique_armour_divination",
+    "unique_jewellery_divination",
+    "unique_corrupted_divination",
+    "maps_divination",
+    "maps_unique_divination",
+    "gems_divination",
+    "gems_levelled_divination",
+    "gems_quality_divination",
+    "corrupted_divination",
+    "gives_other_cards_divination",
+    "currency_divination",
+    "currency_basic_divination",
+    "currency_exotic_divination",
+    "currency_league_divination",
+    "small_sanctum_relic",
+    "medium_sanctum_relic",
+    "large_sanctum_relic",
+    "eldritch_pinnacle_boss",
+    "merveil_boss",
+    "arakaali_area",
+    "affliction_boss",
+    "hillock_syndicate",
+    "str_special_relic",
+    "dex_special_relic",
+    "int_special_relic",
+    "breach_monster_cold",
+    "breach_monster_fire",
+    "breach_monster_lightning",
+    "breach_monster_physical",
+    "breach_monster_chaos",
+    "sanctum_braom_boss",
+    "sanctum_uzar_boss",
+    "top_tier_base_item_type",
+    "no_mirror_image",
+    "doedre_map_area",
+    "unholy_trio_boss_map",
+    "caster_unique_weapon",
+    "minion_unique_weapon",
+    "Forge_Area",
+    "matryoshka_boss",
+    "experimental_base",
+    "RedbladeLeader",
+    "spear",
+    "sand_blood",
+    "crossbow",
+    "caster_offhand",
+    "flail",
+    "sanctum_monster",
+    "guard_flask",
+    "sanctum_key",
+    "buckler",
+    "trap",
+    "Sword2H_onhit_audio",
+    "Sword1H_onhit_audio",
+    "Mace2HWood_onhit_audio",
+    "Stab1HMetal_onhit_audio",
+    "Slice1HMetal_onhit_audio",
+    "Unarmed_onhit_audio",
+    "Arrow_onhit_audio",
+    "Elemental_onhit_audio",
+    "Mace2HMetal_onhit_audio",
+    "SpearMetal_onhit_audio",
+    "Axe1HMetal_onhit_audio",
+    "FlailMetal_onhit_audio",
+    "StaffWood_onhit_audio",
+    "StaffMetal_onhit_audio",
+    "Beast_onhit_audio",
+    "ShieldMetal_onhit_audio",
+    "ShieldWood_onhit_audio",
+    "SpearWood_onhit_audio",
+    "has_spear",
+    "has_crossbow",
+    "MonsterBlunt_onhit_audio",
+    "MonsterStab_onhit_audio",
+    "Snap_onhit_audio",
+    "player",
+    "crossbow_attachment",
+    "quest_item",
+    "quest_null_monster_mods",
+    "azmeri_cultist_monster",
+    "no_fire_spell_mods",
+    "no_cold_spell_mods",
+    "no_lightning_spell_mods",
+    "no_chaos_spell_mods",
+    "no_physical_spell_mods",
+    "Mace1HWood_onhit_audio",
+    "Mace1HMetal_onhit_audio",
+    "Axe2HMetal_onhit_audio",
+    "cenobite",
+    "snake",
+    "werewolf",
+    "rust",
+    "machinarium",
+    "corrupted",
+    "bloodbather",
+    "mutewind",
+    "giant",
+    "water_biome",
+    "mountain_biome",
+    "grass_biome",
+    "forest_biome",
+    "swamp_biome",
+    "desert_biome",
+    "ezomyte_city",
+    "faridun_city",
+    "vaal_city",
+    "breach_city",
+    "karui_city",
+    "maraketh_city",
+    "ocean_biome",
+    "map_tower",
+    "ezomyte_basetype",
+    "maraketh_basetype",
+    "vaal_basetype",
+    "tower_augment_breach",
+    "tower_augment_generic",
+    "tower_augment_expedition",
+    "tower_augment_delirium",
+    "tower_augment_ritual",
+    "tower_augment_map_boss",
+    "tower_augment_abyss",
+    "tower_augment_incursion",
+    "Constant_onhit_audio",
+    "map_key_low",
+    "map_key_medium",
+    "map_key_high",
+    "monster_blocks_damage",
+    "monster_barely_moves",
+    "monster_summons_adds",
+    "monster_has_on_death_mechanic",
+    "monster_applies_poison",
+    "no_minion_revival",
+    "boss",
+    "soul_core",
+    "soul_core_tier1",
+    "soul_core_tier2",
+    "soul_core_tier3",
+    "soul_core_tier4",
+    "soul_core_vaal",
+    "str_radius_jewel",
+    "dex_radius_jewel",
+    "int_radius_jewel",
+    "radius_jewel",
+    "titan_boss",
+    "currency_strongbox",
+    "waystone_strongbox",
+    "martial_strongbox",
+    "caster_strongbox",
+    "armourer_strongbox",
+    "jeweller_strongbox",
+    "affliction_daemon",
+    "socket_currency",
+    "rare_socket_currency",
+    "karui_crafting_option",
+    "lightning_crafting_option",
+    "fire_crafting_option",
+    "cold_crafting_option",
+    "chaos_crafting_option",
+    "tower_augment",
+    "Mace1HStone_onhit_audio",
+    "Mace2HStone_onhit_audio",
+    "ShieldStone_onhit_audio",
+    "pale_faction",
+    "demon_faction",
+    "flesh_faction",
+    "azmeri_warden_dusted_monster",
+    "azmeri_shaman_dusted_monster",
+    "azmeri_primalist_dusted_monster",
+    "azmeri_sacred_dusted_monster",
+    "azmeri_blood_dusted_monster",
+    "drop",
+    "VaalStrongbox",
+    "MarakethStrongbox",
+    "EzomyteStrongbox",
+    "vivid_idol",
+    "wild_idol",
+    "primal_idol",
+    "sacred_idol",
+    "corrupted_idol",
+    "queen_idol",
+    "currency_duplicate",
+    "currency_lock",
+    "rune_lesser",
+    "rune_normal",
+    "rune_greater",
+    "rune_perfect",
+    "charm",
+    "karui_shrine",
+    "twilight_order_shrine",
+    "carver_shrine",
+    "lost_men_shrine",
+    "ezomyte_shrine",
+    "faridun_shrine",
+    "maraketh_shrine",
+    "vaal_shrine",
+    "beast_shrine",
+    "rune",
+    "map_monster_rarity",
+    "map_item_rarity",
+    "map_pack_size",
+    "no_title_card",
+    "blackblood_faction",
+    "lightless_faction",
+    "pit_faction",
+    "KaruiStrongbox",
+    "historic_abyss_jewel_1",
+    "historic_abyss_jewel_2",
+    "historic_abyss_jewel_3",
+    "historic_abyss_jewel_4",
+    "kulemak_abyss_special_prefix",
+    "kulemak_abyss_prefix",
+    "watcher_abyss_suffix",
+    "karui_basetype",
+    "oriath_basetype",
+    "thebeast_basetype",
+    "heart_unique_jewel_prefix",
+    "heart_unique_jewel_suffix",
+    "ulaman_mod",
+    "amanamu_mod",
+    "kurgal_mod",
+    "frost_shrine",
+    "mutatedunique_vaal",
+    "abyssal_eye",
+    "incursion_rare_forgemaster",
+    "incursion_unique_forgemaster",
+    "incursion_rare_forgehand",
+    "incursion_rare_spymaster",
+    "incursion_unique_spymaster",
+    "incursion_rare_drill_sergeant",
+    "incursion_rare_flesh_surgeon",
+    "incursion_t3_rare_flesh_surgeon",
+    "incursion_unique_queen_flesh_surgeon",
+    "incursion_rare_thaumaturge",
+    "incursion_unique_thaumaturge",
+    "incursion_rare_blood_priest",
+    "incursion_unique_blood_priest",
+    "incursion_rare_commander_past",
+    "incursion_unique_commander_past",
+    "incursion_rare_commander_present",
+    "incursion_unique_commander_present",
+    "incursion_unique_statue_boss",
+    "incursion_unique_quadrilla",
+    "incursion_unique_fused_skeleton",
+    "incursion_unique_sentinel",
+    "incursion_unique_colossus",
+    "incursion_unique_sun_priest",
+    "incursion_unique_chained_beast",
+    "unmutatable",
+    "upgraded_corruption_mod",
+    "ezomyte",
+    "faridun",
+    "strongbox",
+    "precursor_shrine",
+    "oriathan_shrine",
+    "sanctified_monster",
+    "basic_strongbox",
+    "strongbox_can_roll_attribute_replacements",
+    "maraketh_culture_area",
+    "vaal_culture_area",
+    "neutral_culture_area",
+    "karui_culture_area",
+    "ezomyte_culture_area",
+    "twilightorder_culture_area",
+    "precursor_culture_area",
+    "precursor_monster",
+    "oriathan_culture_area",
+    "carver_culture_area",
+    "lostmen_culture_area",
+    "faridun_culture_area",
+    "strongbox_can_roll_currency_replacements",
+    "strongbox_can_roll_waystone_replacements",
+    "strongbox_can_roll_caster_replacements",
+    "strongbox_can_roll_jeweller_replacements",
+    "runic_core",
+    "strongbox_can_roll_vase_mods",
+    "strongbox_is_possessed",
+    "runeforged_mod",
+    "jewel_catalyst",
+    "strongbox_guarded_by_rares",
+    "strongbox_guarded_by_rares_have_mod",
+    "verisium_common",
+    "verisium_uncommon",
+    "verisium_rare",
+    "verisium_mythic",
+    "verisium_crafting",
+    "runeforged",
+    "runic_ward",
+    "breach_desecration",
+    "targe",
+    "crest",
+    "has_water_biome_monsters",
+    "has_mountain_biome_monsters",
+    "has_grass_biome_monsters",
+    "has_forest_biome_monsters",
+    "has_swamp_biome_monsters",
+    "has_desert_biome_monsters",
+    "has_ezomyte_city_monsters",
+    "has_faridun_city_monsters",
+    "has_vaal_city_monsters",
+    "elemental_resistance",
+    "fire_resistance",
+    "cold_resistance",
+    "lightning_resistance",
+    "strongbox_can_roll_attribute_replacements_strength",
+    "strongbox_can_roll_attribute_replacements_dexterity",
+    "strongbox_can_roll_attribute_replacements_intelligence",
+    "expedition_heath_remnant",
+    "expedition_digsite_remnant",
+    "expedition_prairie_remnant",
+    "expedition_wastes_sulphite_remnant",
+    "expedition_wastes_karui_remnant",
+    "expedition_reef_clam_remnant",
+    "currency_strongbox_highertiermod",
+    "waystone_strongbox_highertiermod",
+    "martial_strongbox_highertiermod",
+    "armourer_strongbox_highertiermod",
+    "caster_strongbox_highertiermod",
+    "default_highertiermod",
+    "jeweller_strongbox_highertiermod",
+    "basic_strongbox_highertiermod",
+    "strongbox_can_roll_attribute_replacements_strength_martial",
+    "strongbox_can_roll_attribute_replacements_dexterity_martial",
+    "strongbox_can_roll_attribute_replacements_intelligence_martial",
+    "chronomancy",
+    "soul",
+    "berserking",
+    "marksman",
+    "decay",
+    "destruction",
+    "cannon",
+    "chaos_resistance",
+    "minion_resistance",
+    "minion_speed",
+    "minion_damage",
+    "caster_speed",
+    "caster_critical",
+    "jewellers_orb",
+    "genesis_tree_caster",
+    "genesis_tree_minion",
+    "atziri_final_chest",
+    "life_catalyst",
+    "mana_catalyst",
+    "defences_catalyst",
+    "physical_catalyst",
+    "fire_catalyst",
+    "cold_catalyst",
+    "lightning_catalyst",
+    "chaos_catalyst",
+    "attack_catalyst",
+    "caster_catalyst",
+    "speed_catalyst",
+    "attribute_catalyst",
+    "minion_catalyst",
+    "map_monster_potency",
+    "hilda_great_beast",
+    "strongbox_monster",
+    "strongbox_robot_rare_guard",
+    "incursion_currency",
+    "vaal_beacon_chest",
+    "expedition_gully_devourer_remnant",
+    "pinnacle_unique",
+    "pinnacle_lineage",
+    "logbook_digsite_shrine",
+    "logbook_wastes_shrine",
+    "fire_implicit_skill",
+    "cold_implicit_skill",
+    "lightning_implicit_skill",
+    "physical_implicit_skill",
+    "chaos_implicit_skill",
+    "strongbox_arcane_can_roll_modifiers_forcing_implicits",
+    "strongbox_blacksmith_can_roll_modifiers_forcing_weapon_types",
+    "strongbox_armourer_can_roll_modifiers_forcing_armour_slot",
+    "expedition_monster_mod_rune",
+    "ritual_daemon",
+    "brequel_encounter_skill_daemon",
+    "Axe1HStone_onhit_audio",
+    "Axe2HStone_onhit_audio",
+    "aldurs_legacy_str",
+    "aldurs_legacy_dex",
+    "aldurs_legacy_int",
+    "TwilightOrderStrongbox",
+    "conquerors_karui_mod",
+    "conquerors_ezomyte_mod",
+    "conquerors_maraketh_mod",
+    "conquerors_vampire_mod",
+    "conquerors_vampire_jewel_mod",
+    "OriathanStrongbox",
+    "shapeshifting_monster",
+    "BeastStrongbox",
+    "beast_culture_area",
+    "soul_entrapment_soul"
+  ],
+  "tag_details": {
+    "2h_axe_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_axe_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_axe_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_axe_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_axe_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_axe_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_mace_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_mace_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_mace_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_mace_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_mace_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_mace_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_sword_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_sword_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_sword_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_sword_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_sword_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "2h_sword_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Arrow_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Axe1HMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Axe1HStone_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Axe2HMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Axe2HStone_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "BeastStrongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Beast_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Constant_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Elemental_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "EzomyteStrongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "FlailMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Forge_Area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "KaruiStrongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Mace1HMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Mace1HStone_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Mace1HWood_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Mace2HMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Mace2HStone_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Mace2HWood_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "MarakethStrongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "MonsterBlunt_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "MonsterStab_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "OriathanStrongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "RedbladeLeader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ShieldMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ShieldStone_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ShieldWood_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Slice1HMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Snap_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "SpearMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "SpearWood_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Stab1HMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "StaffMetal_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "StaffWood_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Sword1H_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Sword2H_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "TwilightOrderStrongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "Unarmed_onhit_audio": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "VaalStrongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abaxoth_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyss_commander_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyss_jewel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyss_jewel_caster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyss_jewel_melee": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyss_jewel_ranged": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyss_jewel_summoner": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyss_lich_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyss_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyssal": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "abyssal_eye": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "act6_karui_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "act_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "adaptation_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "adjudicator_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "affliction_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "affliction_daemon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "affliction_orb": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "affliction_splinter": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ailment": {
+      "name": "Ailment",
+      "used_in_crafting": true
+    },
+    "aldurs_legacy_dex": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "aldurs_legacy_int": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "aldurs_legacy_str": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "alira_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "all_eldritch_currency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "all_sentinels": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "allow_maven": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "allows_additional_projectiles": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "allows_inc_aoe": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amanamu_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ambush_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amphibian_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amulet": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amulet_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amulet_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amulet_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amulet_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amulet_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amulet_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amuletatlas1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amuletatlas2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "amuletatlas3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "anarchy_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "animal_claw_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "aqueduct_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "arachnid_tomb_map_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "arakaali_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "archer_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "archer_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "archives_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "area_with_water": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "arena_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "argus_labyrinth": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "armour": {
+      "name": "Armour",
+      "used_in_crafting": true
+    },
+    "armour_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "armourer_strongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "armourer_strongbox_highertiermod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "atlas_base_type": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "attack": {
+      "name": "Attack",
+      "used_in_crafting": true
+    },
+    "attack_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "attack_dagger": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "attack_staff": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "attribute": {
+      "name": "Attribute",
+      "used_in_crafting": true
+    },
+    "attribute_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "atziri1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "atziri2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "atziri_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "atziri_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "atziri_final_chest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "aura": {
+      "name": "Aura",
+      "used_in_crafting": true
+    },
+    "aura_bearer": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "avian_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "axe": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "axe_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "axe_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "axe_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "axe_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "axe_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "axe_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "axis": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "azmeri_blood_dusted_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "azmeri_cultist_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "azmeri_primalist_dusted_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "azmeri_sacred_dusted_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "azmeri_shaman_dusted_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "azmeri_warden_dusted_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bameth": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bandit": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bandit_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "barracks": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "basic_strongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "basic_strongbox_highertiermod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "basilisk_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "beach": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bear_boss_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "beast_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "beast_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "belly_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "belt": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "belt_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "belt_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "belt_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "belt_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "belt_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "belt_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "beltatlas1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "beltatlas2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "berserking": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bestiary_beast_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bestiary_caverns": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bestiary_deep": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bestiary_net": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bestiary_sands": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bestiary_spirit_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bestiary_wilds": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "betrayal_breach": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "betrayal_cameria": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "betrayal_catarina": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "betrayal_guff": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "betrayal_haku": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "betrayal_janus": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "betrayal_riker_maloney": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "betrayal_syndicate_member": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "betrayal_thane_jorgin": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "beyond_commander_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "beyond_demon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "beyond_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blackblood_faction": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bleed": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blight_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blight_death_chaos": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blight_death_cold": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blight_death_fire": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blight_death_lightning": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blight_death_physical": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blight_doesnt_engage": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blight_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "block": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blood_mage_boss_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bloodbather": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bloodlines_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bludgeoning_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "blue_herring": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "body_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "body_armour_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "body_armour_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "body_armour_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "body_armour_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "body_armour_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "body_armour_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bone_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bones": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "boots": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "boots_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "boots_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "boots_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "boots_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "boots_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "boots_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bootsatlas1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bootsatlas2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bootsatlas3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bootsatlasdexint": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bow": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bow_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bow_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bow_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bow_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bow_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bow_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_blessing": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_city": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_commander": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_desecration": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_monster_chaos": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_monster_cold": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_monster_fire": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_monster_lightning": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breach_monster_physical": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breachlord_boss_domain": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breachstone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breachstone2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breachstone3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breachstone4": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breachstone5": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "breachstone_splinter": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "brequel_encounter_skill_daemon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "bridge_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "brute_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "buckler": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "can_be_infected_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "canine_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cannon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cannot_be_archnemesis": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cannot_be_map_archnemesis": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cannot_be_monolith": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cannot_be_twinned": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cannot_possess_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "carver_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "carver_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "caster": {
+      "name": "Caster",
+      "used_in_crafting": true
+    },
+    "caster_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "caster_critical": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "caster_damage": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "caster_offhand": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "caster_speed": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "caster_strongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "caster_strongbox_highertiermod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "caster_unique_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "catacomb_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "catacombs": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cave": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cave_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cavern": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cemetery_map_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cenobite": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chamber_of_sins_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chaos": {
+      "name": "Chaos",
+      "used_in_crafting": true
+    },
+    "chaos_affinity": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chaos_breachlord": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chaos_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chaos_crafting_option": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chaos_damage": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chaos_golem_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chaos_implicit_skill": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chaos_resistance": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chaos_warband": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "charm": {
+      "name": "Charm",
+      "used_in_crafting": true
+    },
+    "chayula_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "chronomancy": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "church": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "city1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "city2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "city3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "city_home_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "claw": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "claw_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "claw_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "claw_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "claw_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "claw_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "claw_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cleansing_fire_altar": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cleansing_fire_currency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cleaving_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "coast_boat_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cold": {
+      "name": "Cold",
+      "used_in_crafting": true
+    },
+    "cold_affinity": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cold_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cold_crafting_option": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cold_implicit_skill": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cold_resistance": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "conquerors_ezomyte_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "conquerors_karui_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "conquerors_maraketh_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "conquerors_vampire_jewel_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "conquerors_vampire_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "construct": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "core_map_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "corrupted": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "corrupted_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "corrupted_idol": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "corrupted_vaal": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cortex_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cowards_trial": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crematorium": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "critical": {
+      "name": "Critical",
+      "used_in_crafting": true
+    },
+    "critical_utility_flask": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crossbow": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crossbow_attachment": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crossroad_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crusader_conqueror_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crusader_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crustacean_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crypt_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crystal_ore_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "crystalline_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "cultist": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency_basic_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency_duplicate": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency_exotic_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency_league_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency_lock": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency_shard": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency_strongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "currency_strongbox_highertiermod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "curse": {
+      "name": "Curse",
+      "used_in_crafting": true
+    },
+    "cursing_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dagger": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dagger_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dagger_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dagger_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dagger_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dagger_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dagger_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "damage": {
+      "name": "Damage",
+      "used_in_crafting": true
+    },
+    "daresso_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dark_forest_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "darkshore": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "decay": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "default": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "default_highertiermod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "defences": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "defences_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "delve_chest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "delve_city_biome": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "delve_lich_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "delve_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "delve_protovaal_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "delve_vaal_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "demigods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "demon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "demon_faction": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "den_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "desert_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "desert_biome": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "desert_map_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "destruction": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "devourer": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dex_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dex_int_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dex_int_shield": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dex_radius_jewel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dex_shield": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dex_special_relic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dexjewel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dexterity": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "disallowed_in_generic_currency_stash_slots": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dishonoured_queen": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dishonoured_queen_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "divination_card": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dock_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "docks": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "doedre_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "doedre_map_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "doedre_monster_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "doedre_monster_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "domination_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dominus_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dominus_monster_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dominus_monster_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dot_multi": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dried_lake_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "drop": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "drops_in_maps_only": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "drops_no_mods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "drops_no_quality": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "drops_no_rares": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "drops_no_sockets": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "drops_not_dupeable": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dual_wielding_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "dungeon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "earth_elemental": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharbeast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharbonerhoa": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharbull": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharcavespiders": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharchimeral": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharcrabparasite": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einhardropbear": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharfuryhound": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einhargoatman": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharinsectspawner": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharkiweth": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharmaps": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharmonkey": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharmountaingoat": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharparasite": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharrhoa": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharsandleaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharscorpion": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharshieldcrab": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharsnake": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharspiker": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharthornspiders": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "einharvultureparasite": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elder_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elder_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elder_guardian_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elder_item": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elder_lightning_guardian": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elder_map_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elder_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elder_occupied_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elder_portal_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elderslayer": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "eldritch": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "eldritch_ember": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "eldritch_ichor": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "eldritch_pinnacle_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elemental": {
+      "name": "Elemental",
+      "used_in_crafting": true
+    },
+    "elemental_damage": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "elemental_resistance": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "endurance_charge": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "energy_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "energy_shield": {
+      "name": "Energy Shield",
+      "used_in_crafting": true
+    },
+    "equipment": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "essence": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "essence_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "essence_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "evasion": {
+      "name": "Evasion",
+      "used_in_crafting": true
+    },
+    "exile": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "exile_molten_shell": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expansion_jewel_large": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expansion_jewel_medium": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expansion_jewel_small": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_atoll_remnant_logbook": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_currency_faction1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_currency_faction2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_currency_faction3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_currency_faction4": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_digsite_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_eternalempire_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_eternalempire_remnant2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_eternalempire_remnant3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_eternalempire_remnant4": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_faction_black_scythe": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_faction_druids_of_the_broken_circle": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_faction_knights_of_the_sun": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_faction_order_of_the_chalice": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_faction_runes_of_aldur": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_flask": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_gully_devourer_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_heath_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_karui_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_logbook": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_lostmen_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_maraketh_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_maraketh_remnant2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_monkeytribe_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_monster_mod_rune": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_peninsula_remnant_logbook": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_prairie_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_reef_clam_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_sirens_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_templar_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_tropical_remnant_logbook": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_tundra_remnant_logbook": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_vaal_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_vaal_remnant2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_wastes_karui_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "expedition_wastes_sulphite_remnant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "experimental_base": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "extra_extra_large_height": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "extra_extra_small_height": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "extra_large_height": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "extra_small_height": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "eyrie_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ezomyte": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ezomyte_basetype": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ezomyte_city": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ezomyte_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ezomyte_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fake_currency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "faridun": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "faridun_city": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "faridun_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "faridun_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fast_movement": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "feline_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "female": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "female_rogue_exile": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fetid_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fields_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fire": {
+      "name": "Fire",
+      "used_in_crafting": true
+    },
+    "fire_affinity": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fire_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fire_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fire_crafting_option": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fire_implicit_skill": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fire_prison_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fire_resistance": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "fishing_rod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "flail": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "flask": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "flat_life_regen": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "flesh_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "flesh_faction": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "flooded_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "flying": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "focus": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "focus_can_roll_minion_modifiers": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "forest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "forest_biome": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "forest_map_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "forestdark": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "frenzy_charge": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "frost_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "garden_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gardens": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gem": {
+      "name": "Gem",
+      "used_in_crafting": true
+    },
+    "gems_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gems_levelled_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gems_quality_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "genesis_tree_caster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "genesis_tree_minion": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ghost": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ghost_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ghost_blood": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "giant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gilded_scarab": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gives_other_cards_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gladiator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gloves": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gloves_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gloves_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gloves_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gloves_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gloves_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gloves_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "glovesatlasdex": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "glovesatlasint": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "glovesatlasstr": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "glovesatlasstrint": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "goatman": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "goatman_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "god": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "god_boss_map_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "gold_pile_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "golem": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "golem_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "grants_2h_support": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "grants_crit_chance_support": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "grass_biome": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "graveyard_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "great_tangle_currency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "green_herring": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "guard_flask": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hall_of_grandmasters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "harbinger_orb_shard": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "harbinger_portal_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "harbinger_portal_monster_memory_line": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hard_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "harvest_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_atlas_mission": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_attack_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_bow": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_caster_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_claw": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_crossbow": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_dagger": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_desert_biome_monsters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_dual_wield_melee": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_ezomyte_city_monsters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_faridun_city_monsters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_forest_biome_monsters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_foxes_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_grass_biome_monsters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_mountain_biome_monsters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_one_hand_axe": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_one_hand_mace": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_one_hand_sword": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_one_handed_melee": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_road_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_sceptre": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_shield": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_spear": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_staff": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_swamp_biome_monsters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_thrusting_one_hand_sword": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_two_hand_axe": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_two_hand_mace": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_two_hand_sword": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_two_handed_melee": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_vaal_city_monsters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_wand": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "has_water_biome_monsters": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heart_unique_jewel_prefix": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heart_unique_jewel_suffix": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_blueprint": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_coin": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_contract": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_agility": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_bruteforce": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_caster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_counterthaumaturge": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_deception": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_demolition": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_engineering": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_lockpick": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_melee": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_perception": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_ranged": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_reward": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_tool": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_trapdisarmament": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_utility": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_equipment_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_guard": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_job_level_1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_job_level_2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_job_level_3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_job_level_4": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_job_level_5": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "heist_science_miniboss_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hellscape_demon_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hellscape_flesh_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hellscape_pale_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "helmet": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "helmet_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "helmet_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "helmet_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "helmet_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "helmet_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "helmet_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "helmetatlas1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hidden_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "high_gardens_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "high_level_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hilda_great_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hillock_syndicate": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "historic_abyss_jewel_1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "historic_abyss_jewel_2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "historic_abyss_jewel_3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "historic_abyss_jewel_4": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "human": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "humanoid": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hunter_conqueror_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "hybrid_flask": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "idol": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "immobile": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "inca": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_architect_breach": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_architect_card_sharp": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_currency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_rare_blood_priest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_rare_commander_past": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_rare_commander_present": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_rare_drill_sergeant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_rare_flesh_surgeon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_rare_forgehand": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_rare_forgemaster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_rare_spymaster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_rare_thaumaturge": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_t3_rare_flesh_surgeon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_temple_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_temple_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_blood_priest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_chained_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_colossus": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_commander_past": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_commander_present": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_forgemaster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_fused_skeleton": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_quadrilla": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_queen_flesh_surgeon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_sentinel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_spymaster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_statue_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_sun_priest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "incursion_unique_thaumaturge": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "indoors_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "infected_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "infinite_hunger": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "influence_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "inland": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "innocence_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "innocence_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "insect": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "insect_blood": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "int_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "int_radius_jewel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "int_special_relic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "intelligence": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "intjewel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "invasion_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "invasion_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "inventing_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "is_clone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "is_daemon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "is_unarmed": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "jewel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "jewel_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "jewelled_scarab": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "jeweller_strongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "jeweller_strongbox_highertiermod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "jewellers_orb": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "jewellery_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "jungle_valley_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "kaom_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "karui": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "karui_basetype": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "karui_city": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "karui_crafting_option": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "karui_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "karui_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "karui_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "king_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "king_boss_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "king_boss_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "kitava_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "kitava_cultist_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "kitava_height": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "kitava_map_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "kraityn_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "kulemak_abyss_prefix": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "kulemak_abyss_special_prefix": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "kurgal_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "labyrinth_OH_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "labyrinth_end_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "labyrinth_tileset_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "large_height": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "large_model": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "large_sanctum_relic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "legion_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "legion_splinter": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "level_capped_gem": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "library": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "library_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "life": {
+      "name": "Life",
+      "used_in_crafting": true
+    },
+    "life_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "life_flask": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "light_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lighthouse_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lightless_faction": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lightning": {
+      "name": "Lightning",
+      "used_in_crafting": true
+    },
+    "lightning_affinity": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lightning_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lightning_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lightning_crafting_option": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lightning_implicit_skill": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lightning_resistance": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "limited_strongbox_benefits": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "limited_tempests": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "liquid_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "logbook_digsite_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "logbook_wastes_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lost_men_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lostmen_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lots_of_life": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "low_tier_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lunaris": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lunaris_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lunaris_blood_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "lunaris_outer_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mace": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mace_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mace_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mace_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mace_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mace_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mace_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "machinarium": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "magic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mail_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "malachai_boss_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maligaro_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maligaro_monste_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maligaro_monster_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mammal_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mana": {
+      "name": "Mana",
+      "used_in_crafting": true
+    },
+    "mana_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mana_flask": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_area_with_open_water": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_device": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_has_blight_encounter": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_item_rarity": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_key_high": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_key_highest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_key_low": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_key_medium": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_monster_potency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_monster_rarity": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_not_on_atlas": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_pack_size": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "map_tower": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maps_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maps_unique_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maraketh": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maraketh_basetype": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maraketh_city": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maraketh_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maraketh_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "marketplace_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "marksman": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "martial_strongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "martial_strongbox_highertiermod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "matryoshka_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mausoleum_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maven_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maven_void_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "maven_void_map_feared": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "medium_height": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "medium_movement": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "medium_sanctum_relic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "medium_small_height": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "melee": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "melee_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "memory_line_alva": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "memory_line_einhar": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "memory_line_kirac": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "memory_line_niko": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "merveil_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "merveil_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "metal_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "metamorph_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mid_tier_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "military": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "military_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mine_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "minion": {
+      "name": "Minion",
+      "used_in_crafting": true
+    },
+    "minion_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "minion_damage": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "minion_resistance": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "minion_speed": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "minion_unique_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mirrored_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "monster_applies_poison": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "monster_barely_moves": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "monster_blocks_damage": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "monster_has_on_death_mechanic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "monster_summons_adds": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mountain": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mountain_biome": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mud_blood": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mud_geyser_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mushrune": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mutatedunique_vaal": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "mutewind": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "nature_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "necromancer_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "necromancer_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "necromancer_exile": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "necromancer_raisable": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "necropolis_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "nemesis_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "neutral_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_bloodlines": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_cannot_die_aura": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_chaos_spell_mods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_cleansing_fire": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_cold_spell_mods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_common_monster_mods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_delve_nodes": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_divine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_echo": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_effect_flask_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_final_gasp": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_fire_spell_mods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_forced_item_drops": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_fractured": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_frenzy_charge_on_death": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_legacy_of_zeal": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_lightning_spell_mods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_maven": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_minion_revival": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_mirror_image": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_monster_packs": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_physical_spell_mods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_possessed_foe": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_prophecies": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_proximity_shield": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_shroud_walker": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_soul_conduit": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_spirit_walkers_archnemesis": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_strider_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_strongboxes": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_tangle": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_tempests": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_tier_1_eldritch_implicit": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_tier_2_eldritch_implicit": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_tier_3_eldritch_implicit": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_tier_4_eldritch_implicit": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_tier_5_eldritch_implicit": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_tier_6_eldritch_implicit": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_title_card": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "no_zana_quests": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "noblood": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "non_attacking": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "non_unique_map_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "northern_forest_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "not_dex": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "not_for_sale": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "not_harbinger_minion": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "not_int": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "not_part_of_pack": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "not_str": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ocean_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ocean_biome": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "old_fields_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "old_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "old_map_series": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "one_hand_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "one_handed_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "onehand": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "onslaught_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "oriath_basetype": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "oriathan_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "oriathan_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "oshabi_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "otherworldly_story_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "pale_faction": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "parapet_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "peaceful_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "perandus_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "physical": {
+      "name": "Physical",
+      "used_in_crafting": true
+    },
+    "physical_affinity": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "physical_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "physical_damage": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "physical_implicit_skill": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "piety_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "pinnacle_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "pinnacle_lineage": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "pinnacle_unique": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "pit_faction": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "pitfight_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "plate_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "player": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "poison": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "poison_zombie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "polished_scarab": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "power_charge": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "precursor_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "precursor_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "precursor_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "primal_idol": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "primate_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "primordial_altar_downside": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "primordial_altar_upside": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "primordial_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "prison": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "prison_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "prophecy_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "puncturing_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quality_currency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quay_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "queen_idol": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quest_item": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quest_null_monster_mods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quiver": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quiver_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quiver_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quiver_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quiver_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quiver_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quiver_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "quiveratlas1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "radius_jewel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rain_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "raises_dead": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rampage_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ranged": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rapier": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rare": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rare_minion": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rare_monster_pack": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rare_monster_pack_empowered": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rare_socket_currency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "red_blood": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "red_herring": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "redeemer_conqueror_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "reef_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "relic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "relic_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "reptile_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "resistance": {
+      "name": "Resistance",
+      "used_in_crafting": true
+    },
+    "resource": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rhoa_map_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rigwald_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rigwald_map_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ring": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ring_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ring_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ring_can_roll_minion_modifiers": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ring_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ring_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ring_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ring_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ringatlas1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ringatlas2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ringatlas3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ringatlas4": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ringatlas5": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ritual_daemon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "river_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rodent": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rodent_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rogue_exile": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rogue_exile_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ruined_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ruined_vaal_city_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_dagger_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_dagger_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_dagger_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_dagger_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_dagger_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_dagger_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_greater": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_lesser": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_normal": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rune_perfect": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "runeforged": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "runeforged_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "runic_core": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "runic_ward": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rust": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "rusted_scarab": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sacred_idol": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sanctified_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sanctum_braom_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sanctum_guard": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sanctum_key": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sanctum_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sanctum_uzar_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sand_blood": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "scarab": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "scavenger_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "scepter": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sceptre": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sceptre_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sceptre_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sceptre_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sceptre_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sceptre_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sceptre_of_god_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sceptre_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "screeching_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sea_witch_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "secret_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sentinel_a": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sentinel_b": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sentinel_c": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sentinel_drone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sentinel_power_core": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sewer_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sewers": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sextant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shaped_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shaper_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shaper_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shaper_guardian_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shaper_item": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shaper_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shaper_void_entity_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shapeshifting_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shavronne_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shavronne_monster_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shavronne_monster_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shield": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shield_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shield_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shield_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shield_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shield_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shield_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shield_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ship_graveyard_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "shore": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "simulacrum_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sins": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "skeleton": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "skill": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "slashing_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "slow_movement": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "slums_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "small_height": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "small_sanctum_relic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "small_staff": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "snake": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "snow_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "snow_mountain_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "socket_currency": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "solaris": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "solaris_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "solaris_boss_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "solaris_boss_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "soul": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "soul_core": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "soul_core_tier1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "soul_core_tier2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "soul_core_tier3": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "soul_core_tier4": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "soul_core_vaal": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "soul_entrapment_soul": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "southern_forest_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "southernforest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "southernforest2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "spear": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "special_sentinel_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "specific_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "speed": {
+      "name": "Speed",
+      "used_in_crafting": true
+    },
+    "speed_catalyst": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "spider": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "spider_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "staff": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "staff_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "staff_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "staff_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "staff_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "staff_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "staff_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "staffatlas1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "standalone_map_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "stone_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "stone_construct": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "str_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "str_dex_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "str_dex_int_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "str_dex_shield": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "str_int_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "str_int_shield": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "str_radius_jewel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "str_shield": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "str_special_relic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strength": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strjewel": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_arcane_can_roll_modifiers_forcing_implicits": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_armourer_can_roll_modifiers_forcing_armour_slot": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_blacksmith_can_roll_modifiers_forcing_weapon_types": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_attribute_replacements": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_attribute_replacements_dexterity": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_attribute_replacements_dexterity_martial": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_attribute_replacements_intelligence": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_attribute_replacements_intelligence_martial": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_attribute_replacements_strength": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_attribute_replacements_strength_martial": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_caster_replacements": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_currency_replacements": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_jeweller_replacements": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_vase_mods": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_can_roll_waystone_replacements": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_guarded_by_rares": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_guarded_by_rares_have_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_is_possessed": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "strongbox_robot_rare_guard": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "summoner": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "summoner_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "support": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "support_gem": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "swamp": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "swamp_biome": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sword": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sword_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sword_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sword_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sword_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sword_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "sword_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "synthesis_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "synthesised_monster": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "synthesised_monster2": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "talisman": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "talisman_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tangle_altar": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "targe": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tempest_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "templar": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "templar_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "temple": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "temple_of_decay_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "thaumaturgy_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "thebeast_basetype": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "thicket_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "titan_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "top_tier_base_item_type": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "top_tier_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "torment_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "totem_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_augment": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_augment_abyss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_augment_breach": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_augment_delirium": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_augment_expedition": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_augment_generic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_augment_incursion": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_augment_map_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tower_augment_ritual": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "toxic_pool_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "trade_market_legacy_item": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "trap": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "trap_exile": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "trinket": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "trio_soul_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "triple_boss_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "tropical_island_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "twilight_order_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "twilightorder_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "two_hand_weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "two_handed_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "twohand": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "twostonering": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "uber_atziri_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "uber_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ulaman_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ultimatum_trial": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unarmed": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "undead": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "undeletable_corpse": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "undying": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "undying_boss_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unholy_trio_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unholy_trio_boss_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unholy_trio_combined_boss_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unholy_trio_combined_boss_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unholy_trio_monster_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unholy_trio_monster_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unique_armour_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unique_corrupted_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unique_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unique_jewellery_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unique_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unique_map_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unique_shard": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unique_shard_base": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unique_weapon_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unmutatable": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unset_ring": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unusable_corpse": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "unveiled_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "up_to_level_2_gem": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "up_to_level_8_gem": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "upgraded_corruption_mod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "urban": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "urban_sarn_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ursine_beast": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "uses_suicide_explode": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "utility_flask": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_architect_incursion": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_architect_temple": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_basetype": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_beacon_chest": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_city": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_culture_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_flesh_merchant": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_gem": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_pyramid_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_ruin_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaal_shrine": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaalsidearea_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vaults_of_atziri": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "verisium_common": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "verisium_crafting": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "verisium_mythic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "verisium_rare": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "verisium_uncommon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "very_fast_movement": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "very_slow_movement": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vile_areas": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "vivid_idol": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "voll_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "voll_monster_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "voll_monster_story": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wand": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wand_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wand_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wand_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wand_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wand_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wand_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wandatlas1": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warbands_leaguestone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "ward_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warehouse_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warlord_conqueror_boss": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warstaff": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warstaff_adjudicator": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warstaff_basilisk": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warstaff_crusader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warstaff_elder": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warstaff_eyrie": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "warstaff_shaper": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wasteland_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "watcher_abyss_suffix": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "watchstone": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "watchstone_environment": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "watchstone_item": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "watchstone_league": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "water": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "water_biome": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "water_elemental": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "waystone_strongbox": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "waystone_strongbox_highertiermod": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wb_basic": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wb_elite": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wb_leader": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wb_support": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wealthy_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "weapon": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "weapon_can_roll_minion_modifiers": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "weapon_can_roll_totem_modifiers": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "weapon_divination": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "weavers": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "werewolf": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wild_idol": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "windy_area": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "wood_armour": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "worlds_map": {
+      "name": "",
+      "used_in_crafting": false
+    },
+    "zombie": {
+      "name": "",
+      "used_in_crafting": false
+    }
+  }
+}

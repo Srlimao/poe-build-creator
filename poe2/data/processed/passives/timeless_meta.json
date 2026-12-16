@@ -1,0 +1,7 @@
+{
+  "data_files": [
+    "LegionPassives.lua",
+    "LegionTradeIds.lua",
+    "NodeIndexMapping.lua"
+  ]
+}

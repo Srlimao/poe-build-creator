@@ -1,0 +1,745 @@
+[
+  {
+    "name": "Crimson Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(2-4) Life Regeneration per second",
+    "implicit_mod_types": [
+      [
+        "flat_life_regen",
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gold Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet10",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 35,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 35
+    },
+    "implicits": "(12-20)% increased Rarity of Items found",
+    "implicit_mod_types": [
+      [
+        "drop"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pearlescent Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet11",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 8,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 30
+    },
+    "implicits": "+(7-10)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "cold_resistance",
+        "elemental_resistance",
+        "fire_resistance",
+        "lightning_resistance",
+        "elemental",
+        "fire",
+        "cold",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Azure Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(20-30)% increased Mana Regeneration Rate",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Amber Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 8,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "+(10-15) to Strength",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jade Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet4",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 8,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "+(10-15) to Dexterity",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lapis Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet5",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 8,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "+(10-15) to Intelligence",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lunar Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet6",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 14,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 14
+    },
+    "implicits": "+(20-30) to maximum Energy Shield",
+    "implicit_mod_types": [
+      [
+        "defences",
+        "energy_shield"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bloodstone Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet7",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 18,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 18
+    },
+    "implicits": "+(30-40) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stellar Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet8",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "+(5-7) to all Attributes",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Solar Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmulet9",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 30,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 30
+    },
+    "implicits": "+(10-15) to Spirit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lament Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletB1a",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 42,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 42
+    },
+    "implicits": "-1 Prefix Modifier allowed\n{variant:1}Grants Skill: Level (1-20) Arctic Armour\n{variant:2}Grants Skill: Level (1-20) Herald of Ash\n{variant:3}Grants Skill: Level (1-20) Herald of Ice\n{variant:4}Grants Skill: Level (1-20) Herald of Thunder\n{variant:5}Grants Skill: Level (1-20) Plague Bearer\n{variant:6}Grants Skill: Level (1-20) Barrier Invocation\n{variant:7}Grants Skill: Level (1-20) Lingering Illusion\n{variant:8}Grants Skill: Level (1-20) Ghost Dance\n{variant:9}Grants Skill: Level (1-20) Mana Remnants\n{variant:10}Grants Skill: Level (1-20) Magma Barrier\n{variant:11}Grants Skill: Level (1-20) Raging Spirits\n{variant:12}Grants Skill: Level (1-20) Wind Dancer\n{variant:13}Grants Skill: Level (1-20) Cast on Minion Death\n{variant:14}Grants Skill: Level (1-20) Scavenged Plating\n{variant:15}Grants Skill: Level (1-20) War Banner\n{variant:16}Grants Skill: Level (1-20) Defiance Banner\n{variant:17}Grants Skill: Level (1-20) Dread Banner\n{variant:18}Grants Skill: Level (1-20) Time of Need\n{variant:19}Grants Skill: Level (1-20) Attrition\n{variant:20}Grants Skill: Level (1-20) Charge Regulation\n{variant:21}Grants Skill: Level (1-20) Shard Scavenger\n{variant:22}Grants Skill: Level (1-20) Overwhelming Presence\n{variant:23}Grants Skill: Level (1-20) Alchemist's Boon\n{variant:24}Grants Skill: Level (1-20) Reaper's Invocation\n{variant:25}Grants Skill: Level (1-20) Berserk\n{variant:26}Grants Skill: Level (1-20) Herald of Plague\n{variant:27}Grants Skill: Level (1-20) Herald of Blood\n{variant:28}Grants Skill: Level (1-20) Withering Presence\n{variant:29}Grants Skill: Level (1-20) Ravenous Swarm\n{variant:30}Grants Skill: Level (1-20) Combat Frenzy\n{variant:31}Grants Skill: Level (1-20) Trail of Caltrops\n{variant:32}Grants Skill: Level (1-20) Convalescence\n{variant:33}Grants Skill: Level (1-20) Iron Ward\n{variant:34}Grants Skill: Level (1-20) Siphon Elements\n{variant:35}Grants Skill: Level (1-20) Briarpatch\n{variant:36}Grants Skill: Level (1-20) Savage Fury\n{variant:37}Grants Skill: Level (1-20) Barkskin",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Portent Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletB1b",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 42,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 42
+    },
+    "implicits": "-1 Suffix Modifier allowed\n{variant:1}Grants Skill: Level (1-20) Wolf Pack\n{variant:2}Grants Skill: Level (1-20) Blink\n{variant:3}Grants Skill: Level (1-20) Elemental Invocation\n{variant:4}Grants Skill: Level (1-20) Elemental Conflux\n{variant:5}Grants Skill: Level (1-20) Sacrifice\n{variant:6}Grants Skill: Level (1-20) Mirage Archer\n{variant:7}Grants Skill: Level (1-20) Feral Invocation",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Absent Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletB1c",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 50,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 50
+    },
+    "implicits": "-1 Prefix Modifier allowed\n-1 Suffix Modifier allowed\n{variant:1}Grants Skill: Level (1-20) Cast on Elemental Ailment\n{variant:2}Grants Skill: Level (1-20) Cast on Critical\n{variant:3}Grants Skill: Level (1-20) Cast on Dodge\n{variant:4}Grants Skill: Level (1-20) Rhoa Mount\n{variant:5}Grants Skill: Level (1-20) Archmage\n{variant:6}Grants Skill: Level (1-20) Trinity\n{variant:7}Grants Skill: Level (1-20) Eternal Rage",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Corona Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletB2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "This item gains bonuses from Socketed Items as though it was a Helmet",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Twisted Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletDelirium1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "-1 Prefix Modifier allowed",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Distorted Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletDelirium2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "-1 Suffix Modifier allowed",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dusk Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletLake1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "+1 Prefix Modifier allowed\n-1 Suffix Modifier allowed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gloam Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletLake2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "-1 Prefix Modifier allowed\n+1 Suffix Modifier allowed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Penumbra Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletLake3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "+2 Prefix Modifiers allowed\n-2 Suffix Modifiers allowed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tenebrous Amulet",
+    "base_id": "Metadata/Items/Amulets/FourAmuletLake4",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "-2 Prefix Modifiers allowed\n+2 Suffix Modifiers allowed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Veridical Chain",
+    "base_id": "Metadata/Items/Amulets/FourAmuletUnique1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 52,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default"
+    ],
+    "requirements": {
+      "level": 18
+    },
+    "implicits": "+(30-40) to maximum Runic Ward",
+    "implicit_mod_types": [
+      [
+        "runic_ward"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Veridical Chain",
+    "base_id": "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique1",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 65,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 18
+    },
+    "implicits": "+(30-40) to maximum Runic Ward\n+(2-3)% to Maximum Cold Resistance",
+    "implicit_mod_types": [
+      [
+        "runic_ward"
+      ],
+      [
+        "cold_resistance",
+        "elemental_resistance",
+        "elemental",
+        "cold",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Veridical Chain",
+    "base_id": "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 65,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 18
+    },
+    "implicits": "+(30-40) to maximum Runic Ward\n+(1-2) to Level of all Cold Skills",
+    "implicit_mod_types": [
+      [
+        "runic_ward"
+      ],
+      [
+        "elemental",
+        "cold",
+        "gem"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Veridical Chain",
+    "base_id": "Metadata/Items/Amulets/FourAmuletUnique1VerisiumUnique3",
+    "slot": "amulet",
+    "type": "Amulet",
+    "sub_type": "",
+    "item_class": "Amulet",
+    "drop_level": 65,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "amulet",
+      "default",
+      "runeforged"
+    ],
+    "requirements": {},
+    "implicits": "(15-20)% increased maximum Runic Ward",
+    "implicit_mod_types": [
+      [
+        "runic_ward"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

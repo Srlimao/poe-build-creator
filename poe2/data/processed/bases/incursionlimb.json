@@ -1,0 +1,332 @@
+[
+  {
+    "name": "Guarding Arm",
+    "base_id": "Metadata/Items/Incursion/Arm1",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Arm",
+    "item_class": "IncursionArm",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(8-12)% increased Block chance",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Combat Arm",
+    "base_id": "Metadata/Items/Incursion/Arm2",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Arm",
+    "item_class": "IncursionArm",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(6-10)% increased Attack Speed",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Caster Arm",
+    "base_id": "Metadata/Items/Incursion/Arm3",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Arm",
+    "item_class": "IncursionArm",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(6-10)% increased Cast Speed",
+    "implicit_mod_types": [
+      [
+        "caster_speed",
+        "caster",
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Decrepifying Arm",
+    "base_id": "Metadata/Items/Incursion/Arm4",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Arm",
+    "item_class": "IncursionArm",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(12-16)% increased Curse Magnitudes",
+    "implicit_mod_types": [
+      [
+        "caster",
+        "curse"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Deflective Arm",
+    "base_id": "Metadata/Items/Incursion/Arm5",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Arm",
+    "item_class": "IncursionArm",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(6-10)% increased Deflection Rating",
+    "implicit_mod_types": [
+      [
+        "defences",
+        "evasion"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Commanding Arm",
+    "base_id": "Metadata/Items/Incursion/Arm6",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Arm",
+    "item_class": "IncursionArm",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(15-25)% increased Presence Area of Effect",
+    "implicit_mod_types": [
+      [
+        "aura"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Evasive Leg",
+    "base_id": "Metadata/Items/Incursion/Leg1",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Leg",
+    "item_class": "IncursionLeg",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(20-30)% increased Evasion Rating",
+    "implicit_mod_types": [
+      [
+        "defences",
+        "evasion"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sprinters Leg",
+    "base_id": "Metadata/Items/Incursion/Leg2",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Leg",
+    "item_class": "IncursionLeg",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(6-10)% increased Movement Speed while Sprinting",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sturdy Leg",
+    "base_id": "Metadata/Items/Incursion/Leg3",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Leg",
+    "item_class": "IncursionLeg",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(15-25)% increased Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Surefooted Leg",
+    "base_id": "Metadata/Items/Incursion/Leg4",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Leg",
+    "item_class": "IncursionLeg",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(5-10)% reduced Movement Speed Penalty from using Skills while moving",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Calm Leg",
+    "base_id": "Metadata/Items/Incursion/Leg5",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Leg",
+    "item_class": "IncursionLeg",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(20-30)% increased Mana Regeneration Rate while moving",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Restorative Leg",
+    "base_id": "Metadata/Items/Incursion/Leg6",
+    "slot": "incursionlimb",
+    "type": "Transcendent Limb",
+    "sub_type": "Transcendent Leg",
+    "item_class": "IncursionLeg",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "(6-10)% of Damage taken Recouped as Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

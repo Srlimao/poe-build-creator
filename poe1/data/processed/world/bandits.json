@@ -1,0 +1,22 @@
+[
+  {
+    "id": "None",
+    "label": "Kill all",
+    "benefit": "+1 Passive Skill Point"
+  },
+  {
+    "id": "Oak",
+    "label": "Help Oak",
+    "benefit": "+40 to Maximum Life"
+  },
+  {
+    "id": "Kraityn",
+    "label": "Help Kraityn",
+    "benefit": "8% increased Movement Speed"
+  },
+  {
+    "id": "Alira",
+    "label": "Help Alira",
+    "benefit": "+15% to all Elemental Resistances"
+  }
+]

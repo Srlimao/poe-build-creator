@@ -1,0 +1,3400 @@
+[
+  {
+    "id": "FlaskIncreasedRecoveryAmount2_",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Compact",
+    "text": "(46-50)% increased Amount Recovered",
+    "lines": [
+      "(46-50)% increased Amount Recovered"
+    ],
+    "level": 11,
+    "mod_group": "FlaskIncreasedRecoveryAmount",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIgniteImmunity1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of Damping",
+    "text": "Grants Immunity to Ignite for (6-8) seconds if used while Ignited | Removes all Burning when used",
+    "lines": [
+      "Grants Immunity to Ignite for (6-8) seconds if used while Ignited",
+      "Removes all Burning when used"
+    ],
+    "level": 6,
+    "mod_group": "FlaskIgniteImmunity",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskDispellBurning"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryAmount3",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Full-bodied",
+    "text": "(51-55)% increased Amount Recovered",
+    "lines": [
+      "(51-55)% increased Amount Recovered"
+    ],
+    "level": 23,
+    "mod_group": "FlaskIncreasedRecoveryAmount",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryAmount4",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Abundant",
+    "text": "(56-60)% increased Amount Recovered",
+    "lines": [
+      "(56-60)% increased Amount Recovered"
+    ],
+    "level": 34,
+    "mod_group": "FlaskIncreasedRecoveryAmount",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskPoisonImmunity1__",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Antitoxin",
+    "text": "Grants Immunity to Poison for (6-8) seconds if used while Poisoned",
+    "lines": [
+      "Grants Immunity to Poison for (6-8) seconds if used while Poisoned"
+    ],
+    "level": 16,
+    "mod_group": "FlaskPoisonImmunity",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskDispellPoison"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryAmount5",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Substantial",
+    "text": "(61-65)% increased Amount Recovered",
+    "lines": [
+      "(61-65)% increased Amount Recovered"
+    ],
+    "level": 46,
+    "mod_group": "FlaskIncreasedRecoveryAmount",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskPoisonImmunityDuringEffect",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Skunk",
+    "text": "(45-49)% less Duration | Immunity to Poison during Effect",
+    "lines": [
+      "(45-49)% less Duration",
+      "Immunity to Poison during Effect"
+    ],
+    "level": 16,
+    "mod_group": "FlaskPoisonImmunityDuringEffect",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskPoisonImmunityDuringEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryAmount6",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Concentrated",
+    "text": "(66-70)% increased Amount Recovered",
+    "lines": [
+      "(66-70)% increased Amount Recovered"
+    ],
+    "level": 56,
+    "mod_group": "FlaskIncreasedRecoveryAmount",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryAmount7",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Potent",
+    "text": "(71-75)% increased Amount Recovered",
+    "lines": [
+      "(71-75)% increased Amount Recovered"
+    ],
+    "level": 67,
+    "mod_group": "FlaskIncreasedRecoveryAmount",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryAmount8",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Saturated",
+    "text": "(76-80)% increased Amount Recovered",
+    "lines": [
+      "(76-80)% increased Amount Recovered"
+    ],
+    "level": 83,
+    "mod_group": "FlaskIncreasedRecoveryAmount",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowLife1",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Prudent",
+    "text": "(51-60)% more Recovery if used while on Low Life",
+    "lines": [
+      "(51-60)% more Recovery if used while on Low Life"
+    ],
+    "level": 2,
+    "mod_group": "FlaskIncreasedRecoveryOnLowLife",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowLife2_",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Prepared",
+    "text": "(61-70)% more Recovery if used while on Low Life",
+    "lines": [
+      "(61-70)% more Recovery if used while on Low Life"
+    ],
+    "level": 25,
+    "mod_group": "FlaskIncreasedRecoveryOnLowLife",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Constant",
+    "text": "(23-30)% increased Charges gained",
+    "lines": [
+      "(23-30)% increased Charges gained"
+    ],
+    "level": 1,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowLife3",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Wary",
+    "text": "(71-80)% more Recovery if used while on Low Life",
+    "lines": [
+      "(71-80)% more Recovery if used while on Low Life"
+    ],
+    "level": 44,
+    "mod_group": "FlaskIncreasedRecoveryOnLowLife",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent2_",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Continuous",
+    "text": "(31-38)% increased Charges gained",
+    "lines": [
+      "(31-38)% increased Charges gained"
+    ],
+    "level": 13,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowLife4",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Careful",
+    "text": "(81-90)% more Recovery if used while on Low Life",
+    "lines": [
+      "(81-90)% more Recovery if used while on Low Life"
+    ],
+    "level": 63,
+    "mod_group": "FlaskIncreasedRecoveryOnLowLife",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent3_",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Endless",
+    "text": "(39-46)% increased Charges gained",
+    "lines": [
+      "(39-46)% increased Charges gained"
+    ],
+    "level": 33,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowLife5",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Cautious",
+    "text": "(91-100)% more Recovery if used while on Low Life",
+    "lines": [
+      "(91-100)% more Recovery if used while on Low Life"
+    ],
+    "level": 82,
+    "mod_group": "FlaskIncreasedRecoveryOnLowLife",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent4_",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Bottomless",
+    "text": "(47-54)% increased Charges gained",
+    "lines": [
+      "(47-54)% increased Charges gained"
+    ],
+    "level": 48,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowMana1",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Sustained",
+    "text": "(51-60)% more Recovery if used while on Low Mana",
+    "lines": [
+      "(51-60)% more Recovery if used while on Low Mana"
+    ],
+    "level": 2,
+    "mod_group": "FlaskIncreasedRecoveryOnLowMana",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent5__",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Perpetual",
+    "text": "(55-62)% increased Charges gained",
+    "lines": [
+      "(55-62)% increased Charges gained"
+    ],
+    "level": 63,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowMana2",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Tenacious",
+    "text": "(61-70)% more Recovery if used while on Low Mana",
+    "lines": [
+      "(61-70)% more Recovery if used while on Low Mana"
+    ],
+    "level": 25,
+    "mod_group": "FlaskIncreasedRecoveryOnLowMana",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent6",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Eternal",
+    "text": "(63-70)% increased Charges gained",
+    "lines": [
+      "(63-70)% increased Charges gained"
+    ],
+    "level": 82,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowMana3",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Persistent",
+    "text": "(71-80)% more Recovery if used while on Low Mana",
+    "lines": [
+      "(71-80)% more Recovery if used while on Low Mana"
+    ],
+    "level": 44,
+    "mod_group": "FlaskIncreasedRecoveryOnLowMana",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Wide",
+    "text": "(23-30)% increased Charges",
+    "lines": [
+      "(23-30)% increased Charges"
+    ],
+    "level": 1,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowMana4",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Persevering",
+    "text": "(81-90)% more Recovery if used while on Low Mana",
+    "lines": [
+      "(81-90)% more Recovery if used while on Low Mana"
+    ],
+    "level": 63,
+    "mod_group": "FlaskIncreasedRecoveryOnLowMana",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges2__",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Copious",
+    "text": "(31-38)% increased Charges",
+    "lines": [
+      "(31-38)% increased Charges"
+    ],
+    "level": 12,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryOnLowMana5",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Prolonged",
+    "text": "(91-100)% more Recovery if used while on Low Mana",
+    "lines": [
+      "(91-100)% more Recovery if used while on Low Mana"
+    ],
+    "level": 82,
+    "mod_group": "FlaskIncreasedRecoveryOnLowMana",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges3_",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Plentiful",
+    "text": "(39-46)% increased Charges",
+    "lines": [
+      "(39-46)% increased Charges"
+    ],
+    "level": 32,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraLifeCostsMana1",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Impairing",
+    "text": "(61-68)% increased Life Recovered | Removes 15% of Life Recovered from Mana when used",
+    "lines": [
+      "(61-68)% increased Life Recovered",
+      "Removes 15% of Life Recovered from Mana when used"
+    ],
+    "level": 13,
+    "mod_group": "FlaskExtraLifeCostsMana",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges4__",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Bountiful",
+    "text": "(47-54)% increased Charges",
+    "lines": [
+      "(47-54)% increased Charges"
+    ],
+    "level": 47,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges5",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Abundant",
+    "text": "(55-62)% increased Charges",
+    "lines": [
+      "(55-62)% increased Charges"
+    ],
+    "level": 62,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraLifeCostsMana3",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Depleting",
+    "text": "(77-84)% increased Life Recovered | Removes 15% of Life Recovered from Mana when used",
+    "lines": [
+      "(77-84)% increased Life Recovered",
+      "Removes 15% of Life Recovered from Mana when used"
+    ],
+    "level": 47,
+    "mod_group": "FlaskExtraLifeCostsMana",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Apprentice",
+    "text": "(15-17)% reduced Charges per use",
+    "lines": [
+      "(15-17)% reduced Charges per use"
+    ],
+    "level": 1,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed2",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Practitioner",
+    "text": "(18-20)% reduced Charges per use",
+    "lines": [
+      "(18-20)% reduced Charges per use"
+    ],
+    "level": 14,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed3__",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Mixologist",
+    "text": "(21-23)% reduced Charges per use",
+    "lines": [
+      "(21-23)% reduced Charges per use"
+    ],
+    "level": 34,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed4__",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Distiller",
+    "text": "(24-26)% reduced Charges per use",
+    "lines": [
+      "(24-26)% reduced Charges per use"
+    ],
+    "level": 49,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraManaCostsLife2",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Fermented",
+    "text": "(69-76)% increased Mana Recovered | Removes 15% of Mana Recovered from Life when used",
+    "lines": [
+      "(69-76)% increased Mana Recovered",
+      "Removes 15% of Mana Recovered from Life when used"
+    ],
+    "level": 30,
+    "mod_group": "FlaskExtraManaCostsLife",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed5",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Brewer",
+    "text": "(27-29)% reduced Charges per use",
+    "lines": [
+      "(27-29)% reduced Charges per use"
+    ],
+    "level": 64,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraManaCostsLife3_",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Congealed",
+    "text": "(77-84)% increased Mana Recovered | Removes 15% of Mana Recovered from Life when used",
+    "lines": [
+      "(77-84)% increased Mana Recovered",
+      "Removes 15% of Mana Recovered from Life when used"
+    ],
+    "level": 47,
+    "mod_group": "FlaskExtraManaCostsLife",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed6",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Chemist",
+    "text": "(30-32)% reduced Charges per use",
+    "lines": [
+      "(30-32)% reduced Charges per use"
+    ],
+    "level": 83,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraManaCostsLife4",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Turbid",
+    "text": "(85-92)% increased Mana Recovered | Removes 15% of Mana Recovered from Life when used",
+    "lines": [
+      "(85-92)% increased Mana Recovered",
+      "Removes 15% of Mana Recovered from Life when used"
+    ],
+    "level": 64,
+    "mod_group": "FlaskExtraManaCostsLife",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskChanceRechargeOnKill1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Medic",
+    "text": "(21-25)% Chance to gain a Charge when you kill an enemy",
+    "lines": [
+      "(21-25)% Chance to gain a Charge when you kill an enemy"
+    ],
+    "level": 8,
+    "mod_group": "FlaskChanceRechargeOnKill",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraManaCostsLife5_",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Caustic",
+    "text": "(93-100)% increased Mana Recovered | Removes 15% of Mana Recovered from Life when used",
+    "lines": [
+      "(93-100)% increased Mana Recovered",
+      "Removes 15% of Mana Recovered from Life when used"
+    ],
+    "level": 81,
+    "mod_group": "FlaskExtraManaCostsLife",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskChanceRechargeOnKill2",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Doctor",
+    "text": "(26-30)% Chance to gain a Charge when you kill an enemy",
+    "lines": [
+      "(26-30)% Chance to gain a Charge when you kill an enemy"
+    ],
+    "level": 26,
+    "mod_group": "FlaskChanceRechargeOnKill",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskPartialInstantRecovery1",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Simmering",
+    "text": "(20-23)% of Recovery applied Instantly",
+    "lines": [
+      "(20-23)% of Recovery applied Instantly"
+    ],
+    "level": 3,
+    "mod_group": "FlaskPartialInstantRecovery",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChanceRechargeOnKill3",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Surgeon",
+    "text": "(31-35)% Chance to gain a Charge when you kill an enemy",
+    "lines": [
+      "(31-35)% Chance to gain a Charge when you kill an enemy"
+    ],
+    "level": 45,
+    "mod_group": "FlaskChanceRechargeOnKill",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskPartialInstantRecovery2",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Effervescent",
+    "text": "(24-27)% of Recovery applied Instantly",
+    "lines": [
+      "(24-27)% of Recovery applied Instantly"
+    ],
+    "level": 27,
+    "mod_group": "FlaskPartialInstantRecovery",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskPartialInstantRecovery3",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Bubbling",
+    "text": "(28-30)% of Recovery applied Instantly",
+    "lines": [
+      "(28-30)% of Recovery applied Instantly"
+    ],
+    "level": 46,
+    "mod_group": "FlaskPartialInstantRecovery",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskFullInstantRecovery1",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Seething",
+    "text": "50% reduced Amount Recovered | Instant Recovery",
+    "lines": [
+      "50% reduced Amount Recovered",
+      "Instant Recovery"
+    ],
+    "level": 42,
+    "mod_group": "FlaskFullInstantRecovery",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskBuffWhileHealing"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskFillChargesPerMinute1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Foliage",
+    "text": "Gains 0.15 Charges per Second",
+    "lines": [
+      "Gains 0.15 Charges per Second"
+    ],
+    "level": 8,
+    "mod_group": "FlaskGainChargePerMinute",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskGainCharge"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "FlaskHealsMinions1",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Novice's",
+    "text": "Grants (51-56)% of Life Recovery to Minions",
+    "lines": [
+      "Grants (51-56)% of Life Recovery to Minions"
+    ],
+    "level": 10,
+    "mod_group": "FlaskHealsMinions",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskHealsOthers"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ]
+  },
+  {
+    "id": "FlaskFillChargesPerMinute2",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Verdant",
+    "text": "Gains 0.2 Charges per Second",
+    "lines": [
+      "Gains 0.2 Charges per Second"
+    ],
+    "level": 26,
+    "mod_group": "FlaskGainChargePerMinute",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskGainCharge"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "FlaskBleedingAndCorruptedBloodImmunityDuringEffect_1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Lizard",
+    "text": "(45-49)% less Duration | Immunity to Bleeding and Corrupted Blood during Effect",
+    "lines": [
+      "(45-49)% less Duration",
+      "Immunity to Bleeding and Corrupted Blood during Effect"
+    ],
+    "level": 8,
+    "mod_group": "FlaskBleedingAndCorruptedBloodImmunityDuringEffect",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskBleedingAndCorruptedBloodImmunityDuringEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskHealsMinions2",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Acolyte's",
+    "text": "Grants (57-62)% of Life Recovery to Minions",
+    "lines": [
+      "Grants (57-62)% of Life Recovery to Minions"
+    ],
+    "level": 28,
+    "mod_group": "FlaskHealsMinions",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskHealsOthers"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ]
+  },
+  {
+    "id": "FlaskFillChargesPerMinute3",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Sylvan",
+    "text": "Gains 0.25 Charges per Second",
+    "lines": [
+      "Gains 0.25 Charges per Second"
+    ],
+    "level": 45,
+    "mod_group": "FlaskGainChargePerMinute",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskGainCharge"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "FlaskIgniteImmunityDuringEffect_",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Urchin",
+    "text": "(45-49)% less Duration | Immunity to Ignite during Effect | Removes Burning on use",
+    "lines": [
+      "(45-49)% less Duration",
+      "Immunity to Ignite during Effect",
+      "Removes Burning on use"
+    ],
+    "level": 6,
+    "mod_group": "FlaskIgniteImmunityDuringEffect",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskIgniteImmunityDuringEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskHealsMinions3",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Summoner's",
+    "text": "Grants (63-68)% of Life Recovery to Minions",
+    "lines": [
+      "Grants (63-68)% of Life Recovery to Minions"
+    ],
+    "level": 46,
+    "mod_group": "FlaskHealsMinions",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskHealsOthers"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoverySpeed1",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Dense",
+    "text": "(41-45)% increased Recovery rate",
+    "lines": [
+      "(41-45)% increased Recovery rate"
+    ],
+    "level": 1,
+    "mod_group": "FlaskIncreasedRecoverySpeed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskFreezeAndChillImmunityDuringEffect",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Deer",
+    "text": "(45-49)% less Duration | Immunity to Freeze and Chill during Effect",
+    "lines": [
+      "(45-49)% less Duration",
+      "Immunity to Freeze and Chill during Effect"
+    ],
+    "level": 4,
+    "mod_group": "FlaskFreezeAndChillImmunityDuringEffect",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskFreezeAndChillImmunityDuringEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskHealsMinions4____",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Conjurer's",
+    "text": "Grants (69-74)% of Life Recovery to Minions",
+    "lines": [
+      "Grants (69-74)% of Life Recovery to Minions"
+    ],
+    "level": 64,
+    "mod_group": "FlaskHealsMinions",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskHealsOthers"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ]
+  },
+  {
+    "id": "FlaskShockImmunityDuringEffect",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Conger",
+    "text": "(45-49)% less Duration | Immunity to Shock during Effect",
+    "lines": [
+      "(45-49)% less Duration",
+      "Immunity to Shock during Effect"
+    ],
+    "level": 6,
+    "mod_group": "FlaskShockImmunityDuringEffect",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskShockImmunityDuringEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoverySpeed2",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Undiluted",
+    "text": "(46-50)% increased Recovery rate",
+    "lines": [
+      "(46-50)% increased Recovery rate"
+    ],
+    "level": 15,
+    "mod_group": "FlaskIncreasedRecoverySpeed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskHealsMinions5",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Necromancer's",
+    "text": "Grants (75-80)% of Life Recovery to Minions",
+    "lines": [
+      "Grants (75-80)% of Life Recovery to Minions"
+    ],
+    "level": 82,
+    "mod_group": "FlaskHealsMinions",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskHealsOthers"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "minion"
+    ]
+  },
+  {
+    "id": "FlaskChillFreezeImmunity1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of Convection",
+    "text": "Grants Immunity to Chill for (6-8) seconds if used while Chilled | Grants Immunity to Freeze for (6-8) seconds if used while Frozen",
+    "lines": [
+      "Grants Immunity to Chill for (6-8) seconds if used while Chilled",
+      "Grants Immunity to Freeze for (6-8) seconds if used while Frozen"
+    ],
+    "level": 4,
+    "mod_group": "FlaskChillFreezeImmunity",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskDispellChill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoverySpeed3_",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Hearty",
+    "text": "(51-55)% increased Recovery rate",
+    "lines": [
+      "(51-55)% increased Recovery rate"
+    ],
+    "level": 31,
+    "mod_group": "FlaskIncreasedRecoverySpeed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskCurseImmunity1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of Warding",
+    "text": "Removes Curses on use",
+    "lines": [
+      "Removes Curses on use"
+    ],
+    "level": 18,
+    "mod_group": "FlaskCurseImmunity",
+    "mod_tags": [
+      "flask",
+      "caster",
+      "curse"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskCurseImmunity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "caster",
+      "curse"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges6",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of the Ample",
+    "text": "(63-70)% increased Charges",
+    "lines": [
+      "(63-70)% increased Charges"
+    ],
+    "level": 81,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoverySpeed4",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Viscous",
+    "text": "(56-60)% increased Recovery rate",
+    "lines": [
+      "(56-60)% increased Recovery rate"
+    ],
+    "level": 46,
+    "mod_group": "FlaskIncreasedRecoverySpeed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskBleedCorruptingBloodImmunity1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of Sealing",
+    "text": "Grants Immunity to Bleeding for (6-8) seconds if used while Bleeding | Grants Immunity to Corrupted Blood for (6-8) seconds if used while affected by Corrupted Blood",
+    "lines": [
+      "Grants Immunity to Bleeding for (6-8) seconds if used while Bleeding",
+      "Grants Immunity to Corrupted Blood for (6-8) seconds if used while affected by Corrupted Blood"
+    ],
+    "level": 8,
+    "mod_group": "FlaskBleedCorruptingBloodImmunity",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRemovesBleeding"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraManaCostsLife1",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Aged",
+    "text": "(61-68)% increased Mana Recovered | Removes 15% of Mana Recovered from Life when used",
+    "lines": [
+      "(61-68)% increased Mana Recovered",
+      "Removes 15% of Mana Recovered from Life when used"
+    ],
+    "level": 13,
+    "mod_group": "FlaskExtraManaCostsLife",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoverySpeed5",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Condensed",
+    "text": "(61-65)% increased Recovery rate",
+    "lines": [
+      "(61-65)% increased Recovery rate"
+    ],
+    "level": 61,
+    "mod_group": "FlaskIncreasedRecoverySpeed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraLifeCostsMana2",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Dizzying",
+    "text": "(69-76)% increased Life Recovered | Removes 15% of Life Recovered from Mana when used",
+    "lines": [
+      "(69-76)% increased Life Recovered",
+      "Removes 15% of Life Recovered from Mana when used"
+    ],
+    "level": 30,
+    "mod_group": "FlaskExtraLifeCostsMana",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskShockImmunity1",
+    "pool": "flask",
+    "generation_type": "suffix",
+    "affix": "of Earthing",
+    "text": "Grants Immunity to Shock for (6-8) seconds if used while Shocked",
+    "lines": [
+      "Grants Immunity to Shock for (6-8) seconds if used while Shocked"
+    ],
+    "level": 6,
+    "mod_group": "FlaskShockImmunity",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRemovesShock"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoverySpeed6",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Catalysed",
+    "text": "(66-70)% increased Recovery rate",
+    "lines": [
+      "(66-70)% increased Recovery rate"
+    ],
+    "level": 81,
+    "mod_group": "FlaskIncreasedRecoverySpeed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraLifeCostsMana4",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Vitiating",
+    "text": "(85-92)% increased Life Recovered | Removes 15% of Life Recovered from Mana when used",
+    "lines": [
+      "(85-92)% increased Life Recovered",
+      "Removes 15% of Life Recovered from Mana when used"
+    ],
+    "level": 64,
+    "mod_group": "FlaskExtraLifeCostsMana",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskExtraLifeCostsMana5_",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Sapping",
+    "text": "(93-100)% increased Life Recovered | Removes 15% of Life Recovered from Mana when used",
+    "lines": [
+      "(93-100)% increased Life Recovered",
+      "Removes 15% of Life Recovered from Mana when used"
+    ],
+    "level": 81,
+    "mod_group": "FlaskExtraLifeCostsMana",
+    "mod_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask",
+      "resource",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskIncreasedRecoveryAmount1",
+    "pool": "flask",
+    "generation_type": "prefix",
+    "affix": "Opaque",
+    "text": "(41-45)% increased Amount Recovered",
+    "lines": [
+      "(41-45)% increased Amount Recovered"
+    ],
+    "level": 1,
+    "mod_group": "FlaskIncreasedRecoveryAmount",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "life_flask",
+        "weight": 1
+      },
+      {
+        "tag": "mana_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  }
+]

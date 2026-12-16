@@ -1,0 +1,1260 @@
+[
+  {
+    "name": "Changeling Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman1",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 9,
+      "PhysicalMax": 15
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lumbering Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 52,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 60,
+      "int": 43
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.1,
+      "Range": 12,
+      "PhysicalMin": 71,
+      "PhysicalMax": 107
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jade Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman10Endgame",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "str": 109,
+      "int": 65
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.1,
+      "Range": 12,
+      "PhysicalMin": 101,
+      "PhysicalMax": 151
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Roaring Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman11",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 58,
+      "str": 66,
+      "int": 47
+    },
+    "implicits": "+(7-10) to Maximum Rage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 57,
+      "PhysicalMax": 96
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wingbeat Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman12",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 58,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 74,
+      "int": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.45,
+      "Range": 12,
+      "PhysicalMin": 45,
+      "PhysicalMax": 83
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Condemned Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman13",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 61,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 74,
+      "int": 52
+    },
+    "implicits": "(10-20)% increased Effect of your Mark Skills",
+    "implicit_mod_types": [
+      [
+        "caster",
+        "curse"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 9,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 68,
+      "PhysicalMax": 113
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Nettle Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 5,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 5,
+      "str": 9,
+      "int": 8
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 11,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 12,
+      "PhysicalMax": 20
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spiny Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman2Endgame",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 67,
+      "str": 86,
+      "int": 65
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 11,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 60,
+      "PhysicalMax": 99
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cinderbark Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman3",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 10,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 10,
+      "str": 15,
+      "int": 11
+    },
+    "implicits": "(50-80)% increased Flammability Magnitude",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.2,
+      "Range": 12,
+      "PhysicalMin": 12,
+      "FireMin": 5,
+      "FireMax": 10,
+      "PhysicalMax": 25
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ashbark Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman3Endgame",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 72,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 72,
+      "str": 94,
+      "int": 67
+    },
+    "implicits": "(50-80)% increased Flammability Magnitude",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.2,
+      "Range": 12,
+      "PhysicalMin": 50,
+      "FireMin": 21,
+      "FireMax": 45,
+      "PhysicalMax": 105
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Familial Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman4",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 16,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 21,
+      "int": 16
+    },
+    "implicits": "Minions deal (30-50)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "minion_damage",
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 20,
+      "PhysicalMax": 34
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fang Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman4Endgame",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 77,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "str": 89,
+      "int": 68
+    },
+    "implicits": "Minions deal (30-50)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "minion_damage",
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 70,
+      "PhysicalMax": 116
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Frenzied Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 22,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 22,
+      "str": 28,
+      "int": 20
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.4,
+      "Range": 12,
+      "PhysicalMin": 23,
+      "PhysicalMax": 38
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fungal Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman5Endgame",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "str": 96,
+      "int": 70
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.4,
+      "Range": 12,
+      "PhysicalMin": 59,
+      "PhysicalMax": 98
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Primal Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman6",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 28,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 28,
+      "str": 34,
+      "int": 25
+    },
+    "implicits": "+(14-18)% to Block chance",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 9,
+      "AttackRateBase": 1.3,
+      "Range": 12,
+      "PhysicalMin": 31,
+      "PhysicalMax": 46
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Howling Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman6Cruel",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 63,
+      "int": 45
+    },
+    "implicits": "+(14-18)% to Block chance",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 9,
+      "AttackRateBase": 1.3,
+      "Range": 12,
+      "PhysicalMin": 52,
+      "PhysicalMax": 78
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Alpha Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman6Endgame",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 75,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 98,
+      "int": 72
+    },
+    "implicits": "+(14-18)% to Block chance",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 9,
+      "AttackRateBase": 1.3,
+      "Range": 12,
+      "PhysicalMin": 63,
+      "PhysicalMax": 94
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rabid Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 34,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 34,
+      "str": 40,
+      "int": 29
+    },
+    "implicits": "+(7-10) to Maximum Rage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 31,
+      "PhysicalMax": 58
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fury Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Cruel",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 59,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 67,
+      "int": 48
+    },
+    "implicits": "+(7-10) to Maximum Rage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 49,
+      "PhysicalMax": 91
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Maji Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman7Endgame",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 79,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 79,
+      "str": 100,
+      "int": 67
+    },
+    "implicits": "+(7-10) to Maximum Rage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 61,
+      "PhysicalMax": 114
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vicious Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 47,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 43,
+      "PhysicalMax": 71
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cruel Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Cruel",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 63,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 63,
+      "str": 72,
+      "int": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 62,
+      "PhysicalMax": 103
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wildwood Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman8Endgame",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 98,
+      "int": 72
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 67,
+      "PhysicalMax": 112
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Voltfang Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman9",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 46,
+      "str": 53,
+      "int": 38
+    },
+    "implicits": "(20-30)% increased Magnitude of Shock you inflict",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "lightning",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.3,
+      "Range": 12,
+      "LightningMin": 6,
+      "LightningMax": 39,
+      "PhysicalMin": 16,
+      "PhysicalMax": 91
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Thunder Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/Talisman9Endgame",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 77,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "str": 102,
+      "int": 72
+    },
+    "implicits": "(20-30)% increased Magnitude of Shock you inflict",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "lightning",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.3,
+      "Range": 12,
+      "LightningMin": 9,
+      "LightningMax": 56,
+      "PhysicalMin": 23,
+      "PhysicalMax": 130
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Changeling Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium1",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 45,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 91,
+      "PhysicalMax": 151
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Nettle Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium2a",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 45,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 11,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 51,
+      "PhysicalMax": 86
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Nettle Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium2b",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 63,
+      "int": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 11,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 68,
+      "PhysicalMax": 114
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Familial Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium4a",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 45,
+      "int": 32
+    },
+    "implicits": "Minions deal (30-50)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "minion_damage",
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 54,
+      "PhysicalMax": 91
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Familial Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium4b",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 63,
+      "int": 45
+    },
+    "implicits": "Minions deal (51-100)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "minion_damage",
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 73,
+      "PhysicalMax": 122
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Vicious Talisman",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Talismans/TalismanVerisium8",
+    "slot": "talisman",
+    "type": "Talisman",
+    "sub_type": "",
+    "item_class": "Talisman",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "runeforged",
+      "talisman",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 74,
+      "int": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 12,
+      "PhysicalMin": 123,
+      "PhysicalMax": 205
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

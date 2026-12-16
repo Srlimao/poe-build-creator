@@ -1,0 +1,1359 @@
+[
+  {
+    "name": "Crude Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow1",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 6,
+      "PhysicalMax": 9,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tribal Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 50,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "karui_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 50,
+      "dex": 89
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 38,
+      "PhysicalMax": 57,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Greatbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 92,
+      "dex": 92
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 40,
+      "PhysicalMax": 82,
+      "CritChanceBase": 6.5,
+      "AttackRateBase": 1.15,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Double Limb Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 58,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 56,
+      "dex": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 42,
+      "PhysicalMax": 63,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Heavy Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow13",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 61,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 114
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 45,
+      "PhysicalMax": 75,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Shortbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 5,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 5,
+      "dex": 12
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 7,
+      "PhysicalMax": 14,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Snakewood Shortbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Cruel",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 29,
+      "PhysicalMax": 54,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ironwood Shortbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow2Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 67,
+      "dex": 134
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 41,
+      "PhysicalMax": 76,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Warden Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 11,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 11,
+      "dex": 23
+    },
+    "implicits": "(25-35)% chance to Chain an additional time",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 12,
+      "PhysicalMax": 20,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Protector Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Cruel",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 48,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 48,
+      "dex": 86
+    },
+    "implicits": "(25-35)% chance to Chain an additional time",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 35,
+      "PhysicalMax": 53,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Guardian Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow3Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 77,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "dex": 163
+    },
+    "implicits": "(25-35)% chance to Chain an additional time",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 53,
+      "PhysicalMax": 88,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Recurve Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow4",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 16,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 15,
+      "PhysicalMax": 31,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.1,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Composite Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 22,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 22,
+      "dex": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 19,
+      "PhysicalMax": 31,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rider Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Cruel",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 51,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 51,
+      "dex": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 36,
+      "PhysicalMax": 61,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cavalry Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow5Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 72,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 72,
+      "dex": 149
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 49,
+      "PhysicalMax": 82,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dualstring Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 28,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 28,
+      "dex": 52
+    },
+    "implicits": "+50% Surpassing chance to fire an additional Arrow",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 19,
+      "PhysicalMax": 35,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Twin Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Cruel",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 96
+    },
+    "implicits": "+50% Surpassing chance to fire an additional Arrow",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 32,
+      "PhysicalMax": 60,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gemini Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow6Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "dex": 163
+    },
+    "implicits": "+50% Surpassing chance to fire an additional Arrow",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 39,
+      "PhysicalMax": 72,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cultist Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 33,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "ChaosMin": 7,
+      "PhysicalMin": 22,
+      "PhysicalMax": 36,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120,
+      "ChaosMax": 19
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Adherent Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Cruel",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 59,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 104
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "ChaosMin": 14,
+      "PhysicalMin": 35,
+      "PhysicalMax": 59,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120,
+      "ChaosMax": 32
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fanatic Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow7Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 79,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 79,
+      "dex": 163
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "ChaosMin": 28,
+      "PhysicalMin": 47,
+      "PhysicalMax": 79,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120,
+      "ChaosMax": 64
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Zealot Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 39,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 39,
+      "dex": 70
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 31,
+      "PhysicalMax": 47,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Militant Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Cruel",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 62,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 62,
+      "dex": 109
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 46,
+      "PhysicalMax": 69,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Warmonger Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow8Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 77,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "dex": 163
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 56,
+      "PhysicalMax": 84,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Artillery Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "karui_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 80
+    },
+    "implicits": "50% reduced Projectile Range",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 39,
+      "PhysicalMax": 72,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.1,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Obliterator Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow9Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "karui_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "dex": 163
+    },
+    "implicits": "50% reduced Projectile Range",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 62,
+      "PhysicalMax": 115,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.1,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Heartwood Shortbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowUnique1",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 67,
+      "dex": 134
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 41,
+      "PhysicalMax": 76,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Crude Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium1",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 97
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "ChaosMin": 42,
+      "ChaosMax": 62,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Shortbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium2a",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 68
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 30,
+      "PhysicalMax": 56,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Shortbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium2b",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 97
+    },
+    "implicits": "Projectiles have 50% chance for an additional Projectile when Forking",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 44,
+      "PhysicalMax": 81,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Warden Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium3",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 72
+    },
+    "implicits": "(25-35)% chance to Chain an additional time",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 38,
+      "PhysicalMax": 63,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Recurve Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium4",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 72
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 41,
+      "PhysicalMax": 84,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.1,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Composite Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium5",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 97
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 53,
+      "PhysicalMax": 88,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Dualstring Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium6",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 97
+    },
+    "implicits": "+50% Surpassing chance to fire an additional Arrow",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 45,
+      "PhysicalMax": 83,
+      "CritChanceBase": 6.5,
+      "AttackRateBase": 1.15,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Zealot Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBowVerisium8",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 97
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "ChaosMin": 7,
+      "PhysicalMin": 44,
+      "PhysicalMax": 67,
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.2,
+      "Range": 120,
+      "ChaosMax": 19
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

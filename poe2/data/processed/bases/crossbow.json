@@ -1,0 +1,1386 @@
+[
+  {
+    "name": "Makeshift Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 7,
+      "PhysicalMax": 12,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Piercing Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 50,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "karui_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 50,
+      "str": 49,
+      "dex": 49
+    },
+    "implicits": "(20-30)% chance to Pierce an Enemy",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 21,
+      "PhysicalMax": 84,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 120,
+      "ReloadTimeBase": 0.85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elegant Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow10Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "karui_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "str": 89,
+      "dex": 89
+    },
+    "implicits": "(20-30)% chance to Pierce an Enemy",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 31,
+      "PhysicalMax": 123,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 120,
+      "ReloadTimeBase": 0.85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cumbrous Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow11",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 51,
+      "dex": 51
+    },
+    "implicits": "+1 to maximum number of Summoned Ballista Totems",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 19,
+      "PhysicalMax": 76,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.9
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dedalian Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow12",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 57,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 56,
+      "str": 55,
+      "dex": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 25,
+      "PhysicalMax": 99,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.55,
+      "Range": 120,
+      "ReloadTimeBase": 0.85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Esoteric Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 61,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 63,
+      "dex": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 28,
+      "PhysicalMax": 113,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Trarthan Cannon",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow14Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "cannon",
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 114,
+      "dex": 63
+    },
+    "implicits": "Cannot load or fire Ammunition",
+    "implicit_mod_types": [
+      [
+        "skill"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 58,
+      "PhysicalMax": 134,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tense Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 5,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "dex": 8,
+      "str": 8
+    },
+    "implicits": "(20-30)% increased Bolt Speed",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 8,
+      "PhysicalMax": 15,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Taut Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Cruel",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 45,
+      "dex": 45
+    },
+    "implicits": "(20-30)% increased Bolt Speed",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 20,
+      "PhysicalMax": 79,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Flexed Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow2Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "str": 89,
+      "dex": 89
+    },
+    "implicits": "(20-30)% increased Bolt Speed",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 32,
+      "PhysicalMax": 127,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sturdy Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 10,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 10,
+      "str": 13,
+      "dex": 13
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 11,
+      "PhysicalMax": 26,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 120,
+      "ReloadTimeBase": 0.75
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Robust Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Cruel",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 48,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 48,
+      "str": 48,
+      "dex": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 22,
+      "PhysicalMax": 89,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 120,
+      "ReloadTimeBase": 0.75
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stout Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow3Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 67,
+      "str": 74,
+      "dex": 74
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 30,
+      "PhysicalMax": 119,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 120,
+      "ReloadTimeBase": 0.75
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Varnished Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 16,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 19,
+      "dex": 19
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 12,
+      "PhysicalMax": 36,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Painted Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Cruel",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 51,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 50,
+      "dex": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 23,
+      "PhysicalMax": 92,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Engraved Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow4Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 72,
+      "str": 82,
+      "dex": 82
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 31,
+      "PhysicalMax": 124,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dyad Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 20,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 20,
+      "str": 22,
+      "dex": 22
+    },
+    "implicits": "Loads an additional bolt",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 9,
+      "PhysicalMax": 37,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 1.1
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Twin Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Cruel",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 53,
+      "dex": 53
+    },
+    "implicits": "Loads an additional bolt",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 20,
+      "PhysicalMax": 82,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 1.1
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gemini Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow5Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "str": 89,
+      "dex": 89
+    },
+    "implicits": "Loads an additional bolt",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 28,
+      "PhysicalMax": 112,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 1.1
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Alloy Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 26,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 26,
+      "str": 28,
+      "dex": 28
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 12,
+      "PhysicalMax": 50,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.7,
+      "Range": 120,
+      "ReloadTimeBase": 0.7
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bombard Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 33,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 34,
+      "dex": 34
+    },
+    "implicits": "Grenade Skills Fire an additional Projectile",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 14,
+      "PhysicalMax": 56,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 120,
+      "ReloadTimeBase": 0.75
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cannonade Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Cruel",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 59,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 58,
+      "dex": 58
+    },
+    "implicits": "Grenade Skills Fire an additional Projectile",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 23,
+      "PhysicalMax": 90,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 120,
+      "ReloadTimeBase": 0.75
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Siege Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 79,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 79,
+      "str": 89,
+      "dex": 89
+    },
+    "implicits": "Grenade Skills Fire an additional Projectile",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 29,
+      "PhysicalMax": 115,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 120,
+      "ReloadTimeBase": 0.75
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Construct Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 39,
+      "dex": 39
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 18,
+      "PhysicalMax": 72,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bleak Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Cruel",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 62,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 62,
+      "str": 60,
+      "dex": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 27,
+      "PhysicalMax": 109,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Desolate Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow8Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 75,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "str": 89,
+      "dex": 89
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 33,
+      "PhysicalMax": 132,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Blackfire Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "karui_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 45,
+      "dex": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 20,
+      "PhysicalMax": 80,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Makeshift Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium1",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 39,
+      "dex": 39
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "ReloadTimeBase": 0.8,
+      "PhysicalMin": 41,
+      "ColdMax": 63,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ColdMin": 33,
+      "PhysicalMax": 77
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Tense Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2a",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 39,
+      "dex": 39
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 44,
+      "PhysicalMax": 83,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Tense Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium2b",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 54,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 62,
+      "PhysicalMax": 115,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.6
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sturdy Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium3",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 39,
+      "dex": 39
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "ReloadTimeBase": 0.85,
+      "PhysicalMin": 4,
+      "LightningMax": 67,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "LightningMin": 26,
+      "PhysicalMax": 41
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Dyad Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5a",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 40,
+      "dex": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 32,
+      "PhysicalMax": 127,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 1.1
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Dyad Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium5b",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 63,
+      "dex": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 43,
+      "PhysicalMax": 171,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6,
+      "Range": 120,
+      "ReloadTimeBase": 0.75
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bombard Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowVerisium7",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "sub_type": "",
+    "item_class": "Crossbow",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 54,
+      "dex": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 21,
+      "PhysicalMax": 85,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 120,
+      "ReloadTimeBase": 0.75
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

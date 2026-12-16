@@ -1,0 +1,2958 @@
+[
+  {
+    "id": "TinctureToxicityRate1",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Sustained",
+    "text": "(15-17)% reduced Mana Burn rate",
+    "lines": [
+      "(15-17)% reduced Mana Burn rate"
+    ],
+    "level": 1,
+    "mod_group": "TinctureToxicityRate",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureToxicityRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureDamageAgainstLowLife5",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Assassination",
+    "text": "(72-79)% increased Melee Weapon Damage against Enemies that are on Low Life",
+    "lines": [
+      "(72-79)% increased Melee Weapon Damage against Enemies that are on Low Life"
+    ],
+    "level": 80,
+    "mod_group": "WeaponDamageVsLowLifeEnemies",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "WeaponDamageVsLowLifeEnemies"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureToxicityRate2",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Tenacious",
+    "text": "(18-20)% reduced Mana Burn rate",
+    "lines": [
+      "(18-20)% reduced Mana Burn rate"
+    ],
+    "level": 30,
+    "mod_group": "TinctureToxicityRate",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureToxicityRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureLifeGainedFromEnemyDeath1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Success",
+    "text": "Gain (11-15) Life per Enemy Killed with Melee Weapons",
+    "lines": [
+      "Gain (11-15) Life per Enemy Killed with Melee Weapons"
+    ],
+    "level": 1,
+    "mod_group": "TinctureLifeGainedFromEnemyDeath",
+    "mod_tags": [
+      "resource",
+      "life",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "LifeGainedFromEnemyDeath"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureToxicityRate3",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Persistent",
+    "text": "(21-23)% reduced Mana Burn rate",
+    "lines": [
+      "(21-23)% reduced Mana Burn rate"
+    ],
+    "level": 58,
+    "mod_group": "TinctureToxicityRate",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureToxicityRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureLifeGainedFromEnemyDeath2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Victory",
+    "text": "Gain (16-20) Life per Enemy Killed with Melee Weapons",
+    "lines": [
+      "Gain (16-20) Life per Enemy Killed with Melee Weapons"
+    ],
+    "level": 35,
+    "mod_group": "TinctureLifeGainedFromEnemyDeath",
+    "mod_tags": [
+      "resource",
+      "life",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "LifeGainedFromEnemyDeath"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureToxicityRate4",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Persevering",
+    "text": "(24-26)% reduced Mana Burn rate",
+    "lines": [
+      "(24-26)% reduced Mana Burn rate"
+    ],
+    "level": 80,
+    "mod_group": "TinctureToxicityRate",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureToxicityRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureLifeGainedFromEnemyDeath3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Triumph",
+    "text": "Gain (21-25) Life per Enemy Killed with Melee Weapons",
+    "lines": [
+      "Gain (21-25) Life per Enemy Killed with Melee Weapons"
+    ],
+    "level": 62,
+    "mod_group": "TinctureLifeGainedFromEnemyDeath",
+    "mod_tags": [
+      "resource",
+      "life",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "LifeGainedFromEnemyDeath"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureCooldownRecovery1",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Lucid",
+    "text": "(13-17)% increased Cooldown Recovery Rate",
+    "lines": [
+      "(13-17)% increased Cooldown Recovery Rate"
+    ],
+    "level": 1,
+    "mod_group": "TinctureCooldownRecovery",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureCooldownRecovery"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureLifeGainedFromEnemyDeath4",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Conquest",
+    "text": "Gain (26-30) Life per Enemy Killed with Melee Weapons",
+    "lines": [
+      "Gain (26-30) Life per Enemy Killed with Melee Weapons"
+    ],
+    "level": 80,
+    "mod_group": "TinctureLifeGainedFromEnemyDeath",
+    "mod_tags": [
+      "resource",
+      "life",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "LifeGainedFromEnemyDeath"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureCooldownRecovery2",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Perceptive",
+    "text": "(18-22)% increased Cooldown Recovery Rate",
+    "lines": [
+      "(18-22)% increased Cooldown Recovery Rate"
+    ],
+    "level": 30,
+    "mod_group": "TinctureCooldownRecovery",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureCooldownRecovery"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureManaGainedFromEnemyDeath1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Absorption",
+    "text": "Gain (2-3) Mana per Enemy Killed with Melee Weapons",
+    "lines": [
+      "Gain (2-3) Mana per Enemy Killed with Melee Weapons"
+    ],
+    "level": 38,
+    "mod_group": "ManaGainedOnWeaponKill",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ManaGainedOnWeaponKill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureCooldownRecovery3",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Insightful",
+    "text": "(23-27)% increased Cooldown Recovery Rate",
+    "lines": [
+      "(23-27)% increased Cooldown Recovery Rate"
+    ],
+    "level": 58,
+    "mod_group": "TinctureCooldownRecovery",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureCooldownRecovery"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureManaGainedFromEnemyDeath2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Osmosis",
+    "text": "Gain (4-5) Mana per Enemy Killed with Melee Weapons",
+    "lines": [
+      "Gain (4-5) Mana per Enemy Killed with Melee Weapons"
+    ],
+    "level": 50,
+    "mod_group": "ManaGainedOnWeaponKill",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ManaGainedOnWeaponKill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureCooldownRecovery4",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Astute",
+    "text": "(28-32)% increased Cooldown Recovery Rate",
+    "lines": [
+      "(28-32)% increased Cooldown Recovery Rate"
+    ],
+    "level": 82,
+    "mod_group": "TinctureCooldownRecovery",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureCooldownRecovery"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureManaGainedFromEnemyDeath3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Consumption",
+    "text": "Gain (6-8) Mana per Enemy Killed with Melee Weapons",
+    "lines": [
+      "Gain (6-8) Mana per Enemy Killed with Melee Weapons"
+    ],
+    "level": 68,
+    "mod_group": "ManaGainedOnWeaponKill",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ManaGainedOnWeaponKill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureEffectFasterToxicity1",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Potent",
+    "text": "35% increased effect | (47-51)% increased Mana Burn rate",
+    "lines": [
+      "35% increased effect",
+      "(47-51)% increased Mana Burn rate"
+    ],
+    "level": 1,
+    "mod_group": "TinctureEffectFasterToxicity",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureManaGainedFromEnemyDeath4",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Assimilation",
+    "text": "Gain (9-11) Mana per Enemy Killed with Melee Weapons",
+    "lines": [
+      "Gain (9-11) Mana per Enemy Killed with Melee Weapons"
+    ],
+    "level": 82,
+    "mod_group": "ManaGainedOnWeaponKill",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ManaGainedOnWeaponKill"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 1000
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureEffectFasterToxicity2",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Concentrated",
+    "text": "35% increased effect | (42-46)% increased Mana Burn rate",
+    "lines": [
+      "35% increased effect",
+      "(42-46)% increased Mana Burn rate"
+    ],
+    "level": 49,
+    "mod_group": "TinctureEffectFasterToxicity",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureEffectFasterToxicity3",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Enriched",
+    "text": "35% increased effect | (37-41)% increased Mana Burn rate",
+    "lines": [
+      "35% increased effect",
+      "(37-41)% increased Mana Burn rate"
+    ],
+    "level": 84,
+    "mod_group": "TinctureEffectFasterToxicity",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureLifeGainPerTarget2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Restoration",
+    "text": "Gain (3-4) Life per Enemy Hit with Melee Weapons",
+    "lines": [
+      "Gain (3-4) Life per Enemy Hit with Melee Weapons"
+    ],
+    "level": 50,
+    "mod_group": "TinctureLifeGainPerTarget",
+    "mod_tags": [
+      "resource",
+      "life",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "LifeGainPerTarget"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureEffectSlowerToxicity1",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Thin",
+    "text": "(31-35)% reduced effect | 50% reduced Mana Burn rate",
+    "lines": [
+      "(31-35)% reduced effect",
+      "50% reduced Mana Burn rate"
+    ],
+    "level": 1,
+    "mod_group": "TinctureEffectSlowerToxicity",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureLifeGainPerTarget3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Regrowth",
+    "text": "Gain (5-7) Life per Enemy Hit with Melee Weapons",
+    "lines": [
+      "Gain (5-7) Life per Enemy Hit with Melee Weapons"
+    ],
+    "level": 77,
+    "mod_group": "TinctureLifeGainPerTarget",
+    "mod_tags": [
+      "resource",
+      "life",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "LifeGainPerTarget"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureManaGainPerTarget1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Enveloping",
+    "text": "Gain 1 Mana per Enemy Hit with Melee Weapons",
+    "lines": [
+      "Gain 1 Mana per Enemy Hit with Melee Weapons"
+    ],
+    "level": 45,
+    "mod_group": "TinctureManaGainPerTarget",
+    "mod_tags": [
+      "resource",
+      "mana",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ManaGainPerTarget"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "mana",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureEffectSlowerToxicity3",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Measured",
+    "text": "(21-25)% reduced effect | 50% reduced Mana Burn rate",
+    "lines": [
+      "(21-25)% reduced effect",
+      "50% reduced Mana Burn rate"
+    ],
+    "level": 84,
+    "mod_group": "TinctureEffectSlowerToxicity",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureManaGainPerTarget2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Siphoning",
+    "text": "Gain 2 Mana per Enemy Hit with Melee Weapons",
+    "lines": [
+      "Gain 2 Mana per Enemy Hit with Melee Weapons"
+    ],
+    "level": 68,
+    "mod_group": "TinctureManaGainPerTarget",
+    "mod_tags": [
+      "resource",
+      "mana",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ManaGainPerTarget"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "mana",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureIncreasedAilmentDuration1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of the Wild",
+    "text": "(25-35)% increased Duration of Elemental Ailments from Melee Weapon Attacks",
+    "lines": [
+      "(25-35)% increased Duration of Elemental Ailments from Melee Weapon Attacks"
+    ],
+    "level": 1,
+    "mod_group": "TinctureIncreasedAilmentDuration",
+    "mod_tags": [
+      "elemental",
+      "attack",
+      "ailment"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 700
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "IncreasedAilmentDuration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 700
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "attack",
+      "ailment"
+    ]
+  },
+  {
+    "id": "TinctureManaGainPerTarget3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Devouring",
+    "text": "Gain 3 Mana per Enemy Hit with Melee Weapons",
+    "lines": [
+      "Gain 3 Mana per Enemy Hit with Melee Weapons"
+    ],
+    "level": 84,
+    "mod_group": "TinctureManaGainPerTarget",
+    "mod_tags": [
+      "resource",
+      "mana",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ManaGainPerTarget"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "mana",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureFlaskChargeIncrease1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Restocking",
+    "text": "(11-15)% increased Flask Charges gained from Kills with Melee Weapons",
+    "lines": [
+      "(11-15)% increased Flask Charges gained from Kills with Melee Weapons"
+    ],
+    "level": 1,
+    "mod_group": "FlaskChargesFromWeaponKills",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "FlaskChargesFromWeaponKills"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureIncreasedAilmentDuration3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of the Savage",
+    "text": "(46-55)% increased Duration of Elemental Ailments from Melee Weapon Attacks",
+    "lines": [
+      "(46-55)% increased Duration of Elemental Ailments from Melee Weapon Attacks"
+    ],
+    "level": 60,
+    "mod_group": "TinctureIncreasedAilmentDuration",
+    "mod_tags": [
+      "elemental",
+      "attack",
+      "ailment"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 700
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "IncreasedAilmentDuration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 700
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "attack",
+      "ailment"
+    ]
+  },
+  {
+    "id": "TinctureFlaskChargeIncrease2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Replenishing",
+    "text": "(16-20)% increased Flask Charges gained from Kills with Melee Weapons",
+    "lines": [
+      "(16-20)% increased Flask Charges gained from Kills with Melee Weapons"
+    ],
+    "level": 40,
+    "mod_group": "FlaskChargesFromWeaponKills",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "FlaskChargesFromWeaponKills"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureIncreasedAilmentDuration4",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of the Beast",
+    "text": "(56-65)% increased Duration of Elemental Ailments from Melee Weapon Attacks",
+    "lines": [
+      "(56-65)% increased Duration of Elemental Ailments from Melee Weapon Attacks"
+    ],
+    "level": 82,
+    "mod_group": "TinctureIncreasedAilmentDuration",
+    "mod_tags": [
+      "elemental",
+      "attack",
+      "ailment"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 700
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "IncreasedAilmentDuration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 700
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "attack",
+      "ailment"
+    ]
+  },
+  {
+    "id": "TinctureFlaskChargeIncrease3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Pouring",
+    "text": "(21-25)% increased Flask Charges gained from Kills with Melee Weapons",
+    "lines": [
+      "(21-25)% increased Flask Charges gained from Kills with Melee Weapons"
+    ],
+    "level": 72,
+    "mod_group": "FlaskChargesFromWeaponKills",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "FlaskChargesFromWeaponKills"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureDamageOverTimeMultiplier1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Acrimony",
+    "text": "+(9-13)% to Damage over Time Multiplier with Melee Weapon Attacks",
+    "lines": [
+      "+(9-13)% to Damage over Time Multiplier with Melee Weapon Attacks"
+    ],
+    "level": 1,
+    "mod_group": "TinctureDamageOverTimeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "DamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureFlaskChargeIncrease4",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Overflowing",
+    "text": "(26-30)% increased Flask Charges gained from Kills with Melee Weapons",
+    "lines": [
+      "(26-30)% increased Flask Charges gained from Kills with Melee Weapons"
+    ],
+    "level": 85,
+    "mod_group": "FlaskChargesFromWeaponKills",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "FlaskChargesFromWeaponKills"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureIgnorePhysDR1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Battering",
+    "text": "Melee Weapon Hits have (30-39)% chance to ignore Enemy Physical Damage Reduction",
+    "lines": [
+      "Melee Weapon Hits have (30-39)% chance to ignore Enemy Physical Damage Reduction"
+    ],
+    "level": 40,
+    "mod_group": "TinctureIgnorePhysDR",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ArmourPenetration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureDamageOverTimeMultiplier3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Liquefaction",
+    "text": "+(19-23)% to Damage over Time Multiplier with Melee Weapon Attacks",
+    "lines": [
+      "+(19-23)% to Damage over Time Multiplier with Melee Weapon Attacks"
+    ],
+    "level": 58,
+    "mod_group": "TinctureDamageOverTimeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "DamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureIgnorePhysDR2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Crushing",
+    "text": "Melee Weapon Hits have (40-49)% chance to ignore Enemy Physical Damage Reduction",
+    "lines": [
+      "Melee Weapon Hits have (40-49)% chance to ignore Enemy Physical Damage Reduction"
+    ],
+    "level": 62,
+    "mod_group": "TinctureIgnorePhysDR",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ArmourPenetration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureDamageOverTimeMultiplier4",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Melting",
+    "text": "+(24-28)% to Damage over Time Multiplier with Melee Weapon Attacks",
+    "lines": [
+      "+(24-28)% to Damage over Time Multiplier with Melee Weapon Attacks"
+    ],
+    "level": 70,
+    "mod_group": "TinctureDamageOverTimeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "DamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureIgnorePhysDR3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Overwhelming",
+    "text": "Melee Weapon Hits have (50-60)% chance to ignore Enemy Physical Damage Reduction",
+    "lines": [
+      "Melee Weapon Hits have (50-60)% chance to ignore Enemy Physical Damage Reduction"
+    ],
+    "level": 80,
+    "mod_group": "TinctureIgnorePhysDR",
+    "mod_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ArmourPenetration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "physical_damage",
+      "damage",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureDamageOverTimeMultiplier5",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Dissolution",
+    "text": "+(29-33)% to Damage over Time Multiplier with Melee Weapon Attacks",
+    "lines": [
+      "+(29-33)% to Damage over Time Multiplier with Melee Weapon Attacks"
+    ],
+    "level": 84,
+    "mod_group": "TinctureDamageOverTimeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "DamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureElementalPenetration1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Catalysing",
+    "text": "Melee Weapon Damage Penetrates (5-7)% Elemental Resistances",
+    "lines": [
+      "Melee Weapon Damage Penetrates (5-7)% Elemental Resistances"
+    ],
+    "level": 1,
+    "mod_group": "TinctureElementalPenetration",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ElementalPenetration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureElementalPenetration2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Infusing",
+    "text": "Melee Weapon Damage Penetrates (8-10)% Elemental Resistances",
+    "lines": [
+      "Melee Weapon Damage Penetrates (8-10)% Elemental Resistances"
+    ],
+    "level": 32,
+    "mod_group": "TinctureElementalPenetration",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ElementalPenetration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureElementalPenetration3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Empowering",
+    "text": "Melee Weapon Damage Penetrates (11-13)% Elemental Resistances",
+    "lines": [
+      "Melee Weapon Damage Penetrates (11-13)% Elemental Resistances"
+    ],
+    "level": 60,
+    "mod_group": "TinctureElementalPenetration",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ElementalPenetration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureElementalPenetration4",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of the Unleashed",
+    "text": "Melee Weapon Damage Penetrates (14-16)% Elemental Resistances",
+    "lines": [
+      "Melee Weapon Damage Penetrates (14-16)% Elemental Resistances"
+    ],
+    "level": 73,
+    "mod_group": "TinctureElementalPenetration",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ElementalPenetration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureElementalPenetration5",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Overpowering",
+    "text": "Melee Weapon Damage Penetrates (17-19)% Elemental Resistances",
+    "lines": [
+      "Melee Weapon Damage Penetrates (17-19)% Elemental Resistances"
+    ],
+    "level": 85,
+    "mod_group": "TinctureElementalPenetration",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "ElementalPenetration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureCriticalStrikeMultiplier1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Ire",
+    "text": "+(9-13)% to Melee Weapon Critical Strike Multiplier",
+    "lines": [
+      "+(9-13)% to Melee Weapon Critical Strike Multiplier"
+    ],
+    "level": 1,
+    "mod_group": "TinctureCriticalStrikeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "TinctureCriticalStrikeMultiplier2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Anger",
+    "text": "+(14-18)% to Melee Weapon Critical Strike Multiplier",
+    "lines": [
+      "+(14-18)% to Melee Weapon Critical Strike Multiplier"
+    ],
+    "level": 32,
+    "mod_group": "TinctureCriticalStrikeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "TinctureCriticalStrikeMultiplier3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Rage",
+    "text": "+(19-23)% to Melee Weapon Critical Strike Multiplier",
+    "lines": [
+      "+(19-23)% to Melee Weapon Critical Strike Multiplier"
+    ],
+    "level": 60,
+    "mod_group": "TinctureCriticalStrikeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "TinctureCriticalStrikeMultiplier4",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Fury",
+    "text": "+(24-28)% to Melee Weapon Critical Strike Multiplier",
+    "lines": [
+      "+(24-28)% to Melee Weapon Critical Strike Multiplier"
+    ],
+    "level": 73,
+    "mod_group": "TinctureCriticalStrikeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "TinctureCriticalStrikeMultiplier5",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Ferocity",
+    "text": "+(29-33)% to Melee Weapon Critical Strike Multiplier",
+    "lines": [
+      "+(29-33)% to Melee Weapon Critical Strike Multiplier"
+    ],
+    "level": 85,
+    "mod_group": "TinctureCriticalStrikeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "CriticalStrikeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack",
+      "critical"
+    ]
+  },
+  {
+    "id": "TinctureIncreasedAttackSpeed1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Skill",
+    "text": "(15-19)% increased Melee Weapon Attack Speed",
+    "lines": [
+      "(15-19)% increased Melee Weapon Attack Speed"
+    ],
+    "level": 1,
+    "mod_group": "TinctureIncreasedAttackSpeed",
+    "mod_tags": [
+      "attack",
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "IncreasedAttackSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "speed"
+    ]
+  },
+  {
+    "id": "TinctureIncreasedAttackSpeed2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Ease",
+    "text": "(20-24)% increased Melee Weapon Attack Speed",
+    "lines": [
+      "(20-24)% increased Melee Weapon Attack Speed"
+    ],
+    "level": 65,
+    "mod_group": "TinctureIncreasedAttackSpeed",
+    "mod_tags": [
+      "attack",
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "IncreasedAttackSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "speed"
+    ]
+  },
+  {
+    "id": "TinctureEffect1",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Herbal",
+    "text": "(11-13)% increased effect",
+    "lines": [
+      "(11-13)% increased effect"
+    ],
+    "level": 1,
+    "mod_group": "TinctureEffect",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureDamageOverTimeMultiplier2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Dispersion",
+    "text": "+(14-18)% to Damage over Time Multiplier with Melee Weapon Attacks",
+    "lines": [
+      "+(14-18)% to Damage over Time Multiplier with Melee Weapon Attacks"
+    ],
+    "level": 34,
+    "mod_group": "TinctureDamageOverTimeMultiplier",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "DamageOverTimeMultiplier"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureDamageAgainstLowLife1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Execution",
+    "text": "(40-47)% increased Melee Weapon Damage against Enemies that are on Low Life",
+    "lines": [
+      "(40-47)% increased Melee Weapon Damage against Enemies that are on Low Life"
+    ],
+    "level": 1,
+    "mod_group": "WeaponDamageVsLowLifeEnemies",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "WeaponDamageVsLowLifeEnemies"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureIncreasedAilmentDuration2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of the Untamed",
+    "text": "(36-45)% increased Duration of Elemental Ailments from Melee Weapon Attacks",
+    "lines": [
+      "(36-45)% increased Duration of Elemental Ailments from Melee Weapon Attacks"
+    ],
+    "level": 42,
+    "mod_group": "TinctureIncreasedAilmentDuration",
+    "mod_tags": [
+      "elemental",
+      "attack",
+      "ailment"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 700
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "IncreasedAilmentDuration"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 700
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental",
+      "attack",
+      "ailment"
+    ]
+  },
+  {
+    "id": "TinctureEffect2",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Natural",
+    "text": "(14-16)% increased effect",
+    "lines": [
+      "(14-16)% increased effect"
+    ],
+    "level": 35,
+    "mod_group": "TinctureEffect",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureLifeGainPerTarget1",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Rejuvenation",
+    "text": "Gain (2-3) Life per Enemy Hit with Melee Weapons",
+    "lines": [
+      "Gain (2-3) Life per Enemy Hit with Melee Weapons"
+    ],
+    "level": 1,
+    "mod_group": "TinctureLifeGainPerTarget",
+    "mod_tags": [
+      "resource",
+      "life",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "LifeGainPerTarget"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 500
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureDamageAgainstLowLife2",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Elimination",
+    "text": "(48-55)% increased Melee Weapon Damage against Enemies that are on Low Life",
+    "lines": [
+      "(48-55)% increased Melee Weapon Damage against Enemies that are on Low Life"
+    ],
+    "level": 28,
+    "mod_group": "WeaponDamageVsLowLifeEnemies",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "WeaponDamageVsLowLifeEnemies"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureEffect3",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Medicinal",
+    "text": "(17-19)% increased effect",
+    "lines": [
+      "(17-19)% increased effect"
+    ],
+    "level": 64,
+    "mod_group": "TinctureEffect",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureIncreasedAttackSpeed3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Mastery",
+    "text": "(25-29)% increased Melee Weapon Attack Speed",
+    "lines": [
+      "(25-29)% increased Melee Weapon Attack Speed"
+    ],
+    "level": 85,
+    "mod_group": "TinctureIncreasedAttackSpeed",
+    "mod_tags": [
+      "attack",
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "IncreasedAttackSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 800
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "speed"
+    ]
+  },
+  {
+    "id": "TinctureDamageAgainstLowLife3",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Termination",
+    "text": "(56-63)% increased Melee Weapon Damage against Enemies that are on Low Life",
+    "lines": [
+      "(56-63)% increased Melee Weapon Damage against Enemies that are on Low Life"
+    ],
+    "level": 47,
+    "mod_group": "WeaponDamageVsLowLifeEnemies",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "WeaponDamageVsLowLifeEnemies"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  },
+  {
+    "id": "TinctureEffect4",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Horticultural",
+    "text": "(20-22)% increased effect",
+    "lines": [
+      "(20-22)% increased effect"
+    ],
+    "level": 85,
+    "mod_group": "TinctureEffect",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureEffectSlowerToxicity2",
+    "pool": "tincture",
+    "generation_type": "prefix",
+    "affix": "Diluted",
+    "text": "(26-30)% reduced effect | 50% reduced Mana Burn rate",
+    "lines": [
+      "(26-30)% reduced effect",
+      "50% reduced Mana Burn rate"
+    ],
+    "level": 49,
+    "mod_group": "TinctureEffectSlowerToxicity",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "TinctureEffect"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 400
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "TinctureDamageAgainstLowLife4",
+    "pool": "tincture",
+    "generation_type": "suffix",
+    "affix": "of Extermination",
+    "text": "(64-71)% increased Melee Weapon Damage against Enemies that are on Low Life",
+    "lines": [
+      "(64-71)% increased Melee Weapon Damage against Enemies that are on Low Life"
+    ],
+    "level": 65,
+    "mod_group": "WeaponDamageVsLowLifeEnemies",
+    "mod_tags": [
+      "damage",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "tincture",
+    "groups": [
+      "WeaponDamageVsLowLifeEnemies"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "tincture",
+        "weight": 600
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage",
+      "attack"
+    ]
+  }
+]

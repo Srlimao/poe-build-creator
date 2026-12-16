@@ -1,0 +1,119 @@
+{
+  "name": "Tactician Passive Aurabot 1.0 (Accessibility / Zero-Button)",
+  "class": "Mercenary",
+  "ascendancy": "Tactician",
+  "level": 88,
+  "tree_version": "1_0",
+  "nodes": [
+    "50986", "59779", "42350", "61438", "28510", "45969", "25374",
+    "53589", "48670", "51299", "35265", "17294", "19330", "27501", "34340",
+    "31903", "38876", "61490", "10305", "45586", "14761",
+    "16168", "54232", "7721", "18629", "64327",
+    "44659", "36629", "16725", "27373", "53405", "17468", "22616", "14654", "52807", "61836", "65243",
+    "22928", "38323", "6015", "35426", "8406", "48305", "6898", "17517", "17655", "64299",
+    "36252", "29162", "15044", "54892", "44371", "30151", "32637", "42845", "10371"
+  ],
+  "tree_specs": [
+    {
+      "title": "1. Act 1-2 (Lv 18) - Block, Regen & A Solid Plan",
+      "nodes": [
+        "50986", "59779", "42350", "61438", "28510", "45969", "25374",
+        "16168", "54232", "7721", "18629", "64327",
+        "36252", "29162", "15044"
+      ]
+    },
+    {
+      "title": "2. Act 3 (Lv 38) - Mass Rejuvenation & Warlord Leader",
+      "nodes": [
+        "50986", "59779", "42350", "61438", "28510", "45969", "25374",
+        "16168", "54232", "7721", "18629", "64327",
+        "53589", "48670", "51299", "35265", "17294", "19330", "27501", "34340",
+        "31903", "38876", "61490", "10305", "45586", "14761",
+        "36252", "29162", "15044", "54892", "44371"
+      ]
+    },
+    {
+      "title": "3. Act 4-6 (Lv 64) - Enveloping Presence & Stay Light",
+      "nodes": [
+        "50986", "59779", "42350", "61438", "28510", "45969", "25374",
+        "16168", "54232", "7721", "18629", "64327",
+        "53589", "48670", "51299", "35265", "17294", "19330", "27501", "34340",
+        "31903", "38876", "61490", "10305", "45586", "14761",
+        "44659", "36629", "16725", "27373", "53405", "17468", "22616", "14654", "52807", "61836", "65243",
+        "36252", "29162", "15044", "54892", "44371", "30151", "32637"
+      ]
+    },
+    {
+      "title": "4. Endgame (Lv 88) - Full Aura & Bolstering Presence",
+      "active": true,
+      "nodes": [
+        "50986", "59779", "42350", "61438", "28510", "45969", "25374",
+        "53589", "48670", "51299", "35265", "17294", "19330", "27501", "34340",
+        "31903", "38876", "61490", "10305", "45586", "14761",
+        "16168", "54232", "7721", "18629", "64327",
+        "44659", "36629", "16725", "27373", "53405", "17468", "22616", "14654", "52807", "61836", "65243",
+        "22928", "38323", "6015", "35426", "8406", "48305", "6898", "17517", "17655", "64299",
+        "36252", "29162", "15044", "54892", "44371", "30151", "32637", "42845", "10371"
+      ]
+    }
+  ],
+  "main_socket_group": 1,
+  "skills": [
+    {
+      "label": "Blasphemy (Temporal Chains)",
+      "enabled": true,
+      "gems": [
+        { "name": "Blasphemy", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Temporal Chains", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Vitality II", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Overwhelming Presence",
+      "enabled": true,
+      "gems": [
+        { "name": "Overwhelming Presence", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Warm Blooded", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Time of Need (Auto Heal & Cleanse)",
+      "enabled": true,
+      "gems": [
+        { "name": "Time of Need", "level": 20, "quality": 20, "enabled": true }
+      ]
+    },
+    {
+      "label": "Arctic Armour",
+      "enabled": true,
+      "gems": [
+        { "name": "Arctic Armour", "level": 20, "quality": 20, "enabled": true }
+      ]
+    },
+    {
+      "label": "Withering Presence",
+      "enabled": true,
+      "gems": [
+        { "name": "Withering Presence", "level": 20, "quality": 20, "enabled": true }
+      ]
+    }
+  ],
+  "items": {
+    "Weapon 1": "Rarity: RARE\nLeague-Start Aura Sceptre\nStoic Sceptre\nImplicits: 1\nGrants Skill: Level 20 Discipline\n58% increased Spirit\nAllies in your Presence deal 98% increased Damage\nAllies in your Presence have +16% to all Elemental Resistances\nAllies in your Presence Regenerate 31 Life per second\n+32 to Strength",
+    "Weapon 2": "Rarity: RARE\nAegis Wall\nVaal Tower Shield\n28% increased Block chance\n+160 to maximum Life\n105% increased Armour\n+43% to Lightning Resistance\n+43% to Fire Resistance\n+25% to Chaos Resistance",
+    "Helmet": "Rarity: UNIQUE\nAlpha's Howl\nArmoured Cap\n90% increased Evasion Rating\n+100 to Spirit\n+65% to Cold Resistance\nPresence Radius is doubled",
+    "Body Armour": "Rarity: RARE\nBastion Plate\nOrnate Plate\nImplicits: 1\nRegenerate 2% of maximum Life per second\n+48 to Spirit\n+165 to maximum Life\n105% increased Armour\n+43% to Fire Resistance\n+43% to Cold Resistance\n+25% to Chaos Resistance",
+    "Gloves": "Rarity: RARE\nTitan Mitts\nVaal Mitts\n+110 to maximum Life\n96% increased Armour\n+32 to Strength\n+43% to Fire Resistance\n+43% to Lightning Resistance",
+    "Boots": "Rarity: RARE\nTitan Greaves\nVaal Greaves\n30% increased Movement Speed\n+110 to maximum Life\n96% increased Armour\n+43% to Cold Resistance\n+25% to Chaos Resistance",
+    "Amulet": "Rarity: RARE\nBeacon Talisman\nSolar Amulet\nImplicits: 1\n+13 to Spirit\n+48 to Spirit\n+135 to maximum Life\n+24 to all Attributes\n+43% to Cold Resistance\n+43% to Lightning Resistance",
+    "Ring 1": "Rarity: RARE\nIron Band\nRuby Ring\nImplicits: 1\n+25% to Fire Resistance\n+110 to maximum Life\n+32 to Intelligence\n+43% to Fire Resistance\n+25% to Chaos Resistance",
+    "Ring 2": "Rarity: RARE\nFrost Band\nSapphire Ring\nImplicits: 1\n+25% to Cold Resistance\n+110 to maximum Life\n+32 to Intelligence\n+43% to Lightning Resistance\n+25% to Chaos Resistance",
+    "Belt": "Rarity: RARE\nHeavy Belt\nPlate Belt\nImplicits: 1\n+100 to Armour\n+160 to maximum Life\n+35 to Strength\n+43% to Fire Resistance\n+25% to Chaos Resistance"
+  },
+  "config": {
+    "enemyIsBoss": "Pinnacle",
+    "usePowerCharges": false,
+    "useFrenzyCharges": false,
+    "useEnduranceCharges": false
+  }
+}

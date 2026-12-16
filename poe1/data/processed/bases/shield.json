@@ -1,0 +1,4725 @@
+[
+  {
+    "name": "Alder Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "dex": 74,
+      "int": 74
+    },
+    "implicits": "+3% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 209,
+      "EvasionBaseMax": 240,
+      "EnergyShieldBaseMin": 43,
+      "EnergyShieldBaseMax": 49,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Alloyed Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 20,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "dex": 29,
+      "int": 29
+    },
+    "implicits": "+3% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 56,
+      "EvasionBaseMax": 70,
+      "EnergyShieldBaseMin": 13,
+      "EnergyShieldBaseMax": 16,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "int": 110
+    },
+    "implicits": "(5-10)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 38,
+      "EnergyShieldBaseMax": 45,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Angelic Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "str": 71,
+      "int": 71
+    },
+    "implicits": "+12% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 142,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 25,
+      "EnergyShieldBaseMax": 29,
+      "BlockChance": 22,
+      "ArmourBaseMin": 124
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Archon Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt13",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 68,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "str": 85,
+      "int": 85
+    },
+    "implicits": "+12% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 179,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 32,
+      "EnergyShieldBaseMax": 37,
+      "BlockChance": 22,
+      "ArmourBaseMin": 156
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Baroque Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 54,
+      "str": 70,
+      "dex": 70
+    },
+    "implicits": "120% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 140,
+      "EvasionBaseMax": 140,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 122,
+      "BlockChance": 25,
+      "ArmourBaseMin": 122
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Battle Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "dex": 121
+    },
+    "implicits": "9% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 287,
+      "EvasionBaseMax": 330,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bone Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 15,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "focus_can_roll_minion_modifiers",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 15,
+      "int": 42
+    },
+    "implicits": "Minions deal (5-10)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 15,
+      "EnergyShieldBaseMax": 19,
+      "BlockChance": 22,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Branded Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "str": 76,
+      "int": 76
+    },
+    "implicits": "+4% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 208,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 38,
+      "EnergyShieldBaseMax": 43,
+      "BlockChance": 24,
+      "ArmourBaseMin": 186
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Brass Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 33,
+      "int": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 35,
+      "EnergyShieldBaseMax": 40,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bronze Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 47,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 47,
+      "str": 114
+    },
+    "implicits": "+(30-40) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 324,
+      "MovementPenalty": 3,
+      "BlockChance": 24,
+      "ArmourBaseMin": 290
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Buckskin Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 39,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 39,
+      "str": 96
+    },
+    "implicits": "+(10-20) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 209,
+      "MovementPenalty": 3,
+      "BlockChance": 26,
+      "ArmourBaseMin": 177
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Burnished Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 27,
+      "dex": 37,
+      "int": 37
+    },
+    "implicits": "+5% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 62,
+      "EvasionBaseMax": 73,
+      "EnergyShieldBaseMin": 13,
+      "EnergyShieldBaseMax": 16,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cardinal Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex12",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 66,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 66,
+      "str": 85,
+      "dex": 85
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 240,
+      "EvasionBaseMax": 240,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 209,
+      "BlockChance": 26,
+      "ArmourBaseMin": 209
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cedar Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 17,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 17,
+      "str": 47
+    },
+    "implicits": "+(20-30) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 113,
+      "MovementPenalty": 3,
+      "BlockChance": 25,
+      "ArmourBaseMin": 94
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ceremonial Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 34,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 34,
+      "str": 46,
+      "int": 46
+    },
+    "implicits": "+12% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 89,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 16,
+      "EnergyShieldBaseMax": 19,
+      "BlockChance": 22,
+      "ArmourBaseMin": 77
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Champion Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "str": 85,
+      "int": 85
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 247,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 44,
+      "EnergyShieldBaseMax": 50,
+      "BlockChance": 26,
+      "ArmourBaseMin": 215
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Chiming Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 49,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 49,
+      "int": 119
+    },
+    "implicits": "(10-15)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 42,
+      "EnergyShieldBaseMax": 48,
+      "BlockChance": 23,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cold-attuned Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexE3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "experimental_base",
+      "not_for_sale",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 159
+    },
+    "implicits": "Inflict Brittle on Enemies when you Block their Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 206,
+      "EvasionBaseMax": 237,
+      "BlockChance": 28,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Colossal Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr16",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 67,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 67,
+      "str": 159
+    },
+    "implicits": "+(10-20) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 601,
+      "MovementPenalty": 3,
+      "BlockChance": 23,
+      "ArmourBaseMin": 522
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Compound Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "dex": 59,
+      "int": 59
+    },
+    "implicits": "+3% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 122,
+      "EvasionBaseMax": 144,
+      "EnergyShieldBaseMin": 25,
+      "EnergyShieldBaseMax": 30,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Copper Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 24,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 24,
+      "str": 62
+    },
+    "implicits": "+(30-40) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 173,
+      "MovementPenalty": 3,
+      "BlockChance": 24,
+      "ArmourBaseMin": 151
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Corroded Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 5,
+      "str": 20
+    },
+    "implicits": "+(10-20) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 47,
+      "MovementPenalty": 3,
+      "BlockChance": 23,
+      "ArmourBaseMin": 36
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Corrugated Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 46,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 46,
+      "dex": 112
+    },
+    "implicits": "3% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 227,
+      "EvasionBaseMax": 272,
+      "BlockChance": 27,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crested Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr12",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "str": 132
+    },
+    "implicits": "+(20-30) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 337,
+      "MovementPenalty": 3,
+      "BlockChance": 25,
+      "ArmourBaseMin": 293
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crimson Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 49,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 49,
+      "str": 64,
+      "dex": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 178,
+      "EvasionBaseMax": 178,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 155,
+      "BlockChance": 26,
+      "ArmourBaseMin": 155
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crusader Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex15",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 66,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 66,
+      "dex": 159
+    },
+    "implicits": "9% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 385,
+      "EvasionBaseMax": 442,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Driftwood Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 12,
+      "dex": 19,
+      "int": 19
+    },
+    "implicits": "+3% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 46,
+      "EvasionBaseMax": 60,
+      "EnergyShieldBaseMin": 11,
+      "EnergyShieldBaseMax": 15,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ebony Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr14",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 61,
+      "str": 159
+    },
+    "implicits": "+(20-30) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 411,
+      "MovementPenalty": 3,
+      "BlockChance": 25,
+      "ArmourBaseMin": 357
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Elegant Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex13",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "str": 85,
+      "dex": 85
+    },
+    "implicits": "120% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 170,
+      "EvasionBaseMax": 170,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 148,
+      "BlockChance": 25,
+      "ArmourBaseMin": 148
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Enameled Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 42,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 42,
+      "dex": 103
+    },
+    "implicits": "6% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 311,
+      "EvasionBaseMax": 349,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Endothermic Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexE1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "experimental_base",
+      "not_for_sale",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "dex": 76
+    },
+    "implicits": "Inflict Brittle on Enemies when you Block their Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 75,
+      "EvasionBaseMax": 86,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Etched Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "str": 53,
+      "int": 53
+    },
+    "implicits": "+4% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 142,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 27,
+      "EnergyShieldBaseMax": 30,
+      "BlockChance": 24,
+      "ArmourBaseMin": 127
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Exhausting Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldIntE1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "experimental_base",
+      "focus",
+      "int_armour",
+      "not_for_sale",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "int": 76
+    },
+    "implicits": "Sap Enemies when you Block their Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 16,
+      "EnergyShieldBaseMax": 19,
+      "BlockChance": 22,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Exothermic Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrE1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "str": 76
+    },
+    "implicits": "Scorch Enemies when you Block their Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 100,
+      "MovementPenalty": 3,
+      "BlockChance": 25,
+      "ArmourBaseMin": 87
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ezomyte Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "dex": 85,
+      "int": 85
+    },
+    "implicits": "+3% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 181,
+      "EvasionBaseMax": 209,
+      "EnergyShieldBaseMin": 37,
+      "EnergyShieldBaseMax": 43,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ezomyte Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr15",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 64,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 64,
+      "str": 159
+    },
+    "implicits": "+(30-40) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 474,
+      "MovementPenalty": 3,
+      "BlockChance": 24,
+      "ArmourBaseMin": 412
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fir Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 12,
+      "str": 19,
+      "dex": 19
+    },
+    "implicits": "180% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 37,
+      "EvasionBaseMax": 37,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 29,
+      "BlockChance": 24,
+      "ArmourBaseMin": 29
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fossilised Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt13",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "focus_can_roll_minion_modifiers",
+      "int_armour",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "int": 141
+    },
+    "implicits": "Minions deal (5-10)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 49,
+      "EnergyShieldBaseMax": 55,
+      "BlockChance": 22,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gilded Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 34,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 34,
+      "dex": 85
+    },
+    "implicits": "6% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 225,
+      "EvasionBaseMax": 259,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Girded Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 51,
+      "str": 123
+    },
+    "implicits": "+(10-20) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 437,
+      "MovementPenalty": 3,
+      "BlockChance": 23,
+      "ArmourBaseMin": 397
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Goathide Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 2,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "dex": 13
+    },
+    "implicits": "3% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 14,
+      "EvasionBaseMax": 20,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 54,
+      "dex": 130
+    },
+    "implicits": "6% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 354,
+      "EvasionBaseMax": 407,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Flame",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDemigods",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "",
+    "item_class": "Shield",
+    "drop_level": 15,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "demigods",
+      "not_for_sale",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 15
+    },
+    "implicits": "+(11-19)% to Chaos Resistance",
+    "implicit_mod_types": [
+      [
+        "chaos",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 20,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Hammered Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 23,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 23,
+      "dex": 60
+    },
+    "implicits": "3% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 116,
+      "EvasionBaseMax": 139,
+      "BlockChance": 27,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Harmonic Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt15",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 65,
+      "int": 159
+    },
+    "implicits": "(10-15)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 58,
+      "EnergyShieldBaseMax": 66,
+      "BlockChance": 23,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Heat-attuned Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrE3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "str": 159
+    },
+    "implicits": "Scorch Enemies when you Block their Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 253,
+      "MovementPenalty": 3,
+      "BlockChance": 29,
+      "ArmourBaseMin": 220
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Imperial Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex16",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 69,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "dex": 159
+    },
+    "implicits": "6% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 440,
+      "EvasionBaseMax": 506,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ironwood Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex12",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 57,
+      "dex": 137
+    },
+    "implicits": "3% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 327,
+      "EvasionBaseMax": 385,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ivory Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 41,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "focus_can_roll_minion_modifiers",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 41,
+      "int": 101
+    },
+    "implicits": "Minions deal (5-10)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 35,
+      "EnergyShieldBaseMax": 40,
+      "BlockChance": 22,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jingling Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 28,
+      "int": 71
+    },
+    "implicits": "(10-15)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 25,
+      "EnergyShieldBaseMax": 29,
+      "BlockChance": 23,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lacewood Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt12",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 56,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 56,
+      "int": 134
+    },
+    "implicits": "(5-10)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 47,
+      "EnergyShieldBaseMax": 55,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lacquered Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex13",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 60,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 60,
+      "dex": 154
+    },
+    "implicits": "6% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 477,
+      "EvasionBaseMax": 549,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Laminated Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "str": 65,
+      "int": 65
+    },
+    "implicits": "+8% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 133,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 23,
+      "EnergyShieldBaseMax": 27,
+      "BlockChance": 24,
+      "ArmourBaseMin": 113
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Layered Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 27,
+      "str": 37,
+      "int": 37
+    },
+    "implicits": "+8% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 73,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 13,
+      "EnergyShieldBaseMax": 16,
+      "BlockChance": 24,
+      "ArmourBaseMin": 62
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Linden Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 13,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 13,
+      "str": 20,
+      "int": 20
+    },
+    "implicits": "+4% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 56,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 11,
+      "EnergyShieldBaseMax": 14,
+      "BlockChance": 24,
+      "ArmourBaseMin": 43
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Magmatic Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrE2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "str": 121
+    },
+    "implicits": "Scorch Enemies when you Block their Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 165,
+      "MovementPenalty": 3,
+      "BlockChance": 27,
+      "ArmourBaseMin": 144
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mahogany Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 43,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 43,
+      "str": 105
+    },
+    "implicits": "+(20-30) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 265,
+      "MovementPenalty": 3,
+      "BlockChance": 25,
+      "ArmourBaseMin": 230
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Maple Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 39,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 39,
+      "str": 52,
+      "dex": 52
+    },
+    "implicits": "180% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 99,
+      "EvasionBaseMax": 99,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 88,
+      "BlockChance": 24,
+      "ArmourBaseMin": 88
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mirrored Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt12",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 66,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 66,
+      "dex": 85,
+      "int": 85
+    },
+    "implicits": "+5% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 151,
+      "EvasionBaseMax": 174,
+      "EnergyShieldBaseMin": 31,
+      "EnergyShieldBaseMax": 35,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mosaic Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt12",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 65,
+      "str": 85,
+      "int": 85
+    },
+    "implicits": "+8% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 169,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 30,
+      "EnergyShieldBaseMax": 34,
+      "BlockChance": 24,
+      "ArmourBaseMin": 147
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Oak Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 38,
+      "dex": 94
+    },
+    "implicits": "3% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 220,
+      "EvasionBaseMax": 259,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 33,
+      "dex": 44,
+      "int": 44
+    },
+    "implicits": "+5% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 120,
+      "EvasionBaseMax": 135,
+      "EnergyShieldBaseMin": 26,
+      "EnergyShieldBaseMax": 29,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Painted Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 16,
+      "dex": 44
+    },
+    "implicits": "6% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 123,
+      "EvasionBaseMax": 154,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Painted Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 35,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 35,
+      "str": 87
+    },
+    "implicits": "+(20-30) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 216,
+      "MovementPenalty": 3,
+      "BlockChance": 25,
+      "ArmourBaseMin": 188
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Pine Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 8,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 8,
+      "dex": 26
+    },
+    "implicits": "3% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 51,
+      "EvasionBaseMax": 66,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Pinnacle Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr17",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "str": 159
+    },
+    "implicits": "+(20-30) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 537,
+      "MovementPenalty": 3,
+      "BlockChance": 25,
+      "ArmourBaseMin": 467
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Plank Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 7,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 7,
+      "str": 13,
+      "int": 13
+    },
+    "implicits": "+4% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 25,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 5,
+      "EnergyShieldBaseMax": 7,
+      "BlockChance": 22,
+      "ArmourBaseMin": 18
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Polar Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexE2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "experimental_base",
+      "not_for_sale",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "dex": 121
+    },
+    "implicits": "Inflict Brittle on Enemies when you Block their Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 123,
+      "EvasionBaseMax": 142,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Polished Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt8",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 49,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 49,
+      "dex": 64,
+      "int": 64
+    },
+    "implicits": "+5% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 111,
+      "EvasionBaseMax": 131,
+      "EnergyShieldBaseMin": 23,
+      "EnergyShieldBaseMax": 27,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rawhide Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 11,
+      "str": 33
+    },
+    "implicits": "+(10-20) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 66,
+      "MovementPenalty": 3,
+      "BlockChance": 26,
+      "ArmourBaseMin": 53
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Redwood Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 39,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 39,
+      "dex": 52,
+      "int": 52
+    },
+    "implicits": "+3% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 142,
+      "EvasionBaseMax": 163,
+      "EnergyShieldBaseMin": 30,
+      "EnergyShieldBaseMax": 34,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Reinforced Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 20,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "str": 29,
+      "int": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 81,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 15,
+      "EnergyShieldBaseMax": 18,
+      "BlockChance": 26,
+      "ArmourBaseMin": 65
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Reinforced Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr6",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "str": 76
+    },
+    "implicits": "+(10-20) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 260,
+      "MovementPenalty": 3,
+      "BlockChance": 23,
+      "ArmourBaseMin": 237
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rotted Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 5,
+      "str": 11,
+      "dex": 11
+    },
+    "implicits": "60% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 18,
+      "EvasionBaseMax": 18,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 13,
+      "BlockChance": 24,
+      "ArmourBaseMin": 13
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Scarlet Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 27,
+      "str": 37,
+      "dex": 37
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 100,
+      "EvasionBaseMax": 100,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 87,
+      "BlockChance": 26,
+      "ArmourBaseMin": 87
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Shagreen Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr13",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "str": 139
+    },
+    "implicits": "+(10-20) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 308,
+      "MovementPenalty": 3,
+      "BlockChance": 26,
+      "ArmourBaseMin": 261
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sovereign Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt9",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 54,
+      "dex": 70,
+      "int": 70
+    },
+    "implicits": "+5% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 195,
+      "EvasionBaseMax": 218,
+      "EnergyShieldBaseMin": 40,
+      "EnergyShieldBaseMax": 45,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spiked Bundle",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 5,
+      "dex": 11,
+      "int": 11
+    },
+    "implicits": "+3% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 13,
+      "EvasionBaseMax": 18,
+      "EnergyShieldBaseMin": 4,
+      "EnergyShieldBaseMax": 6,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spiked Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "str": 59,
+      "dex": 59
+    },
+    "implicits": "60% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 120,
+      "EvasionBaseMax": 120,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 102,
+      "BlockChance": 27,
+      "ArmourBaseMin": 102
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spiny Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "str": 85,
+      "dex": 85
+    },
+    "implicits": "60% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 177,
+      "EvasionBaseMax": 177,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 154,
+      "BlockChance": 27,
+      "ArmourBaseMin": 154
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Splendid Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 33,
+      "str": 44,
+      "dex": 44
+    },
+    "implicits": "120% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 86,
+      "EvasionBaseMax": 86,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 75,
+      "BlockChance": 25,
+      "ArmourBaseMin": 75
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Splintered Tower Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStr1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour",
+    "item_class": "Shield",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_armour",
+      "str_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "str": 11
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 12,
+      "MovementPenalty": 3,
+      "BlockChance": 24,
+      "ArmourBaseMin": 9
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Steel Kite Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrInt7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 46,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_int_armour",
+      "str_int_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 46,
+      "str": 60,
+      "int": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 167,
+      "MovementPenalty": 3,
+      "EnergyShieldBaseMin": 30,
+      "EnergyShieldBaseMax": 35,
+      "BlockChance": 26,
+      "ArmourBaseMin": 146
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Studded Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 20,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "str": 29,
+      "dex": 29
+    },
+    "implicits": "60% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 58,
+      "EvasionBaseMax": 58,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 46,
+      "BlockChance": 27,
+      "ArmourBaseMin": 46
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Subsuming Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldIntE2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "experimental_base",
+      "focus",
+      "int_armour",
+      "not_for_sale",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "int": 121
+    },
+    "implicits": "Sap Enemies when you Block their Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 25,
+      "EnergyShieldBaseMax": 29,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Supreme Spiked Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDexInt13",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "dex_int_shield",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 85,
+      "int": 85
+    },
+    "implicits": "+5% chance to Suppress Spell Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 242,
+      "EvasionBaseMax": 278,
+      "EnergyShieldBaseMin": 49,
+      "EnergyShieldBaseMax": 57,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tarnished Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt4",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 23,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 23,
+      "int": 60
+    },
+    "implicits": "(5-10)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 21,
+      "EnergyShieldBaseMax": 25,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Teak Round Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldStrDex10",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Shield",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "shield",
+      "str_dex_armour",
+      "str_dex_shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "str": 74,
+      "dex": 74
+    },
+    "implicits": "180% increased Block Recovery",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 146,
+      "EvasionBaseMax": 146,
+      "MovementPenalty": 3,
+      "EvasionBaseMin": 131,
+      "BlockChance": 24,
+      "ArmourBaseMin": 131
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Thorium Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt11",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 53,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 53,
+      "int": 128
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 54,
+      "EnergyShieldBaseMax": 62,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Titanium Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt16",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 68,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "int": 159
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 67,
+      "EnergyShieldBaseMax": 77,
+      "BlockChance": 25,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Transfer-attuned Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldIntE3",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "experimental_base",
+      "focus",
+      "int_armour",
+      "not_for_sale",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 159
+    },
+    "implicits": "Sap Enemies when you Block their Damage",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 39,
+      "EnergyShieldBaseMax": 45,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Twig Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt1",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 3,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "int": 15
+    },
+    "implicits": "(10-15)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 6,
+      "EnergyShieldBaseMax": 8,
+      "BlockChance": 22,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex14",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 63,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 63,
+      "dex": 159
+    },
+    "implicits": "3% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 330,
+      "EvasionBaseMax": 379,
+      "BlockChance": 27,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt14",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "int": 159
+    },
+    "implicits": "(5-10)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 56,
+      "EnergyShieldBaseMax": 64,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Walnut Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt7",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 37,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 37,
+      "int": 92
+    },
+    "implicits": "(5-10)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 32,
+      "EnergyShieldBaseMax": 38,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "War Buckler",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldDex5",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Evasion",
+    "item_class": "Shield",
+    "drop_level": 29,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "dex_shield",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 29,
+      "dex": 74
+    },
+    "implicits": "9% increased Movement Speed",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMin": 169,
+      "EvasionBaseMax": 194,
+      "BlockChance": 26,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Yew Spirit Shield",
+    "base_id": "Metadata/Items/Armours/Shields/ShieldInt2",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "Energy Shield",
+    "item_class": "Shield",
+    "drop_level": 9,
+    "socket_limit": 3,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "shield"
+    ],
+    "influence_tags": {
+      "tangle": "shield_tangle",
+      "adjudicator": "shield_adjudicator",
+      "cleansing": "shield_cleansing",
+      "basilisk": "shield_basilisk",
+      "eyrie": "shield_eyrie",
+      "shaper": "shield_shaper",
+      "crusader": "shield_crusader",
+      "elder": "shield_elder"
+    },
+    "requirements": {
+      "level": 9,
+      "int": 29
+    },
+    "implicits": "(5-10)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 11,
+      "EnergyShieldBaseMax": 14,
+      "BlockChance": 24,
+      "MovementPenalty": 3
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

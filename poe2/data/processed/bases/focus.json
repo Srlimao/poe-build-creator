@@ -1,0 +1,1660 @@
+[
+  {
+    "name": "Twig Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus1",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 12
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Whorl Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus10",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 51,
+      "int": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 47
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tasalian Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus10Endgame",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "int": 115
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 91
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Tasalian Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus10EndgameVerisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "int": 115
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 36,
+      "Ward": 181
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Whorl Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus10Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 51,
+      "int": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 47,
+      "Ward": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elegant Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus11",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 74
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 47
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Elegant Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus11Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 74
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 146
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Attuned Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus12",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 57,
+      "int": 81
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 51
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Attuned Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus12Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 57,
+      "int": 81
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 157
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Magus Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus13",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Magus Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus13Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 176
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Twig Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus1Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 12,
+      "Ward": 12
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Twig Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus1VerisiumUnique1",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 38,
+      "Ward": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Woven Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus2",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 6,
+      "int": 11
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wreath Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus2Cruel",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Woven Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus2Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 6,
+      "int": 11
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 15,
+      "Ward": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Woven Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus2VerisiumUnique1",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 23,
+      "Ward": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Antler Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus3",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 10,
+      "int": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 18
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Staghorn Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus3Cruel",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 48,
+      "int": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Druidic Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus3Endgame",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 62
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Druidic Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus3EndgameVerisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 55,
+      "Ward": 62
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Antler Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus3Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 10,
+      "int": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 18,
+      "Ward": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Antler Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus3VerisiumUnique1",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 23,
+      "Ward": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Engraved Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus4",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "int": 25
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Engraved Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus4Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "int": 25
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 22,
+      "Ward": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Engraved Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus4VerisiumUnique1",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 38,
+      "Ward": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tonal Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus5",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 22,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 22,
+      "int": 33
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jingling Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus5Cruel",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "int": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 47
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Tonal Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus5Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 22,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 22,
+      "int": 33
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 26,
+      "Ward": 24
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Tonal Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus5VerisiumUnique1",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 19,
+      "Ward": 57
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Crystal Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus6",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 26,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 29
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Arrayed Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus6Cruel",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "int": 77
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Arrayed Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus6CruelVerisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 54,
+      "int": 77
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 43,
+      "Ward": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Leyline Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus6Endgame",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "int": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 71
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Leyline Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus6EndgameVerisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "int": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 47,
+      "Ward": 114
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Crystal Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus6Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 26,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 29,
+      "Ward": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Crystal Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus6VerisiumUnique1",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 40,
+      "int": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 23,
+      "Ward": 47
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Voodoo Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus7",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cultist Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus7Cruel",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "int": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 52
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cultist Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus7CruelVerisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "int": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 50,
+      "Ward": 32
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Voodoo Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus7Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 34,
+      "Ward": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Voodoo Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus7VerisiumUnique1",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "int": 78
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 40,
+      "Ward": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Plumed Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus8",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 36,
+      "int": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hallowed Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus8Cruel",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 61,
+      "int": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 57
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hallowed Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus8CruelVerisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 61,
+      "int": 86
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 43,
+      "Ward": 58
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sacred Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus8Endgame",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 107
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 81
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sacred Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus8EndgameVerisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 107
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 68,
+      "Ward": 53
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Plumed Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus8Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 36,
+      "int": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 36,
+      "Ward": 30
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Plumed Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus8VerisiumUnique1",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 91
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 23,
+      "Ward": 106
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runed Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus9",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Runed Focus",
+    "base_id": "Metadata/Items/Armours/Focii/FourFocus9Verisium",
+    "slot": "focus",
+    "type": "Focus",
+    "sub_type": "",
+    "item_class": "Focus",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "focus",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 42,
+      "Ward": 32
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

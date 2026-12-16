@@ -1,0 +1,1864 @@
+{
+  "name": "Knight Blood Cyclone (1.0)",
+  "author": "PoeBuildCreator",
+  "description": "PoE2 1.0 Duelist (Knight) Two-Hand Sword Bleed, Vaal Standard Blood Ground & Cyclone build with Summon Squire (Esteemed Mentor), Bannerlord, Honourbound, and Blood-Soaked tech.",
+  "ascendancy": "Duelist2",
+  "passives": [
+    {
+      "id": "armour_and_evasion2",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed2_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed1",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion3",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "strength32",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength31",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength86",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength27",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "area_attacks22",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "area_attacks28",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attributes64",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength40_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength39_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "bleed21_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "bleed15",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "bleed6",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "strength38",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "life_leech4",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "life_leech11",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "life_leech13",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "strength50",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "life_leech5_",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "life_leech3",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "life_leech14",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "strength36",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength37",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity30_",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity69",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity70",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity66",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity68",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "bleed36",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "bleed38",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "bleed34",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "dexterity65_",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "strength87",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity64",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "passive_keystone_crimson_dance_",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<yellow>{Core Cyclone Bleed Keystone} - Always Aggravated + 50% more Magnitude, 1s base duration (ideal for continuous Cyclone Blood Waves; do NOT run Haemocrystals). Endgame pivot: drop Crimson Assault if using Beetlebite boots for 8s Perforate/Haemorrhage Rupture bossing."
+    },
+    {
+      "id": "attributes30_",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity13",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "attributes42",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength82",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity79",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "bleed23",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "bleed48",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "bleed47",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "bleed32",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<yellow>{Blood Ground Scaling} - Bleed Magnitude also scales Blood Ground DoT + 20% more Ground AoE."
+    },
+    {
+      "id": "bleed11__",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "bleed16",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "bleed18",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Small3",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Notable1",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<orange>{Ascendancy 1 (Already Taken)} - Grants Summon Squire. Socket Intimidate (Cooldown Recovery), Bloodhound's Mark (Cooldown Recovery), Haemorrhage (Impale + Maim) & Perforate. Gear: Kaom's Heart, Leer Cast or Blood Price, high-MS boots, capped Res, hand-me-down 2H Sword or Sadist's Mercy, Loyalty to Romira's Requital."
+    },
+    {
+      "id": "strength79",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength76",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "attributes18",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "duelist97",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "duelist111",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "duelist39",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<yellow>{Smooth Channelling} - 50% Stun Avoidance while Channelling + 25% Mana Cost Efficiency for Cyclone & Blade Plunge."
+    },
+    {
+      "id": "attack23_",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "attack26",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "attack30",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "attack29",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<yellow>{Squire Synergy} - +35% Attack Damage while your Squire is in Presence + Allies gain +100 Accuracy."
+    },
+    {
+      "id": "duelist_minions3_",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "duelist_minions7",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "duelist_minions5_",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "duelist_minions9",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "attributes17_",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "attributes85",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "vampire6",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "vampire13",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "vampire19",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "vampire18_",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<yellow>{Corrupted Blood Ground} - Blood Ground inflicts Blood Fever (2% enemy max Life as Corrupted Blood/sec)."
+    },
+    {
+      "id": "strength85",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength84",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "duelist85",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "duelist95",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "duelist99",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "duelist96",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "duelist47",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<yellow>{Blood Ground Clear} - Enemies killed on Blood Ground have 10% chance to explode for 10% max Life Physical."
+    },
+    {
+      "id": "jewel_slot1980",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "banners3",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "banners14",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "banners11",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<yellow>{Banner Sustain} - Recover 8% maximum Life and 8% maximum Mana whenever you place War Banner or Liberator's Chariot."
+    },
+    {
+      "id": "jewel_slot1984",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "banners10",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<yellow>{Banner Defences} - War Banner and Liberator's Chariot grant +25% to all Elemental Resistances to you and your Squire."
+    },
+    {
+      "id": "AscendancyDuelist2Small6",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Notable6",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<orange>{Ascendancy 2 - Pick Vaal Standard} - Placed Banners (War Banner and Liberator's Chariot) spawn Blood Ground fields (scaled by Coagulation, 30% Recoup as Life) that automatically refresh Blood-Enhanced Cyclone."
+    },
+    {
+      "id": "AscendancyDuelist2Small7_",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Notable7",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<orange>{Ascendancy 3} - Consuming 100 Glory via War Banner or Liberator's Chariot instantly grants 40 Valour (40% more Armour/Evasion) and triggers Wave of Justice on Strikes/Cyclone. Skip Rage buffs once taken."
+    },
+    {
+      "id": "attributes45",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength80",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "life_leech19",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "life_leech21",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "life_leech20",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "life_leech15",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "strength81",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity77",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "attributes8_",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity76",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "duelist_minions1",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "duelist_minions2",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "duelist_minions10",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "duelist_minions8",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "duelist_minions11",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "attributes72",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "armour_and_evasion46",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion48",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion55",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion52",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "attributes47",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity71",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "armour_and_evasion35_",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion36_",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion37",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion39",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion41",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion45",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "strength71",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "attributes6",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "strength70",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "glory13",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "glory11",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "glory12",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "glory16",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<yellow>{Glory Burst} - Consuming Glory via War Banner or Liberator's Chariot grants +60% increased Attack Damage for 6 seconds."
+    },
+    {
+      "id": "AscendancyDuelist2Small5",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Notable5",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<orange>{Ascendancy 4} - Grants Liberator's Chariot (counts as a placed Banner, doubles Vaal Standard Blood Ground spawn rate, and spends 100 Glory to trigger Honourbound). Alternative: Oathsworn for 20s Shrine buffs on War Banner drops."
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemBloodiedBlade",
+      "level_interval": [
+        1,
+        40
+      ],
+      "additional_text": "<yellow>{Acts 1-3 Blood Stance Opener} - Use through Act 3 before dropping Buckler/Parry. Once Hiltless (Weapon Set 2 Blade Plunge), Blood Reave, and Vaal Standard are online at L36-41+, you can retire Bloodied Blade completely.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            1,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            1,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemOpenWound",
+          "level_interval": [
+            1,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            14,
+            40
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemPerforate",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "<orange>{Acts 2-4 Main Campaign Carrier, then Socket into Summon Squire at L36-41+} - Drill has 100% Bleed + 400% more Bleeding Magnitude and Blood Waves deal 265% weapon damage. Use Perforate to level cleanly until Cyclone sustain and Blood-Soaked come online.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            14,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemOpenWound",
+          "level_interval": [
+            14,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemOpenWoundTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeepCuts",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeepCutsTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemHeft",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladePlunge",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "<yellow>{Weapon Set 2 Hiltless Blood Ground Opener} - Bind Blade Plunge to Weapon Set 2 with Hiltless for instant Blood-Soaked Blood Ground (536.9 base Phys DoT/s, scaled by Coagulation) with ZERO Buckler, Parry, or Frenzy Charges, then auto-swap back to Weapon Set 1 Cyclone.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            14,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            14,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistence",
+          "level_interval": [
+            14,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeepCuts",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeepCutsTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemCyclone",
+      "level_interval": [
+        36,
+        100
+      ],
+      "additional_text": "<yellow>{Weapon Set 1 Main Clear & Bleed Spinner (L36-41+)} - Bind to Weapon Set 1 (high-DPS rare 2H Sword). Spin across Set 2 Hiltless Blade Plunge or Vaal Standard Blood Ground to auto-refresh 6s Blood-Enhanced waves (218% dmg + 100% Bleed) while Rending Dash (Blood Reave) maintains Blood-Soaked on clear.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            36,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            36,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeepCuts",
+          "level_interval": [
+            36,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeepCutsTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLifeThief",
+          "level_interval": [
+            36,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLifeThiefTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemWorldcutter",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<yellow>{Heavy Cleave & 8s Blood Ground Boss Setup} - Worldcutter does NOT natively inflict Bleeding, so scale pure Physical Hit damage (+150% more per stage) with Vampirism (30% more Phys + 30% Leech every 6s) and Heft, while dropping 8s Blood Ground from Blood Stance or Blood-Soaked.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemHeavySwing",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVampirism",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemHeft",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemRendingDash",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "<yellow>{Mobility, Culling, Frenzy & Permanent Blood-Soaked} - Maintains Ready Stance, culls low-life foes, pops Blood Loss, grants Frenzy Charges, triggers Sharpened Blades (+30% Phys as extra Phys on Dismember), and Blood Reave grants Blood-Soaked on killing Bleeding enemies for zero-clunk Blood-Enhanced Cyclone.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            14,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemExecute",
+          "level_interval": [
+            14,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemExecuteTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSharpenedBlades",
+          "level_interval": [
+            23,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSoulThief",
+          "level_interval": [
+            20,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBloodReave",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemHaemorrhage",
+      "level_interval": [
+        6,
+        100
+      ],
+      "additional_text": "<orange>{Acts 1-2 Finisher, then Socket into Summon Squire at L23+} - Squire stacks up to 20 Impales (extracted by your Cyclone/Worldcutter hits to boost base Physical and Bleed damage), applies Maim, and triggers gore explosions without overwriting your Bleeds. Put Loyalty (upgrade to Romira's Requital in endgame) on Summon Squire.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            6,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            6,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMaim",
+          "level_interval": [
+            20,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombat",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemImpale",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfBlood",
+      "level_interval": [
+        10,
+        100
+      ],
+      "additional_text": "<yellow>{Core Spirit Buff (30 Spirit)} - Grants increased Bleeding Magnitude and Blood Loss pack explosions.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            10,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutality",
+          "level_interval": [
+            10,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitality",
+          "level_interval": [
+            10,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitalityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCannibalism",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCannibalismTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWarBanner",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<yellow>{Core Glory & Vaal Standard Banner (30 Spirit)} - Fits in 60 campaign Spirit with Herald of Blood. Placing War Banner grants 25% more Attack Damage, +25% Attack Speed, +50% Accuracy, triggers Vaal Standard Blood Ground (590+ base Phys DoT/s + 30% Recoup), and spends 100 Glory to instantly fill 40 Valour for Honourbound!",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemGloriousCarnage",
+          "level_interval": [
+            23,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistence",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarity",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecision",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecisionTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<yellow>{Optional 90-Spirit Endgame Defensive Buff (30 Spirit)} - Add once you have 90+ total Spirit (Solar Amulet or Body Armour +Spirit) alongside Herald of Blood and War Banner for up to 30% more Evasion.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemHerbalismTwo",
+          "level_interval": [
+            66,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemWarmBlooded",
+          "level_interval": [
+            66,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemIntimidate",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<orange>{Socket into Summon Squire!} - Squire Intimidates nearby enemies for 8s and stacks its +20% more damage per unique skill used. Uses Cooldown Recovery instead of Second Wind (which only works on self-cast skills).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuity",
+          "level_interval": [
+            23,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemBloodhoundsMark",
+      "level_interval": [
+        31,
+        100
+      ],
+      "additional_text": "<orange>{Socket into Summon Squire!} - Squire marks rares/bosses so your Bleed/Blood Loss builds Heavy Stun and triggers Blood Explosions. Uses Cooldown Recovery instead of Second Wind.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuity",
+          "level_interval": [
+            31,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistence",
+          "level_interval": [
+            31,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{Two-Hand Sword (Vampiric Longsword L9 / Rippled Longsword L16 / Ritual Sword L23 / Hiltless L27 / Flourished Longsword L33)}\n\n<grey>{Stat Priority (pass hand-me-downs to Squire!)\n-------------------\n1. Unique Chase: Hiltless (L27 Arced Blade - put on Weapon Set 2 for Blade Plunge and drop your Buckler permanently!)\n2. High % Physical + Flat Physical Damage + Attack Speed\n3. Flourished Longsword (L33) or 1H Parry only if you do not have Hiltless yet\nRunes: Iron Runes}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{STR+DEX Helmet (Guarded Helm L11 / Visored Helm L16 / Cowled Helm L26)}\n\n<grey>{Stat Priority\n-------------------\n1. Maximum Life\n2. Elemental Resistances\n3. Armour & Evasion Rating}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{STR+DEX Body Armour (Rogue Armour L11 / Vagabond Armour L16 / Explorer Armour L33)}\n\n<grey>{Stat Priority\n-------------------\n1. Maximum Life\n2. Elemental Resistances\n3. Armour & Evasion Rating (+Spirit optional for extra buffs)}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{STR+DEX Gloves (Ringmail Gauntlets L6 / Layered Gauntlets L16)}\n\n<grey>{Stat Priority\n-------------------\n1. Flat Physical Damage to Attacks\n2. Attack Speed\n3. Maximum Life & Resistances}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{STR+DEX Boots (Mail Sabatons L6 / Braced Sabatons L16)}\n\n<grey>{Stat Priority\n-------------------\n1. 15-25% Movement Speed\n2. Maximum Life\n3. Elemental Resistances}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<silver>{Solar Amulet (+Spirit) or Amber / Jade Amulet}\n\n<grey>{Stat Priority\n-------------------\n1. +Spirit (goal: 60+ total Spirit for Herald of Blood + Wind Dancer)\n2. +Level of Melee Skills\n3. Maximum Life, Resistances & Attributes}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<silver>{Iron Ring or Resistance Ring}\n\n<grey>{Stat Priority\n-------------------\n1. Flat Physical Damage to Attacks\n2. Maximum Life\n3. Fire / Cold / Lightning Resistance}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<silver>{Iron Ring or Resistance Ring}\n\n<grey>{Stat Priority\n-------------------\n1. Physical Attack Damage Leeched as Mana\n2. Flat Physical Damage to Attacks\n3. Maximum Life & Resistances}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<silver>{Any Belt (Charm Slots)}\n\n<grey>{Stat Priority\n-------------------\n1. Maximum Life\n2. Strength & Elemental Resistances\n3. Extra Charm Slots\nFlasks: Instant Life Flask + Mana Flask\nCharms: Thawing (Freeze) + Staunching (Bleed)}"
+    },
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<yellow>{Two-Hand Sword (Saw Blade L37 / Claymore L51 / Montante L56 / Dread Longsword L61)}\n\n<grey>{Stat Priority (Weapon Set 1 - upgrade every ~10 levels!)\n-------------------\n1. High % Physical + Flat Physical Damage\n2. Increased Attack Speed (scales Cyclone wave rate)\n3. +2-3 to Level of Melee Skills\nRunes: Greater Iron Runes}"
+    },
+    {
+      "inventory_id": "Weapon2",
+      "level_interval": [
+        36,
+        65
+      ],
+      "unique_name": "Hiltless",
+      "additional_text": "<orange>{Hiltless (Weapon Set 2 - Bind Blade Plunge Here!)}\n\n<grey>{Zero-Buckler Blood Ground Enabler (L27+ / Runeforged L48)\n-------------------\n1. Always Blood-Soaked on Weapon Set 2\n2. Tap Blade Plunge to auto-swap and drop Blood Ground, then auto-swap back to Weapon Set 1 Cyclone\n3. Drop Buckler, Parry, and Bloodied Blade completely!}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<green>{STR+DEX Helmet (Closed Helm L45 / Cassis Helm L59 / Ancient Visor L65)}\n\n<grey>{Stat Priority\n-------------------\n1. Maximum Life (110+)\n2. Cap 75% Elemental Resistances + Chaos Res\n3. High Armour & Evasion Rating}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<green>{STR+DEX Body Armour (Knight Armour L45 / Gladiator Armour L58 / Dastard Armour L65)}\n\n<grey>{Stat Priority\n-------------------\n1. Maximum Life (140+)\n2. High Armour & Evasion (scales with Honourbound Valour!)\n3. Dual/Tri Elemental & Chaos Resistances}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<green>{STR+DEX Gloves (Plate Gauntlets L45 / Zealot Gauntlets L59 / Steelmail Gauntlets L65)}\n\n<grey>{Stat Priority\n-------------------\n1. Adds Physical Damage to Attacks\n2. 12-16% Attack Speed\n3. Maximum Life, Accuracy & Resistances}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<green>{STR+DEX Boots (Covered Sabatons L45 / Bastion Sabatons L59 / Veteran Sabatons L65)}\n\n<grey>{Stat Priority\n-------------------\n1. 25-30% Movement Speed\n2. Maximum Life & Armour/Evasion\n3. Elemental & Chaos Resistances}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<silver>{Solar Amulet (+Spirit) or Amber / Jade Amulet}\n\n<grey>{Stat Priority\n-------------------\n1. +2 to Level of Melee Skills\n2. Maximum Life & +Spirit (60 total for Herald of Blood + War Banner)\n3. All Elemental Resistances & Accuracy\nAnoint: Barbed Head (12% faster Bleed) or Strike Fast}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<silver>{Iron Ring or Topaz/Ruby/Sapphire Ring}\n\n<grey>{Stat Priority\n-------------------\n1. Adds Physical Damage to Attacks\n2. Maximum Life & Accuracy\n3. Elemental & Chaos Resistances}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<silver>{Iron Ring or Resistance Ring}\n\n<grey>{Stat Priority\n-------------------\n1. Leech Physical Attack Damage as Mana\n2. Adds Physical Damage to Attacks\n3. Maximum Life & Chaos/Elemental Resistances}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<silver>{Fine Belt / Utility Belt}\n\n<grey>{Stat Priority\n-------------------\n1. 2-3 Charm Slots\n2. Maximum Life (120+)\n3. Strength & Resistances\nFlasks: Instant Low-Life Flask + High-Recovery Mana Flask\nCharms: Thawing (Freeze), Staunching (Bleed), Stone (Stun)}"
+    },
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<yellow>{Endgame Two-Hand Sword (Flamberge L71 / Greatsword L73 / Balanced Longsword L79)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. T1 % Physical + Hybrid % Physical + Flat Physical (Flamberge refreshes Bleed; Greatsword max hit; Balanced Longsword grants Parry)\n2. Increased Attack Speed (scales Cyclone wave rate)\n3. +3-4 to Level of Melee Skills\n4. Physical Attack Damage Leeched as Life/Mana\nRunes: Greater Iron Runes / Soul Cores}"
+    },
+    {
+      "inventory_id": "Weapon2",
+      "level_interval": [
+        66,
+        100
+      ],
+      "unique_name": "Hiltless",
+      "additional_text": "<orange>{Hiltless / Runeforged Hiltless (Weapon Set 2 - Bind Blade Plunge Here!)}\n\n<grey>{Endgame Zero-Buckler Boss Opener\n-------------------\n1. Instant Blood-Soaked Blade Plunge Blood Ground on bosses before War Banner is ready\n2. Spin across Blood Ground with Weapon Set 1 rare 2H Sword for full-DPS Blood-Enhanced Cyclone\n3. Only triggers one 8% Life self-hit per Blade Plunge cast (never on Cyclone)}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<green>{STR+DEX Helmet (Champion Helm L75 / Gladiatorial Helm L80)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. +(150+) Maximum Life\n2. High Armour & Evasion Rating\n3. Fire / Cold / Lightning / Chaos Resistance}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<green>{STR+DEX Body Armour (Death Mail L75 / Thane Mail L80) or Couture of Crimson}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. +(200+) Maximum Life + High % Armour/Evasion\n2. +Spirit (reach 90 total Spirit to add Wind Dancer alongside Herald of Blood + War Banner)\n3. Physical Damage Reduction & Elemental/Chaos Res\nUnique Alt: Couture of Crimson (Life Leech overflows Max Life)}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<green>{STR+DEX Gloves (Commander Gauntlets L70 / Blacksteel Gauntlets L80) or Atziri's Acuity (v3)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. High Flat Physical Damage to Attacks\n2. (14-16)% Attack Speed\n3. Maximum Life, +Melee Skills & Chaos Res\nChase Unique: Atziri's Acuity Variant 3 (10% Phys Leech + 10% Phys Hit Blood Loss + Vaal Pact)}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<green>{STR+DEX Boots (Fortress Sabatons L75 / Blacksteel Sabatons L80) or Beetlebite}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. 35% Increased Movement Speed\n2. Maximum Life + High Armour/Evasion\n3. Elemental & Chaos Resistances\nPivot Unique: Beetlebite (Aggravates Bleeding in Presence - lets you drop Crimson Assault for 8s Bleed/Rupture bossing)}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<silver>{Solar Amulet (+15 Spirit) or Amber/Jade Amulet}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. +3 to Level of Melee Skills\n2. Maximum Life + % Armour/Evasion\n3. +Spirit (90 total goal for Herald of Blood + War Banner + Wind Dancer) & All Elemental Res\nAnoint: Barbed Head (12% faster Bleed), Strike Fast, or Agonising Calamity}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<silver>{Iron Ring or Resistance Ring}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. High Flat Physical Damage to Attacks\n2. Maximum Life + Accuracy\n3. Elemental & Chaos Resistances}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<silver>{Iron Ring or Resistance Ring}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. Physical Attack Damage Leeched as Mana\n2. High Flat Physical Damage to Attacks\n3. Maximum Life & Chaos/Elemental Resistances}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<silver>{Fine Belt / Utility Belt}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. +(150+) Maximum Life\n2. 3+ Charm Slots & Flask Charges/Recovery\n3. Strength & Dual/Tri Resistances\nFlasks: Instant Low-Life Flask + Mana Flask\nCharms: Thawing, Staunching, Stone, Grounding}"
+    }
+  ]
+}

@@ -1,0 +1,2401 @@
+[
+  {
+    "name": "Ahn's Heritage",
+    "base_type": "Colossal Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.10.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3}+(10-20) to maximum Life"
+    ],
+    "explicits": [
+      "(50-100)% increased Armour",
+      "+(60-80) to maximum Life",
+      "-1 to Maximum Endurance Charges",
+      "-10% to maximum Chance to Block Attack Damage",
+      "+6% Chance to Block",
+      "{variant:1,2}+3% to all maximum Resistances while you have no Endurance Charges",
+      "{variant:3}+2% to all maximum Resistances while you have no Endurance Charges",
+      "You have Onslaught while at maximum Endurance Charges"
+    ],
+    "tags": [],
+    "raw_text": "Ahn's Heritage\nColossal Tower Shield\nVariant: Pre 3.0.0\nVariant: Pre 3.10.0\nVariant: Current\nImplicits: 1\n{variant:2,3}+(10-20) to maximum Life\n(50-100)% increased Armour\n+(60-80) to maximum Life\n-1 to Maximum Endurance Charges\n-10% to maximum Chance to Block Attack Damage\n+6% Chance to Block\n{variant:1,2}+3% to all maximum Resistances while you have no Endurance Charges\n{variant:3}+2% to all maximum Resistances while you have no Endurance Charges\nYou have Onslaught while at maximum Endurance Charges",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Anticipation",
+    "base_type": "Ezomyte Tower Shield",
+    "slot": "shield",
+    "league": "Breach",
+    "source": "Drops in Uul-Netol Breach or from unique{Uul-Netol, Unburdened Flesh}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [
+      "Upgrade: Upgrades to unique{The Surrender} using currency{Blessing of Uul-Netol}"
+    ],
+    "explicits": [
+      "{variant:2,3}+(30-40) to maximum Life",
+      "{variant:1,2}(120-160)% increased Armour",
+      "{variant:3}100% increased Armour",
+      "+(50-70) to maximum Life",
+      "+6% Chance to Block",
+      "{variant:1,2}+1000 Armour if you've Blocked Recently",
+      "{variant:3}+(1500-3000) Armour if you've Blocked Recently",
+      "Permanently Intimidate Enemies on Block"
+    ],
+    "tags": [],
+    "raw_text": "The Anticipation\nEzomyte Tower Shield\nLeague: Breach\nSource: Drops in Uul-Netol Breach or from unique{Uul-Netol, Unburdened Flesh}\nUpgrade: Upgrades to unique{The Surrender} using currency{Blessing of Uul-Netol}\nVariant: Pre 3.0.0\nVariant: Pre 3.21.0\nVariant: Current\nImplicits: 1\n{variant:2,3}+(30-40) to maximum Life\n{variant:1,2}(120-160)% increased Armour\n{variant:3}100% increased Armour\n+(50-70) to maximum Life\n+6% Chance to Block\n{variant:1,2}+1000 Armour if you've Blocked Recently\n{variant:3}+(1500-3000) Armour if you've Blocked Recently\nPermanently Intimidate Enemies on Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Surrender",
+    "base_type": "Ezomyte Tower Shield",
+    "slot": "shield",
+    "league": "Breach",
+    "source": "Upgraded from unique{The Anticipation} using currency{Blessing of Uul-Netol}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.21.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3,4}+(30-40) to maximum Life"
+    ],
+    "explicits": [
+      "{variant:1,2,3}Grants Level 30 Crushing Fist",
+      "{variant:1,2}(130-170)% increased Armour",
+      "{variant:3,4}(165-205)% increased Armour",
+      "+(65-80) to maximum Life",
+      "{variant:1,2}Recover 250 Life when you Block",
+      "{variant:3,4}Recover (250-500) Life when you Block",
+      "+6% Chance to Block",
+      "{variant:1,2}+1500 Armour if you've Blocked Recently"
+    ],
+    "tags": [],
+    "raw_text": "The Surrender\nEzomyte Tower Shield\nLeague: Breach\nSource: Upgraded from unique{The Anticipation} using currency{Blessing of Uul-Netol}\nVariant: Pre 3.0.0\nVariant: Pre 3.21.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 1\n{variant:2,3,4}+(30-40) to maximum Life\n{variant:1,2,3}Grants Level 30 Crushing Fist\n{variant:1,2}(130-170)% increased Armour\n{variant:3,4}(165-205)% increased Armour\n+(65-80) to maximum Life\n{variant:1,2}Recover 250 Life when you Block\n{variant:3,4}Recover (250-500) Life when you Block\n+6% Chance to Block\n{variant:1,2}+1500 Armour if you've Blocked Recently",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Chernobog's Pillar",
+    "base_type": "Ebony Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.0.0",
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:4}+(20-30) to maximum Life"
+    ],
+    "explicits": [
+      "{variant:1}Adds 10 to 25 Fire Damage to Spells and Attacks",
+      "{variant:2}Adds (7-10) to (15-25) Fire Damage to Spells and Attacks",
+      "{variant:3,4}Adds (12-15) to (30-35) Fire Damage to Spells and Attacks",
+      "(120-150)% increased Armour",
+      "{variant:3,4}+(60-80) to maximum Life",
+      "+(35-50)% to Fire Resistance",
+      "25% of Physical Damage Converted to Fire Damage",
+      "{variant:1,2}10% chance to Curse Non-Cursed Enemies with Enfeeble on Hit",
+      "{variant:3,4}25% chance to Curse Non-Cursed Enemies with Enfeeble on Hit"
+    ],
+    "tags": [],
+    "raw_text": "Chernobog's Pillar\nEbony Tower Shield\nVariant: Pre 2.0.0\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:4}+(20-30) to maximum Life\n{variant:1}Adds 10 to 25 Fire Damage to Spells and Attacks\n{variant:2}Adds (7-10) to (15-25) Fire Damage to Spells and Attacks\n{variant:3,4}Adds (12-15) to (30-35) Fire Damage to Spells and Attacks\n(120-150)% increased Armour\n{variant:3,4}+(60-80) to maximum Life\n+(35-50)% to Fire Resistance\n25% of Physical Damage Converted to Fire Damage\n{variant:1,2}10% chance to Curse Non-Cursed Enemies with Enfeeble on Hit\n{variant:3,4}25% chance to Curse Non-Cursed Enemies with Enfeeble on Hit",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Dawnbreaker",
+    "base_type": "Colossal Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Drops from unique{The Searing Exarch}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+(10-20) to maximum Life"
+    ],
+    "explicits": [
+      "(150-250)% increased Armour",
+      "+(20-25)% Chance to Block",
+      "-1% Chance to Block Attack Damage for every 200 Fire Damage taken from Hits Recently",
+      "(10-20)% of Cold Damage taken as Fire Damage",
+      "(10-20)% of Lightning Damage taken as Fire Damage",
+      "(10-20)% of Physical Damage taken as Fire Damage",
+      "Scorch Enemies in Close Range when you Block"
+    ],
+    "tags": [],
+    "raw_text": "Dawnbreaker\nColossal Tower Shield\nSource: Drops from unique{The Searing Exarch}\nImplicits: 1\n+(10-20) to maximum Life\n(150-250)% increased Armour\n+(20-25)% Chance to Block\n-1% Chance to Block Attack Damage for every 200 Fire Damage taken from Hits Recently\n(10-20)% of Cold Damage taken as Fire Damage\n(10-20)% of Lightning Damage taken as Fire Damage\n(10-20)% of Physical Damage taken as Fire Damage\nScorch Enemies in Close Range when you Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Lioneye's Remorse",
+    "base_type": "Pinnacle Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Pre 3.16.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3,4,5}+(20-30) to maximum Life"
+    ],
+    "explicits": [
+      "{variant:1,2,3}(200-250)% increased Armour",
+      "{variant:1,2,3}20% increased Stun and Block Recovery",
+      "{variant:4,5}(180-220)% increased Armour",
+      "{variant:4,5}20% increased Stun and Block Recovery",
+      "{variant:1}+(80-100) to maximum Life",
+      "{variant:2,3,4,5}+(160-180) to maximum Life",
+      "5% reduced Movement Speed",
+      "{variant:1,2,3,4}-25 Physical Damage taken from Projectile Attacks",
+      "{variant:5}-150 Physical Damage taken from Projectile Attacks",
+      "+5% Chance to Block"
+    ],
+    "tags": [],
+    "raw_text": "Lioneye's Remorse\nPinnacle Tower Shield\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Pre 3.16.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 1\n{variant:3,4,5}+(20-30) to maximum Life\n{variant:1,2,3}(200-250)% increased Armour\n{variant:1,2,3}20% increased Stun and Block Recovery\n{variant:4,5}(180-220)% increased Armour\n{variant:4,5}20% increased Stun and Block Recovery\n{variant:1}+(80-100) to maximum Life\n{variant:2,3,4,5}+(160-180) to maximum Life\n5% reduced Movement Speed\n{variant:1,2,3,4}-25 Physical Damage taken from Projectile Attacks\n{variant:5}-150 Physical Damage taken from Projectile Attacks\n+5% Chance to Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Lycosidae",
+    "base_type": "Rawhide Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}+(10-20) to maximum Life"
+    ],
+    "explicits": [
+      "+(120-160) to Armour",
+      "+(30-40) to maximum Life",
+      "Your hits can't be Evaded",
+      "+(3-5)% Chance to Block",
+      "Adds 250 to 300 Cold Damage to Retaliation Skills"
+    ],
+    "tags": [],
+    "raw_text": "Lycosidae\nRawhide Tower Shield\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:2}+(10-20) to maximum Life\n+(120-160) to Armour\n+(30-40) to maximum Life\nYour hits can't be Evaded\n+(3-5)% Chance to Block\nAdds 250 to 300 Cold Damage to Retaliation Skills",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Magna Eclipsis",
+    "base_type": "Pinnacle Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Vendor Recipe",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Current"
+    ],
+    "implicits": [
+      "+(20-30) to maximum Life"
+    ],
+    "explicits": [
+      "+2 to Level of Socketed Gems",
+      "Triggers Level 20 Elemental Aegis when Equipped",
+      "{variant:1}(200-250)% increased Armour",
+      "{variant:2}(180-220)% increased Armour",
+      "+(60-80) to maximum Life",
+      "+(80-100) to Evasion Rating and Energy Shield"
+    ],
+    "tags": [],
+    "raw_text": "Magna Eclipsis\nPinnacle Tower Shield\nVariant: Pre 3.16.0\nVariant: Current\nSource: Vendor Recipe\nImplicits: 1\n+(20-30) to maximum Life\n+2 to Level of Socketed Gems\nTriggers Level 20 Elemental Aegis when Equipped\n{variant:1}(200-250)% increased Armour\n{variant:2}(180-220)% increased Armour\n+(60-80) to maximum Life\n+(80-100) to Evasion Rating and Energy Shield",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Redblade Banner",
+    "base_type": "Painted Tower Shield",
+    "slot": "shield",
+    "league": "Warbands",
+    "source": "Drops from Redblade Mercenary monsters",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3,4}+(20-30) to maximum Life"
+    ],
+    "explicits": [
+      "{variant:1}+1 to Level of Socketed Warcry Gems",
+      "{variant:2,3,4}(80-100)% increased Armour",
+      "{variant:1}+(20-60) to maximum Life",
+      "{variant:2,3,4}+(50-60) to maximum Life",
+      "20% increased Taunt Duration",
+      "{variant:1}Gain +10 Life when you Taunt an Enemy",
+      "{variant:1}20% increased Endurance Charge Duration",
+      "+5% Chance to Block",
+      "{variant:2,3,4}50% increased Warcry Cooldown Recovery Rate",
+      "{variant:2,3}2% of Attack Damage Leeched as Life against Taunted Enemies",
+      "{variant:4}Warcries have infinite Power"
+    ],
+    "tags": [],
+    "raw_text": "Redblade Banner\nPainted Tower Shield\nLeague: Warbands\nSource: Drops from Redblade Mercenary monsters\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Pre 3.11.0\nVariant: Current\nImplicits: 1\n{variant:3,4}+(20-30) to maximum Life\n{variant:1}+1 to Level of Socketed Warcry Gems\n{variant:2,3,4}(80-100)% increased Armour\n{variant:1}+(20-60) to maximum Life\n{variant:2,3,4}+(50-60) to maximum Life\n20% increased Taunt Duration\n{variant:1}Gain +10 Life when you Taunt an Enemy\n{variant:1}20% increased Endurance Charge Duration\n+5% Chance to Block\n{variant:2,3,4}50% increased Warcry Cooldown Recovery Rate\n{variant:2,3}2% of Attack Damage Leeched as Life against Taunted Enemies\n{variant:4}Warcries have infinite Power",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Svalinn",
+    "base_type": "Girded Tower Shield",
+    "slot": "shield",
+    "league": "Settlers of Kalguur",
+    "source": "Drops from unique{The Black Knight} in a normal{Starfall Crater}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+(10-20) to maximum Life"
+    ],
+    "explicits": [
+      "(10-15)% Chance to Block Spell Damage",
+      "+(100-150) to Ward",
+      "-10% to maximum Chance to Block Attack Damage",
+      "-10% to maximum Chance to Block Spell Damage",
+      "Chance to Block is Lucky",
+      "Trigger a Socketed Elemental Spell on Block, with a 0.25 second Cooldown"
+    ],
+    "tags": [],
+    "raw_text": "Svalinn\nGirded Tower Shield\nLeague: Settlers of Kalguur\nSource: Drops from unique{The Black Knight} in a normal{Starfall Crater}\nImplicits: 1\n+(10-20) to maximum Life\n(10-15)% Chance to Block Spell Damage\n+(100-150) to Ward\n-10% to maximum Chance to Block Attack Damage\n-10% to maximum Chance to Block Spell Damage\nChance to Block is Lucky\nTrigger a Socketed Elemental Spell on Block, with a 0.25 second Cooldown",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Titucius' Span",
+    "base_type": "Reinforced Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}+(10-20) to maximum Life"
+    ],
+    "explicits": [
+      "(60-80)% increased Armour",
+      "+(30-50) to maximum Life",
+      "{variant:1}-10 Physical Damage taken from Projectile Attacks",
+      "{variant:2,3}-(80-50) Physical Damage taken from Projectile Attacks",
+      "200% increased Armour against Projectiles",
+      "+25% chance to Block Projectile Attack Damage"
+    ],
+    "tags": [],
+    "raw_text": "Titucius' Span\nReinforced Tower Shield\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:3}+(10-20) to maximum Life\n(60-80)% increased Armour\n+(30-50) to maximum Life\n{variant:1}-10 Physical Damage taken from Projectile Attacks\n{variant:2,3}-(80-50) Physical Damage taken from Projectile Attacks\n200% increased Armour against Projectiles\n+25% chance to Block Projectile Attack Damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Trolltimber Spire",
+    "base_type": "Cedar Tower Shield",
+    "slot": "shield",
+    "league": "Tempest",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}+(20-30) to maximum Life"
+    ],
+    "explicits": [
+      "{variant:2,3}(130-150)% increased Armour",
+      "+(40-60) to maximum Life",
+      "15% increased Area of Effect for Skills used by Totems",
+      "{variant:1}1% of Damage Leeched as Life for Skills used by Totems",
+      "{variant:2,3}0.5% of Damage dealt by your Totems is Leeched to you as Life",
+      "You and your Totems Regenerate 0.5% of Life per second for each Summoned Totem"
+    ],
+    "tags": [],
+    "raw_text": "Trolltimber Spire\nCedar Tower Shield\nLeague: Tempest\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:3}+(20-30) to maximum Life\n{variant:2,3}(130-150)% increased Armour\n+(40-60) to maximum Life\n15% increased Area of Effect for Skills used by Totems\n{variant:1}1% of Damage Leeched as Life for Skills used by Totems\n{variant:2,3}0.5% of Damage dealt by your Totems is Leeched to you as Life\nYou and your Totems Regenerate 0.5% of Life per second for each Summoned Totem",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Tukohama's Fortress",
+    "base_type": "Ebony Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3}+(20-30) to maximum Life"
+    ],
+    "explicits": [
+      "40% increased Totem Damage",
+      "+(80-100) to maximum Life",
+      "+1 to maximum number of Summoned Totems",
+      "{variant:1,2}+300 Armour per Summoned Totem",
+      "{variant:3}+500 Armour per Summoned Totem",
+      "Blood Magic"
+    ],
+    "tags": [],
+    "raw_text": "Tukohama's Fortress\nEbony Tower Shield\nVariant: Pre 3.0.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 1\n{variant:2,3}+(20-30) to maximum Life\n40% increased Totem Damage\n+(80-100) to maximum Life\n+1 to maximum number of Summoned Totems\n{variant:1,2}+300 Armour per Summoned Totem\n{variant:3}+500 Armour per Summoned Totem\nBlood Magic",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Replica Tukohama's Fortress",
+    "base_type": "Ebony Tower Shield",
+    "slot": "shield",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "+(20-30) to maximum Life"
+    ],
+    "explicits": [
+      "+(80-100) to maximum Life",
+      "You can Cast an additional Brand",
+      "{variant:1}20% increased Critical Strike Chance per Brand",
+      "{variant:2}30% increased Critical Strike Chance per Brand",
+      "40% increased Brand Damage",
+      "Blood Magic"
+    ],
+    "tags": [],
+    "raw_text": "Replica Tukohama's Fortress\nEbony Tower Shield\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 1\n+(20-30) to maximum Life\n+(80-100) to maximum Life\nYou can Cast an additional Brand\n{variant:1}20% increased Critical Strike Chance per Brand\n{variant:2}30% increased Critical Strike Chance per Brand\n40% increased Brand Damage\nBlood Magic",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Atziri's Mirror",
+    "base_type": "Golden Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.0.0",
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}6% increased Movement Speed"
+    ],
+    "explicits": [
+      "+(40-60) to Intelligence",
+      "{variant:1,2}(80-100)% increased Evasion Rating",
+      "{variant:3}(180-200)% increased Evasion Rating",
+      "+(20-30)% to all Elemental Resistances",
+      "{variant:2,3}50% reduced Duration of Curses on you",
+      "Hex Reflection",
+      "{variant:3}+10% Chance to Block Attack Damage while not Cursed",
+      "{variant:3}+20% Chance to Block Spell Damage while Cursed"
+    ],
+    "tags": [],
+    "raw_text": "Atziri's Mirror\nGolden Buckler\nSource: No longer obtainable\nVariant: Pre 2.0.0\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:3}6% increased Movement Speed\n+(40-60) to Intelligence\n{variant:1,2}(80-100)% increased Evasion Rating\n{variant:3}(180-200)% increased Evasion Rating\n+(20-30)% to all Elemental Resistances\n{variant:2,3}50% reduced Duration of Curses on you\nHex Reflection\n{variant:3}+10% Chance to Block Attack Damage while not Cursed\n{variant:3}+20% Chance to Block Spell Damage while Cursed",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Atziri's Reflection",
+    "base_type": "Golden Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "Drops from unique{Atziri, Queen of the Vaal} in normal{The Alluring Abyss}",
+    "requires_level": 68,
+    "variants": [],
+    "implicits": [
+      "6% increased Movement Speed"
+    ],
+    "explicits": [
+      "+(40-60) to Intelligence",
+      "(180-200)% increased Evasion Rating",
+      "+(180-200) to maximum Energy Shield",
+      "+(20-30)% to all Elemental Resistances",
+      "Hex Reflection",
+      "Unaffected by Curses",
+      "(15-20)% increased Effect of your Curses"
+    ],
+    "tags": [],
+    "raw_text": "Atziri's Reflection\nGolden Buckler\nSource: Drops from unique{Atziri, Queen of the Vaal} in normal{The Alluring Abyss}\nRequires Level 68\nImplicits: 1\n6% increased Movement Speed\n+(40-60) to Intelligence\n(180-200)% increased Evasion Rating\n+(180-200) to maximum Energy Shield\n+(20-30)% to all Elemental Resistances\nHex Reflection\nUnaffected by Curses\n(15-20)% increased Effect of your Curses",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Chalice of Horrors",
+    "base_type": "War Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Pre 3.17.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3,4,5}9% increased Movement Speed"
+    ],
+    "explicits": [
+      "{variant:1,2,3,4}+1 to Level of Socketed Curse Gems",
+      "{variant:5}+3 to Level of Socketed Curse Gems",
+      "(30-50)% increased Evasion Rating",
+      "{variant:2,3,4,5}+(50-70) to maximum Energy Shield",
+      "{variant:2,3,4}+(40-50) to maximum Life",
+      "{variant:1,2,3,4}+5% Chance to Block",
+      "{variant:1,2,3,4}10% Chance to Cause Monster to Flee on Block",
+      "{variant:5}100% Chance to Cause Monster to Flee on Block",
+      "{variant:4}1% of Damage Leeched as Life against Cursed Enemies",
+      "{variant:5}+20% Chance to Block Attack Damage from Cursed Enemies",
+      "{variant:1,2,3}Curse Skills have 100% increased Skill Effect Duration",
+      "{variant:5}Inflict Decay on Enemies you Curse with Hex Skills, dealing 700 Chaos Damage per Second for 8 Seconds"
+    ],
+    "tags": [],
+    "raw_text": "Chalice of Horrors\nWar Buckler\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Pre 3.17.0\nVariant: Pre 3.19.0\nVariant: Current\nImplicits: 1\n{variant:3,4,5}9% increased Movement Speed\n{variant:1,2,3,4}+1 to Level of Socketed Curse Gems\n{variant:5}+3 to Level of Socketed Curse Gems\n(30-50)% increased Evasion Rating\n{variant:2,3,4,5}+(50-70) to maximum Energy Shield\n{variant:2,3,4}+(40-50) to maximum Life\n{variant:1,2,3,4}+5% Chance to Block\n{variant:1,2,3,4}10% Chance to Cause Monster to Flee on Block\n{variant:5}100% Chance to Cause Monster to Flee on Block\n{variant:4}1% of Damage Leeched as Life against Cursed Enemies\n{variant:5}+20% Chance to Block Attack Damage from Cursed Enemies\n{variant:1,2,3}Curse Skills have 100% increased Skill Effect Duration\n{variant:5}Inflict Decay on Enemies you Curse with Hex Skills, dealing 700 Chaos Damage per Second for 8 Seconds",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Thirst for Horrors",
+    "base_type": "War Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}9% increased Movement Speed"
+    ],
+    "explicits": [
+      "+1 to Level of Socketed Curse Gems",
+      "(30-50)% increased Evasion Rating",
+      "{variant:2,3}+(50-70) to maximum Energy Shield",
+      "{variant:2,3}+(40-50) to maximum Life",
+      "+5% Chance to Block",
+      "10% Chance to Cause Monster to Flee on Block",
+      "1% of Damage Leeched as Life against Cursed Enemies",
+      "Curse Skills have 100% increased Skill Effect Duration"
+    ],
+    "tags": [],
+    "raw_text": "Thirst for Horrors\nWar Buckler\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:3}9% increased Movement Speed\n+1 to Level of Socketed Curse Gems\n(30-50)% increased Evasion Rating\n{variant:2,3}+(50-70) to maximum Energy Shield\n{variant:2,3}+(40-50) to maximum Life\n+5% Chance to Block\n10% Chance to Cause Monster to Flee on Block\n1% of Damage Leeched as Life against Cursed Enemies\nCurse Skills have 100% increased Skill Effect Duration",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Crest of Perandus",
+    "base_type": "Pine Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 1.3.0",
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}3% increased Movement Speed"
+    ],
+    "explicits": [
+      "+(60-80) to maximum Life",
+      "Regenerate (5-7.5) Life per second",
+      "+30% to Lightning Resistance",
+      "0.6% of Physical Attack Damage Leeched as Life",
+      "{variant:1}+10% Chance to Block",
+      "{variant:2,3}+5% Chance to Block"
+    ],
+    "tags": [],
+    "raw_text": "Crest of Perandus\nPine Buckler\nVariant: Pre 1.3.0\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:3}3% increased Movement Speed\n+(60-80) to maximum Life\nRegenerate (5-7.5) Life per second\n+30% to Lightning Resistance\n0.6% of Physical Attack Damage Leeched as Life\n{variant:1}+10% Chance to Block\n{variant:2,3}+5% Chance to Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Great Old One's Ward",
+    "base_type": "Corrugated Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}3% increased Movement Speed"
+    ],
+    "explicits": [
+      "(8-12)% Chance to Block Spell Damage",
+      "Adds (8-12) to (15-20) Physical Damage to Attacks",
+      "(6-10)% increased Attack Speed",
+      "+(50-70) to maximum Life"
+    ],
+    "tags": [],
+    "raw_text": "Great Old One's Ward\nCorrugated Buckler\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:2}3% increased Movement Speed\n(8-12)% Chance to Block Spell Damage\nAdds (8-12) to (15-20) Physical Damage to Attacks\n(6-10)% increased Attack Speed\n+(50-70) to maximum Life",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Kaltenhalt",
+    "base_type": "Painted Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 1.0.0",
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:4}6% increased Movement Speed"
+    ],
+    "explicits": [
+      "(60-100)% increased Evasion Rating",
+      "+5% to maximum Cold Resistance",
+      "+50% to Cold Resistance",
+      "{variant:3,4}Gain (10-15)% of Physical Damage as Extra Cold Damage",
+      "{variant:1}Reflects (5-10) Cold Damage to Melee Attackers",
+      "{variant:2,3,4}Reflects (25-50) Cold Damage to Melee Attackers",
+      "+5% Chance to Block"
+    ],
+    "tags": [],
+    "raw_text": "Kaltenhalt\nPainted Buckler\nVariant: Pre 1.0.0\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:4}6% increased Movement Speed\n(60-100)% increased Evasion Rating\n+5% to maximum Cold Resistance\n+50% to Cold Resistance\n{variant:3,4}Gain (10-15)% of Physical Damage as Extra Cold Damage\n{variant:1}Reflects (5-10) Cold Damage to Melee Attackers\n{variant:2,3,4}Reflects (25-50) Cold Damage to Melee Attackers\n+5% Chance to Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Kaltensoul",
+    "base_type": "Painted Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}6% increased Movement Speed"
+    ],
+    "explicits": [
+      "(60-100)% increased Evasion Rating",
+      "+5% to maximum Cold Resistance",
+      "+50% to Cold Resistance",
+      "{variant:2,3}Gain (10-15)% of Physical Damage as Extra Cold Damage",
+      "Reflects (25-50) Cold Damage to Melee Attackers",
+      "+5% Chance to Block",
+      "20% of Fire Damage from Hits taken as Cold Damage"
+    ],
+    "tags": [],
+    "raw_text": "Kaltensoul\nPainted Buckler\nSource: No longer obtainable\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 1\n{variant:3}6% increased Movement Speed\n(60-100)% increased Evasion Rating\n+5% to maximum Cold Resistance\n+50% to Cold Resistance\n{variant:2,3}Gain (10-15)% of Physical Damage as Extra Cold Damage\nReflects (25-50) Cold Damage to Melee Attackers\n+5% Chance to Block\n20% of Fire Damage from Hits taken as Cold Damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Kiloava's Bluster",
+    "base_type": "Ironwood Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "3% increased Movement Speed"
+    ],
+    "explicits": [
+      "(100-150)% increased Evasion Rating",
+      "(15-25)% chance to Avoid Elemental Ailments",
+      "+(3-8)% Chance to Block",
+      "(30-40)% chance for Elemental Resistances to count as being 90% against Enemy Hits"
+    ],
+    "tags": [],
+    "raw_text": "Kiloava's Bluster\nIronwood Buckler\nImplicits: 1\n3% increased Movement Speed\n(100-150)% increased Evasion Rating\n(15-25)% chance to Avoid Elemental Ailments\n+(3-8)% Chance to Block\n(30-40)% chance for Elemental Resistances to count as being 90% against Enemy Hits",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Mistwall",
+    "base_type": "Lacquered Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "6% increased Movement Speed"
+    ],
+    "explicits": [
+      "(120-150)% increased Evasion Rating",
+      "10% increased Movement Speed",
+      "+(10-20)% to Fire and Cold Resistances",
+      "+(8-15)% chance to Avoid Damage of each Element from Hits while Phasing",
+      "You are at Maximum Chance to Block Attack Damage if you have not Blocked Recently",
+      "You have Phasing if you have Blocked Recently"
+    ],
+    "tags": [],
+    "raw_text": "Mistwall\nLacquered Buckler\nImplicits: 1\n6% increased Movement Speed\n(120-150)% increased Evasion Rating\n10% increased Movement Speed\n+(10-20)% to Fire and Cold Resistances\n+(8-15)% chance to Avoid Damage of each Element from Hits while Phasing\nYou are at Maximum Chance to Block Attack Damage if you have not Blocked Recently\nYou have Phasing if you have Blocked Recently",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Replica Mistwall",
+    "base_type": "Lacquered Buckler",
+    "slot": "shield",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "6% increased Movement Speed"
+    ],
+    "explicits": [
+      "(120-150)% increased Evasion Rating",
+      "10% increased Movement Speed",
+      "+(10-20)% to Fire and Cold Resistances",
+      "+(8-15)% chance to Avoid Physical Damage from Hits while Phasing",
+      "You have Phasing if you have Blocked Recently",
+      "You are at Maximum Chance to Block Spell Damage if you have not Blocked Recently"
+    ],
+    "tags": [],
+    "raw_text": "Replica Mistwall\nLacquered Buckler\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nImplicits: 1\n6% increased Movement Speed\n(120-150)% increased Evasion Rating\n10% increased Movement Speed\n+(10-20)% to Fire and Cold Resistances\n+(8-15)% chance to Avoid Physical Damage from Hits while Phasing\nYou have Phasing if you have Blocked Recently\nYou are at Maximum Chance to Block Spell Damage if you have not Blocked Recently",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Mutewind Pennant",
+    "base_type": "Enameled Buckler",
+    "slot": "shield",
+    "league": "Warbands",
+    "source": "Drop from Mutewind Mercenary monsters",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3,4,5}6% increased Movement Speed"
+    ],
+    "explicits": [
+      "{variant:1}+1 to Level of Socketed Warcry Gems",
+      "{variant:1}(20-30)% increased Chaos Damage",
+      "{variant:2,3,4}(80-100)% increased Evasion Rating",
+      "+(20-40)% to Cold Resistance",
+      "10% increased Area of Effect",
+      "{variant:1}You gain Onslaught for 2 seconds on Killing Taunted Enemies",
+      "{variant:2,3,4}Gain Onslaught for 4 seconds when you Warcry",
+      "{variant:2,3,4}25% increased Warcry Buff Effect",
+      "{variant:4}Call to Arms"
+    ],
+    "tags": [],
+    "raw_text": "Mutewind Pennant\nEnameled Buckler\nLeague: Warbands\nSource: Drop from Mutewind Mercenary monsters\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Pre 3.11.0\nVariant: Current\nImplicits: 1\n{variant:3,4,5}6% increased Movement Speed\n{variant:1}+1 to Level of Socketed Warcry Gems\n{variant:1}(20-30)% increased Chaos Damage\n{variant:2,3,4}(80-100)% increased Evasion Rating\n+(20-40)% to Cold Resistance\n10% increased Area of Effect\n{variant:1}You gain Onslaught for 2 seconds on Killing Taunted Enemies\n{variant:2,3,4}Gain Onslaught for 4 seconds when you Warcry\n{variant:2,3,4}25% increased Warcry Buff Effect\n{variant:4}Call to Arms",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Thousand Teeth Temu",
+    "base_type": "Vaal Buckler",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3,4}3% increased Movement Speed"
+    ],
+    "explicits": [
+      "(100-120)% increased Evasion Rating",
+      "+(70-90) to maximum Life",
+      "0.4% of Physical Attack Damage Leeched as Life",
+      "{variant:1,2,3}+5% Chance to Block",
+      "{variant:4}+10% Chance to Block",
+      "{variant:1,2,3}Reflects 1 to 1000 Physical Damage to Attackers on Block",
+      "{variant:4}Reflects 1000 to 10000 Physical Damage to Attackers on Block",
+      "{variant:2,3}10% of Damage you Reflect to Enemies when Hit is leeched as Life"
+    ],
+    "tags": [],
+    "raw_text": "Thousand Teeth Temu\nVaal Buckler\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Pre 3.19.0\nVariant: Current\nImplicits: 1\n{variant:3,4}3% increased Movement Speed\n(100-120)% increased Evasion Rating\n+(70-90) to maximum Life\n0.4% of Physical Attack Damage Leeched as Life\n{variant:1,2,3}+5% Chance to Block\n{variant:4}+10% Chance to Block\n{variant:1,2,3}Reflects 1 to 1000 Physical Damage to Attackers on Block\n{variant:4}Reflects 1000 to 10000 Physical Damage to Attackers on Block\n{variant:2,3}10% of Damage you Reflect to Enemies when Hit is leeched as Life",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Cowards' Wail",
+    "base_type": "Ezomyte Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+(30-40) to maximum Life"
+    ],
+    "explicits": [
+      "(120-240)% increased Armour",
+      "+(5-10)% Chance to Block",
+      "Totems which would be killed by Enemies become Spectral Totems for 8 seconds instead",
+      "Skills used by Spectral Totems deal (40-50)% less Damage",
+      "Maximum (3-5) Spectral Totems",
+      "Unwavering Stance"
+    ],
+    "tags": [],
+    "raw_text": "Cowards' Wail\nEzomyte Tower Shield\nImplicits: 1\n+(30-40) to maximum Life\n(120-240)% increased Armour\n+(5-10)% Chance to Block\nTotems which would be killed by Enemies become Spectral Totems for 8 seconds instead\nSkills used by Spectral Totems deal (40-50)% less Damage\nMaximum (3-5) Spectral Totems\nUnwavering Stance",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Apep's Slumber",
+    "base_type": "{variant:1}Ancient Spirit Shield",
+    "slot": "shield",
+    "league": "Incursion",
+    "source": "Opening normal{Grove Vessel} in normal{Toxic Grove}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.14.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}Vaal Spirit Shield"
+    ],
+    "explicits": [
+      "Upgrade: Upgrades to unique{Apep's Supremacy} via currency{Vial of Awakening}",
+      "(5-10)% increased Spell Damage",
+      "{variant:1}Adds (20-22) to (30-37) Chaos Damage",
+      "{variant:2}Adds (50-55) to (72-80) Chaos Damage",
+      "+(80-100) to maximum Energy Shield",
+      "+25% chance to be Poisoned",
+      "+3% to all maximum Resistances while Poisoned",
+      "{variant:1}Regenerate 50 Energy Shield per Second per Poison on you, up to 400 per second",
+      "{variant:2}Regenerate 80 Energy Shield per Second per Poison on you, up to 400 per second",
+      "Poisons on you expire 50% slower"
+    ],
+    "tags": [],
+    "raw_text": "Apep's Slumber\n{variant:1}Ancient Spirit Shield\n{variant:2}Vaal Spirit Shield\nVariant: Pre 3.14.0\nVariant: Current\nLeague: Incursion\nSource: Opening normal{Grove Vessel} in normal{Toxic Grove}\nUpgrade: Upgrades to unique{Apep's Supremacy} via currency{Vial of Awakening}\nImplicits: 1\n(5-10)% increased Spell Damage\n{variant:1}Adds (20-22) to (30-37) Chaos Damage\n{variant:2}Adds (50-55) to (72-80) Chaos Damage\n+(80-100) to maximum Energy Shield\n+25% chance to be Poisoned\n+3% to all maximum Resistances while Poisoned\n{variant:1}Regenerate 50 Energy Shield per Second per Poison on you, up to 400 per second\n{variant:2}Regenerate 80 Energy Shield per Second per Poison on you, up to 400 per second\nPoisons on you expire 50% slower",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Apep's Supremacy",
+    "base_type": "Vaal Spirit Shield",
+    "slot": "shield",
+    "league": "Incursion",
+    "source": "Upgraded from unique{Apep's Slumber} via currency{Vial of Awakening}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "(5-10)% increased Spell Damage"
+    ],
+    "explicits": [
+      "Adds (50-55) to (72-80) Chaos Damage",
+      "+(130-150) to maximum Energy Shield",
+      "(30-50)% faster start of Energy Shield Recharge",
+      "You take Chaos Damage instead of Physical Damage from Bleeding",
+      "+25% chance to be Poisoned",
+      "+3% to all maximum Resistances while Poisoned",
+      "Poisons on you expire 50% slower"
+    ],
+    "tags": [],
+    "raw_text": "Apep's Supremacy\nVaal Spirit Shield\nLeague: Incursion\nSource: Upgraded from unique{Apep's Slumber} via currency{Vial of Awakening}\nImplicits: 1\n(5-10)% increased Spell Damage\nAdds (50-55) to (72-80) Chaos Damage\n+(130-150) to maximum Energy Shield\n(30-50)% faster start of Energy Shield Recharge\nYou take Chaos Damage instead of Physical Damage from Bleeding\n+25% chance to be Poisoned\n+3% to all maximum Resistances while Poisoned\nPoisons on you expire 50% slower",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Bitterbind Point",
+    "base_type": "Titanium Spirit Shield",
+    "slot": "shield",
+    "league": "Betrayal",
+    "source": "Drops from unique{Catarina, Master of Undeath}",
+    "requires_level": 0,
+    "variants": [
+      "Fire and Cold Damage (Pre 3.14)",
+      "Cold and Lightning Damage (Pre 3.14)",
+      "Fire and Lightning Damage (Pre 3.14)",
+      "Energy Shield and Life (Pre 3.14)",
+      "Armour during Soul Gain Prevention (Pre 3.14)",
+      "Level of Socketed Support Gems (Pre 3.14)",
+      "Fire and Cold Damage (Pre 3.26)",
+      "Cold and Lightning Damage (Pre 3.26)",
+      "Fire and Lightning Damage (Pre 3.26)",
+      "Energy Shield and Life (Pre 3.26)",
+      "Armour during Soul Gain Prevention (Pre 3.26)",
+      "Level of Socketed Support Gems (Pre 3.26)",
+      "Fire and Cold Damage (Current)",
+      "Cold and Lightning Damage (Current)",
+      "Fire and Lightning Damage (Current)",
+      "Energy Shield and Life (Current)",
+      "Armour during Soul Gain Prevention (Current)",
+      "Level of Socketed Support Gems (Current)",
+      "Maximum Number of Spectres (Current)",
+      "Spectre Max Resistances (Current)",
+      "Spectre Additional Projectiles (Current)",
+      "Spectre Flat Crit (Current)",
+      "Spectre Increased AoE (Current)"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1,2,3,4,5,6,7,8,9,10,11,12}(30-50)% increased Spell Damage",
+      "(180-220)% increased Energy Shield",
+      "Raised Spectres have (50-100)% increased maximum Life",
+      "Gain Arcane Surge when you deal a Critical Strike",
+      "Your Raised Spectres also gain Arcane Surge when you do",
+      "{variant:1,2,3,4,5,6,7,8,9,10,11,12}(40-50)% increased Spell Critical Strike Chance per Raised Spectre",
+      "{variant:13,14,15,16,17,18,19,20,21,22,23}(50-100)% increased Spell Critical Strike Chance per Raised Spectre",
+      "{variant:1}{crafted}Adds (3-12) to (5-16) Fire Damage",
+      "{variant:1}{crafted}Adds (3-12) to (5-16) Cold Damage",
+      "{variant:2}{crafted}Adds (3-12) to (5-16) Cold Damage",
+      "{variant:2}{crafted}Adds 1 to (7-24) Lightning Damage",
+      "{variant:3}{crafted}Adds (3-12) to (5-16) Fire Damage",
+      "{variant:3}{crafted}Adds 1 to (7-24) Lightning Damage",
+      "{variant:4}{crafted}(20-40)% increased Energy Shield",
+      "{variant:4}{crafted}+(10-28) to maximum Life",
+      "{variant:5}{crafted}+(500-3000) to Armour during Soul Gain Prevention",
+      "{variant:6}{crafted}+(1-2) to Level of Socketed Support Gems",
+      "{variant:7,13}Adds (14-16) to (20-22) Fire Damage",
+      "{variant:7,13}Adds (14-16) to (20-22) Cold Damage",
+      "{variant:8,14}Adds (14-16) to (20-22) Cold Damage",
+      "{variant:8,14}Adds (14-16) to (20-22) Lightning Damage",
+      "{variant:9,15}Adds (14-16) to (20-22) Fire Damage",
+      "{variant:9,15}Adds (14-16) to (20-22) Lightning Damage",
+      "{variant:10,16}(24-28)% increased Energy Shield",
+      "{variant:10,16}+(19-22) to maximum Life",
+      "{variant:11,17}+(3201-4000) to Armour during Soul Gain Prevention",
+      "{variant:12,18}+2 to Level of Socketed Support Gems",
+      "{variant:12,18}+(5-8)% to Quality of Socketed Support Gems",
+      "{variant:19}+1 to maximum number of Spectres",
+      "{variant:20}Raised Spectres have +(5-10)% to all maximum Resistances",
+      "{variant:21}Raised Spectres fire 2 additional Projectiles",
+      "{variant:22}Raised Spectres have +(3-5)% to Critical Strike Chance",
+      "{variant:23}Raised Spectres have (30-50)% increased Area of Effect"
+    ],
+    "tags": [],
+    "raw_text": "Bitterbind Point\nTitanium Spirit Shield\nLeague: Betrayal\nSource: Drops from unique{Catarina, Master of Undeath}\nVariant: Fire and Cold Damage (Pre 3.14)\nVariant: Cold and Lightning Damage (Pre 3.14)\nVariant: Fire and Lightning Damage (Pre 3.14)\nVariant: Energy Shield and Life (Pre 3.14)\nVariant: Armour during Soul Gain Prevention (Pre 3.14)\nVariant: Level of Socketed Support Gems (Pre 3.14)\nVariant: Fire and Cold Damage (Pre 3.26)\nVariant: Cold and Lightning Damage (Pre 3.26)\nVariant: Fire and Lightning Damage (Pre 3.26)\nVariant: Energy Shield and Life (Pre 3.26)\nVariant: Armour during Soul Gain Prevention (Pre 3.26)\nVariant: Level of Socketed Support Gems (Pre 3.26)\nVariant: Fire and Cold Damage (Current)\nVariant: Cold and Lightning Damage (Current)\nVariant: Fire and Lightning Damage (Current)\nVariant: Energy Shield and Life (Current)\nVariant: Armour during Soul Gain Prevention (Current)\nVariant: Level of Socketed Support Gems (Current)\nVariant: Maximum Number of Spectres (Current)\nVariant: Spectre Max Resistances (Current)\nVariant: Spectre Additional Projectiles (Current)\nVariant: Spectre Flat Crit (Current)\nVariant: Spectre Increased AoE (Current)\n{variant:1,2,3,4,5,6,7,8,9,10,11,12}(30-50)% increased Spell Damage\n(180-220)% increased Energy Shield\nRaised Spectres have (50-100)% increased maximum Life\nGain Arcane Surge when you deal a Critical Strike\nYour Raised Spectres also gain Arcane Surge when you do\n{variant:1,2,3,4,5,6,7,8,9,10,11,12}(40-50)% increased Spell Critical Strike Chance per Raised Spectre\n{variant:13,14,15,16,17,18,19,20,21,22,23}(50-100)% increased Spell Critical Strike Chance per Raised Spectre\n{variant:1}{crafted}Adds (3-12) to (5-16) Fire Damage\n{variant:1}{crafted}Adds (3-12) to (5-16) Cold Damage\n{variant:2}{crafted}Adds (3-12) to (5-16) Cold Damage\n{variant:2}{crafted}Adds 1 to (7-24) Lightning Damage\n{variant:3}{crafted}Adds (3-12) to (5-16) Fire Damage\n{variant:3}{crafted}Adds 1 to (7-24) Lightning Damage\n{variant:4}{crafted}(20-40)% increased Energy Shield\n{variant:4}{crafted}+(10-28) to maximum Life\n{variant:5}{crafted}+(500-3000) to Armour during Soul Gain Prevention\n{variant:6}{crafted}+(1-2) to Level of Socketed Support Gems\n{variant:7,13}Adds (14-16) to (20-22) Fire Damage\n{variant:7,13}Adds (14-16) to (20-22) Cold Damage\n{variant:8,14}Adds (14-16) to (20-22) Cold Damage\n{variant:8,14}Adds (14-16) to (20-22) Lightning Damage\n{variant:9,15}Adds (14-16) to (20-22) Fire Damage\n{variant:9,15}Adds (14-16) to (20-22) Lightning Damage\n{variant:10,16}(24-28)% increased Energy Shield\n{variant:10,16}+(19-22) to maximum Life\n{variant:11,17}+(3201-4000) to Armour during Soul Gain Prevention\n{variant:12,18}+2 to Level of Socketed Support Gems\n{variant:12,18}+(5-8)% to Quality of Socketed Support Gems\n{variant:19}+1 to maximum number of Spectres\n{variant:20}Raised Spectres have +(5-10)% to all maximum Resistances\n{variant:21}Raised Spectres fire 2 additional Projectiles\n{variant:22}Raised Spectres have +(3-5)% to Critical Strike Chance\n{variant:23}Raised Spectres have (30-50)% increased Area of Effect",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Brinerot Flag",
+    "base_type": "Tarnished Spirit Shield",
+    "slot": "shield",
+    "league": "Warbands",
+    "source": "Drops from Brinerot Warband monsters",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1,2}5% increased Spell Damage",
+      "{variant:3,4}(5-10)% increased Spell Damage"
+    ],
+    "explicits": [
+      "{variant:1}+1 to Level of Socketed Warcry Gems",
+      "{variant:2,3,4}+3 to Level of Socketed Warcry Gems",
+      "{variant:1}(8-12)% increased Attack Speed",
+      "{variant:2,3,4}(8-12)% increased Cast Speed",
+      "+(70-90) to maximum Energy Shield",
+      "(20-40)% increased Mana Regeneration Rate",
+      "{variant:1}Gain 3 Mana per Taunted Enemy Hit",
+      "{variant:4}Warcries grant Arcane Surge to you and Allies, with 10% increased effect per 5 power, up to 50%",
+      "{variant:2,3}Gain 2 Power Charges when you Warcry"
+    ],
+    "tags": [],
+    "raw_text": "Brinerot Flag\nTarnished Spirit Shield\nLeague: Warbands\nSource: Drops from Brinerot Warband monsters\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Pre 3.11.0\nVariant: Current\nImplicits: 2\n{variant:1,2}5% increased Spell Damage\n{variant:3,4}(5-10)% increased Spell Damage\n{variant:1}+1 to Level of Socketed Warcry Gems\n{variant:2,3,4}+3 to Level of Socketed Warcry Gems\n{variant:1}(8-12)% increased Attack Speed\n{variant:2,3,4}(8-12)% increased Cast Speed\n+(70-90) to maximum Energy Shield\n(20-40)% increased Mana Regeneration Rate\n{variant:1}Gain 3 Mana per Taunted Enemy Hit\n{variant:4}Warcries grant Arcane Surge to you and Allies, with 10% increased effect per 5 power, up to 50%\n{variant:2,3}Gain 2 Power Charges when you Warcry",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Draugur's Lantern",
+    "base_type": "Ancient Spirit Shield",
+    "slot": "shield",
+    "league": "Allflame",
+    "source": "Drops from unique{Filthscrabble} in normal{The Fathomless Depths}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "(5-10)% increased Spell Damage"
+    ],
+    "explicits": [
+      "(15-20)% Chance to Block Spell Damage",
+      "+(66-99) to maximum Life",
+      "Ignites you inflict deal Damage (15-20)% Faster",
+      "Draugurflames burn enemies around you for 8 seconds after you Ignite a target"
+    ],
+    "tags": [],
+    "raw_text": "The Draugur's Lantern\nAncient Spirit Shield\nLeague: Allflame\nSource: Drops from unique{Filthscrabble} in normal{The Fathomless Depths}\nImplicits: 1\n(5-10)% increased Spell Damage\n(15-20)% Chance to Block Spell Damage\n+(66-99) to maximum Life\nIgnites you inflict deal Damage (15-20)% Faster\nDraugurflames burn enemies around you for 8 seconds after you Ignite a target",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Esh's Mirror",
+    "base_type": "{variant:1}Thorium Spirit Shield",
+    "slot": "shield",
+    "league": "Breach",
+    "source": "Drops in Esh Breach or from unique{Esh, Forked Thought}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.21.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}Vaal Spirit Shield"
+    ],
+    "explicits": [
+      "Upgrade: Upgrades to unique{Esh's Visage} using currency{Blessing of Esh}",
+      "{variant:2}(5-10)% increased Spell Damage",
+      "+(20-30) to Intelligence",
+      "{variant:1}(80-100)% increased Energy Shield",
+      "{variant:2}(170-230)% increased Energy Shield",
+      "{variant:1}+(70-100) to maximum Life",
+      "+(35-40)% to Lightning Resistance",
+      "{variant:2}Shocks you inflict spread to other Enemies within 1.5 metres",
+      "Adds 1 to 10 Lightning Damage for each Shocked Enemy you've Killed Recently",
+      "{variant:1}Shock Reflection"
+    ],
+    "tags": [],
+    "raw_text": "Esh's Mirror\n{variant:1}Thorium Spirit Shield\n{variant:2}Vaal Spirit Shield\nVariant: Pre 3.21.0\nVariant: Current\nLeague: Breach\nSource: Drops in Esh Breach or from unique{Esh, Forked Thought}\nUpgrade: Upgrades to unique{Esh's Visage} using currency{Blessing of Esh}\nImplicits: 1\n{variant:2}(5-10)% increased Spell Damage\n+(20-30) to Intelligence\n{variant:1}(80-100)% increased Energy Shield\n{variant:2}(170-230)% increased Energy Shield\n{variant:1}+(70-100) to maximum Life\n+(35-40)% to Lightning Resistance\n{variant:2}Shocks you inflict spread to other Enemies within 1.5 metres\nAdds 1 to 10 Lightning Damage for each Shocked Enemy you've Killed Recently\n{variant:1}Shock Reflection",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Esh's Visage",
+    "base_type": "Vaal Spirit Shield",
+    "slot": "shield",
+    "league": "Breach",
+    "source": "Upgraded from unique{Esh's Mirror} using currency{Blessing of Esh}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.16.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}5% increased Spell Damage",
+      "{variant:2,3}(5-10)% increased Spell Damage"
+    ],
+    "explicits": [
+      "(240-260)% increased Energy Shield",
+      "{variant:1,2}+(40-70) to maximum Life",
+      "{variant:3}+(70-100) to maximum Life",
+      "+(30-40)% to Lightning Resistance",
+      "+(17-29)% to Chaos Resistance",
+      "Chaos Damage taken does not bypass Energy Shield while not on Low Life",
+      "Reflect Shocks applied to you to all Enemies within 3 metres"
+    ],
+    "tags": [],
+    "raw_text": "Esh's Visage\nVaal Spirit Shield\nLeague: Breach\nSource: Upgraded from unique{Esh's Mirror} using currency{Blessing of Esh}\nVariant: Pre 3.0.0\nVariant: Pre 3.16.0\nVariant: Current\nImplicits: 2\n{variant:1}5% increased Spell Damage\n{variant:2,3}(5-10)% increased Spell Damage\n(240-260)% increased Energy Shield\n{variant:1,2}+(40-70) to maximum Life\n{variant:3}+(70-100) to maximum Life\n+(30-40)% to Lightning Resistance\n+(17-29)% to Chaos Resistance\nChaos Damage taken does not bypass Energy Shield while not on Low Life\nReflect Shocks applied to you to all Enemies within 3 metres",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Eternal Apple",
+    "base_type": "Chiming Spirit Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "(10-15)% increased Spell Damage"
+    ],
+    "explicits": [
+      "Trigger a Socketed Warcry Skill on losing Endurance Charges, with a 0.25 second Cooldown",
+      "+(60-80) to maximum Life",
+      "+(17-23)% to Chaos Resistance",
+      "You lose all Endurance Charges on reaching maximum Endurance Charges",
+      "Cannot Block",
+      "50% increased Warcry Cooldown Recovery Rate"
+    ],
+    "tags": [],
+    "raw_text": "The Eternal Apple\nChiming Spirit Shield\nImplicits: 1\n(10-15)% increased Spell Damage\nTrigger a Socketed Warcry Skill on losing Endurance Charges, with a 0.25 second Cooldown\n+(60-80) to maximum Life\n+(17-23)% to Chaos Resistance\nYou lose all Endurance Charges on reaching maximum Endurance Charges\nCannot Block\n50% increased Warcry Cooldown Recovery Rate",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Kongming's Stratagem",
+    "base_type": "{variant:1,2,3,4}Ivory Spirit Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.1.0",
+      "Pre 3.11.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:5}Ancient Spirit Shield",
+      "{variant:1}15% increased Spell Damage",
+      "{variant:2,3,4}(15-20)% increased Spell Damage"
+    ],
+    "explicits": [
+      "{variant:5}(5-10)% increased Spell Damage",
+      "{variant:1,2}Traps from Socketed Skills create a Smoke Cloud when triggered",
+      "{variant:3,4,5}Trigger Level 20 Fog of War when your Trap is triggered",
+      "+(20-30) to Intelligence",
+      "{variant:1,2}(80-120)% increased Energy Shield",
+      "{variant:3,4,5}(250-300)% increased Energy Shield",
+      "{variant:1,2,3}30% increased Fire Damage with Hits and Ailments against Blinded Enemies",
+      "{variant:4,5}(30-50)% increased Fire Damage with Hits and Ailments against Blinded Enemies",
+      "30% reduced Spell Damage taken from Blinded Enemies",
+      "No Chance to Block"
+    ],
+    "tags": [],
+    "raw_text": "Kongming's Stratagem\n{variant:1,2,3,4}Ivory Spirit Shield\n{variant:5}Ancient Spirit Shield\nVariant: Pre 3.0.0\nVariant: Pre 3.1.0\nVariant: Pre 3.11.0\nVariant: Pre 3.19.0\nVariant: Current\nImplicits: 3\n{variant:1}15% increased Spell Damage\n{variant:2,3,4}(15-20)% increased Spell Damage\n{variant:5}(5-10)% increased Spell Damage\n{variant:1,2}Traps from Socketed Skills create a Smoke Cloud when triggered\n{variant:3,4,5}Trigger Level 20 Fog of War when your Trap is triggered\n+(20-30) to Intelligence\n{variant:1,2}(80-120)% increased Energy Shield\n{variant:3,4,5}(250-300)% increased Energy Shield\n{variant:1,2,3}30% increased Fire Damage with Hits and Ailments against Blinded Enemies\n{variant:4,5}(30-50)% increased Fire Damage with Hits and Ailments against Blinded Enemies\n30% reduced Spell Damage taken from Blinded Enemies\nNo Chance to Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Light of Lunaris",
+    "base_type": "Jingling Spirit Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.5.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}10% increased Spell Damage",
+      "{variant:2,3}(10-15)% increased Spell Damage"
+    ],
+    "explicits": [
+      "{variant:3}Adds (35-39) to (54-60) Cold Damage to Spells",
+      "(60-80)% increased Spell Critical Strike Chance",
+      "{variant:1,2}(100-140)% increased Energy Shield",
+      "{variant:3}(475-600)% increased Energy Shield",
+      "{variant:1,2}+(3-5)% Chance to Block",
+      "{variant:3}+(6-10)% Chance to Block",
+      "+1% to Critical Strike Multiplier per 1% Chance to Block Attack Damage",
+      "+25% to Critical Strike Multiplier if you've dealt a Non-Critical Strike Recently"
+    ],
+    "tags": [],
+    "raw_text": "Light of Lunaris\nJingling Spirit Shield\nVariant: Pre 3.0.0\nVariant: Pre 3.5.0\nVariant: Current\nImplicits: 2\n{variant:1}10% increased Spell Damage\n{variant:2,3}(10-15)% increased Spell Damage\n{variant:3}Adds (35-39) to (54-60) Cold Damage to Spells\n(60-80)% increased Spell Critical Strike Chance\n{variant:1,2}(100-140)% increased Energy Shield\n{variant:3}(475-600)% increased Energy Shield\n{variant:1,2}+(3-5)% Chance to Block\n{variant:3}+(6-10)% Chance to Block\n+1% to Critical Strike Multiplier per 1% Chance to Block Attack Damage\n+25% to Critical Strike Multiplier if you've dealt a Non-Critical Strike Recently",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Malachai's Loop",
+    "base_type": "Harmonic Spirit Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.0.0",
+      "Pre 3.11.0",
+      "Pre 3.30.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1,2}10% increased Spell Damage",
+      "{variant:3,4,5}(10-15)% increased Spell Damage"
+    ],
+    "explicits": [
+      "{variant:1}(160-200)% increased Energy Shield",
+      "{variant:2,3,4}(210-250)% increased Energy Shield",
+      "{variant:5}(240-300)% increased Energy Shield",
+      "{variant:1,2,3,4}+2 to Maximum Power Charges",
+      "{variant:5}+1 to Maximum Power Charges",
+      "{variant:1,2,3,4}20% chance to gain a Power Charge on Hit",
+      "{variant:5}(20-40)% chance to gain a Power Charge on Hit",
+      "{variant:1,2,3}6% increased Spell Damage per Power Charge",
+      "{variant:4,5}(12-16)% increased Spell Damage per Power Charge",
+      "Lose all Power Charges on reaching Maximum Power Charges",
+      "Shocks you when you reach Maximum Power Charges"
+    ],
+    "tags": [],
+    "raw_text": "Malachai's Loop\nHarmonic Spirit Shield\nVariant: Pre 2.6.0\nVariant: Pre 3.0.0\nVariant: Pre 3.11.0\nVariant: Pre 3.30.0\nVariant: Current\nImplicits: 2\n{variant:1,2}10% increased Spell Damage\n{variant:3,4,5}(10-15)% increased Spell Damage\n{variant:1}(160-200)% increased Energy Shield\n{variant:2,3,4}(210-250)% increased Energy Shield\n{variant:5}(240-300)% increased Energy Shield\n{variant:1,2,3,4}+2 to Maximum Power Charges\n{variant:5}+1 to Maximum Power Charges\n{variant:1,2,3,4}20% chance to gain a Power Charge on Hit\n{variant:5}(20-40)% chance to gain a Power Charge on Hit\n{variant:1,2,3}6% increased Spell Damage per Power Charge\n{variant:4,5}(12-16)% increased Spell Damage per Power Charge\nLose all Power Charges on reaching Maximum Power Charges\nShocks you when you reach Maximum Power Charges",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Manastorm",
+    "base_type": "{variant:1}Fossilised Spirit Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Drops from unique{Nightmare of Uhtred} in normal{Citadel Map}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.19.0",
+      "Pre 3.24.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3}Lacewood Spirit Shield",
+      "{variant:1}(15-20)% increased Spell Damage"
+    ],
+    "explicits": [
+      "{variant:2,3}(5-10)% increased Spell Damage",
+      "{variant:1,2}(80-120)% increased Energy Shield",
+      "{variant:1,2}+(50-70) to maximum Mana",
+      "{variant:3}+(1-100) to maximum Mana",
+      "{variant:1,2}(30-50)% increased Mana Regeneration Rate",
+      "{variant:3}(1-100)% increased Mana Regeneration Rate",
+      "{variant:3}Gain (1-100) Mana per Enemy Killed",
+      "{variant:3}(1-100)% increased Mana Recovery from Flasks",
+      "{variant:1,2}When you Cast a Spell, Sacrifice all Mana to gain Added Maximum Lightning Damage",
+      "{variant:1,2}equal to 25% of Sacrificed Mana for 4 seconds",
+      "{variant:3}When you Cast a Spell, Sacrifice all Mana to gain Added Maximum Lightning Damage",
+      "{variant:3}equal to 50% of Sacrificed Mana for 4 seconds"
+    ],
+    "tags": [],
+    "raw_text": "Manastorm\n{variant:1}Fossilised Spirit Shield\n{variant:2,3}Lacewood Spirit Shield\nSource: Drops from unique{Nightmare of Uhtred} in normal{Citadel Map}\nVariant: Pre 3.19.0\nVariant: Pre 3.24.0\nVariant: Current\nImplicits: 2\n{variant:1}(15-20)% increased Spell Damage\n{variant:2,3}(5-10)% increased Spell Damage\n{variant:1,2}(80-120)% increased Energy Shield\n{variant:1,2}+(50-70) to maximum Mana\n{variant:3}+(1-100) to maximum Mana\n{variant:1,2}(30-50)% increased Mana Regeneration Rate\n{variant:3}(1-100)% increased Mana Regeneration Rate\n{variant:3}Gain (1-100) Mana per Enemy Killed\n{variant:3}(1-100)% increased Mana Recovery from Flasks\n{variant:1,2}When you Cast a Spell, Sacrifice all Mana to gain Added Maximum Lightning Damage\n{variant:1,2}equal to 25% of Sacrificed Mana for 4 seconds\n{variant:3}When you Cast a Spell, Sacrifice all Mana to gain Added Maximum Lightning Damage\n{variant:3}equal to 50% of Sacrificed Mana for 4 seconds",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Matua Tupuna",
+    "base_type": "Tarnished Spirit Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 63,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}5% increased Spell Damage",
+      "{variant:2,3}(5-10)% increased Spell Damage"
+    ],
+    "explicits": [
+      "+2 to Level of Socketed Minion Gems",
+      "(40-80)% increased Energy Shield",
+      "+(15-25) to maximum Mana",
+      "{variant:1,2}10% increased effect of Non-Curse Auras from your Skills on your Minions",
+      "{variant:3}20% increased effect of Non-Curse Auras from your Skills on your Minions",
+      "{variant:1,2}Spreads Tar when you take a Critical Strike",
+      "{variant:1,2}10% increased effect of Non-Curse Auras from your Skills",
+      "{variant:3}20% increased effect of Non-Curse Auras from your Skills",
+      "{variant:3}Spreads Tar when you Block"
+    ],
+    "tags": [],
+    "raw_text": "Matua Tupuna\nTarnished Spirit Shield\nVariant: Pre 3.0.0\nVariant: Pre 3.19.0\nVariant: Current\nRequires Level 63\nImplicits: 2\n{variant:1}5% increased Spell Damage\n{variant:2,3}(5-10)% increased Spell Damage\n+2 to Level of Socketed Minion Gems\n(40-80)% increased Energy Shield\n+(15-25) to maximum Mana\n{variant:1,2}10% increased effect of Non-Curse Auras from your Skills on your Minions\n{variant:3}20% increased effect of Non-Curse Auras from your Skills on your Minions\n{variant:1,2}Spreads Tar when you take a Critical Strike\n{variant:1,2}10% increased effect of Non-Curse Auras from your Skills\n{variant:3}20% increased effect of Non-Curse Auras from your Skills\n{variant:3}Spreads Tar when you Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Whakatutuki o Matua",
+    "base_type": "Tarnished Spirit Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 63,
+    "variants": [],
+    "implicits": [
+      "(5-10)% increased Spell Damage"
+    ],
+    "explicits": [
+      "+3 to Level of Socketed Minion Gems",
+      "+(40-80) to maximum Energy Shield",
+      "(40-80)% increased Energy Shield",
+      "+(15-25) to maximum Mana",
+      "20% increased effect of Non-Curse Auras from your Skills on your Minions",
+      "20% increased effect of Non-Curse Auras from your Skills",
+      "Spreads Tar when you Block",
+      "If you have Blocked Recently, you and Allies within 5 metres Regenerate 5% of Life per second"
+    ],
+    "tags": [],
+    "raw_text": "Whakatutuki o Matua\nTarnished Spirit Shield\nSource: No longer obtainable\nRequires Level 63\nImplicits: 1\n(5-10)% increased Spell Damage\n+3 to Level of Socketed Minion Gems\n+(40-80) to maximum Energy Shield\n(40-80)% increased Energy Shield\n+(15-25) to maximum Mana\n20% increased effect of Non-Curse Auras from your Skills on your Minions\n20% increased effect of Non-Curse Auras from your Skills\nSpreads Tar when you Block\nIf you have Blocked Recently, you and Allies within 5 metres Regenerate 5% of Life per second",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Rathpith Globe",
+    "base_type": "Titanium Spirit Shield",
+    "slot": "shield",
+    "league": "Legion",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.4.0",
+      "Pre 3.7.0",
+      "3.19.0",
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:5}(10-15)% Chance to Block Spell Damage",
+      "{variant:1,2}(40-60)% increased Spell Damage",
+      "(120-160)% increased Energy Shield",
+      "10% increased maximum Life",
+      "{variant:1,2}+25% to Lightning Resistance",
+      "{variant:1}+(12-18)% Chance to Block Spell Damage",
+      "{variant:2,3,4}+(10-15)% Chance to Block Spell Damage",
+      "{variant:3}Sacrifice 4% of your Life when you Use or Trigger a Spell Skill",
+      "{variant:4,5}Sacrifice 10% of your Life when you Use or Trigger a Spell Skill",
+      "{variant:3}2% increased Spell Critical Strike Chance per 100 Player Maximum Life",
+      "{variant:4}5% increased Spell Critical Strike Chance per 100 Player Maximum Life",
+      "{variant:5}3% increased Spell Critical Strike Chance per 100 Player Maximum Life",
+      "{variant:3}2% increased Spell Damage per 100 Player Maximum Life",
+      "{variant:4}5% increased Spell Damage per 100 Player Maximum Life",
+      "{variant:5}3% increased Spell Damage per 100 Player Maximum Life"
+    ],
+    "tags": [],
+    "raw_text": "Rathpith Globe\nTitanium Spirit Shield\nLeague: Legion\nVariant: Pre 3.4.0\nVariant: Pre 3.7.0\nVariant: 3.19.0\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 0\n{variant:5}(10-15)% Chance to Block Spell Damage\n{variant:1,2}(40-60)% increased Spell Damage\n(120-160)% increased Energy Shield\n10% increased maximum Life\n{variant:1,2}+25% to Lightning Resistance\n{variant:1}+(12-18)% Chance to Block Spell Damage\n{variant:2,3,4}+(10-15)% Chance to Block Spell Damage\n{variant:3}Sacrifice 4% of your Life when you Use or Trigger a Spell Skill\n{variant:4,5}Sacrifice 10% of your Life when you Use or Trigger a Spell Skill\n{variant:3}2% increased Spell Critical Strike Chance per 100 Player Maximum Life\n{variant:4}5% increased Spell Critical Strike Chance per 100 Player Maximum Life\n{variant:5}3% increased Spell Critical Strike Chance per 100 Player Maximum Life\n{variant:3}2% increased Spell Damage per 100 Player Maximum Life\n{variant:4}5% increased Spell Damage per 100 Player Maximum Life\n{variant:5}3% increased Spell Damage per 100 Player Maximum Life",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Scales of Justice",
+    "base_type": "Chiming Spirit Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Labyrinth",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "(10-15)% increased Spell Damage"
+    ],
+    "explicits": [
+      "Has no Energy Shield",
+      "+(40-70) to maximum Life",
+      "+(40-70) to maximum Mana",
+      "(3-4) to (7-8) added Fire Damage per 100 of Maximum Life or Maximum Mana, whichever is lower",
+      "Unaffected by Ignite or Shock if Maximum Life and Maximum Mana are within 500"
+    ],
+    "tags": [],
+    "raw_text": "The Scales of Justice\nChiming Spirit Shield\nSource: Labyrinth\nImplicits: 1\n(10-15)% increased Spell Damage\nHas no Energy Shield\n+(40-70) to maximum Life\n+(40-70) to maximum Mana\n(3-4) to (7-8) added Fire Damage per 100 of Maximum Life or Maximum Mana, whichever is lower\nUnaffected by Ignite or Shock if Maximum Life and Maximum Mana are within 500",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Sentari's Answer",
+    "base_type": "Brass Spirit Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.4.0",
+      "Pre 3.25.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}7% Chance to Block Spell Damage",
+      "{variant:2,3}10% Chance to Block Spell Damage",
+      "+(20-30) to Intelligence",
+      "{variant:1,2}(4-8)% increased Quantity of Items found",
+      "+5% Chance to Block",
+      "Curse Enemies with Punishment when you Block their Melee Damage, ignoring Curse Limit",
+      "Curse Enemies with Temporal Chains when you Block their Projectile Attack Damage, ignoring Curse Limit",
+      "Curse Enemies with Elemental Weakness when you Block their Spell Damage, ignoring Curse Limit"
+    ],
+    "tags": [],
+    "raw_text": "Sentari's Answer\nBrass Spirit Shield\nVariant: Pre 3.4.0\nVariant: Pre 3.25.0\nVariant: Current\nImplicits: 0\n{variant:1}7% Chance to Block Spell Damage\n{variant:2,3}10% Chance to Block Spell Damage\n+(20-30) to Intelligence\n{variant:1,2}(4-8)% increased Quantity of Items found\n+5% Chance to Block\nCurse Enemies with Punishment when you Block their Melee Damage, ignoring Curse Limit\nCurse Enemies with Temporal Chains when you Block their Projectile Attack Damage, ignoring Curse Limit\nCurse Enemies with Elemental Weakness when you Block their Spell Damage, ignoring Curse Limit",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Flawed Refuge",
+    "base_type": "Maple Round Shield",
+    "slot": "shield",
+    "league": "Affliction",
+    "source": "Drops from Viridian Wildwood and Ritual monsters",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "180% increased Block Recovery"
+    ],
+    "explicits": [
+      "(100-150)% increased Armour and Evasion",
+      "+15% Chance to Block",
+      "You take 100% of Elemental Damage from Blocked Hits",
+      "40% of Elemental Damage from Hits taken as Physical Damage"
+    ],
+    "tags": [],
+    "raw_text": "The Flawed Refuge\nMaple Round Shield\nLeague: Affliction\nSource: Drops from Viridian Wildwood and Ritual monsters\nImplicits: 1\n180% increased Block Recovery\n(100-150)% increased Armour and Evasion\n+15% Chance to Block\nYou take 100% of Elemental Damage from Blocked Hits\n40% of Elemental Damage from Hits taken as Physical Damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Daresso's Courage",
+    "base_type": "Baroque Round Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.4.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "120% increased Block Recovery"
+    ],
+    "explicits": [
+      "{variant:1,2}+36% Chance to Block Spell Damage while on Low Life",
+      "{variant:3,4}+30% Chance to Block Spell Damage while on Low Life",
+      "{variant:1,2,3}20% increased Global Physical Damage",
+      "{variant:1,2,3}(100-120)% increased Armour and Evasion",
+      "{variant:4}(200-250)% increased Armour and Evasion",
+      "{variant:2,3}+(10-20)% to all Elemental Resistances",
+      "{variant:4}+(20-30)% to all Elemental Resistances",
+      "{variant:1}+(10-20)% to Fire Resistance",
+      "{variant:1}+(10-20)% to Cold Resistance",
+      "{variant:1}+(10-20)% to Lightning Resistance",
+      "{variant:1,2,3}+(3-6)% Chance to Block",
+      "{variant:2,3}+20% Chance to Block Attack Damage if you have Blocked Spell Damage Recently",
+      "{variant:4}+100% Chance to Block Attack Damage if you have Blocked Spell Damage Recently",
+      "{variant:2,3}+20% chance to Block Spell Damage if you have Blocked Attack Damage Recently",
+      "{variant:4}+100% chance to Block Spell Damage if you have Blocked Attack Damage Recently"
+    ],
+    "tags": [],
+    "raw_text": "Daresso's Courage\nBaroque Round Shield\nVariant: Pre 2.6.0\nVariant: Pre 3.4.0\nVariant: Pre 3.19.0\nVariant: Current\nImplicits: 1\n120% increased Block Recovery\n{variant:1,2}+36% Chance to Block Spell Damage while on Low Life\n{variant:3,4}+30% Chance to Block Spell Damage while on Low Life\n{variant:1,2,3}20% increased Global Physical Damage\n{variant:1,2,3}(100-120)% increased Armour and Evasion\n{variant:4}(200-250)% increased Armour and Evasion\n{variant:2,3}+(10-20)% to all Elemental Resistances\n{variant:4}+(20-30)% to all Elemental Resistances\n{variant:1}+(10-20)% to Fire Resistance\n{variant:1}+(10-20)% to Cold Resistance\n{variant:1}+(10-20)% to Lightning Resistance\n{variant:1,2,3}+(3-6)% Chance to Block\n{variant:2,3}+20% Chance to Block Attack Damage if you have Blocked Spell Damage Recently\n{variant:4}+100% Chance to Block Attack Damage if you have Blocked Spell Damage Recently\n{variant:2,3}+20% chance to Block Spell Damage if you have Blocked Attack Damage Recently\n{variant:4}+100% chance to Block Spell Damage if you have Blocked Attack Damage Recently",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Deep One's Hide",
+    "base_type": "Studded Round Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [
+      "60% increased Block Recovery"
+    ],
+    "explicits": [
+      "Adds 4 to 8 Physical Damage to Attacks",
+      "{variant:1}Adds 4 to 8 Cold Damage to Attacks",
+      "{variant:2}Adds 12 to 15 Cold Damage to Attacks",
+      "(90-130)% increased Armour and Evasion",
+      "+(30-50)% to Fire Resistance",
+      "Curse Enemies with Vulnerability on Block"
+    ],
+    "tags": [],
+    "raw_text": "The Deep One's Hide\nStudded Round Shield\nVariant: Pre 2.6.0\nVariant: Current\nImplicits: 1\n60% increased Block Recovery\nAdds 4 to 8 Physical Damage to Attacks\n{variant:1}Adds 4 to 8 Cold Damage to Attacks\n{variant:2}Adds 12 to 15 Cold Damage to Attacks\n(90-130)% increased Armour and Evasion\n+(30-50)% to Fire Resistance\nCurse Enemies with Vulnerability on Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Ghastly Theatre",
+    "base_type": "Teak Round Shield",
+    "slot": "shield",
+    "league": "Heist",
+    "source": "Reward from Mercenary duel",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Current"
+    ],
+    "implicits": [
+      "180% increased Block Recovery"
+    ],
+    "explicits": [
+      "+2 to Level of Socketed Support Gems",
+      "Triggers Level 20 Physical Aegis when Equipped",
+      "(300-400)% increased Armour and Evasion",
+      "{variant:1}(30-50)% chance to Avoid Bleeding",
+      "{variant:2}100% chance to Avoid Bleeding",
+      "(8-15)% increased Attack and Cast Speed while Physical Aegis is depleted",
+      "(50-70)% increased Critical Strike Chance while Physical Aegis is depleted",
+      "Enemies within 3 metres are Blinded while Physical Aegis is not depleted"
+    ],
+    "tags": [],
+    "raw_text": "The Ghastly Theatre\nTeak Round Shield\nVariant: Pre 3.16.0\nVariant: Current\nLeague: Heist\nSource: Reward from Mercenary duel\nImplicits: 1\n180% increased Block Recovery\n+2 to Level of Socketed Support Gems\nTriggers Level 20 Physical Aegis when Equipped\n(300-400)% increased Armour and Evasion\n{variant:1}(30-50)% chance to Avoid Bleeding\n{variant:2}100% chance to Avoid Bleeding\n(8-15)% increased Attack and Cast Speed while Physical Aegis is depleted\n(50-70)% increased Critical Strike Chance while Physical Aegis is depleted\nEnemies within 3 metres are Blinded while Physical Aegis is not depleted",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Oppressor",
+    "base_type": "Elegant Round Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "120% increased Block Recovery"
+    ],
+    "explicits": [
+      "-10% to amount of Suppressed Spell Damage Prevented",
+      "+(26-32)% chance to Suppress Spell Damage",
+      "(200-250)% increased Armour and Evasion",
+      "+(9-13)% Chance to Block",
+      "You take 20% of Damage from Blocked Hits"
+    ],
+    "tags": [],
+    "raw_text": "The Oppressor\nElegant Round Shield\nImplicits: 1\n120% increased Block Recovery\n-10% to amount of Suppressed Spell Damage Prevented\n+(26-32)% chance to Suppress Spell Damage\n(200-250)% increased Armour and Evasion\n+(9-13)% Chance to Block\nYou take 20% of Damage from Blocked Hits",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Seablister",
+    "base_type": "Spiny Round Shield",
+    "slot": "shield",
+    "league": "Allflame",
+    "source": "Drops from unique{Velka, the Tide Witch}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "60% increased Block Recovery"
+    ],
+    "explicits": [
+      "Grants Level 20 Savage Barnacle",
+      "+(50-100) to Armour",
+      "+(50-100) to Evasion Rating",
+      "(100-200)% increased Armour and Evasion",
+      "+3% to maximum Cold Resistance",
+      "+(30-40)% to Cold Resistance"
+    ],
+    "tags": [],
+    "raw_text": "Seablister\nSpiny Round Shield\nLeague: Allflame\nSource: Drops from unique{Velka, the Tide Witch}\nImplicits: 1\n60% increased Block Recovery\nGrants Level 20 Savage Barnacle\n+(50-100) to Armour\n+(50-100) to Evasion Rating\n(100-200)% increased Armour and Evasion\n+3% to maximum Cold Resistance\n+(30-40)% to Cold Resistance",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Shattershard",
+    "base_type": "Crimson Round Shield",
+    "slot": "shield",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Trigger Level 20 Shield Shatter when you Block",
+      "(120-150)% increased Armour and Evasion",
+      "+(80-100) to maximum Life",
+      "+(8-12)% Chance to Block"
+    ],
+    "tags": [],
+    "raw_text": "Shattershard\nCrimson Round Shield\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nImplicits: 0\nTrigger Level 20 Shield Shatter when you Block\n(120-150)% increased Armour and Evasion\n+(80-100) to maximum Life\n+(8-12)% Chance to Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Squire",
+    "base_type": "Elegant Round Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.29.0",
+      "Current"
+    ],
+    "implicits": [
+      "120% increased Block Recovery"
+    ],
+    "explicits": [
+      "Has 3 Sockets",
+      "{variant:1}All Sockets are White",
+      "+(5-8)% to Quality of Socketed Support Gems",
+      "Socketed Support Gems can also Support Skills from your Main Hand",
+      "(100-150)% increased Armour and Evasion",
+      "+(3-5)% Chance to Block"
+    ],
+    "tags": [],
+    "raw_text": "The Squire\nElegant Round Shield\nVariant: Pre 3.29.0\nVariant: Current\nImplicits: 1\n120% increased Block Recovery\nHas 3 Sockets\n{variant:1}All Sockets are White\n+(5-8)% to Quality of Socketed Support Gems\nSocketed Support Gems can also Support Skills from your Main Hand\n(100-150)% increased Armour and Evasion\n+(3-5)% Chance to Block",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Vix Lunaris",
+    "base_type": "Cardinal Round Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Drops from unique{Selenia, the Endless Night} in normal{The Twilight Temple}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+2 to Level of Socketed Gems",
+      "Triggers Level 20 Cold Aegis when Equipped",
+      "(200-250)% increased Armour and Evasion",
+      "+(60-80) to maximum Life",
+      "Cannot be Frozen"
+    ],
+    "tags": [],
+    "raw_text": "Vix Lunaris\nCardinal Round Shield\nSource: Drops from unique{Selenia, the Endless Night} in normal{The Twilight Temple}\nImplicits: 0\n+2 to Level of Socketed Gems\nTriggers Level 20 Cold Aegis when Equipped\n(200-250)% increased Armour and Evasion\n+(60-80) to maximum Life\nCannot be Frozen",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Wheel of the Stormsail",
+    "base_type": "Rotted Round Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.16.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "60% increased Block Recovery"
+    ],
+    "explicits": [
+      "{variant:1,2}+(5-10) to Armour",
+      "{variant:3}+(20-40) to Armour",
+      "{variant:3}+(20-40) to Evasion Rating",
+      "+(30-40)% to Item Rarity",
+      "{variant:3}+(50-75)% to Lightning Resistance",
+      "100% increased Duration of Curses on you",
+      "{variant:1,2}+5% Chance to Block",
+      "{variant:1}Curse Skills have 25% increased Skill Effect Duration",
+      "{variant:2}Curse Skills have 100% increased Skill Effect Duration"
+    ],
+    "tags": [],
+    "raw_text": "Wheel of the Stormsail\nRotted Round Shield\nVariant: Pre 3.16.0\nVariant: Pre 3.19.0\nVariant: Current\nImplicits: 1\n60% increased Block Recovery\n{variant:1,2}+(5-10) to Armour\n{variant:3}+(20-40) to Armour\n{variant:3}+(20-40) to Evasion Rating\n+(30-40)% to Item Rarity\n{variant:3}+(50-75)% to Lightning Resistance\n100% increased Duration of Curses on you\n{variant:1,2}+5% Chance to Block\n{variant:1}Curse Skills have 25% increased Skill Effect Duration\n{variant:2}Curse Skills have 100% increased Skill Effect Duration",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Bitter Instinct",
+    "base_type": "Spiny Round Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Drops from unique{Uber Incarnation of Neglect} in normal{Moment of Loneliness}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "60% increased Block Recovery"
+    ],
+    "explicits": [
+      "(170-250)% increased Armour and Evasion",
+      "Reflects (200-300) Physical Damage to Melee Attackers",
+      "Retaliation Skills deal (50-100)% increased Damage",
+      "Damaging Retaliation Skills become Usable every 4 seconds",
+      "Retaliation Skills become Usable for (50-100)% longer"
+    ],
+    "tags": [],
+    "raw_text": "Bitter Instinct\nSpiny Round Shield\nSource: Drops from unique{Uber Incarnation of Neglect} in normal{Moment of Loneliness}\nImplicits: 1\n60% increased Block Recovery\n(170-250)% increased Armour and Evasion\nReflects (200-300) Physical Damage to Melee Attackers\nRetaliation Skills deal (50-100)% increased Damage\nDamaging Retaliation Skills become Usable every 4 seconds\nRetaliation Skills become Usable for (50-100)% longer",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Aegis Aurora",
+    "base_type": "Champion Kite Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 1.1.0",
+      "Pre 3.5.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1,2}(80-100)% increased Armour and Energy Shield",
+      "{variant:3}(300-400)% increased Armour and Energy Shield",
+      "+10% to all Elemental Resistances",
+      "+5% to maximum Cold Resistance",
+      "+6% Chance to Block",
+      "{variant:1}Recover Energy Shield equal to 4% of Armour when you Block",
+      "{variant:2,3}Recover Energy Shield equal to 2% of Armour when you Block",
+      "(10-20)% increased Elemental Damage with Attack Skills"
+    ],
+    "tags": [],
+    "raw_text": "Aegis Aurora\nChampion Kite Shield\nVariant: Pre 1.1.0\nVariant: Pre 3.5.0\nVariant: Current\nImplicits: 0\n{variant:1,2}(80-100)% increased Armour and Energy Shield\n{variant:3}(300-400)% increased Armour and Energy Shield\n+10% to all Elemental Resistances\n+5% to maximum Cold Resistance\n+6% Chance to Block\n{variant:1}Recover Energy Shield equal to 4% of Armour when you Block\n{variant:2,3}Recover Energy Shield equal to 2% of Armour when you Block\n(10-20)% increased Elemental Damage with Attack Skills",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Broken Faith",
+    "base_type": "Archon Kite Shield",
+    "slot": "shield",
+    "league": "Warbands",
+    "source": "Drops from Renegade Warband monsters",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [
+      "+12% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "0.4% of Chaos Damage Leeched as Life",
+      "{variant:1,2}Gain (5-10)% of Physical Damage as Extra Chaos Damage",
+      "{variant:1,3}-10% Chance to Block",
+      "{variant:2}+5% Chance to Block",
+      "{variant:1}(20-30)% increased Damage while you have no Energy Shield",
+      "{variant:2,3}100% increased Global Armour while you have no Energy Shield",
+      "{variant:3}You have Unholy Might while you have no Energy Shield",
+      "{variant:1}30% chance to gain Unholy Might on Block for 3 seconds",
+      "{variant:2}Gain Unholy Might on Block for 10 seconds",
+      "Create Profane Ground instead of Consecrated Ground"
+    ],
+    "tags": [],
+    "raw_text": "Broken Faith\nArchon Kite Shield\nLeague: Warbands\nSource: Drops from Renegade Warband monsters\nVariant: Pre 2.6.0\nVariant: Pre 3.11.0\nVariant: Current\nImplicits: 1\n+12% to all Elemental Resistances\n0.4% of Chaos Damage Leeched as Life\n{variant:1,2}Gain (5-10)% of Physical Damage as Extra Chaos Damage\n{variant:1,3}-10% Chance to Block\n{variant:2}+5% Chance to Block\n{variant:1}(20-30)% increased Damage while you have no Energy Shield\n{variant:2,3}100% increased Global Armour while you have no Energy Shield\n{variant:3}You have Unholy Might while you have no Energy Shield\n{variant:1}30% chance to gain Unholy Might on Block for 3 seconds\n{variant:2}Gain Unholy Might on Block for 10 seconds\nCreate Profane Ground instead of Consecrated Ground",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Emperor's Vigilance",
+    "base_type": "Steel Kite Shield",
+    "slot": "shield",
+    "league": "Harvest",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(16-22)% Chance to Block Spell Damage",
+      "{variant:1}(300-400)% increased Armour and Energy Shield",
+      "{variant:2}1000% increased Armour and Energy Shield",
+      "{variant:1}(10-15)% increased maximum Life",
+      "{variant:1}Cannot Block while you have no Energy Shield",
+      "Damage taken from Blocked Hits cannot bypass Energy Shield",
+      "Damage taken from Unblocked hits always bypasses Energy Shield",
+      "Glancing Blows"
+    ],
+    "tags": [],
+    "raw_text": "Emperor's Vigilance\nSteel Kite Shield\nLeague: Harvest\nVariant: Pre 3.19.0\nVariant: Current\nImplicits: 0\n(16-22)% Chance to Block Spell Damage\n{variant:1}(300-400)% increased Armour and Energy Shield\n{variant:2}1000% increased Armour and Energy Shield\n{variant:1}(10-15)% increased maximum Life\n{variant:1}Cannot Block while you have no Energy Shield\nDamage taken from Blocked Hits cannot bypass Energy Shield\nDamage taken from Unblocked hits always bypasses Energy Shield\nGlancing Blows",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Invictus Solaris",
+    "base_type": "Archon Kite Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Drops from unique{Helial, the Day Unending}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+12% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "+2 to Level of Socketed Gems",
+      "Triggers Level 20 Fire Aegis when Equipped",
+      "(200-250)% increased Armour and Energy Shield",
+      "+(60-80) to maximum Life",
+      "Cannot be Ignited"
+    ],
+    "tags": [],
+    "raw_text": "Invictus Solaris\nArchon Kite Shield\nSource: Drops from unique{Helial, the Day Unending}\nImplicits: 1\n+12% to all Elemental Resistances\n+2 to Level of Socketed Gems\nTriggers Level 20 Fire Aegis when Equipped\n(200-250)% increased Armour and Energy Shield\n+(60-80) to maximum Life\nCannot be Ignited",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Prism Guardian",
+    "base_type": "Archon Kite Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 1.1.0",
+      "Pre 2.0.0",
+      "Pre 3.16.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+24% to all Elemental Resistances",
+      "{variant:2,3,4}+12% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "{variant:1,2}+1 to Level of Socketed Aura Gems",
+      "{variant:3,4}+2 to Level of Socketed Aura Gems",
+      "Socketed Gems Cost and Reserve Life instead of Mana",
+      "Socketed Gems have 30% increased Reservation Efficiency",
+      "+(20-30) to Dexterity",
+      "+25% to all Elemental Resistances"
+    ],
+    "tags": [],
+    "raw_text": "Prism Guardian\nArchon Kite Shield\nVariant: Pre 1.1.0\nVariant: Pre 2.0.0\nVariant: Pre 3.16.0\nVariant: Current\nImplicits: 2\n{variant:1}+24% to all Elemental Resistances\n{variant:2,3,4}+12% to all Elemental Resistances\n{variant:1,2}+1 to Level of Socketed Aura Gems\n{variant:3,4}+2 to Level of Socketed Aura Gems\nSocketed Gems Cost and Reserve Life instead of Mana\nSocketed Gems have 30% increased Reservation Efficiency\n+(20-30) to Dexterity\n+25% to all Elemental Resistances",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Mahuxotl's Machination",
+    "base_type": "Steel Kite Shield",
+    "slot": "shield",
+    "league": "Ultimatum",
+    "source": "Drops from unique{The Trialmaster}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Corrupted Soul",
+      "Divine Flesh",
+      "Eternal Youth",
+      "Everlasting Sacrifice",
+      "Immortal Ambition",
+      "Vaal Pact"
+    ],
+    "tags": [],
+    "raw_text": "Mahuxotl's Machination\nSteel Kite Shield\nLeague: Ultimatum\nSource: Drops from unique{The Trialmaster}\nImplicits: 0\nCorrupted Soul\nDivine Flesh\nEternal Youth\nEverlasting Sacrifice\nImmortal Ambition\nVaal Pact",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Rise of the Phoenix",
+    "base_type": "Mosaic Kite Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 1.1.0",
+      "Pre 3.1.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+16% to all Elemental Resistances",
+      "{variant:2,3,4}+8% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "{variant:1,2,3}(80-100)% increased Armour and Energy Shield",
+      "{variant:4}(240-300)% increased Armour and Energy Shield",
+      "{variant:3}+(40-60) to maximum Life",
+      "{variant:1,2}Regenerate 6 Life per second",
+      "{variant:3}Regenerate (15-20) Life per second",
+      "{variant:4}Regenerate (100-200) Life per second",
+      "{variant:1,2}+8% to maximum Fire Resistance",
+      "{variant:3,4}+5% to maximum Fire Resistance",
+      "+(20-25)% to Fire Resistance",
+      "+25% to Fire Resistance while on Low Life",
+      "10% increased Movement Speed when on Low Life",
+      "100% chance to Avoid being Ignited while on Low Life"
+    ],
+    "tags": [],
+    "raw_text": "Rise of the Phoenix\nMosaic Kite Shield\nVariant: Pre 1.1.0\nVariant: Pre 3.1.0\nVariant: Pre 3.19.0\nVariant: Current\nImplicits: 2\n{variant:1}+16% to all Elemental Resistances\n{variant:2,3,4}+8% to all Elemental Resistances\n{variant:1,2,3}(80-100)% increased Armour and Energy Shield\n{variant:4}(240-300)% increased Armour and Energy Shield\n{variant:3}+(40-60) to maximum Life\n{variant:1,2}Regenerate 6 Life per second\n{variant:3}Regenerate (15-20) Life per second\n{variant:4}Regenerate (100-200) Life per second\n{variant:1,2}+8% to maximum Fire Resistance\n{variant:3,4}+5% to maximum Fire Resistance\n+(20-25)% to Fire Resistance\n+25% to Fire Resistance while on Low Life\n10% increased Movement Speed when on Low Life\n100% chance to Avoid being Ignited while on Low Life",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Saffell's Frame",
+    "base_type": "Branded Kite Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 1.1.0",
+      "Pre 3.4.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+8% to all Elemental Resistances",
+      "{variant:2,3,4}+4% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "{variant:1,2}(21-24)% Chance to Block Spell Damage",
+      "{variant:3}(15-20)% Chance to Block Spell Damage",
+      "{variant:4}(20-30)% Chance to Block Spell Damage",
+      "(20-30)% increased Spell Damage",
+      "{variant:1,2,3}+10% to all Elemental Resistances",
+      "{variant:4}+(20-30)% to all Elemental Resistances",
+      "{variant:1}+5% to all maximum Resistances",
+      "{variant:2,3,4}+4% to all maximum Resistances",
+      "Cannot Block Attack Damage"
+    ],
+    "tags": [],
+    "raw_text": "Saffell's Frame\nBranded Kite Shield\nVariant: Pre 1.1.0\nVariant: Pre 3.4.0\nVariant: Pre 3.19.0\nVariant: Current\nImplicits: 2\n{variant:1}+8% to all Elemental Resistances\n{variant:2,3,4}+4% to all Elemental Resistances\n{variant:1,2}(21-24)% Chance to Block Spell Damage\n{variant:3}(15-20)% Chance to Block Spell Damage\n{variant:4}(20-30)% Chance to Block Spell Damage\n(20-30)% increased Spell Damage\n{variant:1,2,3}+10% to all Elemental Resistances\n{variant:4}+(20-30)% to all Elemental Resistances\n{variant:1}+5% to all maximum Resistances\n{variant:2,3,4}+4% to all maximum Resistances\nCannot Block Attack Damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Springleaf",
+    "base_type": "Plank Kite Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 1.1.0",
+      "Pre 2.0.0",
+      "Pre 2.6.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+8% to all Elemental Resistances",
+      "{variant:2,3,4,5}+4% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "(80-120)% increased Armour and Energy Shield",
+      "{variant:5}Regenerate (30-50) Life per second",
+      "{variant:1,2,3,4}50% reduced Freeze Duration on you",
+      "{variant:5}80% reduced Freeze Duration on you",
+      "{variant:3}Regenerate 1% of Life per second",
+      "{variant:4}Regenerate 3% of Life per second",
+      "{variant:1,2}Regenerate 6% of Life per second while on Low Life",
+      "{variant:3}Regenerate 5% of Life per second while on Low Life",
+      "{variant:4}Regenerate 3% of Life per second while on Low Life",
+      "{variant:5}Regenerate 100 Life per Second while on Low Life"
+    ],
+    "tags": [],
+    "raw_text": "Springleaf\nPlank Kite Shield\nVariant: Pre 1.1.0\nVariant: Pre 2.0.0\nVariant: Pre 2.6.0\nVariant: Pre 3.19.0\nVariant: Current\nImplicits: 2\n{variant:1}+8% to all Elemental Resistances\n{variant:2,3,4,5}+4% to all Elemental Resistances\n(80-120)% increased Armour and Energy Shield\n{variant:5}Regenerate (30-50) Life per second\n{variant:1,2,3,4}50% reduced Freeze Duration on you\n{variant:5}80% reduced Freeze Duration on you\n{variant:3}Regenerate 1% of Life per second\n{variant:4}Regenerate 3% of Life per second\n{variant:1,2}Regenerate 6% of Life per second while on Low Life\n{variant:3}Regenerate 5% of Life per second while on Low Life\n{variant:4}Regenerate 3% of Life per second while on Low Life\n{variant:5}Regenerate 100 Life per Second while on Low Life",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Oak",
+    "base_type": "Plank Kite Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 40,
+    "variants": [
+      "Pre 1.1.0",
+      "Pre 2.0.0",
+      "Pre 2.6.0",
+      "Pre 3.19.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:1}+8% to all Elemental Resistances",
+      "{variant:2,3,4,5}+4% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "(80-120)% increased Armour and Energy Shield",
+      "+(100-150) to maximum Life",
+      "{variant:1,2,3,4}50% reduced Freeze Duration on you",
+      "{variant:5}80% reduced Freeze Duration on you",
+      "{variant:3}Regenerate 1% of Life per second",
+      "{variant:4,5}Regenerate 3% of Life per second",
+      "{variant:1,2}Regenerate 6% of Life per second while on Low Life",
+      "{variant:3}Regenerate 5% of Life per second while on Low Life",
+      "{variant:4,5}Regenerate 3% of Life per second while on Low Life"
+    ],
+    "tags": [],
+    "raw_text": "The Oak\nPlank Kite Shield\nSource: No longer obtainable\nVariant: Pre 1.1.0\nVariant: Pre 2.0.0\nVariant: Pre 2.6.0\nVariant: Pre 3.19.0\nVariant: Current\nRequires Level 40\nImplicits: 2\n{variant:1}+8% to all Elemental Resistances\n{variant:2,3,4,5}+4% to all Elemental Resistances\n(80-120)% increased Armour and Energy Shield\n+(100-150) to maximum Life\n{variant:1,2,3,4}50% reduced Freeze Duration on you\n{variant:5}80% reduced Freeze Duration on you\n{variant:3}Regenerate 1% of Life per second\n{variant:4,5}Regenerate 3% of Life per second\n{variant:1,2}Regenerate 6% of Life per second while on Low Life\n{variant:3}Regenerate 5% of Life per second while on Low Life\n{variant:4,5}Regenerate 3% of Life per second while on Low Life",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Unshattered Will",
+    "base_type": "Archon Kite Shield",
+    "slot": "shield",
+    "league": "Harbinger",
+    "source": "Created from item parts obtained from Boss in The Beachhead",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Upgrade: Upgrades to unique{The Immortal Will} via currency{Specularity Scroll}"
+    ],
+    "explicits": [
+      "+12% to all Elemental Resistances",
+      "Grants Summon Harbinger of Focus",
+      "+(60-80) to maximum Life",
+      "+(10-15)% to all Elemental Resistances",
+      "(30-50) Mana gained when you Block",
+      "+5% Chance to Block",
+      "Channelling Skills deal (50-70)% increased Damage"
+    ],
+    "tags": [],
+    "raw_text": "The Unshattered Will\nArchon Kite Shield\nLeague: Harbinger\nSource: Created from item parts obtained from Boss in The Beachhead\nUpgrade: Upgrades to unique{The Immortal Will} via currency{Specularity Scroll}\nImplicits: 1\n+12% to all Elemental Resistances\nGrants Summon Harbinger of Focus\n+(60-80) to maximum Life\n+(10-15)% to all Elemental Resistances\n(30-50) Mana gained when you Block\n+5% Chance to Block\nChannelling Skills deal (50-70)% increased Damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Immortal Will",
+    "base_type": "Archon Kite Shield",
+    "slot": "shield",
+    "league": "Harvest",
+    "source": "Upgraded from unique{The Unshattered Will} via currency{Specularity Scroll}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+12% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "Grants Summon Greater Harbinger of Focus",
+      "+(60-80) to maximum Life",
+      "+(10-15)% to all Elemental Resistances",
+      "(30-50) Mana gained when you Block",
+      "+5% Chance to Block",
+      "Channelling Skills deal (50-70)% increased Damage"
+    ],
+    "tags": [],
+    "raw_text": "The Immortal Will\nArchon Kite Shield\nLeague: Harvest\nSource: Upgraded from unique{The Unshattered Will} via currency{Specularity Scroll}\nImplicits: 1\n+12% to all Elemental Resistances\nGrants Summon Greater Harbinger of Focus\n+(60-80) to maximum Life\n+(10-15)% to all Elemental Resistances\n(30-50) Mana gained when you Block\n+5% Chance to Block\nChannelling Skills deal (50-70)% increased Damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Unyielding Flame",
+    "base_type": "Archon Kite Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "Drops in The Lord's Labyrinth",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+12% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "Trigger Commandment of Inferno on Critical Strike",
+      "(50-70)% increased Global Critical Strike Chance",
+      "+(60-80) to maximum Life",
+      "+(20-30)% to Fire Resistance",
+      "(8-12)% increased Attack Speed if you've dealt a Critical Strike Recently",
+      "(8-12)% increased Cast Speed if you've dealt a Critical Strike Recently"
+    ],
+    "tags": [],
+    "raw_text": "Unyielding Flame\nArchon Kite Shield\nSource: Drops in The Lord's Labyrinth\nImplicits: 1\n+12% to all Elemental Resistances\nTrigger Commandment of Inferno on Critical Strike\n(50-70)% increased Global Critical Strike Chance\n+(60-80) to maximum Life\n+(20-30)% to Fire Resistance\n(8-12)% increased Attack Speed if you've dealt a Critical Strike Recently\n(8-12)% increased Cast Speed if you've dealt a Critical Strike Recently",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Victario's Charity",
+    "base_type": "Laminated Kite Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [
+      "+8% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "+(50-70) to maximum Life",
+      "+(20-30)% to Lightning Resistance",
+      "+11% to Chaos Resistance",
+      "{variant:1}10% increased Area of Effect of Aura Skills",
+      "{variant:2}20% increased Area of Effect of Aura Skills",
+      "10% chance to grant a Power Charge to Allies within 4 metres on Kill",
+      "5% chance to grant a Frenzy Charge to Allies within 4 metres on Hit"
+    ],
+    "tags": [],
+    "raw_text": "Victario's Charity\nLaminated Kite Shield\nVariant: Pre 2.6.0\nVariant: Current\nImplicits: 1\n+8% to all Elemental Resistances\n+(50-70) to maximum Life\n+(20-30)% to Lightning Resistance\n+11% to Chaos Resistance\n{variant:1}10% increased Area of Effect of Aura Skills\n{variant:2}20% increased Area of Effect of Aura Skills\n10% chance to grant a Power Charge to Allies within 4 metres on Kill\n5% chance to grant a Frenzy Charge to Allies within 4 metres on Hit",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Replica Victario's Charity",
+    "base_type": "Laminated Kite Shield",
+    "slot": "shield",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+8% to all Elemental Resistances"
+    ],
+    "explicits": [
+      "+(50-70) to maximum Life",
+      "+(20-30)% to Lightning Resistance",
+      "+11% to Chaos Resistance",
+      "10% increased effect of Non-Curse Auras from your Skills",
+      "5% chance to grant an Endurance Charge to Allies within 4 metres on Hit",
+      "10% chance to grant a Frenzy Charge to Allies within 4 metres on Kill"
+    ],
+    "tags": [],
+    "raw_text": "Replica Victario's Charity\nLaminated Kite Shield\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nImplicits: 1\n+8% to all Elemental Resistances\n+(50-70) to maximum Life\n+(20-30)% to Lightning Resistance\n+11% to Chaos Resistance\n10% increased effect of Non-Curse Auras from your Skills\n5% chance to grant an Endurance Charge to Allies within 4 metres on Hit\n10% chance to grant a Frenzy Charge to Allies within 4 metres on Kill",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Font of Thunder",
+    "base_type": "Mirrored Spiked Shield",
+    "slot": "shield",
+    "league": "Heist",
+    "source": "Steal from a unique{Curio Display} during a Grand Heist",
+    "requires_level": 0,
+    "variants": [
+      "3.16.0",
+      "Current"
+    ],
+    "implicits": [
+      "+5% chance to Suppress Spell Damage"
+    ],
+    "explicits": [
+      "{variant:1}(500-600)% increased Evasion and Energy Shield",
+      "{variant:2}(400-500)% increased Evasion and Energy Shield",
+      "(25-40)% increased Mana Regeneration Rate",
+      "+50% chance to be Shocked",
+      "40% of Cold Damage taken as Lightning Damage",
+      "40% of Fire Damage taken as Lightning Damage"
+    ],
+    "tags": [],
+    "raw_text": "Font of Thunder\nMirrored Spiked Shield\nVariant: 3.16.0\nVariant: Current\nLeague: Heist\nSource: Steal from a unique{Curio Display} during a Grand Heist\nImplicits: 1\n+5% chance to Suppress Spell Damage\n{variant:1}(500-600)% increased Evasion and Energy Shield\n{variant:2}(400-500)% increased Evasion and Energy Shield\n(25-40)% increased Mana Regeneration Rate\n+50% chance to be Shocked\n40% of Cold Damage taken as Lightning Damage\n40% of Fire Damage taken as Lightning Damage",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Glitterdisc",
+    "base_type": "Burnished Spiked Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}+5% chance to Suppress Spell Damage",
+      "{variant:1}Reflects (10-23) Physical Damage to Melee Attackers"
+    ],
+    "explicits": [
+      "(120-140)% increased Evasion and Energy Shield",
+      "+(20-30) to maximum Energy Shield",
+      "+(30-50) to maximum Life",
+      "+10% to Item Rarity",
+      "25% chance to Avoid Fire Damage from Hits",
+      "{variant:2}You always Ignite while Burning"
+    ],
+    "tags": [],
+    "raw_text": "Glitterdisc\nBurnished Spiked Shield\nSource: No longer obtainable\nVariant: Pre 3.0.0\nVariant: Current\nImplicits: 2\n{variant:2}+5% chance to Suppress Spell Damage\n{variant:1}Reflects (10-23) Physical Damage to Melee Attackers\n(120-140)% increased Evasion and Energy Shield\n+(20-30) to maximum Energy Shield\n+(30-50) to maximum Life\n+10% to Item Rarity\n25% chance to Avoid Fire Damage from Hits\n{variant:2}You always Ignite while Burning",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Jaws of Agony",
+    "base_type": "Supreme Spiked Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.0.0",
+      "Pre 3.0.0",
+      "Pre 3.8.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3,4}+5% chance to Suppress Spell Damage",
+      "{variant:1,2}Reflects (221-260) Physical Damage to Melee Attackers"
+    ],
+    "explicits": [
+      "{variant:1,2,3}Grants Level 20 Bear Trap",
+      "{variant:4}Grants Level 25 Bear Trap",
+      "(18-28)% increased Trap Damage",
+      "(15-25)% increased Global Physical Damage",
+      "+(60-80) to maximum Life",
+      "-(18-14) Physical Damage taken from Attack Hits",
+      "{variant:1}15% chance to gain a Power Charge when you Throw a Trap",
+      "{variant:2,3,4}25% chance to gain a Power Charge when you Throw a Trap"
+    ],
+    "tags": [],
+    "raw_text": "Jaws of Agony\nSupreme Spiked Shield\nVariant: Pre 2.0.0\nVariant: Pre 3.0.0\nVariant: Pre 3.8.0\nVariant: Current\nImplicits: 2\n{variant:3,4}+5% chance to Suppress Spell Damage\n{variant:1,2}Reflects (221-260) Physical Damage to Melee Attackers\n{variant:1,2,3}Grants Level 20 Bear Trap\n{variant:4}Grants Level 25 Bear Trap\n(18-28)% increased Trap Damage\n(15-25)% increased Global Physical Damage\n+(60-80) to maximum Life\n-(18-14) Physical Damage taken from Attack Hits\n{variant:1}15% chance to gain a Power Charge when you Throw a Trap\n{variant:2,3,4}25% chance to gain a Power Charge when you Throw a Trap",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Leper's Alms",
+    "base_type": "Mirrored Spiked Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.5.0",
+      "Current"
+    ],
+    "implicits": [
+      "+5% chance to Suppress Spell Damage"
+    ],
+    "explicits": [
+      "{variant:1}(130-150)% increased Evasion and Energy Shield",
+      "{variant:2}(500-600)% increased Evasion and Energy Shield",
+      "+(60-80) to maximum Life",
+      "40% increased Duration of Ailments on Enemies",
+      "+(3-4)% Chance to Block",
+      "Shared Suffering"
+    ],
+    "tags": [],
+    "raw_text": "Leper's Alms\nMirrored Spiked Shield\nVariant: Pre 3.5.0\nVariant: Current\nImplicits: 1\n+5% chance to Suppress Spell Damage\n{variant:1}(130-150)% increased Evasion and Energy Shield\n{variant:2}(500-600)% increased Evasion and Energy Shield\n+(60-80) to maximum Life\n40% increased Duration of Ailments on Enemies\n+(3-4)% Chance to Block\nShared Suffering",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Maligaro's Lens",
+    "base_type": "Compound Spiked Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 3.0.0",
+      "Pre 3.11.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2,3}+3% chance to Suppress Spell Damage",
+      "{variant:1}Reflects (51-70) Physical Damage to Melee Attackers"
+    ],
+    "explicits": [
+      "(10-15)% increased Attack Speed",
+      "(10-20)% increased maximum Life",
+      "-50% to all Elemental Resistances",
+      "10% increased Area of Effect",
+      "{variant:1,2}Allies within 3.5 metres Recover 2% of your Maximum Life when you Die",
+      "{variant:3}Allies within 3.5 metres Recover 1% of your Maximum Life when you Die"
+    ],
+    "tags": [],
+    "raw_text": "Maligaro's Lens\nCompound Spiked Shield\nVariant: Pre 3.0.0\nVariant: Pre 3.11.0\nVariant: Current\nImplicits: 2\n{variant:2,3}+3% chance to Suppress Spell Damage\n{variant:1}Reflects (51-70) Physical Damage to Melee Attackers\n(10-15)% increased Attack Speed\n(10-20)% increased maximum Life\n-50% to all Elemental Resistances\n10% increased Area of Effect\n{variant:1,2}Allies within 3.5 metres Recover 2% of your Maximum Life when you Die\n{variant:3}Allies within 3.5 metres Recover 1% of your Maximum Life when you Die",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Perepiteia",
+    "base_type": "Ezomyte Spiked Shield",
+    "slot": "shield",
+    "league": "Synthesis",
+    "source": "Drops from unique{Altered/Augmented/Rewritten/Twisted Synthete}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+3% chance to Suppress Spell Damage"
+    ],
+    "explicits": [
+      "+(1-3) to Level of Socketed Lightning Gems",
+      "Triggers Level 20 Lightning Aegis when Equipped",
+      "(1-20)% increased Attack Speed",
+      "(1-20)% increased Cast Speed",
+      "(300-400)% increased Evasion and Energy Shield",
+      "+(1-75) to maximum Mana",
+      "(1-20)% increased Movement Speed"
+    ],
+    "tags": [],
+    "raw_text": "Perepiteia\nEzomyte Spiked Shield\nLeague: Synthesis\nSource: Drops from unique{Altered/Augmented/Rewritten/Twisted Synthete}\nImplicits: 1\n+3% chance to Suppress Spell Damage\n+(1-3) to Level of Socketed Lightning Gems\nTriggers Level 20 Lightning Aegis when Equipped\n(1-20)% increased Attack Speed\n(1-20)% increased Cast Speed\n(300-400)% increased Evasion and Energy Shield\n+(1-75) to maximum Mana\n(1-20)% increased Movement Speed",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Qotra's Regulator",
+    "base_type": "Sovereign Spiked Shield",
+    "slot": "shield",
+    "league": "Ritual",
+    "source": "Purchase from Ritual Reward",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+5% chance to Suppress Spell Damage"
+    ],
+    "explicits": [
+      "(160-220)% increased Evasion and Energy Shield",
+      "+(40-60)% to Damage over Time Multiplier if you've dealt a Critical Strike in the past 8 seconds",
+      "(2-2.5)% of Life Regenerated per Second if you've dealt a Critical Strike in the past 8 seconds",
+      "Lose (10-15)% of Energy Shield when you deal a Critical Strike",
+      "Lose (10-15)% of Life when you deal a Critical Strike"
+    ],
+    "tags": [],
+    "raw_text": "Qotra's Regulator\nSovereign Spiked Shield\nLeague: Ritual\nSource: Purchase from Ritual Reward\nImplicits: 1\n+5% chance to Suppress Spell Damage\n(160-220)% increased Evasion and Energy Shield\n+(40-60)% to Damage over Time Multiplier if you've dealt a Critical Strike in the past 8 seconds\n(2-2.5)% of Life Regenerated per Second if you've dealt a Critical Strike in the past 8 seconds\nLose (10-15)% of Energy Shield when you deal a Critical Strike\nLose (10-15)% of Life when you deal a Critical Strike",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Zeel's Amplifier",
+    "base_type": "Polished Spiked Shield",
+    "slot": "shield",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+5% chance to Suppress Spell Damage"
+    ],
+    "explicits": [
+      "(40-50)% increased Spell Damage",
+      "+(60-80) to maximum Energy Shield",
+      "+(50-70) to maximum Life",
+      "1% increased Area of Effect per Enemy killed recently, up to 50%",
+      "You have Zealot's Oath if you haven't been hit recently"
+    ],
+    "tags": [],
+    "raw_text": "Zeel's Amplifier\nPolished Spiked Shield\nImplicits: 1\n+5% chance to Suppress Spell Damage\n(40-50)% increased Spell Damage\n+(60-80) to maximum Energy Shield\n+(50-70) to maximum Life\n1% increased Area of Effect per Enemy killed recently, up to 50%\nYou have Zealot's Oath if you haven't been hit recently",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Azadi Crest",
+    "base_type": "Lacquered Buckler",
+    "slot": "shield",
+    "league": "Mercenaries of Trarthus",
+    "source": "Drops from unique{Mercenary} after winning a duel",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "6% increased Movement Speed"
+    ],
+    "explicits": [
+      "+(1-100) to maximum Life",
+      "+(1-10)% Chance to Block",
+      "(1-10)% chance to avoid Projectiles",
+      "Your Lucky or Unlucky effects use the best or",
+      "worst from three rolls instead of two"
+    ],
+    "tags": [],
+    "raw_text": "Azadi Crest\nLacquered Buckler\nSource: Drops from unique{Mercenary} after winning a duel\nLeague: Mercenaries of Trarthus\nImplicits: 1\n6% increased Movement Speed\n+(1-100) to maximum Life\n+(1-10)% Chance to Block\n(1-10)% chance to avoid Projectiles\nYour Lucky or Unlucky effects use the best or\nworst from three rolls instead of two",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Ordered Fate",
+    "base_type": "Walnut Spirit Shield",
+    "slot": "shield",
+    "league": "Covens",
+    "source": "Drops from a boss empowered by a Fate that rewards this item",
+    "requires_level": 48,
+    "variants": [],
+    "implicits": [
+      "(5-10)% increased Spell Damage"
+    ],
+    "explicits": [
+      "(12-24)% increased Cast Speed",
+      "+(80-110) to maximum Energy Shield",
+      "Every second time you cast each Spell, gain Mana equal to its Upfront Cost",
+      "Every fourth time you cast each Spell, Damage of its Hits is Lucky",
+      "Every sixth time you cast each Spell, All Hits are Critically Strikes",
+      "These effects do not apply to Reservation, Duration or Channelling Spells"
+    ],
+    "tags": [],
+    "raw_text": "Ordered Fate\nWalnut Spirit Shield\nLeague: Covens\nSource: Drops from a boss empowered by a Fate that rewards this item\nRequires Level 48\nImplicits: 1\n(5-10)% increased Spell Damage\n(12-24)% increased Cast Speed\n+(80-110) to maximum Energy Shield\nEvery second time you cast each Spell, gain Mana equal to its Upfront Cost\nEvery fourth time you cast each Spell, Damage of its Hits is Lucky\nEvery sixth time you cast each Spell, All Hits are Critically Strikes\nThese effects do not apply to Reservation, Duration or Channelling Spells",
+    "item_class": "Shield",
+    "inventory_width": 2,
+    "inventory_height": 4
+  }
+]

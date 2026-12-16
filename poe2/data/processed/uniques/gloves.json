@@ -1,0 +1,910 @@
+[
+  {
+    "name": "Atziri's Acuity",
+    "base_type": "Moulded Mitts",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.5.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:3}Grants Skill: Level (1-20) Herald of the Royal Queen"
+    ],
+    "explicits": [
+      "{variant:1,2}(80-100)% increased Armour",
+      "{variant:3}(150-200)% increased Armour",
+      "{variant:3}+(100-150) to maximum Life",
+      "{variant:1}(20-30)% increased Critical Hit Chance",
+      "{variant:2}(30-50)% increased Critical Hit Chance",
+      "{variant:1,2}+(20-30) to Intelligence",
+      "{variant:3}Leech 10% of Physical Attack Damage as Life",
+      "{variant:1,2}Leech from Critical Hits is instant",
+      "{variant:3}10% of Physical damage dealt by your Hits causes Blood Loss",
+      "{variant:3}Vaal Pact"
+    ],
+    "tags": [],
+    "raw_text": "Atziri's Acuity\nMoulded Mitts\nVariant: Pre 0.1.1\nVariant: Pre 0.5.0\nVariant: Current\nImplicits: 1\n{variant:3}Grants Skill: Level (1-20) Herald of the Royal Queen\n{variant:1,2}(80-100)% increased Armour\n{variant:3}(150-200)% increased Armour\n{variant:3}+(100-150) to maximum Life\n{variant:1}(20-30)% increased Critical Hit Chance\n{variant:2}(30-50)% increased Critical Hit Chance\n{variant:1,2}+(20-30) to Intelligence\n{variant:3}Leech 10% of Physical Attack Damage as Life\n{variant:1,2}Leech from Critical Hits is instant\n{variant:3}10% of Physical damage dealt by your Hits causes Blood Loss\n{variant:3}Vaal Pact",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Dreadfist",
+    "base_type": "Bolstered Mitts",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(60-100)% increased Armour",
+      "(20-30)% increased Critical Damage Bonus",
+      "Critical Hits inflict Impale",
+      "Critical Hits cannot Extract Impale",
+      "(20-31) to (32-49) Physical Thorns damage"
+    ],
+    "tags": [],
+    "raw_text": "Dreadfist\nBolstered Mitts\nLeague: Dawn of the Hunt\n(60-100)% increased Armour\n(20-30)% increased Critical Damage Bonus\nCritical Hits inflict Impale\nCritical Hits cannot Extract Impale\n(20-31) to (32-49) Physical Thorns damage",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Facebreaker",
+    "base_type": "Stocky Mitts",
+    "slot": "gloves",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Has 8 to 12 Physical damage, +3 to +4 per Boss's Face Broken",
+      "(30-50)% increased Stun Buildup",
+      "1% more Unarmed Damage per 5 Strength",
+      "+0.3 metres to Melee Strike Range while Unarmed",
+      "+1 to Armour per Strength",
+      "Can Attack as though using a One Handed Mace while both of your hand slots are empty",
+      "Unarmed Attacks that would use an Equipped One Hand Mace's damage use this Item's damage"
+    ],
+    "tags": [],
+    "raw_text": "Facebreaker\nStocky Mitts\nLeague: Runes of Aldur\nHas 8 to 12 Physical damage, +3 to +4 per Boss's Face Broken\n(30-50)% increased Stun Buildup\n1% more Unarmed Damage per 5 Strength\n+0.3 metres to Melee Strike Range while Unarmed\n+1 to Armour per Strength\nCan Attack as though using a One Handed Mace while both of your hand slots are empty\nUnarmed Attacks that would use an Equipped One Hand Mace's damage use this Item's damage",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Hateforge",
+    "base_type": "Moulded Mitts",
+    "slot": "gloves",
+    "league": "",
+    "source": "Drops from unique{Trialmaster} in normal{The Trial of Chaos}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(50-80)% increased Armour",
+      "{variant:2}(300-400)% increased Armour",
+      "{variant:2}Gain (3-6) Rage on Hit",
+      "Gain a random Charge on reaching Maximum Rage, no more than once every (3-6) seconds",
+      "Lose all Rage on reaching Maximum Rage"
+    ],
+    "tags": [],
+    "raw_text": "Hateforge\nMoulded Mitts\nSource: Drops from unique{Trialmaster} in normal{The Trial of Chaos}\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}(50-80)% increased Armour\n{variant:2}(300-400)% increased Armour\n{variant:2}Gain (3-6) Rage on Hit\nGain a random Charge on reaching Maximum Rage, no more than once every (3-6) seconds\nLose all Rage on reaching Maximum Rage",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Lochtonial Caress",
+    "base_type": "Tempered Mitts",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(10-15)% increased Skill Speed",
+      "{variant:2}+(15-25) to Armour",
+      "+(40-60) to maximum Life",
+      "(10-15)% reduced maximum Mana",
+      "Share Charges with Allies in your Presence"
+    ],
+    "tags": [],
+    "raw_text": "Lochtonial Caress\nTempered Mitts\nVariant: Pre 0.1.1\nVariant: Current\n(10-15)% increased Skill Speed\n{variant:2}+(15-25) to Armour\n+(40-60) to maximum Life\n(10-15)% reduced maximum Mana\nShare Charges with Allies in your Presence",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Empire's Grasp",
+    "base_type": "Titan Mitts",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(150-200)% increased Armour",
+      "+(20-30) to Strength",
+      "Gain (30-50) Life per enemy killed",
+      "(10-20)% increased Global Physical Damage",
+      "Knockback direction is reversed"
+    ],
+    "tags": [],
+    "raw_text": "Empire's Grasp\nTitan Mitts\nLeague: Dawn of the Hunt\n(150-200)% increased Armour\n+(20-30) to Strength\nGain (30-50) Life per enemy killed\n(10-20)% increased Global Physical Damage\nKnockback direction is reversed",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Treefingers",
+    "base_type": "Riveted Mitts",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(30-60)% increased Armour",
+      "{variant:1}Adds (3-5) to (6-8) Physical Damage to Attacks",
+      "{variant:2,3}Adds (6-10) to (12-16) Physical Damage to Attacks",
+      "{variant:2,3}5% reduced Attack Speed",
+      "{variant:3}+(15-20) to Strength",
+      "{variant:2,3}(20-30)% increased Stun Buildup",
+      "Giant's Blood"
+    ],
+    "tags": [],
+    "raw_text": "Treefingers\nRiveted Mitts\nVariant: Pre 0.1.1\nVariant: Pre 0.4.0\nVariant: Current\n(30-60)% increased Armour\n{variant:1}Adds (3-5) to (6-8) Physical Damage to Attacks\n{variant:2,3}Adds (6-10) to (12-16) Physical Damage to Attacks\n{variant:2,3}5% reduced Attack Speed\n{variant:3}+(15-20) to Strength\n{variant:2,3}(20-30)% increased Stun Buildup\nGiant's Blood",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Grip of Winter",
+    "base_type": "Firm Bracers",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(30-50)% increased Evasion Rating",
+      "Adds (3-5) to (6-8) Cold damage to Attacks",
+      "{variant:2}+(20-30)% to Cold Resistance",
+      "(40-50)% increased Freeze Buildup",
+      "(20-30)% increased Magnitude of Chill you inflict"
+    ],
+    "tags": [],
+    "raw_text": "Grip of Winter\nFirm Bracers\nVariant: Pre 0.1.1\nVariant: Current\n(30-50)% increased Evasion Rating\nAdds (3-5) to (6-8) Cold damage to Attacks\n{variant:2}+(20-30)% to Cold Resistance\n(40-50)% increased Freeze Buildup\n(20-30)% increased Magnitude of Chill you inflict",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Horror's Flight",
+    "base_type": "Engraved Bracers",
+    "slot": "gloves",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Crushing Fear"
+    ],
+    "explicits": [
+      "(200-300)% increased Evasion Rating",
+      "(7-17)% increased Attack Speed",
+      "+(13-23) to Dexterity",
+      "Adds (19-23) to (31-37) Chaos Damage to Attacks",
+      "Gain 1 Fear Incarnate when you Cull a target",
+      "Raven-Touched"
+    ],
+    "tags": [],
+    "raw_text": "Horror's Flight\nEngraved Bracers\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Crushing Fear\n(200-300)% increased Evasion Rating\n(7-17)% increased Attack Speed\n+(13-23) to Dexterity\nAdds (19-23) to (31-37) Chaos Damage to Attacks\nGain 1 Fear Incarnate when you Cull a target\nRaven-Touched",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Idle Hands",
+    "base_type": "Sectioned Bracers",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(40-60)% increased Evasion Rating",
+      "+(60-100) to Accuracy Rating",
+      "+(5-10) to Intelligence",
+      "25% increased Attack Speed while on Full Mana",
+      "You count as on Full Mana while at 90% of maximum Mana or above"
+    ],
+    "tags": [],
+    "raw_text": "Idle Hands\nSectioned Bracers\n(40-60)% increased Evasion Rating\n+(60-100) to Accuracy Rating\n+(5-10) to Intelligence\n25% increased Attack Speed while on Full Mana\nYou count as on Full Mana while at 90% of maximum Mana or above",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Maligaro's Virtuosity",
+    "base_type": "Fine Bracers",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(60-80)% increased Evasion Rating",
+      "(20-30)% increased Critical Hit Chance",
+      "5% increased Attack Speed",
+      "+(10-20) to Dexterity",
+      "{variant:2}Your Critical Hit Chance cannot be Rerolled",
+      "Your Critical Damage Bonus is 250%"
+    ],
+    "tags": [],
+    "raw_text": "Maligaro's Virtuosity\nFine Bracers\nVariant: Pre 0.4.0\nVariant: Current\n(60-80)% increased Evasion Rating\n(20-30)% increased Critical Hit Chance\n5% increased Attack Speed\n+(10-20) to Dexterity\n{variant:2}Your Critical Hit Chance cannot be Rerolled\nYour Critical Damage Bonus is 250%",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Northpaw",
+    "base_type": "Suede Bracers",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.2.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2,3}+(15-25) to Evasion Rating",
+      "{variant:1}Adds (2-3) to (5-6) Physical Damage to Attacks",
+      "{variant:2,3}Adds (3-5) to (8-10) Physical Damage to Attacks",
+      "{variant:2}(20-30)% increased Critical Damage Bonus",
+      "{variant:3}(10-15)% increased Critical Damage Bonus",
+      "{variant:2}Base Critical Hit Chance for Attacks with Weapons is 8%",
+      "{variant:3}Base Critical Hit Chance for Attacks with Weapons is 7%"
+    ],
+    "tags": [],
+    "raw_text": "Northpaw\nSuede Bracers\nVariant: Pre 0.1.1\nVariant: Pre 0.2.0\nVariant: Current\n{variant:2,3}+(15-25) to Evasion Rating\n{variant:1}Adds (2-3) to (5-6) Physical Damage to Attacks\n{variant:2,3}Adds (3-5) to (8-10) Physical Damage to Attacks\n{variant:2}(20-30)% increased Critical Damage Bonus\n{variant:3}(10-15)% increased Critical Damage Bonus\n{variant:2}Base Critical Hit Chance for Attacks with Weapons is 8%\n{variant:3}Base Critical Hit Chance for Attacks with Weapons is 7%",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Snakebite",
+    "base_type": "Spined Bracers",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(40-60)% increased Evasion Rating",
+      "+(7-17)% to Chaos Resistance",
+      "{variant:2}(6-10) Life Regeneration per second",
+      "{variant:1}20% chance to Poison on Hit",
+      "{variant:2}(20-30)% chance to Poison on Hit",
+      "Targets can be affected by +1 of your Poisons at the same time"
+    ],
+    "tags": [],
+    "raw_text": "Snakebite\nSpined Bracers\nVariant: Pre 0.1.1\nVariant: Current\n(40-60)% increased Evasion Rating\n+(7-17)% to Chaos Resistance\n{variant:2}(6-10) Life Regeneration per second\n{variant:1}20% chance to Poison on Hit\n{variant:2}(20-30)% chance to Poison on Hit\nTargets can be affected by +1 of your Poisons at the same time",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Candlemaker",
+    "base_type": "Sombre Gloves",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(50-80)% increased Energy Shield",
+      "{variant:2}(20-40)% increased Fire Damage",
+      "{variant:2}(10-20)% reduced Cold Damage",
+      "{variant:1}+(15-30)% to Fire Resistance",
+      "{variant:2}+(20-40)% to Fire Resistance",
+      "{variant:1}-(30-15)% to Cold Resistance",
+      "{variant:2}-(20-10)% to Cold Resistance",
+      "Flammability Magnitude is doubled"
+    ],
+    "tags": [],
+    "raw_text": "Candlemaker\nSombre Gloves\nVariant: Pre 0.1.1\nVariant: Current\n(50-80)% increased Energy Shield\n{variant:2}(20-40)% increased Fire Damage\n{variant:2}(10-20)% reduced Cold Damage\n{variant:1}+(15-30)% to Fire Resistance\n{variant:2}+(20-40)% to Fire Resistance\n{variant:1}-(30-15)% to Cold Resistance\n{variant:2}-(20-10)% to Cold Resistance\nFlammability Magnitude is doubled",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Demon Stitcher",
+    "base_type": "Intricate Gloves",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(40-60) to maximum Energy Shield",
+      "+(80-120) to maximum Life",
+      "(6-12)% increased Cast Speed",
+      "Sacrifice (5-15)% of maximum Life to gain that much Energy Shield when you Cast a Spell"
+    ],
+    "tags": [],
+    "raw_text": "Demon Stitcher\nIntricate Gloves\n+(40-60) to maximum Energy Shield\n+(80-120) to maximum Life\n(6-12)% increased Cast Speed\nSacrifice (5-15)% of maximum Life to gain that much Energy Shield when you Cast a Spell",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Doedre's Tenure",
+    "base_type": "Stitched Gloves",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2}+(20-30) to maximum Energy Shield",
+      "100% increased Spell Damage",
+      "(15-25)% reduced Cast Speed",
+      "+(10-15) to Intelligence"
+    ],
+    "tags": [],
+    "raw_text": "Doedre's Tenure\nStitched Gloves\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}+(20-30) to maximum Energy Shield\n100% increased Spell Damage\n(15-25)% reduced Cast Speed\n+(10-15) to Intelligence",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Essentia Sanguis",
+    "base_type": "Furtive Wraps",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(50-70)% increased Evasion and Energy Shield",
+      "Adds 1 to (30-50) Lightning damage to Attacks",
+      "+(15-25) to Intelligence",
+      "+(25-35)% to Lightning Resistance",
+      "Life Leech is Converted to Energy Shield Leech"
+    ],
+    "tags": [],
+    "raw_text": "Essentia Sanguis\nFurtive Wraps\nLeague: Dawn of the Hunt\n(50-70)% increased Evasion and Energy Shield\nAdds 1 to (30-50) Lightning damage to Attacks\n+(15-25) to Intelligence\n+(25-35)% to Lightning Resistance\nLife Leech is Converted to Energy Shield Leech",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Kitoko's Current",
+    "base_type": "Jewelled Gloves",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(30-50)% increased Energy Shield",
+      "+(10-20) to Dexterity",
+      "(10-15)% reduced Attack and Cast Speed",
+      "Lightning damage from Hits Contributes to Electrocution Buildup"
+    ],
+    "tags": [],
+    "raw_text": "Kitoko's Current\nJewelled Gloves\n(30-50)% increased Energy Shield\n+(10-20) to Dexterity\n(10-15)% reduced Attack and Cast Speed\nLightning damage from Hits Contributes to Electrocution Buildup",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Leopold's Applause",
+    "base_type": "Embroidered Gloves",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(60-100)% increased Energy Shield",
+      "+(60-100) to maximum Mana",
+      "(10-15)% increased Rarity of Items found",
+      "Damage Penetrates 10% Elemental Resistances",
+      "Your Hits can Penetrate Elemental Resistances down to a minimum of -50%"
+    ],
+    "tags": [],
+    "raw_text": "Leopold's Applause\nEmbroidered Gloves\nLeague: Dawn of the Hunt\n(60-100)% increased Energy Shield\n+(60-100) to maximum Mana\n(10-15)% increased Rarity of Items found\nDamage Penetrates 10% Elemental Resistances\nYour Hits can Penetrate Elemental Resistances down to a minimum of -50%",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Nightscale",
+    "base_type": "Pauascale Gloves",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(60-100)% increased Energy Shield",
+      "(30-50)% increased Critical Hit Chance",
+      "+(10-20) to Intelligence",
+      "+(20-30)% to Cold Resistance",
+      "150% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently",
+      "Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently"
+    ],
+    "tags": [],
+    "raw_text": "Nightscale\nPauascale Gloves\nLeague: Dawn of the Hunt\n(60-100)% increased Energy Shield\n(30-50)% increased Critical Hit Chance\n+(10-20) to Intelligence\n+(20-30)% to Cold Resistance\n150% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently\nCannot Regenerate Mana if you haven't dealt a Critical Hit Recently",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Painter's Servant",
+    "base_type": "Torn Gloves",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}+(5-10)% to Fire Resistance",
+      "{variant:1}+(5-10)% to Cold Resistance",
+      "{variant:1}+(5-10)% to Lightning Resistance",
+      "{variant:2}Gain (5-10)% of Elemental Damage as Extra Cold Damage",
+      "{variant:2}Gain (5-10)% of Elemental Damage as Extra Fire Damage",
+      "{variant:2}Gain (5-10)% of Elemental Damage as Extra Lightning Damage",
+      "33% of Elemental Damage Converted to Cold Damage",
+      "33% of Elemental Damage Converted to Fire Damage",
+      "33% of Elemental Damage Converted to Lightning Damage"
+    ],
+    "tags": [],
+    "raw_text": "Painter's Servant\nTorn Gloves\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}+(5-10)% to Fire Resistance\n{variant:1}+(5-10)% to Cold Resistance\n{variant:1}+(5-10)% to Lightning Resistance\n{variant:2}Gain (5-10)% of Elemental Damage as Extra Cold Damage\n{variant:2}Gain (5-10)% of Elemental Damage as Extra Fire Damage\n{variant:2}Gain (5-10)% of Elemental Damage as Extra Lightning Damage\n33% of Elemental Damage Converted to Cold Damage\n33% of Elemental Damage Converted to Fire Damage\n33% of Elemental Damage Converted to Lightning Damage",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Aerisvane's Wings",
+    "base_type": "Burnished Gauntlets",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(50-70)% increased Armour and Evasion",
+      "(5-10)% increased Attack Speed",
+      "+(20-30) to Intelligence",
+      "Decimating Strike"
+    ],
+    "tags": [],
+    "raw_text": "Aerisvane's Wings\nBurnished Gauntlets\n(50-70)% increased Armour and Evasion\n(5-10)% increased Attack Speed\n+(20-30) to Intelligence\nDecimating Strike"
+  },
+  {
+    "name": "Aurseize",
+    "base_type": "Layered Gauntlets",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(40-60)% increased Armour and Evasion",
+      "(40-50)% increased Rarity of Items found",
+      "Lose 2% of maximum Life on Kill"
+    ],
+    "tags": [],
+    "raw_text": "Aurseize\nLayered Gauntlets\n(40-60)% increased Armour and Evasion\n(40-50)% increased Rarity of Items found\nLose 2% of maximum Life on Kill",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Death Articulated",
+    "base_type": "Ornate Gauntlets",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(100-150)% increased Armour and Evasion",
+      "(5-10)% increased Attack Speed",
+      "+(17-23)% to Chaos Resistance",
+      "Lose 5% of maximum Life per second",
+      "Regenerate 5 Rage per second",
+      "No Inherent loss of Rage"
+    ],
+    "tags": [],
+    "raw_text": "Death Articulated\nOrnate Gauntlets\nLeague: Dawn of the Hunt\n(100-150)% increased Armour and Evasion\n(5-10)% increased Attack Speed\n+(17-23)% to Chaos Resistance\nLose 5% of maximum Life per second\nRegenerate 5 Rage per second\nNo Inherent loss of Rage",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Deathblow",
+    "base_type": "Doubled Gauntlets",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(100-150)% increased Armour and Evasion",
+      "{variant:2}(5-10)% increased Attack Speed",
+      "Gain (20-30) Life per enemy killed",
+      "Gain (20-30) Mana per enemy killed",
+      "Culling Strike"
+    ],
+    "tags": [],
+    "raw_text": "Deathblow\nDoubled Gauntlets\nVariant: Pre 0.1.1\nVariant: Current\n(100-150)% increased Armour and Evasion\n{variant:2}(5-10)% increased Attack Speed\nGain (20-30) Life per enemy killed\nGain (20-30) Mana per enemy killed\nCulling Strike",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Jarngreipr",
+    "base_type": "Ringmail Gauntlets",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2}50% increased Armour and Evasion",
+      "Adds (2-3) to (5-6) Physical Damage to Attacks",
+      "+(30-50) to maximum Life",
+      "(4-8)% increased Attack Speed",
+      "Strength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills"
+    ],
+    "tags": [],
+    "raw_text": "Jarngreipr\nRingmail Gauntlets\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}50% increased Armour and Evasion\nAdds (2-3) to (5-6) Physical Damage to Attacks\n+(30-50) to maximum Life\n(4-8)% increased Attack Speed\nStrength can satisfy other Attribute Requirements of Melee Weapons and Melee Skills",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Valako's Vice",
+    "base_type": "Plate Gauntlets",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(50-100)% increased Armour and Evasion",
+      "(5-10)% increased Attack Speed",
+      "+(20-30) to Strength",
+      "+(20-30) to Dexterity",
+      "+(30-50)% to Lightning Resistance",
+      "100% of Fire damage Converted to Lightning damage"
+    ],
+    "tags": [],
+    "raw_text": "Valako's Vice\nPlate Gauntlets\nLeague: Dawn of the Hunt\n(50-100)% increased Armour and Evasion\n(5-10)% increased Attack Speed\n+(20-30) to Strength\n+(20-30) to Dexterity\n+(30-50)% to Lightning Resistance\n100% of Fire damage Converted to Lightning damage",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Blueflame Bracers",
+    "base_type": "Goldcast Cuffs",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2}+20 to maximum Energy Shield",
+      "+(10-20) to Intelligence",
+      "+(5-15)% to Fire Resistance",
+      "+(5-15)% to Cold Resistance",
+      "100% of Fire Damage Converted to Cold Damage"
+    ],
+    "tags": [],
+    "raw_text": "Blueflame Bracers\nGoldcast Cuffs\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}+20 to maximum Energy Shield\n+(10-20) to Intelligence\n+(5-15)% to Fire Resistance\n+(5-15)% to Cold Resistance\n100% of Fire Damage Converted to Cold Damage",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Gravebind",
+    "base_type": "Rope Cuffs",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(40-60)% increased Armour and Energy Shield",
+      "20% increased Rarity of Items found",
+      "Your other Modifiers to Rarity of Items found do not apply",
+      "{variant:2}+(10-15)% to Cold Resistance",
+      "Gain (7-10) Life per enemy killed",
+      "Gain (4-6) Mana per enemy killed",
+      "Enemies in your Presence killed by anyone count as being killed by you instead"
+    ],
+    "tags": [],
+    "raw_text": "Gravebind\nRope Cuffs\nVariant: Pre 0.1.1\nVariant: Current\n(40-60)% increased Armour and Energy Shield\n20% increased Rarity of Items found\nYour other Modifiers to Rarity of Items found do not apply\n{variant:2}+(10-15)% to Cold Resistance\nGain (7-10) Life per enemy killed\nGain (4-6) Mana per enemy killed\nEnemies in your Presence killed by anyone count as being killed by you instead",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "The Prisoner's Manacles",
+    "base_type": "Kalguuran Cuffs",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(200-300)% increased Armour and Energy Shield",
+      "+100 to maximum Life",
+      "100% increased Attribute Requirements",
+      "+(20-40)% to Lightning Resistance",
+      "(15-30) Life Regeneration per second",
+      "Debuffs you inflict have (20-30)% increased Slow Magnitude",
+      "Cannot Immobilise enemies"
+    ],
+    "tags": [],
+    "raw_text": "The Prisoner's Manacles\nKalguuran Cuffs\nLeague: Dawn of the Hunt\n(200-300)% increased Armour and Energy Shield\n+100 to maximum Life\n100% increased Attribute Requirements\n+(20-40)% to Lightning Resistance\n(15-30) Life Regeneration per second\nDebuffs you inflict have (20-30)% increased Slow Magnitude\nCannot Immobilise enemies",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Shackles of the Wretched",
+    "base_type": "Aged Cuffs",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(30-50)% increased Armour and Energy Shield",
+      "You cannot be Chilled for 6 seconds after being Chilled",
+      "You cannot be Frozen for 6 seconds after being Frozen",
+      "You cannot be Ignited for 6 seconds after being Ignited",
+      "You cannot be Shocked for 6 seconds after being Shocked",
+      "Curses you inflict are reflected back to you"
+    ],
+    "tags": [],
+    "raw_text": "Shackles of the Wretched\nAged Cuffs\n(30-50)% increased Armour and Energy Shield\nYou cannot be Chilled for 6 seconds after being Chilled\nYou cannot be Frozen for 6 seconds after being Frozen\nYou cannot be Ignited for 6 seconds after being Ignited\nYou cannot be Shocked for 6 seconds after being Shocked\nCurses you inflict are reflected back to you",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Blessed Bonds",
+    "base_type": "Linen Wraps",
+    "slot": "gloves",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 56,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(60-100) to Evasion Rating",
+      "+(30-50) to maximum Energy Shield",
+      "Gain (25-35) Mana per enemy killed",
+      "Inflict Cold Exposure on Igniting an Enemy",
+      "Inflict Fire Exposure on Shocking an Enemy",
+      "Inflict Lightning Exposure on Critical Hit"
+    ],
+    "tags": [],
+    "raw_text": "Blessed Bonds\nLinen Wraps\nSource: No longer obtainable\nRequires Level 56\n+(60-100) to Evasion Rating\n+(30-50) to maximum Energy Shield\nGain (25-35) Mana per enemy killed\nInflict Cold Exposure on Igniting an Enemy\nInflict Fire Exposure on Shocking an Enemy\nInflict Lightning Exposure on Critical Hit",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Hand of Wisdom and Action",
+    "base_type": "Variant: Pre 0.2.0",
+    "slot": "gloves",
+    "league": "",
+    "source": "Drops from unique{Xesht, We That Are One} in normal{Twisted Domain}",
+    "requires_level": 0,
+    "variants": [
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}Furtive Wraps",
+      "{variant:2}Spiral Wraps",
+      "+(15-25) to Dexterity",
+      "+(15-25) to Intelligence",
+      "{variant:1}3% increased Attack Speed per 20 Dexterity",
+      "{variant:2}1% increased Attack Speed per 20 Dexterity",
+      "Adds 1 to 10 Lightning Damage to Attacks per 20 Intelligence"
+    ],
+    "tags": [],
+    "raw_text": "Hand of Wisdom and Action\nVariant: Pre 0.2.0\nVariant: Current\nSource: Drops from unique{Xesht, We That Are One} in normal{Twisted Domain}\n{variant:1}Furtive Wraps\n{variant:2}Spiral Wraps\n+(15-25) to Dexterity\n+(15-25) to Intelligence\n{variant:1}3% increased Attack Speed per 20 Dexterity\n{variant:2}1% increased Attack Speed per 20 Dexterity\nAdds 1 to 10 Lightning Damage to Attacks per 20 Intelligence",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Killjoy",
+    "base_type": "Linen Wraps",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(30-60)% increased Evasion and Energy Shield",
+      "+(30-50) to maximum Life",
+      "{variant:2}(20-30)% increased Critical Damage Bonus",
+      "Flasks do not recover Life",
+      "On-Kill Effects happen twice"
+    ],
+    "tags": [],
+    "raw_text": "Killjoy\nLinen Wraps\nVariant: Pre 0.1.1\nVariant: Current\n(30-60)% increased Evasion and Energy Shield\n+(30-50) to maximum Life\n{variant:2}(20-30)% increased Critical Damage Bonus\nFlasks do not recover Life\nOn-Kill Effects happen twice",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Plaguefinger",
+    "base_type": "Gauze Wraps",
+    "slot": "gloves",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.5.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(30-50)% increased Evasion and Energy Shield",
+      "(4-6)% increased Attack Speed",
+      "{variant:3}Cannot inflict Elemental Ailments",
+      "{variant:1}(5-10)% chance to Poison on Hit",
+      "{variant:2,3}(20-30)% chance to Poison on Hit",
+      "All Damage from Hits Contributes to Poison Magnitude"
+    ],
+    "tags": [],
+    "raw_text": "Plaguefinger\nGauze Wraps\nVariant: Pre 0.1.1\nVariant: Pre 0.5.0\nVariant: Current\n(30-50)% increased Evasion and Energy Shield\n(4-6)% increased Attack Speed\n{variant:3}Cannot inflict Elemental Ailments\n{variant:1}(5-10)% chance to Poison on Hit\n{variant:2,3}(20-30)% chance to Poison on Hit\nAll Damage from Hits Contributes to Poison Magnitude",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Thunderfist",
+    "base_type": "Utility Wraps",
+    "slot": "gloves",
+    "league": "Rise of the Abyssal",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Crackling Palm"
+    ],
+    "explicits": [
+      "(1-111)% increased Evasion and Energy Shield",
+      "(1-11)% increased Attack Speed",
+      "+(1-33)% to Lightning Resistance",
+      "Adds 1 to (77-111) Lightning Damage to Unarmed Melee Hits",
+      "+(0.1-1.1)% to Unarmed Melee Attack Critical Hit Chance"
+    ],
+    "tags": [],
+    "raw_text": "Thunderfist\nUtility Wraps\nLeague: Rise of the Abyssal\nImplicits: 1\nGrants Skill: Level (1-20) Crackling Palm\n(1-111)% increased Evasion and Energy Shield\n(1-11)% increased Attack Speed\n+(1-33)% to Lightning Resistance\nAdds 1 to (77-111) Lightning Damage to Unarmed Melee Hits\n+(0.1-1.1)% to Unarmed Melee Attack Critical Hit Chance",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  },
+  {
+    "name": "Sine Aequo",
+    "base_type": "Grand Manchettes",
+    "slot": "gloves",
+    "league": "",
+    "source": "Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Pre 0.5.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(10-15)% increased Skill Speed",
+      "{variant:1}(40-60)% increased Armour, Evasion and Energy Shield",
+      "{variant:2}(100-150)% increased Armour, Evasion and Energy Shield",
+      "{variant:3}(150-200)% increased Armour, Evasion and Energy Shield",
+      "Immobilise enemies at 50% buildup instead of 100%",
+      "{variant:3}(30-50)% increased Damage against Immobilised Enemies",
+      "{variant:1}Enemies Immobilised by you take 25% less Damage",
+      "{variant:2}Enemies Immobilised by you take 20% more Damage"
+    ],
+    "tags": [],
+    "raw_text": "Sine Aequo\nGrand Manchettes\nSource: Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\n(10-15)% increased Skill Speed\n{variant:1}(40-60)% increased Armour, Evasion and Energy Shield\n{variant:2}(100-150)% increased Armour, Evasion and Energy Shield\n{variant:3}(150-200)% increased Armour, Evasion and Energy Shield\nImmobilise enemies at 50% buildup instead of 100%\n{variant:3}(30-50)% increased Damage against Immobilised Enemies\n{variant:1}Enemies Immobilised by you take 25% less Damage\n{variant:2}Enemies Immobilised by you take 20% more Damage",
+    "item_class": "Gloves",
+    "inventory_width": 2,
+    "inventory_height": 2
+  }
+]

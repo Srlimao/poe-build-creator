@@ -1,0 +1,4892 @@
+{
+  "groups": {
+    "1000000000": {
+      "oo": {},
+      "y": -6500,
+      "x": -6500,
+      "n": {}
+    }
+  },
+  "nodes": {
+    "": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "AscendancyTattooShadow",
+      "sd": [
+        "Limited to 1 Ascendancy Tattoo"
+      ],
+      "stats": {},
+      "targetType": "Keystone",
+      "id": "AscendancyAssassin19",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "",
+      "dn": "",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of the Fortress": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "global_defences_+%": {
+          "max": 40,
+          "fmt": "d",
+          "min": 40
+        },
+        "all_attributes_+%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "dn": "Runegraft of the Fortress",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "10% reduced Attributes",
+        "40% increased Defences",
+        "Limited to 1 Runegraft of the Fortress"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_2",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon1.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Resolute Technique": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Your hits can't be Evaded",
+        "Never deal Critical Strikes",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "resolute_technique": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10786,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "resolute_technique1138",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneResoluteTechnique.png",
+      "dn": "Resolute Technique",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Imbued": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "tincture_effect_+%_while_not_using_flask": {
+          "max": 30,
+          "fmt": "d",
+          "min": 30
+        }
+      },
+      "dn": "Runegraft of the Imbued",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Tinctures applied to you have 30% increased Effect while affected by no Flasks",
+        "Limited to 1 Runegraft of the Imbued"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_30",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon30.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Point Blank": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Projectile Attack Hits deal up to 30% more Damage to targets at the start of their movement, dealing less Damage to targets as the projectile travels farther",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_point_blank": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10772,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "point_blank1182",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystonePointBlankArcher.png",
+      "dn": "Point Blank",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Jeweller": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "two_handed_attack_damage_+%_per_unlinked_socket_on_weapon": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "dn": "Runegraft of the Jeweller",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "10% increased Damage for each unlinked Socket in Equipped Two Handed Weapon",
+        "Limited to 1 Runegraft of the Jeweller"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_22",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon8.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Eldritch Battery": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Spend Energy Shield before Mana for Skill Mana Costs",
+        "Energy Shield protects Mana instead of Life",
+        "50% less Energy Shield Recharge Rate",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_eldritch_battery": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10762,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "eldritch_battery1142",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneEldritchBattery.png",
+      "dn": "Eldritch Battery",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Novamark": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "nova_spells_cast_at_marked_target": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "dn": "Runegraft of the Novamark",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Nova Spells Cast at a Marked target instead of around you if possible",
+        "Limited to 1 Runegraft of the Novamark"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_20",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon25.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Magebane": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Dexterity provides no inherent bonus to Evasion Rating",
+        "+1% Chance to Suppress Spell Damage per 15 Dexterity",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_magebane": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10844,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "deaden_keystone2849",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/Deaden.png",
+      "dn": "Magebane",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runebinder": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "-1 to maximum number of Summoned Totems",
+        "You can have an additional Brand Attached to an Enemy",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_runebinder": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10857,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "sigil_totem_keystone",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/BrandKeystone.png",
+      "dn": "Runebinder",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of Bellows": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "warcry_speed_+%_if_not_warcried_recently": {
+          "max": 100,
+          "fmt": "d",
+          "min": 100
+        }
+      },
+      "dn": "Runegraft of Bellows",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "100% increased Warcry Speed if you have not Warcried Recently",
+        "Limited to 1 Runegraft of Bellows"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_8",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon13.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Acrobatics": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Modifiers to Chance to Suppress Spell Damage instead apply to Chance to Dodge Spell Hits at 50% of their value",
+        "Maximum Chance to Dodge Spell Hits is 75%",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_acrobatics": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10769,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "acrobatics1136",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneAcrobatics.png",
+      "dn": "Acrobatics",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Sinistral": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "runegraft_offhand_attack_speed_+%_final": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "dn": "Runegraft of the Sinistral",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "10% more Attack speed with Offhand",
+        "Limited to 1 Runegraft of the Sinistral"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_4",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon6.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Tukohama Makanga": {
+      "reminderText": [
+        "Requires at least 7 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "life_regeneration_rate_+%": {
+          "max": 16,
+          "fmt": "d",
+          "min": 16
+        }
+      },
+      "dn": "Tattoo of the Tukohama Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TukohamaTribePassiveBG.png",
+      "overrideType": "TukohamaTattoo",
+      "sd": [
+        "16% increased Life Regeneration rate"
+      ],
+      "targetType": "Small Strength",
+      "id": "Tukohama7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/lifepercentage.png",
+      "m": false,
+      "MinimumConnected": 7,
+      "legacy": true
+    },
+    "Tattoo of the Ngamahu Makanga": {
+      "reminderText": [
+        "Requires that no more than 1 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 1,
+      "stats": {
+        "base_maximum_fire_damage_resistance_%": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "dn": "Tattoo of the Ngamahu Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/NgamahuTribePassiveBG.png",
+      "overrideType": "NgamahuTattoo",
+      "sd": [
+        "+1% to maximum Fire Resistance"
+      ],
+      "targetType": "Small Strength",
+      "id": "Ngamahu7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/FireResistNode.png",
+      "m": false,
+      "MinimumConnected": 0,
+      "legacy": true
+    },
+    "Runegraft of Blasphemy": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "random_curse_on_hit_%_against_uncursed_enemies": {
+          "max": 30,
+          "fmt": "d",
+          "min": 30
+        }
+      },
+      "dn": "Runegraft of Blasphemy",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "30% chance to Curse non-Cursed Enemies with a random Hex on Hit",
+        "Limited to 1 Runegraft of Blasphemy"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_10",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon15.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Ngamahu Shaman": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/NgamahuTribePassiveBG.png",
+      "overrideType": "NgamahuTattoo",
+      "targetValue": "",
+      "sd": [
+        "10% reduced Ignite Duration on you"
+      ],
+      "stats": {
+        "base_self_ignite_duration_-%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Ngamahu2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/FireResistNode.png",
+      "dn": "Tattoo of the Ngamahu Shaman",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tukohama Warcaller": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TukohamaTribePassiveBG.png",
+      "overrideType": "TukohamaTattoo",
+      "targetValue": "",
+      "sd": [
+        "8% increased Warcry Cooldown Recovery Rate"
+      ],
+      "stats": {
+        "warcry_cooldown_speed_+%": {
+          "max": 8,
+          "fmt": "d",
+          "min": 8
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Tukohama5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/WarCryCooldown.png",
+      "dn": "Tattoo of the Tukohama Warcaller",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of the Spellbound": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "gain_%_of_two_hand_weapon_physical_damage_as_added_spell_damage": {
+          "max": 30,
+          "fmt": "d",
+          "min": 30
+        }
+      },
+      "dn": "Runegraft of the Spellbound",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Spells have Added Spell Damage equal to 30% of Physical Damage of",
+        "your Equipped Two handed Weapon",
+        "Limited to 1 Runegraft of the Spellbound"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_33",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon26.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Ngamahu Warmonger": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/NgamahuTribePassiveBG.png",
+      "overrideType": "NgamahuTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% chance to Ignite"
+      ],
+      "stats": {
+        "base_chance_to_ignite_%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Ngamahu4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/firedamage.png",
+      "dn": "Tattoo of the Ngamahu Warmonger",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of Connection": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "link_skill_range_+%": {
+          "max": 50,
+          "fmt": "d",
+          "min": 50
+        }
+      },
+      "dn": "Runegraft of Connection",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Link Skills have 50% increased range",
+        "Limited to 1 Runegraft of Connection"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_35",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon29.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Ghost Dance": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Cannot Recover Energy Shield to above Evasion Rating",
+        "Every 2 seconds, gain a Ghost Shroud, up to a maximum of 3",
+        "When Hit, lose a Ghost Shroud to Recover Energy Shield equal to 3% of your Evasion Rating",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_ghost_dance": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10836,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "ghost_dance_keystone2852_",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/Trickster/AcrobaticWillpower.png",
+      "dn": "Ghost Dance",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Ngamahu Warrior": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/NgamahuTribePassiveBG.png",
+      "overrideType": "NgamahuTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Fire Damage"
+      ],
+      "stats": {
+        "fire_damage_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Ngamahu3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/firedamage.png",
+      "dn": "Tattoo of the Ngamahu Warrior",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Iron Reflexes": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Converts all Evasion Rating to Armour. Dexterity provides no bonus to Evasion Rating",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_iron_reflexes": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10760,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "iron_reflexes1137",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneIronReflexes.png",
+      "dn": "Iron Reflexes",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Warp": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "debuff_time_passed_+%": {
+          "max": 30,
+          "fmt": "d",
+          "min": 30
+        },
+        "buff_time_passed_+%_only_buff_category": {
+          "max": 30,
+          "fmt": "d",
+          "min": 30
+        }
+      },
+      "dn": "Runegraft of the Warp",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Buffs on you expire 30% slower",
+        "Debuffs on you expire 30% faster",
+        "Limited to 1 Runegraft of the Warp"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_6",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon11.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Runegraft of Consecration": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "your_consecrated_ground_grants_mana_regeneration_rate_+%": {
+          "max": 30,
+          "fmt": "d",
+          "min": 30
+        }
+      },
+      "dn": "Runegraft of Consecration",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Consecrated Ground you create grants 30% increased Mana Regeneration",
+        "Rate to you and Allies",
+        "Limited to 1 Runegraft of Consecration"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_26",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon36.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Ngamahu Woodcarver": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/NgamahuTribePassiveBG.png",
+      "overrideType": "NgamahuTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Totem Life"
+      ],
+      "stats": {
+        "totem_life_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Ngamahu5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/totemandbrandlife.png",
+      "dn": "Tattoo of the Ngamahu Woodcarver",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Valako Makanga": {
+      "reminderText": [
+        "Requires that no more than 1 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 1,
+      "stats": {
+        "base_maximum_lightning_damage_resistance_%": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "dn": "Tattoo of the Valako Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ValakoTribePassiveBG.png",
+      "overrideType": "ValakoTattoo",
+      "sd": [
+        "+1% to maximum Lightning Resistance"
+      ],
+      "targetType": "Small Intelligence",
+      "id": "Valako7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/LightningResistNode.png",
+      "m": false,
+      "MinimumConnected": 0,
+      "legacy": true
+    },
+    "Tattoo of the Ramako Archer": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RamakoTribePassiveBG.png",
+      "overrideType": "RamakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Accuracy Rating"
+      ],
+      "stats": {
+        "accuracy_rating_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Ramako2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/accuracy.png",
+      "dn": "Tattoo of the Ramako Archer",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of Fury": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "gain_x_rage_when_you_use_a_life_flask": {
+          "max": 3,
+          "fmt": "d",
+          "min": 3
+        }
+      },
+      "dn": "Runegraft of Fury",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Gain 3 Rage when you use a Life Flask",
+        "Limited to 1 Runegraft of Fury"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_27",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon34.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Valako Shaman": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ValakoTribePassiveBG.png",
+      "overrideType": "ValakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% chance to Shock"
+      ],
+      "stats": {
+        "base_chance_to_shock_%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Valako5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ShieldNodeOffensive.png",
+      "dn": "Tattoo of the Valako Shaman",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Minion Instability": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Minions Explode when reduced to Low Life, dealing 33% of their Life as Fire Damage to surrounding Enemies",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_minion_instability": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10776,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "minion_instability1133",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneMinionInstability.png",
+      "dn": "Minion Instability",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of Gemcraft": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "non_exceptional_support_gem_level_+": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "dn": "Runegraft of Gemcraft",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "+1 to Level of all non-Exceptional Support Gems",
+        "Limited to 1 Runegraft of Gemcraft"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_9",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon14.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Divine Shield": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Cannot Recover Energy Shield to above Armour",
+        "3% of Physical Damage prevented from Hits Recently is Regenerated as Energy Shield per second",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_divine_shield": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10830,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "energised_fortress_keystone2853",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/EnergisedFortress.png",
+      "dn": "Divine Shield",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Ramako Makanga": {
+      "reminderText": [
+        "Requires at least 7 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "number_of_additional_projectiles": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "dn": "Tattoo of the Ramako Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RamakoTribePassiveBG.png",
+      "overrideType": "RamakoTattoo",
+      "sd": [
+        "Skills fire an additional Projectile"
+      ],
+      "targetType": "Small Dexterity",
+      "id": "Ramako7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/IncreasedProjectileSpeedNode.png",
+      "m": false,
+      "MinimumConnected": 7,
+      "legacy": true
+    },
+    "Tattoo of the Ramako Scout": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RamakoTribePassiveBG.png",
+      "overrideType": "RamakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "6% increased Evasion Rating"
+      ],
+      "stats": {
+        "evasion_rating_+%": {
+          "max": 6,
+          "fmt": "d",
+          "min": 6
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Ramako1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/evade.png",
+      "dn": "Tattoo of the Ramako Scout",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Makanga": {
+      "reminderText": [
+        "Requires at least 8 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "additional_maximum_all_resistances_%": {
+          "max": 2,
+          "fmt": "d",
+          "min": 2
+        }
+      },
+      "dn": "Honoured Tattoo of the Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "sd": [
+        "+2% to all maximum Resistances"
+      ],
+      "targetType": "Small Attribute",
+      "id": "UniqueSmallNode2",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/ElementalResistance2.png",
+      "m": false,
+      "MinimumConnected": 8,
+      "legacy": true
+    },
+    "Tattoo of the Arohongui Makanga": {
+      "reminderText": [
+        "Requires that no more than 1 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 1,
+      "stats": {
+        "base_maximum_cold_damage_resistance_%": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "dn": "Tattoo of the Arohongui Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ArohonguiTribePassiveBG.png",
+      "overrideType": "ArohonguiTattoo",
+      "sd": [
+        "+1% to maximum Cold Resistance"
+      ],
+      "targetType": "Small Dexterity",
+      "id": "Arohongui7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/ColdResistNode.png",
+      "m": false,
+      "MinimumConnected": 0,
+      "legacy": true
+    },
+    "Tattoo of the Ramako Sniper": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RamakoTribePassiveBG.png",
+      "overrideType": "RamakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Projectile Speed"
+      ],
+      "stats": {
+        "base_projectile_speed_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Ramako3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/projectilespeed.png",
+      "dn": "Tattoo of the Ramako Sniper",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Mountain": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "+30 to Strength",
+      "sd": [
+        "+1% to maximum Fire Resistance",
+        "+1 to Maximum Endurance Charges",
+        "Limited to 1 Attribute Notable Tattoo"
+      ],
+      "stats": {
+        "base_maximum_fire_damage_resistance_%": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "max_endurance_charges": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Notable",
+      "id": "SpecialNotableStr2",
+      "legacy": true,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon1.png",
+      "dn": "Honoured Tattoo of the Mountain",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Arohongui Moonwarden": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ArohonguiTribePassiveBG.png",
+      "overrideType": "ArohonguiTattoo",
+      "targetValue": "",
+      "sd": [
+        "+6% to Cold Resistance"
+      ],
+      "stats": {
+        "base_cold_damage_resistance_%": {
+          "max": 6,
+          "fmt": "d",
+          "min": 6
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Arohongui1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ColdResistNode.png",
+      "dn": "Tattoo of the Arohongui Moonwarden",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of Quaffing": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "non_instant_mana_recovery_from_flasks_also_recovers_life": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "flask_mana_to_recover_+%": {
+          "max": 25,
+          "fmt": "d",
+          "min": 25
+        }
+      },
+      "dn": "Runegraft of Quaffing",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "25% reduced Mana Recovery from Flasks",
+        "Non-instant Mana Recovery from Flasks is also Recovered as Life",
+        "Limited to 1 Runegraft of Quaffing"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_16",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon21.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Rongokurai Brute": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RongokuraiTribePassiveBG.png",
+      "overrideType": "RongokuraiTattoo",
+      "targetValue": "",
+      "sd": [
+        "10% increased Stun Threshold"
+      ],
+      "stats": {
+        "stun_threshold_+%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Rongokurai2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/stunstr.png",
+      "dn": "Tattoo of the Rongokurai Brute",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Arohongui Scout": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ArohonguiTribePassiveBG.png",
+      "overrideType": "ArohonguiTattoo",
+      "targetValue": "",
+      "sd": [
+        "10% chance to Avoid being Chilled",
+        "10% chance to Avoid being Frozen"
+      ],
+      "stats": {
+        "base_avoid_chill_%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        },
+        "base_avoid_freeze_%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Arohongui2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ColdResistNode.png",
+      "dn": "Tattoo of the Arohongui Scout",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Rongokurai Goliath": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RongokuraiTribePassiveBG.png",
+      "overrideType": "RongokuraiTattoo",
+      "targetValue": "",
+      "sd": [
+        "10% increased Stun Duration on Enemies"
+      ],
+      "stats": {
+        "base_stun_duration_+%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Rongokurai3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/stunstr.png",
+      "dn": "Tattoo of the Rongokurai Goliath",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Pa": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "+30 to Strength",
+      "sd": [
+        "Melee Hits Fortify",
+        "Limited to 1 Attribute Notable Tattoo"
+      ],
+      "stats": {
+        "fortify_on_hit": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Notable",
+      "id": "SpecialNotableStr3",
+      "legacy": true,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon1.png",
+      "dn": "Honoured Tattoo of the Pa",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of Rallying": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "banner_grant_1_fortify_when_placed_per_X_resources_from_runegraft": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "dn": "Runegraft of Rallying",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Gain 1 Fortification per 5 Valour consumed to place a Banner",
+        "Limited to 1 Runegraft of Rallying"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_28",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon37.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Arohongui Shaman": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ArohonguiTribePassiveBG.png",
+      "overrideType": "ArohonguiTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Effect of Herald Buffs on you"
+      ],
+      "stats": {
+        "herald_effect_on_self_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Arohongui5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HeraldReservationNode.png",
+      "dn": "Tattoo of the Arohongui Shaman",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Pillager": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "+3% to Item Rarity"
+      ],
+      "stats": {
+        "base_item_found_rarity_+%": {
+          "max": 3,
+          "fmt": "d",
+          "min": 3
+        }
+      },
+      "targetType": "Small Attribute",
+      "id": "SpecialSmallNode4",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/accuracyint.png",
+      "dn": "Honoured Tattoo of the Pillager",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Hex Master": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Your Hexes have infinite Duration",
+        "20% less Effect of your Curses",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_hex_master": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10840,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "hex_zone_keystone2800_",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneHexMaster.png",
+      "dn": "Hex Master",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Eternal Youth": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "50% less Life Regeneration Rate",
+        "50% less maximum Total Life Recovery per Second from Leech",
+        "Energy Shield Recharge instead applies to Life",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_eternal_youth": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10833,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "eternal_youth_keytone2692",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/EternalYouth.png",
+      "dn": "Eternal Youth",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Arohongui Warmonger": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ArohonguiTribePassiveBG.png",
+      "overrideType": "ArohonguiTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% chance to Freeze"
+      ],
+      "stats": {
+        "base_chance_to_freeze_%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Arohongui4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/colddamage.png",
+      "dn": "Tattoo of the Arohongui Warmonger",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of Refraction": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "maximum_number_of_projectiles_to_fire_is_1": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "number_of_additional_chains_for_projectiles": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "projectiles_fork": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "dn": "Runegraft of Refraction",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Fire at most 1 Projectile",
+        "Projectiles Fork",
+        "Projectiles Chain an additional time",
+        "Limited to 1 Runegraft of Refraction"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_21",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon7.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Honoured Tattoo of the Sky": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "+3% to all Elemental Resistances"
+      ],
+      "stats": {
+        "base_resist_all_elements_%": {
+          "max": 3,
+          "fmt": "d",
+          "min": 3
+        }
+      },
+      "targetType": "Small Attribute",
+      "id": "SpecialSmallNode2",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ElementalResistance2.png",
+      "dn": "Honoured Tattoo of the Sky",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Arohongui Warrior": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ArohonguiTribePassiveBG.png",
+      "overrideType": "ArohonguiTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Cold Damage"
+      ],
+      "stats": {
+        "cold_damage_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Arohongui3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/colddamage.png",
+      "dn": "Tattoo of the Arohongui Warrior",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Storm": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "+30 to Intelligence",
+      "sd": [
+        "+1% to maximum Lightning Resistance",
+        "+1 to Maximum Power Charges",
+        "Limited to 1 Attribute Notable Tattoo"
+      ],
+      "stats": {
+        "max_power_charges": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "base_maximum_lightning_damage_resistance_%": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Notable",
+      "id": "SpecialNotableInt2",
+      "legacy": true,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon3.png",
+      "dn": "Honoured Tattoo of the Storm",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Avatar of Fire": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "50% of Physical, Cold and Lightning Damage Converted to Fire Damage",
+        "Deal no Non-Fire Damage",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_avatar_of_fire": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10761,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "avatar_of_fire1543",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneAvatarOfFire.png",
+      "dn": "Avatar of Fire",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Hinekora Deathwarden": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraTribePassiveBG.png",
+      "overrideType": "HinekoraTattoo",
+      "targetValue": "",
+      "sd": [
+        "6% reduced Effect of Curses on you"
+      ],
+      "stats": {
+        "curse_effect_on_self_+%": {
+          "max": 6,
+          "fmt": "d",
+          "min": 6
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Hinekora2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/CursemitigationclusterNode.png",
+      "dn": "Tattoo of the Hinekora Deathwarden",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Tuatara": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "+4 to all Attributes"
+      ],
+      "stats": {
+        "additional_all_attributes": {
+          "max": 4,
+          "fmt": "d",
+          "min": 4
+        }
+      },
+      "targetType": "Small Attribute",
+      "id": "SpecialSmallNode3",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/accuracyint.png",
+      "dn": "Honoured Tattoo of the Tuatara",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of Restitching": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "damage_taken_from_criticals_recouped_as_life_%": {
+          "max": 40,
+          "fmt": "d",
+          "min": 40
+        }
+      },
+      "dn": "Runegraft of Restitching",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "40% of Damage taken from Critical Strikes Recouped as Life",
+        "Limited to 1 Runegraft of Restitching"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_17",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon22.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Hinekora Makanga": {
+      "reminderText": [
+        "Requires at least 7 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "curse_effect_+%": {
+          "max": 8,
+          "fmt": "d",
+          "min": 8
+        }
+      },
+      "dn": "Tattoo of the Hinekora Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraTribePassiveBG.png",
+      "overrideType": "HinekoraTattoo",
+      "sd": [
+        "8% increased Effect of your Curses"
+      ],
+      "targetType": "Small Intelligence",
+      "id": "Hinekora7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/CurseEffectNode.png",
+      "m": false,
+      "MinimumConnected": 7,
+      "legacy": true
+    },
+    "Honoured Tattoo of the Turtle": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "3% increased Defences"
+      ],
+      "stats": {
+        "global_defences_+%": {
+          "max": 3,
+          "fmt": "d",
+          "min": 3
+        }
+      },
+      "targetType": "Small Attribute",
+      "id": "SpecialSmallNode5",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ArmourAndEnergyShieldNode.png",
+      "dn": "Honoured Tattoo of the Turtle",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Hinekora Shaman": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraTribePassiveBG.png",
+      "overrideType": "HinekoraTattoo",
+      "targetValue": "",
+      "sd": [
+        "8% increased Mana Regeneration Rate"
+      ],
+      "stats": {
+        "mana_regeneration_rate_+%": {
+          "max": 8,
+          "fmt": "d",
+          "min": 8
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Hinekora3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/mana.png",
+      "dn": "Tattoo of the Hinekora Shaman",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Hinekora Storyteller": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraTribePassiveBG.png",
+      "overrideType": "HinekoraTattoo",
+      "targetValue": "",
+      "sd": [
+        "+3% to Chaos Resistance"
+      ],
+      "stats": {
+        "base_chaos_damage_resistance_%": {
+          "max": 3,
+          "fmt": "d",
+          "min": 3
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Hinekora4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/skillduration.png",
+      "dn": "Tattoo of the Hinekora Storyteller",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Hinekora Warmonger": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraTribePassiveBG.png",
+      "overrideType": "HinekoraTattoo",
+      "targetValue": "",
+      "sd": [
+        "Minions have 5% increased maximum Life"
+      ],
+      "stats": {
+        "minion_maximum_life_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Hinekora5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/minionlife.png",
+      "dn": "Tattoo of the Hinekora Warmonger",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Voracious Flame": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "You can inflict an additional Ignite on each Enemy",
+        "Base Ignite Duration is 1 second",
+        "25% less Damage with Ignite",
+        "Cannot deal non-Fire Damage",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_fire_purist": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10834,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "elementalist_fire_keystone_2989_",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/FirePureElementalCasterKeystone.png",
+      "dn": "Voracious Flame",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Tasalio Shaman": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TasalioTribePassiveBG.png",
+      "overrideType": "TasalioTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% chance to Hinder Enemies on Hit with Spells"
+      ],
+      "stats": {
+        "spells_chance_to_hinder_on_hit_%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Tasalio3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/CurseCastSpeed.png",
+      "dn": "Tattoo of the Tasalio Shaman",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Hinekora Warrior": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraTribePassiveBG.png",
+      "overrideType": "HinekoraTattoo",
+      "targetValue": "",
+      "sd": [
+        "3% increased maximum Energy Shield"
+      ],
+      "stats": {
+        "maximum_energy_shield_+%": {
+          "max": 3,
+          "fmt": "d",
+          "min": 3
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Hinekora1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/energyshield.png",
+      "dn": "Tattoo of the Hinekora Warrior",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of Stability": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "lucky_or_unlucky_effects_are_instead_unexciting": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "dn": "Runegraft of Stability",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Your Lucky or Unlucky effects are instead Unexciting",
+        "Limited to 1 Runegraft of Stability"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_23",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon2.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Kitava Blood Drinker": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KitavaTribePassiveBG.png",
+      "overrideType": "KitavaTattoo",
+      "targetValue": "",
+      "sd": [
+        "0.5% of Attack Damage Leeched as Life"
+      ],
+      "stats": {
+        "base_life_leech_from_attack_damage_permyriad": {
+          "max": 0.5,
+          "fmt": "g",
+          "min": 0.5
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Kitava1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/lifegainpertarget.png",
+      "dn": "Tattoo of the Kitava Blood Drinker",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tasalio Warrior": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TasalioTribePassiveBG.png",
+      "overrideType": "TasalioTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% chance to Blind Enemies on Hit with Attacks"
+      ],
+      "stats": {
+        "attacks_chance_to_blind_on_hit_%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Tasalio4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/AttackBlindNode.png",
+      "dn": "Tattoo of the Tasalio Warrior",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Iron Will": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Strength's Damage bonus applies to all Spell Damage as well",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "strong_casting": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10880,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "iron_will_keystone2850",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneIronWill.png",
+      "dn": "Iron Will",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Journey Tattoo of the Body": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "HonouredHeartTattoo",
+      "targetValue": "+30 to Strength",
+      "sd": [
+        "+25 to maximum Life per Allocated Journey Tattoo of the Body"
+      ],
+      "stats": {
+        "maximum_life_per_honoured_heart_tattoo_allocated": {
+          "max": 25,
+          "fmt": "d",
+          "min": 25
+        }
+      },
+      "targetType": "Notable",
+      "id": "UniqueNotableStr1",
+      "legacy": false,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon1.png",
+      "dn": "Journey Tattoo of the Body",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tawhoa Herbalist": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TawhoaTribePassiveBG.png",
+      "overrideType": "TawhoaTattoo",
+      "targetValue": "",
+      "sd": [
+        "4% increased Flask Effect Duration"
+      ],
+      "stats": {
+        "flask_duration_+%": {
+          "max": 4,
+          "fmt": "d",
+          "min": 4
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Tawhoa4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/flaskdex.png",
+      "dn": "Tattoo of the Tawhoa Herbalist",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Kitava Makanga": {
+      "reminderText": [
+        "Requires at least 7 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "maximum_life_leech_rate_+%": {
+          "max": 80,
+          "fmt": "d",
+          "min": 80
+        }
+      },
+      "dn": "Tattoo of the Kitava Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KitavaTribePassiveBG.png",
+      "overrideType": "KitavaTattoo",
+      "sd": [
+        "80% increased Maximum total Life Recovery per second from Leech"
+      ],
+      "targetType": "Small Strength",
+      "id": "Kitava7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/lifegainpertarget.png",
+      "m": false,
+      "MinimumConnected": 7,
+      "legacy": true
+    },
+    "Journey Tattoo of the Mind": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "HonouredMindTattoo",
+      "targetValue": "+30 to Dexterity",
+      "sd": [
+        "+30 to maximum Mana per Allocated Journey Tattoo of the Mind"
+      ],
+      "stats": {
+        "maximum_mana_per_honoured_mind_tattoo_allocated": {
+          "max": 30,
+          "fmt": "d",
+          "min": 30
+        }
+      },
+      "targetType": "Notable",
+      "id": "UniqueNotableDex1",
+      "legacy": false,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon2.png",
+      "dn": "Journey Tattoo of the Mind",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of Time": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "base_cooldown_refresh_chance_%": {
+          "max": 20,
+          "fmt": "d",
+          "min": 20
+        }
+      },
+      "dn": "Runegraft of Time",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "20% chance for Skills to not consume a Cooldown on use",
+        "Limited to 1 Runegraft of Time"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_14",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon19.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Tattoo of the Kitava Rebel": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KitavaTribePassiveBG.png",
+      "overrideType": "KitavaTattoo",
+      "targetValue": "",
+      "sd": [
+        "10% chance to Avoid Bleeding"
+      ],
+      "stats": {
+        "base_avoid_bleed_%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Kitava2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/Blood2.png",
+      "dn": "Tattoo of the Kitava Rebel",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Journey Tattoo of the Soul": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "HonouredSoulTattoo",
+      "targetValue": "+30 to Intelligence",
+      "sd": [
+        "+40 to maximum Energy Shield per Allocated Journey Tattoo of the Soul"
+      ],
+      "stats": {
+        "maximum_es_per_honoured_soul_tattoo_allocated": {
+          "max": 40,
+          "fmt": "d",
+          "min": 40
+        }
+      },
+      "targetType": "Notable",
+      "id": "UniqueNotableInt1",
+      "legacy": false,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon3.png",
+      "dn": "Journey Tattoo of the Soul",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tawhoa Naturalist": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TawhoaTribePassiveBG.png",
+      "overrideType": "TawhoaTattoo",
+      "targetValue": "",
+      "sd": [
+        "8% increased Life Recovery from Flasks"
+      ],
+      "stats": {
+        "flask_life_to_recover_+%": {
+          "max": 8,
+          "fmt": "d",
+          "min": 8
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Tawhoa1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/flaskstr.png",
+      "dn": "Tattoo of the Tawhoa Naturalist",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of Treachery": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "base_aura_skills_affecting_allies_also_affect_enemies": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "base_reservation_efficiency_+%": {
+          "max": 15,
+          "fmt": "d",
+          "min": 15
+        }
+      },
+      "dn": "Runegraft of Treachery",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "15% increased Reservation Efficiency of Skills",
+        "Auras from your Skills which affect Allies also affect Enemies",
+        "Limited to 1 Runegraft of Treachery"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_15",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon20.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Elemental Overload": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Skills that have dealt a Critical Strike in the past 8 seconds deal 40% more Elemental Damage with Hits and Ailments",
+        "Your Critical Strikes do not deal extra Damage",
+        "Ailments never count as being from Critical Strikes",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_elemental_overload": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10831,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "elemental_overload_keystone2152",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneElementalOverload.png",
+      "dn": "Elemental Overload",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Kitava Warrior": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KitavaTribePassiveBG.png",
+      "overrideType": "KitavaTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Physical Damage"
+      ],
+      "stats": {
+        "physical_damage_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Kitava3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/damage.png",
+      "dn": "Tattoo of the Kitava Warrior",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Blood Magic": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Removes all mana",
+        "10% more maximum Life",
+        "Skills Cost Life instead of Mana",
+        "Skills Reserve Life instead of Mana",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_blood_magic": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10775,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "blood_magic1143",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneBloodMagic.png",
+      "dn": "Blood Magic",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Ngamahu Firewalker": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/NgamahuTribePassiveBG.png",
+      "overrideType": "NgamahuTattoo",
+      "targetValue": "",
+      "sd": [
+        "+6% to Fire Resistance"
+      ],
+      "stats": {
+        "base_fire_damage_resistance_%": {
+          "max": 6,
+          "fmt": "d",
+          "min": 6
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Ngamahu1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/FireResistNode.png",
+      "dn": "Tattoo of the Ngamahu Firewalker",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Ghost Reaver": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Leech Energy Shield instead of Life",
+        "Maximum total Energy Shield Recovery per second from Leech is doubled",
+        "Cannot Recharge Energy Shield",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_ghost_reaver": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10837,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "ghost_reaver1306",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ghostreaver.png",
+      "dn": "Ghost Reaver",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Tawhoa Warrior": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TawhoaTribePassiveBG.png",
+      "overrideType": "TawhoaTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Chaos Damage"
+      ],
+      "stats": {
+        "chaos_damage_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Tawhoa3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/Poison.png",
+      "dn": "Tattoo of the Tawhoa Warrior",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Call to Arms": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Your Warcries do not grant Buffs or Charges to You",
+        "100% more Warcry Duration",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_call_to_arms": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10825,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "call_to_arms_keystone2691",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/CallToArms.png",
+      "dn": "Call to Arms",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Tukohama Brawler": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TukohamaTribePassiveBG.png",
+      "overrideType": "TukohamaTattoo",
+      "targetValue": "",
+      "sd": [
+        "10% chance to Knock Enemies Back on hit"
+      ],
+      "stats": {
+        "base_global_chance_to_knockback_%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Tukohama3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/knockback.png",
+      "dn": "Tattoo of the Tukohama Brawler",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Elemental Equilibrium": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Hits that deal Elemental Damage remove Exposure to those Elements and inflict Exposure to other Elements",
+        "Exposure inflicted this way applies -25% to Resistances",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_elemental_equilibrium": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10777,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "elemental_equilibrium1177",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneElementalEquilibrium.png",
+      "dn": "Elemental Equilibrium",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Loyalty Tattoo of Ikiaho": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ArohonguiTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Ikiaho Skill when you use a Travel",
+        "Skill while a Unique Enemy is in your Presence",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "local_display_tattoo_trigger_level_x_ikiaho": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "has_trigger_on_travel_skill_use_in_presence_of_unique": {
+          "max": 1,
+          "min": 1
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Arohongui6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/ArohonguiTribeSkill.png",
+      "dn": "Loyalty Tattoo of Ikiaho",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Zealot's Oath": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Life Regeneration is applied to Energy Shield instead",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "regenerate_energy_shield_instead_of_life": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10780,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "keystone_life_regen_to_ES_regen1469",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/liferegentoenergyshield.png",
+      "dn": "Zealot's Oath",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Wind Dancer": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "20% less Attack Damage taken if you haven't been Hit by an Attack Recently",
+        "10% more chance to Evade Attacks if you have been Hit by an Attack Recently",
+        "20% more Attack Damage taken if you have been Hit by an Attack Recently",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_wind_dancer": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10875,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "wind_dancer_keystone2694",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/WindDancer.png",
+      "dn": "Wind Dancer",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Iron Grip": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Strength's Damage bonus applies to Projectile Attack Damage as well as Melee Damage",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_strong_bowman": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10771,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "iron_grip1181",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneIronGrip.png",
+      "dn": "Iron Grip",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the River": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "chance_%_to_return_to_full_life_on_reaching_low_life": {
+          "max": 20,
+          "fmt": "d",
+          "min": 20
+        }
+      },
+      "dn": "Runegraft of the River",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "20% chance on reaching Low Life to recover to Full Life",
+        "Limited to 1 Runegraft of the River"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_1",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon5.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Bitter Frost": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Enemies Chilled by your Hits have Cold Damage taken increased by Chill Effect",
+        "Enemies in your Chilling Areas have Cold Damage taken increased by Chill Effect",
+        "Cannot deal non-Cold Damage",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_cold_purist": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10826,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "elementalist_cold_keystone_2990",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ColdPureElementalCasterKeystone.png",
+      "dn": "Bitter Frost",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Versatile Combatant": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "-10% to maximum Chance to Block Attack Damage",
+        "-10% to maximum Chance to Block Spell Damage",
+        "+2% Chance to Block Spell Damage for each 1% Overcapped Chance to Block Attack Damage",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_versatile_combatant": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10871,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "versatile_combatant_keystone2854",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/VersatileCombatant.png",
+      "dn": "Versatile Combatant",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Vaal Pact": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Life Leech from Melee Damage is Instant",
+        "Cannot Recover Life other than from Leech",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_vaal_pact": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10779,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "vaal_pact1420",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/vaalpact.png",
+      "dn": "Vaal Pact",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Loyalty Tattoo of Kahuturoa": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RongokuraiTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Kahuturoa Skill when you take",
+        "a Critical Strike from a Unique Enemy",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "local_display_tattoo_trigger_level_x_kahuturoa": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "has_trigger_on_crit_by_unique_enemy": {
+          "max": 1,
+          "min": 1
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Rongokurai6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/RongokuraiTribeSkill.png",
+      "dn": "Loyalty Tattoo of Kahuturoa",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Unwavering Stance": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Cannot Evade enemy Attacks",
+        "Cannot be Stunned",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_unwavering_stance": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10787,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "unwavering_stance1139",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneUnwaveringStance.png",
+      "dn": "Unwavering Stance",
+      "isTattoo": true,
+      "ks": true
+    },
+    "The Impaler": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "When your Hits Impale Enemies, also Impale other Enemies near them",
+        "Inflict 5 additional Impales on Enemies you Impale",
+        "For 5 seconds after you Impale Enemies, they cannot be Impaled again, and Impales cannot be Called from them",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_impale": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10841,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "impaler_keystone2780",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ImpaleKeystone.png",
+      "dn": "The Impaler",
+      "isTattoo": true,
+      "ks": true
+    },
+    "The Agnostic": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Removes all Energy Shield",
+        "While not on Full Life, Sacrifice 20% of Mana per Second to Recover that much Life",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_miracle_of_thaumaturgy": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10848,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "the_agnostic_keystone2695",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/MiracleMaker.png",
+      "dn": "The Agnostic",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Valako Warrior": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ValakoTribePassiveBG.png",
+      "overrideType": "ValakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Lightning Damage"
+      ],
+      "stats": {
+        "lightning_damage_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Valako3",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/lightningint.png",
+      "dn": "Tattoo of the Valako Warrior",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Valako Stormrider": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ValakoTribePassiveBG.png",
+      "overrideType": "ValakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "+6% to Lightning Resistance"
+      ],
+      "stats": {
+        "base_lightning_damage_resistance_%": {
+          "max": 6,
+          "fmt": "d",
+          "min": 6
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Valako1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/LightningResistNode.png",
+      "dn": "Tattoo of the Valako Stormrider",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Bloodsoaked Blade": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Tinctures inflict Weeping Wounds instead of Mana Burn",
+        "Effects that interact with Mana Burn interact with Weeping Wounds instead",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_tinctures_drain_life": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10868,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "keystone_bloodsoaked_blade",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/TinctureKeystone1.png",
+      "dn": "Bloodsoaked Blade",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Valako Shieldbearer": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ValakoTribePassiveBG.png",
+      "overrideType": "ValakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "+1% Chance to Block Attack Damage"
+      ],
+      "stats": {
+        "additional_block_%": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Valako4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ShieldAttackDamage.png",
+      "dn": "Tattoo of the Valako Shieldbearer",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Loyalty Tattoo of Kaom": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/NgamahuTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Kaom Skill when a Totem dies while",
+        "a Unique Enemy is in your Presence",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "has_trigger_on_totem_death_in_presence_of_unique": {
+          "max": 1,
+          "min": 1
+        },
+        "local_display_tattoo_trigger_level_x_kaom": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Ngamahu6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/NgamahuTribeSkill.png",
+      "dn": "Loyalty Tattoo of Kaom",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Valako Scout": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ValakoTribePassiveBG.png",
+      "overrideType": "ValakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "10% reduced Effect of Shock on you"
+      ],
+      "stats": {
+        "shocked_effect_on_self_+%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Valako2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/LightningResistNode.png",
+      "dn": "Tattoo of the Valako Scout",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tukohama Warrior": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TukohamaTribePassiveBG.png",
+      "overrideType": "TukohamaTattoo",
+      "targetValue": "",
+      "sd": [
+        "Melee Hits which Stun have 5% chance to Fortify"
+      ],
+      "stats": {
+        "chance_to_fortify_on_melee_stun_%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Tukohama2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/FortifyNode.png",
+      "dn": "Tattoo of the Tukohama Warrior",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tukohama Warmonger": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TukohamaTribePassiveBG.png",
+      "overrideType": "TukohamaTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% increased Melee Damage"
+      ],
+      "stats": {
+        "melee_damage_+%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Tukohama4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/StancesNode.png",
+      "dn": "Tattoo of the Tukohama Warmonger",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tukohama Shaman": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TukohamaTribePassiveBG.png",
+      "overrideType": "TukohamaTattoo",
+      "targetValue": "",
+      "sd": [
+        "Regenerate 0.3% of Life per second"
+      ],
+      "stats": {
+        "life_regeneration_rate_per_minute_%": {
+          "max": 0.3,
+          "fmt": "g",
+          "min": 0.3
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Tukohama1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/lifepercentage.png",
+      "dn": "Tattoo of the Tukohama Shaman",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Berserker": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "+30 to Dexterity",
+      "sd": [
+        "You gain Onslaught for 4 seconds on Hit",
+        "Limited to 1 Attribute Notable Tattoo"
+      ],
+      "stats": {
+        "gain_onslaught_on_hit_duration_ms": {
+          "max": 4,
+          "fmt": "g",
+          "min": 4
+        }
+      },
+      "targetType": "Notable",
+      "id": "SpecialNotableDex3",
+      "legacy": true,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon2.png",
+      "dn": "Honoured Tattoo of the Berserker",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tawhoa Shaman": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TawhoaTribePassiveBG.png",
+      "overrideType": "TawhoaTattoo",
+      "targetValue": "",
+      "sd": [
+        "5% chance to Poison on Hit"
+      ],
+      "stats": {
+        "base_chance_to_poison_on_hit_%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Tawhoa5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/LifeRecoupNode.png",
+      "dn": "Tattoo of the Tawhoa Shaman",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Loyalty Tattoo of Kiloava": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/ValakoTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Kiloava Skill when you Block Damage from a Unique Enemy",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "local_display_tattoo_trigger_level_x_kiloava": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "has_trigger_on_block_hit_from_unique": {
+          "max": 1,
+          "min": 1
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Valako6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/ValakoTribeSkill.png",
+      "dn": "Loyalty Tattoo of Kiloava",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Imbalanced Guard": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "100% chance to Defend with 200% of Armour",
+        "Maximum Damage Reduction for any Damage Type is 50%",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_sacred_bastion": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10858,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "sacred_bastion_keystone2779",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/SacredBastionKeystone.png",
+      "dn": "Imbalanced Guard",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Tattoo of the Tawhoa Scout": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TawhoaTribePassiveBG.png",
+      "overrideType": "TawhoaTattoo",
+      "targetValue": "",
+      "sd": [
+        "10% chance to Avoid being Poisoned"
+      ],
+      "stats": {
+        "base_avoid_poison_%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Tawhoa2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/Poison.png",
+      "dn": "Tattoo of the Tawhoa Scout",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Dove": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "+4% to Chaos Resistance"
+      ],
+      "stats": {
+        "base_chaos_damage_resistance_%": {
+          "max": 4,
+          "fmt": "d",
+          "min": 4
+        }
+      },
+      "targetType": "Small Attribute",
+      "id": "SpecialSmallNode1",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/ChaosResistNode.png",
+      "dn": "Honoured Tattoo of the Dove",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tawhoa Makanga": {
+      "reminderText": [
+        "Requires at least 7 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "flask_effect_+%": {
+          "max": 8,
+          "fmt": "d",
+          "min": 8
+        }
+      },
+      "dn": "Tattoo of the Tawhoa Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TawhoaTribePassiveBG.png",
+      "overrideType": "TawhoaTattoo",
+      "sd": [
+        "Flasks applied to you have 8% increased Effect"
+      ],
+      "targetType": "Small Dexterity",
+      "id": "Tawhoa7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/flaskdex.png",
+      "m": false,
+      "MinimumConnected": 7,
+      "legacy": true
+    },
+    "Tattoo of the Tasalio Tideshifter": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TasalioTribePassiveBG.png",
+      "overrideType": "TasalioTattoo",
+      "targetValue": "",
+      "sd": [
+        "10% chance to Avoid being Stunned"
+      ],
+      "stats": {
+        "base_avoid_stun_%": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Tasalio2",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/stundex.png",
+      "dn": "Tattoo of the Tasalio Tideshifter",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Roiling Tempest": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "25% more Maximum Lightning Damage",
+        "50% less Minimum Lightning Damage",
+        "Cannot deal non-Lightning Damage",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_lightning_purist": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10843,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "elementalist_lightning_keystone_2991",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/LightningPureElementalCasterKeystone.png",
+      "dn": "Roiling Tempest",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Honoured Tattoo of the Flock": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "1% increased effect of Non-Curse Auras from your Skills"
+      ],
+      "stats": {
+        "non_curse_aura_effect_+%": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Small Attribute",
+      "id": "SpecialSmallNode8",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/auraeffect.png",
+      "dn": "Honoured Tattoo of the Flock",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Loyalty Tattoo of Maata": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TawhoaTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Maata Skill when you reach Low Life while",
+        "a Unique Enemy is in your Presence",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "local_display_tattoo_trigger_level_x_maata": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "has_trigger_on_reaching_low_life_in_presence_of_unique": {
+          "max": 1,
+          "min": 1
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Tawhoa6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/TawhoaTribeSkill.png",
+      "dn": "Loyalty Tattoo of Maata",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tasalio Scout": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TasalioTribePassiveBG.png",
+      "overrideType": "TasalioTattoo",
+      "targetValue": "",
+      "sd": [
+        "4% increased Effect of your Marks"
+      ],
+      "stats": {
+        "mark_skills_curse_effect_+%": {
+          "max": 4,
+          "fmt": "d",
+          "min": 4
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Tasalio5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/MarkNode.png",
+      "dn": "Tattoo of the Tasalio Scout",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Glancing Blows": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Chance to Block Attack Damage is doubled",
+        "Chance to Block Spell Damage is doubled",
+        "You take 65% of Damage from Blocked Hits",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_glancing_blows": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10838,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "glancing_blows_keystone2693",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/GlancingBlows.png",
+      "dn": "Glancing Blows",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Honoured Tattoo of the Flood": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "+30 to Intelligence",
+      "sd": [
+        "Gain Arcane Surge on Hit with Spells",
+        "Limited to 1 Attribute Notable Tattoo"
+      ],
+      "stats": {
+        "gain_arcane_surge_on_hit_%_chance": {
+          "max": 100,
+          "fmt": "d",
+          "min": 100
+        }
+      },
+      "targetType": "Notable",
+      "id": "SpecialNotableInt3",
+      "legacy": true,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon3.png",
+      "dn": "Honoured Tattoo of the Flood",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Tasalio Makanga": {
+      "reminderText": [
+        "Requires at least 7 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "base_cooldown_speed_+%": {
+          "max": 8,
+          "fmt": "d",
+          "min": 8
+        }
+      },
+      "dn": "Tattoo of the Tasalio Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TasalioTribePassiveBG.png",
+      "overrideType": "TasalioTattoo",
+      "sd": [
+        "8% increased Cooldown Recovery Rate"
+      ],
+      "targetType": "Small Intelligence",
+      "id": "Tasalio7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/ReducedSkillEffectDurationNode.png",
+      "m": false,
+      "MinimumConnected": 7,
+      "legacy": true
+    },
+    "Tattoo of the Tasalio Bladedancer": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TasalioTribePassiveBG.png",
+      "overrideType": "TasalioTattoo",
+      "targetValue": "",
+      "sd": [
+        "Attacks have 5% chance to Maim on Hit"
+      ],
+      "stats": {
+        "maim_on_hit_%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Tasalio1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/StanceSmallPassive.png",
+      "dn": "Tattoo of the Tasalio Bladedancer",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Rongokurai Warrior": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RongokuraiTribePassiveBG.png",
+      "overrideType": "RongokuraiTattoo",
+      "targetValue": "",
+      "sd": [
+        "6% increased Armour"
+      ],
+      "stats": {
+        "physical_damage_reduction_rating_+%": {
+          "max": 6,
+          "fmt": "d",
+          "min": 6
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Rongokurai1",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "dn": "Tattoo of the Rongokurai Warrior",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Loyalty Tattoo of Rakiata": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TasalioTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Rakiata Skill on Critical Strike against Marked Unique Enemy",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "has_trigger_on_crit_vs_marked_unique": {
+          "max": 1,
+          "min": 1
+        },
+        "local_display_tattoo_trigger_level_x_rakiata": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Tasalio6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/TasalioTribeSkill.png",
+      "dn": "Loyalty Tattoo of Rakiata",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Hatungo": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "1% increased Reservation Efficiency of Skills"
+      ],
+      "stats": {
+        "base_reservation_efficiency_+%": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Small Attribute",
+      "id": "SpecialSmallNode7",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/manareservationreduction.png",
+      "dn": "Honoured Tattoo of the Hatungo",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Rongokurai Turtle": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RongokuraiTribePassiveBG.png",
+      "overrideType": "RongokuraiTattoo",
+      "targetValue": "",
+      "sd": [
+        "You take 5% reduced Extra Damage from Critical Strikes"
+      ],
+      "stats": {
+        "base_self_critical_strike_multiplier_-%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Rongokurai4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "dn": "Tattoo of the Rongokurai Turtle",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Rongokurai Makanga": {
+      "reminderText": [
+        "Requires that no more than 1 adjacent Passive Skills to be allocated"
+      ],
+      "not": false,
+      "MaximumConnected": 1,
+      "stats": {
+        "chance_to_double_armour_effect_on_hit_%": {
+          "max": 8,
+          "fmt": "d",
+          "min": 8
+        }
+      },
+      "dn": "Tattoo of the Rongokurai Makanga",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RongokuraiTribePassiveBG.png",
+      "overrideType": "RongokuraiTattoo",
+      "sd": [
+        "8% chance to Defend with 200% of Armour"
+      ],
+      "targetType": "Small Strength",
+      "id": "Rongokurai7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "m": false,
+      "MinimumConnected": 0,
+      "legacy": true
+    },
+    "Tattoo of the Rongokurai Guard": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RongokuraiTribePassiveBG.png",
+      "overrideType": "RongokuraiTattoo",
+      "targetValue": "",
+      "sd": [
+        "Guard Skills have 6% increased Duration"
+      ],
+      "stats": {
+        "guard_skill_effect_duration_+%": {
+          "max": 6,
+          "fmt": "d",
+          "min": 6
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Rongokurai5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/dmgreduction.png",
+      "dn": "Tattoo of the Rongokurai Guard",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Hunter": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "+30 to Dexterity",
+      "sd": [
+        "+1 to Level of all Dexterity Skill Gems",
+        "Limited to 1 Attribute Notable Tattoo"
+      ],
+      "stats": {
+        "dexterity_skill_gem_level_+": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Notable",
+      "id": "SpecialNotableDex1",
+      "legacy": true,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon2.png",
+      "dn": "Honoured Tattoo of the Hunter",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Ramako Shaman": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RamakoTribePassiveBG.png",
+      "overrideType": "RamakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "+2% chance to Suppress Spell Damage"
+      ],
+      "stats": {
+        "base_spell_suppression_chance_%": {
+          "max": 2,
+          "fmt": "d",
+          "min": 2
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Ramako5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/SpellSuppresionNode.png",
+      "dn": "Tattoo of the Ramako Shaman",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Loyalty Tattoo of Tawhanuku": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Tawhanuku Skill when Energy Shield Recharge starts while a Unique Enemy is in your Presence",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "local_display_tattoo_trigger_level_x_tawhanuku": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "has_trigger_on_es_recharge_in_presence_of_unique": {
+          "max": 1,
+          "min": 1
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Hinekora6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/HinekoraTribeSkill.png",
+      "dn": "Loyalty Tattoo of Tawhanuku",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Ramako Fleetfoot": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RamakoTribePassiveBG.png",
+      "overrideType": "RamakoTattoo",
+      "targetValue": "",
+      "sd": [
+        "2% increased Movement Speed"
+      ],
+      "stats": {
+        "base_movement_velocity_+%": {
+          "max": 2,
+          "fmt": "d",
+          "min": 2
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Ramako4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/MovementSpeedandEvasionPassive.png",
+      "dn": "Tattoo of the Ramako Fleetfoot",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Necromantic Aegis": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "All bonuses from an Equipped Shield apply to your Minions instead of you",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "minions_get_shield_stats_instead_of_you": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 1867,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "necromantic_aegis1175",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneNecromanticAegis.png",
+      "dn": "Necromantic Aegis",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Lethe Shade": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Take 50% less Damage over Time if you've started taking Damage over Time in the past second",
+        "100% more Duration of Ailments on you",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_lethe_shade": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10842,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "respite_keystone2855",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/MomentofRespite.png",
+      "dn": "Lethe Shade",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of Rotblood": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "enemies_poisoned_by_you_have_physical_damage_%_converted_to_chaos": {
+          "max": 10,
+          "fmt": "d",
+          "min": 10
+        }
+      },
+      "dn": "Runegraft of Rotblood",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Enemies Poisoned by you have 10% of Physical Damage they deal converted to Chaos",
+        "Limited to 1 Runegraft of Rotblood"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_29",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon33.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Honoured Tattoo of the Wise": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "+30 to Intelligence",
+      "sd": [
+        "+1 to Level of all Intelligence Skill Gems",
+        "Limited to 1 Attribute Notable Tattoo"
+      ],
+      "stats": {
+        "intelligence_skill_gem_level_+": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Notable",
+      "id": "SpecialNotableInt1",
+      "legacy": true,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon3.png",
+      "dn": "Honoured Tattoo of the Wise",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Chaos Inoculation": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Maximum Life becomes 1, Immune to Chaos Damage",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_chaos_inoculation": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10778,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "chaos_inoculation1141",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneChaosInoculation.png",
+      "dn": "Chaos Inoculation",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Loyalty Tattoo of Utula": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KitavaTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Utula Skill on taking a Savage Hit from a Unique Enemy",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "has_trigger_on_taking_savage_hit_from_unique": {
+          "max": 1,
+          "min": 1
+        },
+        "local_display_tattoo_trigger_level_x_utula": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Kitava6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/KitavaTribeSkill.png",
+      "dn": "Loyalty Tattoo of Utula",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Warlord": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "+30 to Strength",
+      "sd": [
+        "+1 to Level of all Strength Skill Gems",
+        "Limited to 1 Attribute Notable Tattoo"
+      ],
+      "stats": {
+        "strength_skill_gem_level_+": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Notable",
+      "id": "SpecialNotableStr1",
+      "legacy": true,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon1.png",
+      "dn": "Honoured Tattoo of the Warlord",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Honoured Tattoo of the Barbarian": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "+30 to Dexterity",
+      "sd": [
+        "+1% to maximum Cold Resistance",
+        "+1 to Maximum Frenzy Charges",
+        "Limited to 1 Attribute Notable Tattoo"
+      ],
+      "stats": {
+        "max_frenzy_charges": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "base_maximum_cold_damage_resistance_%": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Notable",
+      "id": "SpecialNotableDex2",
+      "legacy": true,
+      "not": true,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/HinekoraPassiveIcon2.png",
+      "dn": "Honoured Tattoo of the Barbarian",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Crimson Dance": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "You can inflict Bleeding on an Enemy up to 8 times",
+        "Your Bleeding does not deal extra Damage while the Enemy is moving and cannot be Aggravated",
+        "50% less Damage with Bleeding",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_crimson_dance": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10809,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "bleed_stack_keystone2187",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/CrimsonDance.png",
+      "dn": "Crimson Dance",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Conduit": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Share Endurance, Frenzy and Power Charges with nearby party members",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_conduit": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10773,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "conduit1135",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneConduit.png",
+      "dn": "Conduit",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Honoured Tattoo of the Oak": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "2% increased maximum Life"
+      ],
+      "stats": {
+        "maximum_life_+%": {
+          "max": 2,
+          "fmt": "d",
+          "min": 2
+        }
+      },
+      "targetType": "Small Attribute",
+      "id": "SpecialSmallNode6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/life1.png",
+      "dn": "Honoured Tattoo of the Oak",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Runegraft of the Agile": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "elusive_ticks_up_instead_for_x_ms": {
+          "max": 2,
+          "fmt": "g",
+          "min": 2
+        }
+      },
+      "dn": "Runegraft of the Agile",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Elusive's Effect on you is increased instead for the first 2 seconds",
+        "Limited to 1 Runegraft of the Agile"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_31",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon32.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Precise Technique": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "40% more Attack Damage if Accuracy Rating is higher than Maximum Life",
+        "Never deal Critical Strikes",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_precise_technique": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10851,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "verdant_precision_keystone2858",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/PreciseTechnique.png",
+      "dn": "Precise Technique",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Ancestral Bond": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "You can't deal Damage with Skills yourself",
+        "+1 to maximum number of Summoned Totems",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_ancestral_bond": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10763,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "number_of_totems_allowed1269",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/totemmax.png",
+      "dn": "Ancestral Bond",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Arsenal of Vengeance": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Damaging Retaliation Skills become Usable every sixth Hit from Enemies instead",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_retaliation_hits": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10856,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "keystone_retaliation_hits",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/RetaliationKeystone.png",
+      "dn": "Arsenal of Vengeance",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Ancestral Tattoo of Bloodlines": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/HinekoraPassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "2% increased Recovery Rate of Life, Mana and Energy Shield",
+        "per Tribe for which you have an allocated Tattoo",
+        "Limited to 1 Ancestral Tattoo"
+      ],
+      "stats": {
+        "life_mana_es_recovery_rate_+%_per_different_tribe_tattoos_allocated": {
+          "max": 2,
+          "fmt": "d",
+          "min": 2
+        }
+      },
+      "targetType": "Small Attribute",
+      "id": "UniqueSmallNode1",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/lifemana.png",
+      "dn": "Ancestral Tattoo of Bloodlines",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Arrow Dancing": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Evasion Rating is Doubled against Projectile Attacks",
+        "25% less Evasion Rating against Melee Attacks",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_projectile_evasion": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10774,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "arrow_dodging1183",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystoneArrowDodging.png",
+      "dn": "Arrow Dancing",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Angler": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "always_crit_while_holding_fishing_rod": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "dn": "Runegraft of the Angler",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "All hits are Critical Strikes while holding a Fishing Rod",
+        "Limited to 1 Runegraft of the Angler"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_25",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon10.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Runegraft of Loyalty": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "chance_%_elemental_ailments_redirected_to_nearby_minion": {
+          "max": 40,
+          "fmt": "d",
+          "min": 40
+        }
+      },
+      "dn": "Runegraft of Loyalty",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "40% chance for Elemental Ailments inflicted on you to",
+        "be inflicted on a Minion within 4 metres instead",
+        "Limited to 1 Runegraft of Loyalty"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_18",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon23.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Perfect Agony": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Damage over Time Multiplier for Ailments is equal to Critical Strike Multiplier",
+        "Critical Strikes do not deal extra Damage",
+        "Non-Critical Strikes cannot inflict Ailments",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_ailment_crit": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10822,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "damage_ailment_critical_keystone_2182",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/CritAilments.png",
+      "dn": "Perfect Agony",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of Resurgence": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "arcane_surge_on_you_life_regeneration_rate_+%": {
+          "max": 15,
+          "fmt": "d",
+          "min": 15
+        }
+      },
+      "dn": "Runegraft of Resurgence",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Arcane Surge also grants 15% increased Life Regeneration Rate to you",
+        "Limited to 1 Runegraft of Resurgence"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_34",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon31.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Pain Attunement": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "30% more Spell Damage when on Low Life",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_pain_attunement": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10770,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "pain_attunement1178",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/KeystonePainAttunement.png",
+      "dn": "Pain Attunement",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Supreme Ego": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Auras from your Skills can only affect you",
+        "Aura Skills have 1% more Aura Effect per 2% of maximum Mana they Reserve",
+        "40% more Mana Reservation of Aura Skills",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_supreme_ego": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10865,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "supreme_ego_keystone2696",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/SupremeEgo.png",
+      "dn": "Supreme Ego",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Bound": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "gloves_mod_effect_+%": {
+          "max": 20,
+          "fmt": "d",
+          "min": 20
+        },
+        "boots_mod_effect_+%": {
+          "max": 20,
+          "fmt": "d",
+          "min": 20
+        }
+      },
+      "dn": "Runegraft of the Bound",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "20% reduced bonuses gained from Equipped Boots",
+        "20% increased bonuses gained from Equipped Gloves",
+        "Limited to 1 Runegraft of the Bound"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_5",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon3.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Runegraft of Suffering": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "damaging_ailment_damage_+%_while_suffering_from_that_ailment": {
+          "max": 50,
+          "fmt": "d",
+          "min": 50
+        }
+      },
+      "dn": "Runegraft of Suffering",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "50% increased Damage with Damaging Ailments you inflict while you have that same Ailment on you",
+        "Limited to 1 Runegraft of Suffering"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_32",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon27.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Mind Over Matter": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "40% of Damage is taken from Mana before Life",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_mana_shield": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10785,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "mana_shield1544",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/heroicspirit.png",
+      "dn": "Mind Over Matter",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Gauche": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "name": "Runegraft Mastery",
+      "sd": [
+        "Hit Damage with your Off Hand treats Enemy Monster",
+        "Elemental Resistance values as inverted",
+        "Limited to 1 Runegraft of the Gauche"
+      ],
+      "stats": {
+        "off_hand_treat_enemy_resistances_as_negated_on_elemental_damage_hit": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Mastery",
+      "id": "runegraft_11",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": true,
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon16.png",
+      "dn": "Runegraft of the Gauche",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Wicked Ward": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Energy Shield Recharge is not interrupted by Damage if Recharge began Recently",
+        "40% less Energy Shield Recharge Rate",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_wicked_ward": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10874,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "wicked_ward_keystone2342",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/Occultist/EldrichBarrier.png",
+      "dn": "Wicked Ward",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Soulwick": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "vaal_souls_gained_per_minute": {
+          "max": 1,
+          "fmt": "g",
+          "min": 1
+        }
+      },
+      "dn": "Runegraft of the Soulwick",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Gain 1 Vaal Soul per second",
+        "Limited to 1 Runegraft of the Soulwick"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_7",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon12.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Solipsism": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KeystoneHinekoraPassiveBG.png",
+      "overrideType": "KeystoneTattoo",
+      "sd": [
+        "Intelligence provides no inherent bonus to Energy Shield",
+        "2% reduced Duration of Elemental Ailments on you per 15 Intelligence",
+        "Limited to 1 Keystone Tattoo"
+      ],
+      "stats": {
+        "keystone_solipsism": {
+          "max": 1,
+          "index": 1,
+          "statOrder": 10862,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Keystone",
+      "id": "resilience_keystone2851_",
+      "targetValue": "",
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/Resilience.png",
+      "dn": "Solipsism",
+      "isTattoo": true,
+      "ks": true
+    },
+    "Runegraft of the Witchmark": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "spell_base_life_cost_%": {
+          "max": 8,
+          "fmt": "d",
+          "min": 8
+        },
+        "additional_chaos_damage_to_spells_equal_to_%_maximum_life": {
+          "max": 2,
+          "fmt": "d",
+          "min": 2
+        }
+      },
+      "dn": "Runegraft of the Witchmark",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "Spells deal added Chaos Damage equal to 2% of your maximum Life",
+        "Spells Cost +8% of Life",
+        "Limited to 1 Runegraft of the Witchmark"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_19",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon24.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Runegraft of the Combatant": {
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "stats": {
+        "attack_damage_+%_when_lower_percentage_life_than_target": {
+          "max": 50,
+          "fmt": "d",
+          "min": 50
+        }
+      },
+      "dn": "Runegraft of the Combatant",
+      "isTattoo": true,
+      "ks": false,
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/Village/RuneCraftingPassiveBG.png",
+      "overrideType": "AlternateMastery",
+      "sd": [
+        "50% increased Attack Damage against Enemies with a higher percentage of their Life remaining than you",
+        "Limited to 1 Runegraft of the Combatant"
+      ],
+      "targetType": "Mastery",
+      "id": "runegraft_3",
+      "targetValue": "",
+      "icon": "Art/2DArt/SkillIcons/passives/AtlasTrees/RuneGraftingIcon4.png",
+      "m": true,
+      "name": "Runegraft Mastery",
+      "MinimumConnected": 0
+    },
+    "Loyalty Tattoo of Akoya": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/TukohamaTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Akoya Skill when you reach Maximum Rage while",
+        "a Unique Enemy is in your Presence",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "has_trigger_on_reaching_maximum_rage_in_presence_of_unique": {
+          "max": 1,
+          "min": 1
+        },
+        "local_display_tattoo_trigger_level_x_akoya": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Tukohama6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/TukohamaTribeSkill.png",
+      "dn": "Loyalty Tattoo of Akoya",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Loyalty Tattoo of Ahuana": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/RamakoTribePassiveBG.png",
+      "overrideType": "UnknownTattoo",
+      "targetValue": "",
+      "sd": [
+        "Trigger level 1 Summon Spirit of Ahuana Skill when you Suppress",
+        "Spell Damage from a Unique Enemy",
+        "Limited to 1 Loyalty Tattoo"
+      ],
+      "stats": {
+        "local_display_tattoo_trigger_level_x_ahuana": {
+          "max": 1,
+          "fmt": "d",
+          "min": 1
+        },
+        "has_trigger_on_suppress_hit_from_unique": {
+          "max": 1,
+          "min": 1
+        }
+      },
+      "targetType": "Small Dexterity",
+      "id": "Ramako6",
+      "legacy": true,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/RamakoTribeSkill.png",
+      "dn": "Loyalty Tattoo of Ahuana",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Kitava Heart Eater": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KitavaTribePassiveBG.png",
+      "overrideType": "KitavaTattoo",
+      "targetValue": "",
+      "sd": [
+        "Killing Blows have 4% chance to Consume corpses to recover 10% of Maximum Life"
+      ],
+      "stats": {
+        "killing_blow_consumes_corpse_restore_10%_life_chance_%": {
+          "max": 4,
+          "fmt": "d",
+          "min": 4
+        }
+      },
+      "targetType": "Small Intelligence",
+      "id": "Kitava4",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/lifegainpertarget.png",
+      "dn": "Tattoo of the Kitava Heart Eater",
+      "isTattoo": true,
+      "ks": false
+    },
+    "Tattoo of the Kitava Shaman": {
+      "activeEffectImage": "Art/2DArt/UIImages/InGame/AncestralTrial/PassiveTreeTattoos/KitavaTribePassiveBG.png",
+      "overrideType": "KitavaTattoo",
+      "targetValue": "",
+      "sd": [
+        "Attacks have 5% chance to cause Bleeding"
+      ],
+      "stats": {
+        "bleed_on_hit_with_attacks_%": {
+          "max": 5,
+          "fmt": "d",
+          "min": 5
+        }
+      },
+      "targetType": "Small Strength",
+      "id": "Kitava5",
+      "legacy": false,
+      "not": false,
+      "MaximumConnected": 100,
+      "MinimumConnected": 0,
+      "m": false,
+      "icon": "Art/2DArt/SkillIcons/passives/SkillscostingLifenode.png",
+      "dn": "Tattoo of the Kitava Shaman",
+      "isTattoo": true,
+      "ks": false
+    }
+  }
+}

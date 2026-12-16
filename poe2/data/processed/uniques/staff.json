@@ -1,0 +1,479 @@
+[
+  {
+    "name": "Atziri's Rule",
+    "base_type": "Reflecting Staff",
+    "slot": "staff",
+    "league": "Fate of the Vaal",
+    "source": "Drops from unique{Atziri's Vault} in normal{Vaal Temple}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Mirror of Refraction"
+    ],
+    "explicits": [
+      "(10-20)% increased maximum Life",
+      "+(3-5) to Level of all Corrupted Spell Skill Gems",
+      "(10-20)% increased Cast Speed",
+      "+(20-30) to Intelligence",
+      "Spells which cost Life Gain (80-120)% of Damage as Extra Physical Damage"
+    ],
+    "tags": [],
+    "raw_text": "Atziri's Rule\nReflecting Staff\nSource: Drops from unique{Atziri's Vault} in normal{Vaal Temple}\nLeague: Fate of the Vaal\nImplicits: 1\nGrants Skill: Level (1-20) Mirror of Refraction\n(10-20)% increased maximum Life\n+(3-5) to Level of all Corrupted Spell Skill Gems\n(10-20)% increased Cast Speed\n+(20-30) to Intelligence\nSpells which cost Life Gain (80-120)% of Damage as Extra Physical Damage",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Burden of Shadows",
+    "base_type": "Chiming Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "Drops from unique{The King in the Mists} in normal{Crux of Nothingness}",
+    "requires_level": 56,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Sigil of Power"
+    ],
+    "explicits": [
+      "(20-30)% increased Cast Speed",
+      "Skill Mana Costs Converted to Life Costs",
+      "Skills gain 1% of Damage as Chaos Damage per 3 Life Cost"
+    ],
+    "tags": [],
+    "raw_text": "The Burden of Shadows\nChiming Staff\nSource: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}\nRequires Level 56\nImplicits: 1\nGrants Skill: Level (1-20) Sigil of Power\n(20-30)% increased Cast Speed\nSkill Mana Costs Converted to Life Costs\nSkills gain 1% of Damage as Chaos Damage per 3 Life Cost",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Dusk Vigil",
+    "base_type": "Ashen Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Level (1-20) Firebolt",
+      "Grants Skill: Level (1-20) Ember Fusillade"
+    ],
+    "explicits": [
+      "{variant:2}Gain (30-50)% of Damage as Extra Fire Damage",
+      "{variant:1}(60-80)% increased Spell Damage",
+      "{variant:2}(80-120)% increased Spell Damage",
+      "Gain (5-10) Life per enemy killed",
+      "25% increased Mana Regeneration Rate",
+      "Trigger Ember Fusillade Skill on casting a Spell"
+    ],
+    "tags": [],
+    "raw_text": "Dusk Vigil\nAshen Staff\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 2\nGrants Skill: Level (1-20) Firebolt\nGrants Skill: Level (1-20) Ember Fusillade\n{variant:2}Gain (30-50)% of Damage as Extra Fire Damage\n{variant:1}(60-80)% increased Spell Damage\n{variant:2}(80-120)% increased Spell Damage\nGain (5-10) Life per enemy killed\n25% increased Mana Regeneration Rate\nTrigger Ember Fusillade Skill on casting a Spell",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Earthbound",
+    "base_type": "Voltaic Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Level (1-20) Lightning Bolt",
+      "Grants Skill: Level (1-20) Spark"
+    ],
+    "explicits": [
+      "{variant:2}(80-120)% increased Spell Damage",
+      "{variant:1}(80-120)% increased Lightning Damage",
+      "(10-20)% increased Cast Speed",
+      "(20-30)% increased Mana Regeneration Rate",
+      "{variant:2}(20-40)% increased chance to Shock",
+      "Trigger Spark Skill on killing a Shocked Enemy"
+    ],
+    "tags": [],
+    "raw_text": "Earthbound\nVoltaic Staff\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 2\nGrants Skill: Level (1-20) Lightning Bolt\nGrants Skill: Level (1-20) Spark\n{variant:2}(80-120)% increased Spell Damage\n{variant:1}(80-120)% increased Lightning Damage\n(10-20)% increased Cast Speed\n(20-30)% increased Mana Regeneration Rate\n{variant:2}(20-40)% increased chance to Shock\nTrigger Spark Skill on killing a Shocked Enemy",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Raven's Flock",
+    "base_type": "Perching Staff",
+    "slot": "staff",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Spiraling Conspiracy"
+    ],
+    "explicits": [
+      "(8-16)% increased Cast Speed",
+      "+(20-30) to Intelligence",
+      "Minions deal (80-120)% increased Damage",
+      "Minions have (10-20)% chance to inflict Gruelling Madness on Hit",
+      "(30-50)% increased Spirit Reservation Efficiency"
+    ],
+    "tags": [],
+    "raw_text": "The Raven's Flock\nPerching Staff\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Spiraling Conspiracy\n(8-16)% increased Cast Speed\n+(20-30) to Intelligence\nMinions deal (80-120)% increased Damage\nMinions have (10-20)% chance to inflict Gruelling Madness on Hit\n(30-50)% increased Spirit Reservation Efficiency",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Searing Touch",
+    "base_type": "Pyrophyte Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Level (1-20) Solar Orb"
+    ],
+    "explicits": [
+      "(80-120)% increased Fire Damage",
+      "(10-20)% increased Cast Speed",
+      "100% increased Flammability Magnitude",
+      "100% increased Ignite Magnitude",
+      "{variant:2}Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
+    ],
+    "tags": [],
+    "raw_text": "The Searing Touch\nPyrophyte Staff\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGrants Skill: Level (1-20) Solar Orb\n(80-120)% increased Fire Damage\n(10-20)% increased Cast Speed\n100% increased Flammability Magnitude\n100% increased Ignite Magnitude\n{variant:2}Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Sire of Shards",
+    "base_type": "Chiming Staff",
+    "slot": "staff",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Sigil of Power"
+    ],
+    "explicits": [
+      "(80-120)% increased Spell Damage",
+      "(10-20)% increased Cast Speed",
+      "+(5-10)% to all Elemental Resistances",
+      "20% increased Light Radius",
+      "Spells fire 4 additional Projectiles",
+      "Spells fire Projectiles in a circle"
+    ],
+    "tags": [],
+    "raw_text": "Sire of Shards\nChiming Staff\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Level (1-20) Sigil of Power\n(80-120)% increased Spell Damage\n(10-20)% increased Cast Speed\n+(5-10)% to all Elemental Resistances\n20% increased Light Radius\nSpells fire 4 additional Projectiles\nSpells fire Projectiles in a circle",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Taryn's Shiver",
+    "base_type": "Gelid Staff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Level (1-20) Freezing Shards"
+    ],
+    "explicits": [
+      "{variant:2}(80-120)% increased Spell Damage",
+      "{variant:1}(80-120)% increased Cold Damage",
+      "(10-20)% increased Cast Speed",
+      "{variant:1}100% increased Freeze Buildup",
+      "{variant:2}30% increased Freeze Buildup",
+      "{variant:1}Enemies Frozen by you take 50% increased Damage",
+      "{variant:2}Enemies Frozen by you take 100% increased Damage"
+    ],
+    "tags": [],
+    "raw_text": "Taryn's Shiver\nGelid Staff\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGrants Skill: Level (1-20) Freezing Shards\n{variant:2}(80-120)% increased Spell Damage\n{variant:1}(80-120)% increased Cold Damage\n(10-20)% increased Cast Speed\n{variant:1}100% increased Freeze Buildup\n{variant:2}30% increased Freeze Buildup\n{variant:1}Enemies Frozen by you take 50% increased Damage\n{variant:2}Enemies Frozen by you take 100% increased Damage",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Whispering Ice",
+    "base_type": "Permafrost Staff",
+    "slot": "staff",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Level (1-20) Heart of Ice",
+      "Grants Skill: Level (1-20) Icestorm"
+    ],
+    "explicits": [
+      "{variant:1}+(2-4) to Level of all Cold Spell Skills",
+      "{variant:2}+(5-7) to Level of all Cold Spell Skills",
+      "(10-20)% reduced Cast Speed",
+      "{variant:1}(5-15)% increased Intelligence",
+      "{variant:2}(5-10)% increased Intelligence",
+      "{variant:1}4% increased Spell Damage per 10 Intelligence",
+      "{variant:2}2% increased Spell Damage per 10 Intelligence",
+      "{variant:1}Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (20-30)%",
+      "{variant:2}Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (50-60)%"
+    ],
+    "tags": [],
+    "raw_text": "The Whispering Ice\nPermafrost Staff\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 2\nGrants Skill: Level (1-20) Heart of Ice\nGrants Skill: Level (1-20) Icestorm\n{variant:1}+(2-4) to Level of all Cold Spell Skills\n{variant:2}+(5-7) to Level of all Cold Spell Skills\n(10-20)% reduced Cast Speed\n{variant:1}(5-15)% increased Intelligence\n{variant:2}(5-10)% increased Intelligence\n{variant:1}4% increased Spell Damage per 10 Intelligence\n{variant:2}2% increased Spell Damage per 10 Intelligence\n{variant:1}Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (20-30)%\n{variant:2}Inflict Elemental Exposure on Hit, lowering Total Elemental Resistances by (50-60)%",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Blood Thorn",
+    "base_type": "Wrapped Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}Adds (3-5) to (9-11) Physical Damage",
+      "{variant:2}Adds (8-12) to (16-18) Physical Damage",
+      "+(10-15) to Strength",
+      "Causes Bleeding on Hit",
+      "(4-5) to (8-10) Physical Thorns damage"
+    ],
+    "tags": [],
+    "raw_text": "The Blood Thorn\nWrapped Quarterstaff\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}Adds (3-5) to (9-11) Physical Damage\n{variant:2}Adds (8-12) to (16-18) Physical Damage\n+(10-15) to Strength\nCauses Bleeding on Hit\n(4-5) to (8-10) Physical Thorns damage",
+    "item_class": "Warstaff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Collapsing Horizon",
+    "base_type": "Wyrm Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "source": "Drops from unique{Kosis, The Revelation}",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+(5-10)% to Critical Hit Chance",
+      "+(2-4) to Level of all Elemental Skills",
+      "100% increased Elemental Damage",
+      "Trigger skills refund half of Energy spent"
+    ],
+    "tags": [],
+    "raw_text": "Collapsing Horizon\nWyrm Quarterstaff\nSource: Drops from unique{Kosis, The Revelation}\n+(5-10)% to Critical Hit Chance\n+(2-4) to Level of all Elemental Skills\n100% increased Elemental Damage\nTrigger skills refund half of Energy spent",
+    "item_class": "Warstaff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Duality",
+    "base_type": "Warding Quarterstaff",
+    "slot": "staff",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "+(30-50) to maximum Runic Ward"
+    ],
+    "explicits": [
+      "(200-300)% increased Physical Damage",
+      "+(20-30)% to Critical Damage Bonus",
+      "(12-22)% increased Attack Speed",
+      "Gain Finality for 0.5 seconds per Combo expended when using Skills",
+      "Gain (500-1000) Guard for 0.5 seconds per Combo expended when using Skills"
+    ],
+    "tags": [],
+    "raw_text": "Duality\nWarding Quarterstaff\nLeague: Runes of Aldur\nImplicits: 1\n+(30-50) to maximum Runic Ward\n(200-300)% increased Physical Damage\n+(20-30)% to Critical Damage Bonus\n(12-22)% increased Attack Speed\nGain Finality for 0.5 seconds per Combo expended when using Skills\nGain (500-1000) Guard for 0.5 seconds per Combo expended when using Skills",
+    "item_class": "Warstaff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Matsya",
+    "base_type": "Crescent Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2}Adds (6-9) to (10-15) Cold Damage",
+      "{variant:2}Adds 1 to (19-29) Lightning Damage",
+      "+(3-5)% to Critical Hit Chance",
+      "(15-20)% increased Attack Speed",
+      "(25-40)% increased Mana Regeneration Rate",
+      "Skills reserve 50% less Spirit"
+    ],
+    "tags": [],
+    "raw_text": "Matsya\nCrescent Quarterstaff\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}Adds (6-9) to (10-15) Cold Damage\n{variant:2}Adds 1 to (19-29) Lightning Damage\n+(3-5)% to Critical Hit Chance\n(15-20)% increased Attack Speed\n(25-40)% increased Mana Regeneration Rate\nSkills reserve 50% less Spirit",
+    "item_class": "Warstaff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Nazir's Judgement",
+    "base_type": "Steelpoint Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(80-120)% increased Physical Damage",
+      "{variant:2,3}Adds (30-36) to (75-81) Physical Damage",
+      "+(50-100) to Accuracy Rating",
+      "(10-20)% increased Stun Duration",
+      "Dazes on Hit",
+      "{variant:3}(35-50)% increased Melee Damage against Heavy Stunned enemies"
+    ],
+    "tags": [],
+    "raw_text": "Nazir's Judgement\nSteelpoint Quarterstaff\nVariant: Pre 0.1.1\nVariant: Pre 0.3.0\nVariant: Current\n{variant:1}(80-120)% increased Physical Damage\n{variant:2,3}Adds (30-36) to (75-81) Physical Damage\n+(50-100) to Accuracy Rating\n(10-20)% increased Stun Duration\nDazes on Hit\n{variant:3}(35-50)% increased Melee Damage against Heavy Stunned enemies",
+    "item_class": "Warstaff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Pillar of the Caged God",
+    "base_type": "Variant: Pre 0.2.0",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Current"
+    ],
+    "implicits": [
+      "Long Quarterstaff"
+    ],
+    "explicits": [
+      "16% increased Melee Strike Range with this weapon",
+      "{variant:1}2% increased Area of Effect for Attacks per 10 Intelligence",
+      "{variant:2}1% increased Area of Effect for Attacks per 10 Intelligence",
+      "{variant:1}2% increased Attack Speed per 10 Dexterity",
+      "{variant:2}1% increased Attack Speed per 10 Dexterity",
+      "10% increased Weapon Damage per 10 Strength"
+    ],
+    "tags": [],
+    "raw_text": "Pillar of the Caged God\nVariant: Pre 0.2.0\nVariant: Current\nLong Quarterstaff\nImplicits: 1\n16% increased Melee Strike Range with this weapon\n{variant:1}2% increased Area of Effect for Attacks per 10 Intelligence\n{variant:2}1% increased Area of Effect for Attacks per 10 Intelligence\n{variant:1}2% increased Attack Speed per 10 Dexterity\n{variant:2}1% increased Attack Speed per 10 Dexterity\n10% increased Weapon Damage per 10 Strength",
+    "item_class": "Warstaff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Sentry",
+    "base_type": "Gothic Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:2}No Physical Damage",
+      "{variant:1}Adds (8-12) to (16-20) Fire Damage",
+      "{variant:2}Adds (25-32) to (40-50) Fire Damage",
+      "{variant:2}+(30-50) to Accuracy Rating",
+      "+20% to Fire Resistance",
+      "100% increased Flammability Magnitude",
+      "30% increased Light Radius"
+    ],
+    "tags": [],
+    "raw_text": "The Sentry\nGothic Quarterstaff\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}No Physical Damage\n{variant:1}Adds (8-12) to (16-20) Fire Damage\n{variant:2}Adds (25-32) to (40-50) Fire Damage\n{variant:2}+(30-50) to Accuracy Rating\n+20% to Fire Resistance\n100% increased Flammability Magnitude\n30% increased Light Radius",
+    "item_class": "Warstaff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Unborn Lich",
+    "base_type": "Ravenous Staff",
+    "slot": "staff",
+    "league": "Rise of the Abyssal",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "His Dark Horizon",
+      "His Foul Emergence",
+      "His Grave Command",
+      "His Scattering Calamity",
+      "His Vile Intrusion",
+      "His Winnowing Flame",
+      "Elemental Damage and Ailment Duration",
+      "Spirit and Spirit Reservation Efficiency",
+      "Chaos Damage and Curse",
+      "Spell Physical Damage and Bleed Chance",
+      "Chaos Damage and Explode",
+      "Unholy Might"
+    ],
+    "implicits": [
+      "Has Alt Variant: true",
+      "Has Alt Variant Two: true",
+      "Has Alt Variant Three: true",
+      "Crafted: true",
+      "Selected Variant: 7",
+      "Selected Alt Variant: 8",
+      "Selected Alt Variant Two: 9"
+    ],
+    "explicits": [
+      "Selected Alt Variant Three: 10",
+      "Grants Skill: Level (1-20) Feast of Flesh",
+      "{variant:1}Grants Skill: Level (1-20) His Dark Horizon",
+      "{variant:2}Grants Skill: Level (1-20) His Foul Emergence",
+      "{variant:3}Grants Skill: Level (1-20) His Grave Command",
+      "{variant:4}Grants Skill: Level (1-20) His Scattering Calamity",
+      "{variant:5}Grants Skill: Level (1-20) His Vile Intrusion",
+      "{variant:6}Grants Skill: Level (1-20) His Winnowing Flame",
+      "(60-80)% increased Desecrated Modifier magnitudes",
+      "{variant:9}{desecrated}(100-160)% increased Chaos Damage",
+      "{variant:11}{desecrated}(100-160)% increased Chaos Damage",
+      "{variant:10}{desecrated}(100-160)% increased Spell Physical Damage",
+      "{variant:8}{desecrated}+(40-60) to Spirit",
+      "{variant:7}{desecrated}(10-20)% increased Duration of Elemental Ailments on Enemies",
+      "{variant:7}{desecrated}(100-160)% increased Elemental Damage",
+      "{variant:11}{desecrated}Enemies you kill have a (5-10)% chance to explode, dealing a quarter of their maximum Life as Chaos damage",
+      "{variant:9}{desecrated}Enemies you Curse have -(8-5)% to Chaos Resistance",
+      "{variant:10}{desecrated}(20-30)% chance to inflict Bleeding on Hit",
+      "{variant:8}{desecrated}(6-10)% increased Spirit Reservation Efficiency",
+      "{variant:12}{desecrated}(28-56)% increased Magnitude of Unholy Might buffs you grant",
+      "{variant:12}{desecrated}You have Unholy Might"
+    ],
+    "tags": [],
+    "raw_text": "The Unborn Lich\nRavenous Staff\nLeague: Rise of the Abyssal\nHas Alt Variant: true\nHas Alt Variant Two: true\nHas Alt Variant Three: true\nCrafted: true\nSelected Variant: 7\nSelected Alt Variant: 8\nSelected Alt Variant Two: 9\nSelected Alt Variant Three: 10\nVariant: His Dark Horizon\nVariant: His Foul Emergence\nVariant: His Grave Command\nVariant: His Scattering Calamity\nVariant: His Vile Intrusion\nVariant: His Winnowing Flame\nVariant: Elemental Damage and Ailment Duration\nVariant: Spirit and Spirit Reservation Efficiency\nVariant: Chaos Damage and Curse\nVariant: Spell Physical Damage and Bleed Chance\nVariant: Chaos Damage and Explode\nVariant: Unholy Might\nImplicits: 7\nGrants Skill: Level (1-20) Feast of Flesh\n{variant:1}Grants Skill: Level (1-20) His Dark Horizon\n{variant:2}Grants Skill: Level (1-20) His Foul Emergence\n{variant:3}Grants Skill: Level (1-20) His Grave Command\n{variant:4}Grants Skill: Level (1-20) His Scattering Calamity\n{variant:5}Grants Skill: Level (1-20) His Vile Intrusion\n{variant:6}Grants Skill: Level (1-20) His Winnowing Flame\n(60-80)% increased Desecrated Modifier magnitudes\n{variant:9}{desecrated}(100-160)% increased Chaos Damage\n{variant:11}{desecrated}(100-160)% increased Chaos Damage\n{variant:10}{desecrated}(100-160)% increased Spell Physical Damage\n{variant:8}{desecrated}+(40-60) to Spirit\n{variant:7}{desecrated}(10-20)% increased Duration of Elemental Ailments on Enemies\n{variant:7}{desecrated}(100-160)% increased Elemental Damage\n{variant:11}{desecrated}Enemies you kill have a (5-10)% chance to explode, dealing a quarter of their maximum Life as Chaos damage\n{variant:9}{desecrated}Enemies you Curse have -(8-5)% to Chaos Resistance\n{variant:10}{desecrated}(20-30)% chance to inflict Bleeding on Hit\n{variant:8}{desecrated}(6-10)% increased Spirit Reservation Efficiency\n{variant:12}{desecrated}(28-56)% increased Magnitude of Unholy Might buffs you grant\n{variant:12}{desecrated}You have Unholy Might",
+    "item_class": "Staff",
+    "inventory_width": 2,
+    "inventory_height": 4
+  }
+]

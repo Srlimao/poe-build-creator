@@ -1,0 +1,483 @@
+[
+  {
+    "name": "Crude Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw1",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 4,
+      "PhysicalMax": 10,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sharktooth Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw10",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 49,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 49,
+      "dex": 87
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 25,
+      "PhysicalMax": 52,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.7,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Armoured Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw11",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 52,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 92
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 27,
+      "PhysicalMax": 63,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Piercing Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw12",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 97
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 23,
+      "PhysicalMax": 68,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Talon Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw13",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 114
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 23,
+      "PhysicalMax": 79,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pict Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw2",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 6,
+      "dex": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 4,
+      "PhysicalMax": 16,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.7,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wolfbone Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw3",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 12,
+      "dex": 24
+    },
+    "implicits": "Grants 8 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 7,
+      "PhysicalMax": 23,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Forked Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw4",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 10,
+      "PhysicalMax": 26,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Plated Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw5",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 22,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 22,
+      "dex": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 13,
+      "PhysicalMax": 31,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Edged Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw6",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 28,
+      "dex": 52
+    },
+    "implicits": "(15-25)% chance to Blind Enemies on hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 11,
+      "PhysicalMax": 38,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.7,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Arced Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw7",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 12,
+      "PhysicalMax": 46,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hooked Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw8",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 36,
+      "dex": 65
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 16,
+      "PhysicalMax": 49,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Razorglass Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/FourClaw9",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMin": 23,
+      "PhysicalMax": 54,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

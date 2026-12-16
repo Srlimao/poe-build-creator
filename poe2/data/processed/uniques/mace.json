@@ -1,0 +1,625 @@
+[
+  {
+    "name": "Brutus' Lead Sprinkler",
+    "base_type": "Morning Star",
+    "slot": "mace",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Molten Shower"
+    ],
+    "explicits": [
+      "Hits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength",
+      "(80-120)% increased Physical Damage",
+      "(5-10)% increased Attack Speed",
+      "+(15-25) to Strength",
+      "5 to 10 Added Attack Fire Damage per 25 Strength"
+    ],
+    "tags": [],
+    "raw_text": "Brutus' Lead Sprinkler\nMorning Star\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Molten Shower\nHits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength\n(80-120)% increased Physical Damage\n(5-10)% increased Attack Speed\n+(15-25) to Strength\n5 to 10 Added Attack Fire Damage per 25 Strength",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Brynhand's Mark",
+    "base_type": "Wooden Club",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}Adds (3-4) to (6-8) Physical Damage",
+      "{variant:2}Adds (10-14) to (16-20) Physical Damage",
+      "+(30-50) to Accuracy Rating",
+      "{variant:2}20% reduced Attack Speed",
+      "{variant:1}+(5-10) to Strength",
+      "{variant:2}+(10-20) to Strength",
+      "Causes Double Stun Buildup"
+    ],
+    "tags": [],
+    "raw_text": "Brynhand's Mark\nWooden Club\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}Adds (3-4) to (6-8) Physical Damage\n{variant:2}Adds (10-14) to (16-20) Physical Damage\n+(30-50) to Accuracy Rating\n{variant:2}20% reduced Attack Speed\n{variant:1}+(5-10) to Strength\n{variant:2}+(10-20) to Strength\nCauses Double Stun Buildup",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Frostbreath",
+    "base_type": "Slim Mace",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}Adds (4-6) to (8-12) Physical Damage",
+      "{variant:2}Adds (8-12) to (16-20) Physical Damage",
+      "{variant:1}Adds (4-6) to (8-12) Cold Damage",
+      "{variant:2}Adds (8-12) to (16-20) Cold Damage",
+      "{variant:2}+5% to Critical Hit Chance",
+      "All Damage from Hits with this Weapon Contributes to Freeze Buildup",
+      "Culling Strike against Frozen Enemies"
+    ],
+    "tags": [],
+    "raw_text": "Frostbreath\nSlim Mace\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}Adds (4-6) to (8-12) Physical Damage\n{variant:2}Adds (8-12) to (16-20) Physical Damage\n{variant:1}Adds (4-6) to (8-12) Cold Damage\n{variant:2}Adds (8-12) to (16-20) Cold Damage\n{variant:2}+5% to Critical Hit Chance\nAll Damage from Hits with this Weapon Contributes to Freeze Buildup\nCulling Strike against Frozen Enemies",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Marohi Erqi",
+    "base_type": "Totemic Greatclub",
+    "slot": "mace",
+    "league": "Rise of the Abyssal",
+    "source": "",
+    "requires_level": 60,
+    "variants": [],
+    "implicits": [
+      "Crushes Enemies on Hit"
+    ],
+    "explicits": [
+      "+150 Strength Requirement",
+      "(600-700)% increased Physical Damage",
+      "-(300-200) to Accuracy Rating",
+      "35% reduced Attack Speed",
+      "Causes (40-60)% increased Stun Buildup",
+      "Heavy Stuns Enemies that are on Full Life"
+    ],
+    "tags": [],
+    "raw_text": "Marohi Erqi\nTotemic Greatclub\nLeague: Rise of the Abyssal\nRequires Level 60\nImplicits: 1\nCrushes Enemies on Hit\n+150 Strength Requirement\n(600-700)% increased Physical Damage\n-(300-200) to Accuracy Rating\n35% reduced Attack Speed\nCauses (40-60)% increased Stun Buildup\nHeavy Stuns Enemies that are on Full Life",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Mj\u00f6lner",
+    "base_type": "Torment Club",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.2.1",
+      "Current"
+    ],
+    "implicits": [
+      "Grants Skill: Level (1-20) Thundergod's Wrath"
+    ],
+    "explicits": [
+      "+200 Intelligence Requirement",
+      "+100 Strength Requirement",
+      "{variant:1}(150-200)% increased Physical Damage",
+      "{variant:2}(250-350)% increased Physical Damage",
+      "(10-20)% increased Attack Speed",
+      "{variant:1}+1 to Level of all Lightning Skills",
+      "{variant:2}+(2-4) to Level of all Lightning Skills"
+    ],
+    "tags": [],
+    "raw_text": "Mj\u00f6lner\nTorment Club\nLeague: Dawn of the Hunt\nVariant: Pre 0.2.1\nVariant: Current\nImplicits: 1\nGrants Skill: Level (1-20) Thundergod's Wrath\n+200 Intelligence Requirement\n+100 Strength Requirement\n{variant:1}(150-200)% increased Physical Damage\n{variant:2}(250-350)% increased Physical Damage\n(10-20)% increased Attack Speed\n{variant:1}+1 to Level of all Lightning Skills\n{variant:2}+(2-4) to Level of all Lightning Skills",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Nebuloch",
+    "base_type": "Brigand Mace",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Adds (39-48) to (69-79) Physical Damage",
+      "+(20-30)% to Critical Damage Bonus",
+      "Adds (25-36) to (44-55) Chaos damage",
+      "Attacks consume an Endurance Charge to Critically Hit",
+      "Take 100 Chaos damage per second per Endurance Charge"
+    ],
+    "tags": [],
+    "raw_text": "Nebuloch\nBrigand Mace\nLeague: Dawn of the Hunt\nAdds (39-48) to (69-79) Physical Damage\n+(20-30)% to Critical Damage Bonus\nAdds (25-36) to (44-55) Chaos damage\nAttacks consume an Endurance Charge to Critically Hit\nTake 100 Chaos damage per second per Endurance Charge",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Olrovasara",
+    "base_type": "Torment Club",
+    "slot": "mace",
+    "league": "",
+    "source": "Drops from unique{Olroth, Origin of the Fall}",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.2.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}Adds 1 to (60-80) Lightning Damage",
+      "{variant:2}Adds 1 to (60-80) Lightning Damage",
+      "+(300-400) to Accuracy Rating",
+      "(5-30)% increased Attack Speed",
+      "On Hitting an enemy, gains maximum added Lightning damage equal to",
+      "the enemy's Power for 20 seconds, up to a total of 500"
+    ],
+    "tags": [],
+    "raw_text": "Olrovasara\nTorment Club\nSource: Drops from unique{Olroth, Origin of the Fall}\nVariant: Pre 0.2.0\nVariant: Current\n{variant:1}Adds 1 to (60-80) Lightning Damage\n{variant:2}Adds 1 to (60-80) Lightning Damage\n+(300-400) to Accuracy Rating\n(5-30)% increased Attack Speed\nOn Hitting an enemy, gains maximum added Lightning damage equal to\nthe enemy's Power for 20 seconds, up to a total of 500",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Sadist's Mercy",
+    "base_type": "Flanged Mace",
+    "slot": "mace",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Harbinger of Madness"
+    ],
+    "explicits": [
+      "(240-300)% increased Physical Damage",
+      "+(5-8)% to Critical Hit Chance",
+      "(14-22)% increased Attack Speed",
+      "Hits with this Weapon inflict (2-5) Gruelling Madness",
+      "Enemies in your Presence have additional Power equal to their Gruelling Madness"
+    ],
+    "tags": [],
+    "raw_text": "Sadist's Mercy\nFlanged Mace\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Harbinger of Madness\n(240-300)% increased Physical Damage\n+(5-8)% to Critical Hit Chance\n(14-22)% increased Attack Speed\nHits with this Weapon inflict (2-5) Gruelling Madness\nEnemies in your Presence have additional Power equal to their Gruelling Madness",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Sculpted Suffering",
+    "base_type": "Warpick",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.3.0",
+      "Current"
+    ],
+    "implicits": [
+      "{variant:2}+(5-10)% to Critical Damage Bonus",
+      "{variant:1}+(10-15)% to Critical Damage Bonus"
+    ],
+    "explicits": [
+      "Adds (21-26) to (25-31) Physical Damage",
+      "(10-15)% increased Attack Speed",
+      "Breaks Armour equal to 40% of damage from Hits with this weapon",
+      "Fully Armour Broken enemies you kill with Hits Shatter"
+    ],
+    "tags": [],
+    "raw_text": "Sculpted Suffering\nWarpick\nVariant: Pre 0.3.0\nVariant: Current\nLeague: Dawn of the Hunt\nImplicits: 2\n{variant:2}+(5-10)% to Critical Damage Bonus\n{variant:1}+(10-15)% to Critical Damage Bonus\nAdds (21-26) to (25-31) Physical Damage\n(10-15)% increased Attack Speed\nBreaks Armour equal to 40% of damage from Hits with this weapon\nFully Armour Broken enemies you kill with Hits Shatter",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Seeing Stars",
+    "base_type": "{variant:1,2}Plated Mace",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:3}Marching Mace",
+      "{variant:1}Adds (9-12) to (18-22) Cold Damage",
+      "{variant:2}Adds (12-16) to (22-25) Cold Damage",
+      "{variant:3}Adds (24-31) to (36-46) Cold Damage",
+      "{variant:1}Adds 1 to (30-35) Lightning Damage",
+      "{variant:2}Adds 1 to (40-45) Lightning Damage",
+      "{variant:3}Adds (1-5) to (66-90) Lightning Damage",
+      "(10-20)% increased Attack Speed",
+      "Energy Generation is doubled"
+    ],
+    "tags": [],
+    "raw_text": "Seeing Stars\n{variant:1,2}Plated Mace\n{variant:3}Marching Mace\nVariant: Pre 0.1.1\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}Adds (9-12) to (18-22) Cold Damage\n{variant:2}Adds (12-16) to (22-25) Cold Damage\n{variant:3}Adds (24-31) to (36-46) Cold Damage\n{variant:1}Adds 1 to (30-35) Lightning Damage\n{variant:2}Adds 1 to (40-45) Lightning Damage\n{variant:3}Adds (1-5) to (66-90) Lightning Damage\n(10-20)% increased Attack Speed\nEnergy Generation is doubled",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Trenchtimbre",
+    "base_type": "Spiked Club",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.2.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}Adds (10-12) to (18-35) Physical Damage",
+      "{variant:2,3}Adds (13-15) to (22-25) Physical Damage",
+      "(20-30)% increased Attack Speed",
+      "{variant:2}+(1-3) to Level of all Minion Skills",
+      "{variant:3}+(1-2) to Level of all Minion Skills",
+      "Increases and Reductions to Minion Attack Speed also affect you"
+    ],
+    "tags": [],
+    "raw_text": "Trenchtimbre\nSpiked Club\nVariant: Pre 0.1.1\nVariant: Pre 0.2.0\nVariant: Current\n{variant:1}Adds (10-12) to (18-35) Physical Damage\n{variant:2,3}Adds (13-15) to (22-25) Physical Damage\n(20-30)% increased Attack Speed\n{variant:2}+(1-3) to Level of all Minion Skills\n{variant:3}+(1-2) to Level of all Minion Skills\nIncreases and Reductions to Minion Attack Speed also affect you",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Wylund's Stake",
+    "base_type": "Smithing Hammer",
+    "slot": "mace",
+    "league": "",
+    "source": "No longer obtainable",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}Adds (2-3) to (4-5) Physical Damage",
+      "{variant:2}Adds (4-6) to (8-10) Physical Damage",
+      "{variant:1}Adds (2-3) to (4-5) Fire Damage",
+      "{variant:2}Adds (4-6) to (8-10) Fire Damage",
+      "{variant:2}+(10-20) to Strength",
+      "{variant:2}+(20-30)% to Fire Resistance",
+      "Hits Break (30-50) Armour",
+      "Inflicts Elemental Exposure when this Weapon Fully Breaks Armour"
+    ],
+    "tags": [],
+    "raw_text": "Wylund's Stake\nSmithing Hammer\nSource: No longer obtainable\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}Adds (2-3) to (4-5) Physical Damage\n{variant:2}Adds (4-6) to (8-10) Physical Damage\n{variant:1}Adds (2-3) to (4-5) Fire Damage\n{variant:2}Adds (4-6) to (8-10) Fire Damage\n{variant:2}+(10-20) to Strength\n{variant:2}+(20-30)% to Fire Resistance\nHits Break (30-50) Armour\nInflicts Elemental Exposure when this Weapon Fully Breaks Armour",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Brain Rattler",
+    "base_type": "Studded Greatclub",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}Adds (10-12) to (18-22) Physical Damage",
+      "{variant:1}Adds 1 to (36-42) Lightning Damage",
+      "{variant:2}Adds 1 to (110-115) Lightning Damage",
+      "(10-15)% increased Attack Speed",
+      "All damage with this Weapon causes Electrocution buildup"
+    ],
+    "tags": [],
+    "raw_text": "Brain Rattler\nStudded Greatclub\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}Adds (10-12) to (18-22) Physical Damage\n{variant:1}Adds 1 to (36-42) Lightning Damage\n{variant:2}Adds 1 to (110-115) Lightning Damage\n(10-15)% increased Attack Speed\nAll damage with this Weapon causes Electrocution buildup",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Chober Chaber",
+    "base_type": "Leaden Greathammer",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Pre 0.5.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "+100 Intelligence Requirement",
+      "{variant:1}(80-120)% increased Physical Damage",
+      "{variant:2,3}Adds (58-65) to (102-110) Physical Damage",
+      "+(80-100) to maximum Mana",
+      "{variant:2,3}+50 to Spirit",
+      "{variant:1}+5% to Critical Hit Chance",
+      "{variant:3}+(2-3) to Level of all Minion Skills",
+      "Increases and Reductions to Minion Damage also affect you"
+    ],
+    "tags": [],
+    "raw_text": "Chober Chaber\nLeaden Greathammer\nVariant: Pre 0.1.1\nVariant: Pre 0.5.0\nVariant: Current\n+100 Intelligence Requirement\n{variant:1}(80-120)% increased Physical Damage\n{variant:2,3}Adds (58-65) to (102-110) Physical Damage\n+(80-100) to maximum Mana\n{variant:2,3}+50 to Spirit\n{variant:1}+5% to Critical Hit Chance\n{variant:3}+(2-3) to Level of all Minion Skills\nIncreases and Reductions to Minion Damage also affect you",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Empty Roar",
+    "base_type": "Cultist Greathammer",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Strikes deal Splash Damage"
+    ],
+    "explicits": [
+      "Adds (25-35) to (40-50) Physical Damage",
+      "Leeches 10% of Physical Damage as Life",
+      "(10-20)% chance to cause Bleeding on Hit",
+      "All Attacks count as Empowered Attacks",
+      "Cannot use Warcries"
+    ],
+    "tags": [],
+    "raw_text": "The Empty Roar\nCultist Greathammer\nLeague: Dawn of the Hunt\nImplicits: 1\nStrikes deal Splash Damage\nAdds (25-35) to (40-50) Physical Damage\nLeeches 10% of Physical Damage as Life\n(10-20)% chance to cause Bleeding on Hit\nAll Attacks count as Empowered Attacks\nCannot use Warcries",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "The Hammer of Faith",
+    "base_type": "Giant Maul",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.2.1",
+      "Pre 0.4.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(200-250)% increased Physical Damage",
+      "{variant:2}(250-300)% increased Physical Damage",
+      "{variant:3}(300-350)% increased Physical Damage",
+      "10% reduced Attack Speed",
+      "+10% to all Elemental Resistances",
+      "50% increased Mana Regeneration Rate",
+      "{variant:1,2,3}Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds"
+    ],
+    "tags": [],
+    "raw_text": "The Hammer of Faith\nGiant Maul\nLeague: Dawn of the Hunt\nVariant: Pre 0.2.1\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}(200-250)% increased Physical Damage\n{variant:2}(250-300)% increased Physical Damage\n{variant:3}(300-350)% increased Physical Damage\n10% reduced Attack Speed\n+10% to all Elemental Resistances\n50% increased Mana Regeneration Rate\n{variant:1,2,3}Every 10 seconds, gain a random non-damaging Shrine buff for 20 seconds",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Hoghunt",
+    "base_type": "Felled Greatclub",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "{variant:1}(100-150)% increased Physical Damage",
+      "{variant:2}Adds (16-20) to (23-27) Physical Damage",
+      "+15% to Critical Hit Chance",
+      "10% reduced Attack Speed",
+      "+10 to Strength",
+      "Maim on Critical Hit"
+    ],
+    "tags": [],
+    "raw_text": "Hoghunt\nFelled Greatclub\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(100-150)% increased Physical Damage\n{variant:2}Adds (16-20) to (23-27) Physical Damage\n+15% to Critical Hit Chance\n10% reduced Attack Speed\n+10 to Strength\nMaim on Critical Hit",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Hrimnor's Hymn",
+    "base_type": "Oak Greathammer",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [
+      "Causes (20-40)% increased Stun Buildup"
+    ],
+    "explicits": [
+      "{variant:1}(60-80)% increased Physical Damage",
+      "{variant:2}(80-120)% increased Physical Damage",
+      "+(10-15) to Strength",
+      "Gain (10-20) Life per enemy killed",
+      "Slam Skills you use yourself cause an additional Aftershock"
+    ],
+    "tags": [],
+    "raw_text": "Hrimnor's Hymn\nOak Greathammer\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 1\nCauses (20-40)% increased Stun Buildup\n{variant:1}(60-80)% increased Physical Damage\n{variant:2}(80-120)% increased Physical Damage\n+(10-15) to Strength\nGain (10-20) Life per enemy killed\nSlam Skills you use yourself cause an additional Aftershock",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Quecholli",
+    "base_type": "Crumbling Maul",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Causes Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage"
+    ],
+    "explicits": [
+      "(100-150)% increased Physical Damage",
+      "+(10-15) to all Attributes",
+      "Gain 30 Life per enemy killed",
+      "Hits with this Weapon have no Critical Damage Bonus",
+      "This Weapon's Critical Hit Chance is 100%"
+    ],
+    "tags": [],
+    "raw_text": "Quecholli\nCrumbling Maul\nImplicits: 1\nCauses Enemies to Explode on Critical kill, for 10% of their Life as Physical Damage\n(100-150)% increased Physical Damage\n+(10-15) to all Attributes\nGain 30 Life per enemy killed\nHits with this Weapon have no Critical Damage Bonus\nThis Weapon's Critical Hit Chance is 100%",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Serle's Grit",
+    "base_type": "Kalguuran Forgehammer",
+    "slot": "mace",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Sockets: S S S",
+      "Grants Skill: Level (1-20) Runic Tempering"
+    ],
+    "explicits": [
+      "Has 3 Sockets",
+      "Maximum Quality is 40%",
+      "Adds (23-30) to (35-55) Physical Damage",
+      "+(20-30) to Strength",
+      "Skills which Empower an Attack have (10-20)% chance to not count that Attack",
+      "(40-50) to (80-100) added Physical Thorns damage per Runic Plate"
+    ],
+    "tags": [],
+    "raw_text": "Serle's Grit\nKalguuran Forgehammer\nLeague: Runes of Aldur\nSockets: S S S\nImplicits: 2\nGrants Skill: Level (1-20) Runic Tempering\nHas 3 Sockets\nMaximum Quality is 40%\nAdds (23-30) to (35-55) Physical Damage\n+(20-30) to Strength\nSkills which Empower an Attack have (10-20)% chance to not count that Attack\n(40-50) to (80-100) added Physical Thorns damage per Runic Plate",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Tidebreaker",
+    "base_type": "Pointed Maul",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "(120-150)% increased Physical Damage",
+      "+(2-3) to Level of all Melee Skills",
+      "+(20-30) to Intelligence",
+      "Causes (150-200)% increased Stun Buildup",
+      "All Damage from Hits with this Weapon Contributes to Chill Magnitude"
+    ],
+    "tags": [],
+    "raw_text": "Tidebreaker\nPointed Maul\nLeague: Dawn of the Hunt\n(120-150)% increased Physical Damage\n+(2-3) to Level of all Melee Skills\n+(20-30) to Intelligence\nCauses (150-200)% increased Stun Buildup\nAll Damage from Hits with this Weapon Contributes to Chill Magnitude",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Twisted Empyrean",
+    "base_type": "Aberrant Sledge",
+    "slot": "mace",
+    "league": "Runes of Aldur",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [
+      "Grants Skill: Level (1-20) Starborn Onslaught"
+    ],
+    "explicits": [
+      "(80-100)% increased Physical Damage",
+      "Adds (150-200) to (350-400) Cold Damage",
+      "+(300-400) to maximum Mana",
+      "+(4-6)% to Critical Hit Chance",
+      "(10-20)% of Damage is taken from Mana before Life",
+      "Attacks with this Weapon have Added Cold Damage equal to (6-8)% to (10-12)% of maximum Mana",
+      "Convert 100% of Fire Damage with Mace Skills to Cold Damage"
+    ],
+    "tags": [],
+    "raw_text": "Twisted Empyrean\nAberrant Sledge\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Starborn Onslaught\n(80-100)% increased Physical Damage\nAdds (150-200) to (350-400) Cold Damage\n+(300-400) to maximum Mana\n+(4-6)% to Critical Hit Chance\n(10-20)% of Damage is taken from Mana before Life\nAttacks with this Weapon have Added Cold Damage equal to (6-8)% to (10-12)% of maximum Mana\nConvert 100% of Fire Damage with Mace Skills to Cold Damage",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Trephina",
+    "base_type": "Forge Maul",
+    "slot": "mace",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 0.1.1",
+      "Current"
+    ],
+    "implicits": [
+      "Crushes Enemies on Hit"
+    ],
+    "explicits": [
+      "{variant:1}Adds (7-10) to (12-18) Physical Damage",
+      "{variant:2}Adds (12-15) to (22-25) Physical Damage",
+      "(10-15)% increased Attack Speed",
+      "Causes (30-50)% increased Stun Buildup",
+      "Always deals Critical Hits against Heavy Stunned Enemies"
+    ],
+    "tags": [],
+    "raw_text": "Trephina\nForge Maul\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 1\nCrushes Enemies on Hit\n{variant:1}Adds (7-10) to (12-18) Physical Damage\n{variant:2}Adds (12-15) to (22-25) Physical Damage\n(10-15)% increased Attack Speed\nCauses (30-50)% increased Stun Buildup\nAlways deals Critical Hits against Heavy Stunned Enemies",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  },
+  {
+    "name": "Shyaba",
+    "base_type": "Temple Maul",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "source": "",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "+50 Dexterity Requirement",
+      "-15 Strength Requirement",
+      "(80-120)% increased Physical Damage",
+      "50% increased Attack Speed",
+      "(15-25)% increased Light Radius",
+      "Always Hits"
+    ],
+    "tags": [],
+    "raw_text": "Shyaba\nTemple Maul\nLeague: Dawn of the Hunt\n+50 Dexterity Requirement\n-15 Strength Requirement\n(80-120)% increased Physical Damage\n50% increased Attack Speed\n(15-25)% increased Light Radius\nAlways Hits",
+    "item_class": "Mace",
+    "inventory_width": 2,
+    "inventory_height": 4
+  }
+]

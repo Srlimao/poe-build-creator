@@ -1,0 +1,397 @@
+[
+  {
+    "name": "Ashbark Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture4",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 32,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "25% chance to Ignite with Melee Weapons\n(60-90)% increased Damage with Ignite from Melee Weapons",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack",
+        "ailment"
+      ],
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 7,
+      "manaBurn": 0.6
+    },
+    "shield": null
+  },
+  {
+    "name": "Blood Sap Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture8",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 45
+    },
+    "implicits": "20% chance to cause Bleeding with Melee Weapons\n(60-90)% increased Damage with Bleeding from Melee Weapons",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "bleed",
+        "damage",
+        "physical",
+        "attack",
+        "ailment"
+      ],
+      [
+        "physical_damage",
+        "bleed",
+        "damage",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 6,
+      "manaBurn": 0.7
+    },
+    "shield": null
+  },
+  {
+    "name": "Borealwood Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture5",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 32,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "25% chance to Freeze with Melee Weapons\n(25-35)% increased Effect of Chill from Melee Weapons",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack",
+        "ailment"
+      ],
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 7,
+      "manaBurn": 0.6
+    },
+    "shield": null
+  },
+  {
+    "name": "Fulgurite Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture6",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 32,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "25% chance to Shock with Melee Weapons\n(25-35)% increased Effect of Shock from Melee Weapons",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack",
+        "ailment"
+      ],
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 7,
+      "manaBurn": 0.6
+    },
+    "shield": null
+  },
+  {
+    "name": "Ironwood Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture3",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 18,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 18
+    },
+    "implicits": "40% reduced Enemy Stun Threshold with Melee Weapons\n(15-25)% increased Stun Duration with Melee Weapons",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ],
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 10,
+      "manaBurn": 0.9
+    },
+    "shield": null
+  },
+  {
+    "name": "Oakbranch Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture9",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 60,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 60
+    },
+    "implicits": "Gain 3 Rage on Melee Weapon Hit",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 8,
+      "manaBurn": 0.5
+    },
+    "shield": null
+  },
+  {
+    "name": "Poisonberry Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture7",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 45
+    },
+    "implicits": "20% chance to Poison with Melee Weapons\n(60-90)% increased Damage with Poison from Melee Weapons",
+    "implicit_mod_types": [
+      [
+        "chaos_damage",
+        "poison",
+        "damage",
+        "chaos",
+        "attack",
+        "ailment"
+      ],
+      [
+        "chaos_damage",
+        "poison",
+        "damage",
+        "chaos",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 6,
+      "manaBurn": 0.7
+    },
+    "shield": null
+  },
+  {
+    "name": "Prismatic Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture1",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 18,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 18
+    },
+    "implicits": "(70-100)% increased Elemental Damage with Melee Weapons",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 8,
+      "manaBurn": 0.7
+    },
+    "shield": null
+  },
+  {
+    "name": "Rosethorn Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture2",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 18,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 18
+    },
+    "implicits": "(100-150)% increased Critical Strike Chance with Melee Weapons",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "critical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 8,
+      "manaBurn": 0.7
+    },
+    "shield": null
+  },
+  {
+    "name": "Sporebloom Tincture",
+    "base_id": "Metadata/Items/Tinctures/Tincture10",
+    "slot": "tincture",
+    "type": "Tincture",
+    "sub_type": "",
+    "item_class": "Tincture",
+    "drop_level": 52,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "tincture"
+    ],
+    "influence_tags": {},
+    "requirements": {
+      "level": 52
+    },
+    "implicits": "25% chance to Blind Enemies on Hit with Melee Weapons\n(25-35)% increased Effect of Blind from Melee Weapons",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ],
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": {
+      "cooldown": 8,
+      "manaBurn": 0.9
+    },
+    "shield": null
+  }
+]

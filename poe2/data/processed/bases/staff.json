@@ -1,0 +1,2015 @@
+[
+  {
+    "name": "Wrapped Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff1",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 7,
+      "PhysicalMax": 12
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Smooth Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 49,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 49,
+      "dex": 68,
+      "int": 28
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 0,
+      "AttackRateBase": 1.5,
+      "Range": 14,
+      "PhysicalMin": 59,
+      "PhysicalMax": 79
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dreaming Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff10Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 0,
+      "AttackRateBase": 1.5,
+      "Range": 14,
+      "PhysicalMin": 99,
+      "PhysicalMax": 133
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Anima Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 72,
+      "int": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 47,
+      "PhysicalMax": 79
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Graceful Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff12",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 58,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 56,
+      "dex": 77,
+      "int": 31
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 47,
+      "PhysicalMax": 87
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Wyrm Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 61,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 89,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 57,
+      "PhysicalMax": 94
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Long Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 4,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "dex": 9
+    },
+    "implicits": "16% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 9,
+      "PhysicalMax": 18
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Reaching Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Cruel",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 63,
+      "int": 26
+    },
+    "implicits": "16% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 35,
+      "PhysicalMax": 72
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Striking Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff2Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 77,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "16% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 53,
+      "PhysicalMax": 111
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gothic Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 11,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 11,
+      "dex": 18,
+      "int": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 12,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 16,
+      "PhysicalMax": 26
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Barbarous Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Cruel",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 48,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 48,
+      "dex": 67,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 12,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 42,
+      "PhysicalMax": 71
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sinister Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff3Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 67,
+      "dex": 104,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 12,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 55,
+      "PhysicalMax": 91
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Crackling Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 16,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 25,
+      "int": 12
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "LightningMin": 1,
+      "LightningMax": 35,
+      "PhysicalMin": 5,
+      "PhysicalMax": 22
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Arcing Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Cruel",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 51,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 51,
+      "dex": 71,
+      "int": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "LightningMin": 1,
+      "LightningMax": 75,
+      "PhysicalMin": 14,
+      "PhysicalMax": 55
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bolting Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff4Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "LightningMin": 1,
+      "LightningMax": 100,
+      "PhysicalMin": 24,
+      "PhysicalMax": 97
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Crescent Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 20,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 20,
+      "dex": 30,
+      "int": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.5,
+      "Range": 14,
+      "PhysicalMin": 19,
+      "PhysicalMax": 39
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Waxing Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Cruel",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 75,
+      "int": 30
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.5,
+      "Range": 14,
+      "PhysicalMin": 39,
+      "PhysicalMax": 82
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lunar Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff5Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 72,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 72,
+      "dex": 115,
+      "int": 46
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.5,
+      "Range": 14,
+      "PhysicalMin": 50,
+      "PhysicalMax": 103
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Steelpoint Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff6",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 28,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 28,
+      "dex": 41,
+      "int": 18
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 28,
+      "PhysicalMax": 51
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Slicing Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 33,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 47,
+      "int": 20
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 29,
+      "PhysicalMax": 60
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bladed Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Cruel",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 59,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 81,
+      "int": 33
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 45,
+      "PhysicalMax": 94
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Razor Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff7Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 77,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 65,
+      "PhysicalMax": 108
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Barrier Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 37,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 37,
+      "dex": 52,
+      "int": 22
+    },
+    "implicits": "+(12-18)% to Block chance",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 35,
+      "PhysicalMax": 58
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Guardian Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Cruel",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 62,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 62,
+      "dex": 85,
+      "int": 34
+    },
+    "implicits": "+(12-18)% to Block chance",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 52,
+      "PhysicalMax": 86
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Aegis Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff8Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 79,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 79,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "+(12-18)% to Block chance",
+    "implicit_mod_types": [
+      [
+        "block"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 58,
+      "PhysicalMax": 97
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hefty Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 63,
+      "int": 26
+    },
+    "implicits": "(20-50)% chance to Daze on Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.3,
+      "Range": 14,
+      "PhysicalMin": 39,
+      "PhysicalMax": 81
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Skullcrusher Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff9Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 75,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "(20-50)% chance to Daze on Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.3,
+      "Range": 14,
+      "PhysicalMin": 59,
+      "PhysicalMax": 122
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Warding Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "+(30-50) to maximum Runic Ward",
+    "implicit_mod_types": [
+      [
+        "runic_ward"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 51,
+      "PhysicalMax": 85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Warding Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1VerisiumUnique1",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "+(30-50) to maximum Runic Ward",
+    "implicit_mod_types": [
+      [
+        "runic_ward"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.6,
+      "Range": 14,
+      "PhysicalMin": 51,
+      "PhysicalMax": 85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Warding Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1VerisiumUnique2",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "+(30-50) to maximum Runic Ward",
+    "implicit_mod_types": [
+      [
+        "runic_ward"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 51,
+      "PhysicalMax": 85
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Warding Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffUnique1VerisiumUnique3",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 127,
+      "int": 50
+    },
+    "implicits": "+(30-50) to maximum Runic Ward",
+    "implicit_mod_types": [
+      [
+        "runic_ward"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 85,
+      "PhysicalMax": 141
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Wrapped Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium1",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54,
+      "int": 23
+    },
+    "implicits": "50% increased Magnitude of Bleeding you inflict",
+    "implicit_mod_types": [
+      [
+        "bleed",
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 93,
+      "PhysicalMax": 155
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Long Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2a",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54,
+      "int": 23
+    },
+    "implicits": "16% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 21,
+      "PhysicalMax": 43
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Long Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium2b",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 76,
+      "int": 31
+    },
+    "implicits": "16% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "ColdMin": 43,
+      "ColdMax": 89
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gothic Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3a",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 54,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 12,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "FireMin": 80,
+      "FireMax": 134
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Gothic Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium3b",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 76,
+      "int": 31
+    },
+    "implicits": "Ignites you inflict deal Damage (30-40)% faster",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "ailment"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 12,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "FireMin": 118,
+      "FireMax": 196
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Crescent Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium5",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 56,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.5,
+      "Range": 14,
+      "ColdMin": 39,
+      "ColdMax": 81,
+      "LightningMin": 39,
+      "LightningMax": 81
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Steelpoint Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaffVerisium6",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "runeforged",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "dex": 56,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 90,
+      "PhysicalMax": 167
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ashen Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff1",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "fire_implicit_skill",
+      "no_chaos_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Level (1-20) Firebolt",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Roaring Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff10",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 49,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 49,
+      "int": 87
+    },
+    "implicits": "Grants Skill: Level (1-20) Unleash",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Paralysing Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff11",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "lightning_implicit_skill",
+      "no_chaos_spell_mods",
+      "no_cold_spell_mods",
+      "no_fire_spell_mods",
+      "no_physical_spell_mods",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 92
+    },
+    "implicits": "Grants Skill: Level (1-20) Enervating Nova",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sanctified Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff12",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 58,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 56,
+      "int": 99
+    },
+    "implicits": "Grants Skill: Level (1-20) Consecrate",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dark Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff13",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 61,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 114
+    },
+    "implicits": "Grants Skill: Level (1-20) Dark Pact",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ravenous Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff14",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 114
+    },
+    "implicits": "Grants Skill: Level (1-20) Feast of Flesh",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gelid Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff2",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 2,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "cold_implicit_skill",
+      "default",
+      "no_chaos_spell_mods",
+      "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Level (1-20) Freezing Shards",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Voltaic Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff3",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 2,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "lightning_implicit_skill",
+      "no_chaos_spell_mods",
+      "no_cold_spell_mods",
+      "no_fire_spell_mods",
+      "no_physical_spell_mods",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {},
+    "implicits": "Grants Skill: Level (1-20) Lightning Bolt",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spriggan Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff4",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 11,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 11,
+      "int": 23
+    },
+    "implicits": "Grants Skill: Level (1-20) Firebolt",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pyrophyte Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff5",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 16,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "fire_implicit_skill",
+      "no_chaos_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 16,
+      "int": 31
+    },
+    "implicits": "Grants Skill: Level (1-20) Solar Orb",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Chiming Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff6",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 25,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 25,
+      "int": 46
+    },
+    "implicits": "Grants Skill: Level (1-20) Sigil of Power",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rending Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff7",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 33,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "chaos_implicit_skill",
+      "default",
+      "no_cold_spell_mods",
+      "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 60
+    },
+    "implicits": "Grants Skill: Level (1-20) Soulrend",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Reaping Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff8",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "no_chaos_spell_mods",
+      "no_cold_spell_mods",
+      "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "physical_implicit_skill",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 68
+    },
+    "implicits": "Grants Skill: Level (1-20) Reap",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Icicle Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff9",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "cold_implicit_skill",
+      "default",
+      "no_chaos_spell_mods",
+      "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 80
+    },
+    "implicits": "Grants Skill: Level (1-20) Firebolt",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Permafrost Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique1",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 75,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 114
+    },
+    "implicits": "Grants Skill: Level (1-20) Heart of Ice",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Reflecting Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique3",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 70,
+      "int": 114
+    },
+    "implicits": "Grants Skill: Level (1-20) Mirror of Refraction",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Perching Staff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique4",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 114
+    },
+    "implicits": "Grants Skill: Level (1-20) Spiraling Conspiracy",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

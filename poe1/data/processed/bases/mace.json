@@ -1,0 +1,3925 @@
+[
+  {
+    "name": "Abyssal Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre15",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 53,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 53,
+      "int": 99,
+      "str": 83
+    },
+    "implicits": "30% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 45,
+      "PhysicalMax": 67,
+      "CritChanceBase": 7.3,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Alternating Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/SceptreE3",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 131,
+      "str": 95
+    },
+    "implicits": "Secrets of Suffering",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 41,
+      "PhysicalMax": 61,
+      "CritChanceBase": 7.6,
+      "AttackRateBase": 1.45,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ancestral Club",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace16",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 56,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 56,
+      "str": 179
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 48,
+      "PhysicalMax": 80,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Auric Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace21",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 66,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 66,
+      "str": 212
+    },
+    "implicits": "15% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 65,
+      "PhysicalMax": 82,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Barbed Club",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace10",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 38,
+      "str": 125
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 33,
+      "PhysicalMax": 42,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Battle Hammer",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace12",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 44,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 44,
+      "str": 143
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 25,
+      "PhysicalMax": 59,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Behemoth Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMaceM3",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "str": 220
+    },
+    "implicits": "6% increased Attack Speed",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "speed"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 49,
+      "PhysicalMax": 74,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bladed Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace6",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 24,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 24,
+      "str": 83
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 19,
+      "PhysicalMax": 32,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Blood Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre13",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 47,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 47,
+      "int": 81,
+      "str": 81
+    },
+    "implicits": "24% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 30,
+      "PhysicalMax": 55,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Blunt Force Condenser",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMaceE1",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 30,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "experimental_base",
+      "mace",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "str": 101
+    },
+    "implicits": "Warcries Exert 1 additional Attack",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 39,
+      "PhysicalMax": 64,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Boom Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMaceE3",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "experimental_base",
+      "mace",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "str": 218
+    },
+    "implicits": "Trigger Level 20 Fiery Impact on Melee Hit with this Weapon",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 39,
+      "PhysicalMax": 81,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Brass Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace6",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 27,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 27,
+      "str": 92
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 40,
+      "PhysicalMax": 60,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bronze Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre3",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 10,
+      "int": 22,
+      "str": 22
+    },
+    "implicits": "12% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 15,
+      "PhysicalMax": 29,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.1,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Carnal Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre21",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 66,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 66,
+      "int": 113,
+      "str": 113
+    },
+    "implicits": "32% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 41,
+      "PhysicalMax": 95,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.2,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ceremonial Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace7",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 28,
+      "str": 95
+    },
+    "implicits": "15% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 32,
+      "PhysicalMax": 40,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Colossus Mallet",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace15",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 59,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "str": 188
+    },
+    "implicits": "30% increased Area Damage",
+    "implicit_mod_types": [
+      [
+        "damage"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 65,
+      "PhysicalMax": 135,
+      "CritChanceBase": 5.5,
+      "AttackRateBase": 1.3,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Coronal Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMaceM3",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 69,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "maraketh",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "str": 220
+    },
+    "implicits": "20% increased Area of Effect",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 91,
+      "PhysicalMax": 136,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crack Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMaceE2",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "experimental_base",
+      "mace",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "str": 161
+    },
+    "implicits": "Trigger Level 15 Fiery Impact on Melee Hit with this Weapon",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 31,
+      "PhysicalMax": 64,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crushing Force Magnifier",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMaceE2",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 50,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "experimental_base",
+      "mace",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "str": 161
+    },
+    "implicits": "Warcries Exert 1 additional Attack",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 62,
+      "PhysicalMax": 103,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crystal Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre11",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 41,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 41,
+      "int": 85,
+      "str": 59
+    },
+    "implicits": "30% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 35,
+      "PhysicalMax": 52,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Darkwood Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre2",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 5,
+      "int": 14,
+      "str": 14
+    },
+    "implicits": "12% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 11,
+      "PhysicalMax": 17,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.2,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Dragon Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMaceM2",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "str": 184
+    },
+    "implicits": "4% increased Attack Speed",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "speed"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 44,
+      "PhysicalMax": 66,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Dread Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace13",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 54,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 54,
+      "str": 173
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 77,
+      "PhysicalMax": 104,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Dream Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace8",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 32,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 32,
+      "str": 107
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 21,
+      "PhysicalMax": 43,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Driftwood Club",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace1",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "str": 14
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 6,
+      "PhysicalMax": 8,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.45,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Driftwood Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace1",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 3,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "str": 20
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 10,
+      "PhysicalMax": 16,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Driftwood Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre1",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "int": 8,
+      "str": 8
+    },
+    "implicits": "10% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 8,
+      "PhysicalMax": 11,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.2,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Flanged Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace13",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 47,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 47,
+      "str": 152
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 38,
+      "PhysicalMax": 63,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Flare Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMaceE1",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "experimental_base",
+      "mace",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "str": 101
+    },
+    "implicits": "Trigger Level 10 Fiery Impact on Melee Hit with this Weapon",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 20,
+      "PhysicalMax": 41,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fright Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace7",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 32,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 32,
+      "str": 107
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 46,
+      "PhysicalMax": 62,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gavel",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace18",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 60,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 60,
+      "str": 212
+    },
+    "implicits": "15% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 54,
+      "PhysicalMax": 101,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Great Mallet",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace9",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 40,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "str": 131
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 43,
+      "PhysicalMax": 88,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Grinning Fetish",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre9",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 35,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 35,
+      "int": 62,
+      "str": 62
+    },
+    "implicits": "18% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 24,
+      "PhysicalMax": 36,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.5,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Horned Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/SceptreM1",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "int": 66,
+      "str": 66
+    },
+    "implicits": "Damage Penetrates 4% Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 27,
+      "PhysicalMax": 50,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.3,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Impact Force Propagator",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMaceE3",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 70,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "experimental_base",
+      "mace",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "str": 220
+    },
+    "implicits": "Warcries Exert 2 additional Attacks",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 81,
+      "PhysicalMax": 135,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Imperial Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace18",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 65,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "top_tier_base_item_type",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 65,
+      "str": 212
+    },
+    "implicits": "10% increased Strength",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 102,
+      "PhysicalMax": 153,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.1,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre5",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 20,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "int": 38,
+      "str": 38
+    },
+    "implicits": "14% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 27,
+      "PhysicalMax": 40,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.1,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jagged Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace5",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 22,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 22,
+      "str": 77
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 27,
+      "PhysicalMax": 49,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Karui Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace14",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 57,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 57,
+      "str": 182
+    },
+    "implicits": "45% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 112,
+      "PhysicalMax": 168,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Karui Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre16",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 56,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 56,
+      "int": 96,
+      "str": 96
+    },
+    "implicits": "26% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 37,
+      "PhysicalMax": 55,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.5,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lead Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre12",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 44,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 44,
+      "int": 77,
+      "str": 77
+    },
+    "implicits": "22% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 38,
+      "PhysicalMax": 57,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Legion Hammer",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace19",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "str": 212
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 35,
+      "PhysicalMax": 81,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mallet",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace3",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 12,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 12,
+      "str": 47
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 16,
+      "PhysicalMax": 33,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Meatgrinder",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace17",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 63,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "top_tier_base_item_type",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 63,
+      "str": 212
+    },
+    "implicits": "5% chance to deal Double Damage",
+    "implicit_mod_types": [
+      [
+        "damage"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 74,
+      "PhysicalMax": 138,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Morning Star",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMaceM1",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 34,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "maraketh",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 34,
+      "str": 118
+    },
+    "implicits": "15% increased Area of Effect",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 45,
+      "PhysicalMax": 68,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Nightmare Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace22",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 68,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "str": 212
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 38,
+      "PhysicalMax": 80,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ochre Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre6",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 24,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 24,
+      "int": 44,
+      "str": 44
+    },
+    "implicits": "16% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 24,
+      "PhysicalMax": 45,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.15,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Opal Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre18",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 60,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 60,
+      "int": 131,
+      "str": 95
+    },
+    "implicits": "40% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 49,
+      "PhysicalMax": 73,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace14",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "str": 161
+    },
+    "implicits": "15% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 53,
+      "PhysicalMax": 67,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Oscillating Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/SceptreE1",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "int": 64,
+      "str": 44
+    },
+    "implicits": "Elemental Overload",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "critical"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 23,
+      "PhysicalMax": 34,
+      "CritChanceBase": 7.6,
+      "AttackRateBase": 1.45,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Pernach",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace20",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 64,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 64,
+      "str": 212
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 49,
+      "PhysicalMax": 82,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Petrified Club",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace9",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 35,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 35,
+      "str": 116
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 31,
+      "PhysicalMax": 51,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Phantom Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace15",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 53,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 53,
+      "str": 170
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 33,
+      "PhysicalMax": 69,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Piledriver",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace16",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 61,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "top_tier_base_item_type",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 61,
+      "str": 212
+    },
+    "implicits": "20% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 77,
+      "PhysicalMax": 115,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Plated Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace12",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 51,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 51,
+      "str": 164
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 72,
+      "PhysicalMax": 108,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Platinum Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre19",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "int": 113,
+      "str": 113
+    },
+    "implicits": "30% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 51,
+      "PhysicalMax": 76,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Quartz Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre4",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 15,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 15,
+      "int": 35,
+      "str": 25
+    },
+    "implicits": "20% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 21,
+      "PhysicalMax": 32,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.1,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ritual Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre7",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 28,
+      "int": 51,
+      "str": 51
+    },
+    "implicits": "16% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 21,
+      "PhysicalMax": 50,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.2,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rock Breaker",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace11",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 41,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 41,
+      "str": 134
+    },
+    "implicits": "15% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 37,
+      "PhysicalMax": 69,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Royal Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre14",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "int": 86,
+      "str": 86
+    },
+    "implicits": "24% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 34,
+      "PhysicalMax": 80,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.2,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sambar Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/SceptreM3",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 113,
+      "str": 121
+    },
+    "implicits": "Damage Penetrates 6% Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 42,
+      "PhysicalMax": 78,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.3,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sekhem",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre10",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 38,
+      "int": 67,
+      "str": 67
+    },
+    "implicits": "18% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 30,
+      "PhysicalMax": 55,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Shadow Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre8",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 32,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 32,
+      "int": 62,
+      "str": 52
+    },
+    "implicits": "22% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 29,
+      "PhysicalMax": 44,
+      "CritChanceBase": 7.3,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sledgehammer",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace4",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 17,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 17,
+      "str": 62
+    },
+    "implicits": "45% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 25,
+      "PhysicalMax": 38,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Solar Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMaceM2",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 56,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "maraketh",
+      "not_for_sale",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 56,
+      "str": 187
+    },
+    "implicits": "15% increased Area of Effect",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 75,
+      "PhysicalMax": 113,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spiked Club",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace3",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 10,
+      "str": 41
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 13,
+      "PhysicalMax": 16,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.45,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spiny Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace11",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 48,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 48,
+      "str": 155
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 55,
+      "PhysicalMax": 103,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Stabilising Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/SceptreE2",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "int": 102,
+      "str": 71
+    },
+    "implicits": "Elemental Equilibrium",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 35,
+      "PhysicalMax": 52,
+      "CritChanceBase": 7.6,
+      "AttackRateBase": 1.45,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Stag Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/SceptreM2",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "int": 98,
+      "str": 98
+    },
+    "implicits": "Damage Penetrates 4% Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 39,
+      "PhysicalMax": 72,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.3,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Steelhead",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace10",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 44,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 44,
+      "str": 143
+    },
+    "implicits": "45% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 54,
+      "PhysicalMax": 81,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Stone Hammer",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace4",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 15,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 15,
+      "str": 56
+    },
+    "implicits": "15% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 15,
+      "PhysicalMax": 27,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tenderizer",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace17",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "str": 185
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 49,
+      "PhysicalMax": 62,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Terror Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace19",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 67,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "top_tier_base_item_type",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 67,
+      "str": 212
+    },
+    "implicits": "25% chance to double Stun Duration",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 101,
+      "PhysicalMax": 137,
+      "CritChanceBase": 6,
+      "AttackRateBase": 1.15,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Totemic Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace8",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 36,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "str": 119
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 57,
+      "PhysicalMax": 85,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.1,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tribal Club",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace2",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 5,
+      "str": 26
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 8,
+      "PhysicalMax": 13,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tribal Maul",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandMaces/TwoHandMace2",
+    "slot": "mace",
+    "type": "Two Handed Mace",
+    "sub_type": "",
+    "item_class": "Two Hand Mace",
+    "drop_level": 8,
+    "socket_limit": 6,
+    "tags": [
+      "default",
+      "mace",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "2h_mace_tangle",
+      "adjudicator": "2h_mace_adjudicator",
+      "cleansing": "2h_mace_cleansing",
+      "basilisk": "2h_mace_basilisk",
+      "eyrie": "2h_mace_eyrie",
+      "shaper": "2h_mace_shaper",
+      "crusader": "2h_mace_crusader",
+      "elder": "2h_mace_elder"
+    },
+    "requirements": {
+      "level": 8,
+      "str": 35
+    },
+    "implicits": "30% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 17,
+      "PhysicalMax": 25,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 13
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tyrant's Sekhem",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre17",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "int": 99,
+      "str": 99
+    },
+    "implicits": "26% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 43,
+      "PhysicalMax": 80,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre20",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 64,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 64,
+      "int": 113,
+      "str": 113
+    },
+    "implicits": "32% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 37,
+      "PhysicalMax": 70,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.4,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Void Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/Sceptre22",
+    "slot": "mace",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 68,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sceptre",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "sceptre_tangle",
+      "adjudicator": "sceptre_adjudicator",
+      "cleansing": "sceptre_cleansing",
+      "basilisk": "sceptre_basilisk",
+      "eyrie": "sceptre_eyrie",
+      "shaper": "sceptre_shaper",
+      "crusader": "sceptre_crusader",
+      "elder": "sceptre_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "int": 122,
+      "str": 104
+    },
+    "implicits": "40% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 50,
+      "PhysicalMax": 76,
+      "CritChanceBase": 7.3,
+      "AttackRateBase": 1.25,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "War Hammer",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMace5",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 20,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "str": 71
+    },
+    "implicits": "10% reduced Enemy Stun Threshold",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 13,
+      "PhysicalMax": 31,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.45,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wyrm Mace",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandMaces/OneHandMaceM1",
+    "slot": "mace",
+    "type": "One Handed Mace",
+    "sub_type": "",
+    "item_class": "One Hand Mace",
+    "drop_level": 34,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "mace",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "mace_tangle",
+      "adjudicator": "mace_adjudicator",
+      "cleansing": "mace_cleansing",
+      "basilisk": "mace_basilisk",
+      "eyrie": "mace_eyrie",
+      "shaper": "mace_shaper",
+      "crusader": "mace_crusader",
+      "elder": "mace_elder"
+    },
+    "requirements": {
+      "level": 34,
+      "str": 118
+    },
+    "implicits": "4% increased Attack Speed",
+    "implicit_mod_types": [
+      [
+        "attack",
+        "speed"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 28,
+      "PhysicalMax": 42,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 11
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

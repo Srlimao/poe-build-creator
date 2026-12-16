@@ -1,0 +1,1054 @@
+[
+  {
+    "id": "3354",
+    "name": "Lone Messenger",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "You can only have one Herald\n50% more Effect of Herald Buffs on you\n100% more Damage with Hits from Herald Skills\n50% more Damage Over Time with Herald Skills\nMinions from Herald Skills deal 25% more Damage\nYour Aura Skills are Disabled"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": []
+  },
+  {
+    "id": "63425",
+    "name": "Zealot's Oath",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Life Regeneration is applied to Energy Shield instead"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "7444"
+    ]
+  },
+  {
+    "id": "57280",
+    "name": "Secrets of Suffering",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Cannot Ignite, Chill, Freeze or Shock\nCritical Strikes inflict Scorch, Brittle and Sapped"
+    ],
+    "reminder": [
+      "(Scorched Enemies have their Elemental Resistances lowered by up to 30%, based on the Fire Damage of the Hit, for 4 seconds)",
+      "(Hits have up to +6% Critical Strike Chance against Brittle Enemies, based on the Cold Damage of the Hit which inflicted Brittle, for 4 seconds)",
+      "(Sapped Enemies deal up to 20% less Damage, based on the Lightning Damage of the Hit, for 4 seconds)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": []
+  },
+  {
+    "id": "57279",
+    "name": "Blood Magic",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Removes all mana\n10% more maximum Life\nSkills Cost Life instead of Mana\nSkills Reserve Life instead of Mana"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "3644"
+    ],
+    "in": []
+  },
+  {
+    "id": "27781",
+    "name": "Worship the Blightheart",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Create Fungal Ground instead of Consecrated Ground"
+    ],
+    "reminder": [
+      "(Allies on your Consecrated Ground Regenerate a percentage of their Maximum Life per second, and Curses have 50% reduced effect on them)",
+      "(Allies on your Fungal Ground have +25% to Chaos Resistance. Enemies on your Fungal Ground have -10% to all Resistances.)"
+    ],
+    "recipe": [
+      "PrismaticOil",
+      "PrismaticOil",
+      "PrismaticOil"
+    ],
+    "mastery_effects": [],
+    "is_blighted": true,
+    "is_proxy": false,
+    "out": [],
+    "in": []
+  },
+  {
+    "id": "42343",
+    "name": "Runebinder",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "-1 to maximum number of Summoned Totems\nYou can have an additional Brand Attached to an Enemy"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "58402"
+    ]
+  },
+  {
+    "id": "18663",
+    "name": "Minion Instability",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Minions Explode when reduced to Low Life, dealing 33% of their Life as Fire Damage to surrounding Enemies"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "38176"
+    ],
+    "in": []
+  },
+  {
+    "id": "60247",
+    "name": "Solipsism",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Intelligence provides no inherent bonus to Energy Shield\n2% reduced Duration of Elemental Ailments on you per 15 Intelligence"
+    ],
+    "reminder": [
+      "(Elemental Ailments are Ignited, Scorched, Chilled, Frozen, Brittle, Shocked, and Sapped)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "46092"
+    ]
+  },
+  {
+    "id": "40351",
+    "name": "Roiling Tempest",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "25% more Maximum Lightning Damage\n50% less Minimum Lightning Damage\nCannot deal non-Lightning Damage"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "4367"
+    ]
+  },
+  {
+    "id": "23540",
+    "name": "Conduit",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Share Endurance, Frenzy and Power Charges with nearby party members"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "51786"
+    ],
+    "in": []
+  },
+  {
+    "id": "12926",
+    "name": "Iron Grip",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Strength's Damage bonus applies to Projectile Attack Damage as well as Melee Damage"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "46578"
+    ]
+  },
+  {
+    "id": "31961",
+    "name": "Resolute Technique",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Your hits can't be Evaded\nNever deal Critical Strikes"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "63282"
+    ],
+    "in": []
+  },
+  {
+    "id": "10661",
+    "name": "Iron Reflexes",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Converts all Evasion Rating to Armour. Dexterity provides no bonus to Evasion Rating"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "8544"
+    ],
+    "in": []
+  },
+  {
+    "id": "39085",
+    "name": "Elemental Equilibrium",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Hits that deal Elemental Damage remove Exposure to those Elements and inflict Exposure to other Elements\nExposure inflicted this way applies -25% to Resistances"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "5408"
+    ],
+    "in": []
+  },
+  {
+    "id": "31703",
+    "name": "Pain Attunement",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "30% more Spell Damage when on Low Life"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "37671"
+    ]
+  },
+  {
+    "id": "35255",
+    "name": "Ghost Dance",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Cannot Recover Energy Shield to above Evasion Rating\nEvery 2 seconds, gain a Ghost Shroud, up to a maximum of 3\nWhen Hit, lose a Ghost Shroud to Recover Energy Shield equal to 3% of your Evasion Rating"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "18182"
+    ],
+    "in": []
+  },
+  {
+    "id": "40561",
+    "name": "Kineticism",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Attack Projectiles always inflict Bleeding and Maim, and Knock Back Enemies\nProjectiles cannot Pierce, Fork or Chain"
+    ],
+    "reminder": [
+      "(Bleeding deals Physical Damage over time, based on the base Physical Damage of the Skill. Damage is 200% higher while moving)",
+      "(Maimed enemies have 30% reduced Movement Speed)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": []
+  },
+  {
+    "id": "24426",
+    "name": "Ghost Reaver",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Leech Energy Shield instead of Life\nMaximum total Energy Shield Recovery per second from Leech is doubled\nCannot Recharge Energy Shield"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "53456"
+    ],
+    "in": []
+  },
+  {
+    "id": "42178",
+    "name": "Point Blank",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Projectile Attack Hits deal up to 30% more Damage to targets at the start of their movement, dealing less Damage to targets as the projectile travels farther"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "5237"
+    ]
+  },
+  {
+    "id": "22088",
+    "name": "Elemental Overload",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Skills that have dealt a Critical Strike in the past 8 seconds deal 40% more Elemental Damage with Hits and Ailments\nYour Critical Strikes do not deal extra Damage\nAilments never count as being from Critical Strikes"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "55332"
+    ],
+    "in": []
+  },
+  {
+    "id": "17818",
+    "name": "Crimson Dance",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "You can inflict Bleeding on an Enemy up to 8 times\nYour Bleeding does not deal extra Damage while the Enemy is moving and cannot be Aggravated\n50% less Damage with Bleeding"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "6741"
+    ]
+  },
+  {
+    "id": "21650",
+    "name": "Eternal Youth",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "50% less Life Regeneration Rate\n50% less maximum Total Life Recovery per Second from Leech\nEnergy Shield Recharge instead applies to Life"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "50862"
+    ]
+  },
+  {
+    "id": "63903",
+    "name": "Voracious Flame",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "You can inflict an additional Ignite on each Enemy\nBase Ignite Duration is 1 second\n25% less Damage with Ignite\nCannot deal non-Fire Damage"
+    ],
+    "reminder": [
+      "(Ignite deals Fire Damage over time, based on the base Fire Damage of the Skill, for 4 seconds)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "44184"
+    ]
+  },
+  {
+    "id": "23407",
+    "name": "Perfect Agony",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Damage over Time Multiplier for Ailments is equal to Critical Strike Multiplier\nCritical Strikes do not deal extra Damage\nNon-Critical Strikes cannot inflict Ailments"
+    ],
+    "reminder": [
+      "(Ailments are Bleeding, Ignited, Scorched, Chilled, Frozen, Brittle, Shocked, Sapped, and Poisoned)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "1461"
+    ],
+    "in": []
+  },
+  {
+    "id": "63620",
+    "name": "Precise Technique",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "40% more Attack Damage if Accuracy Rating is higher than Maximum Life\nNever deal Critical Strikes"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "3469"
+    ]
+  },
+  {
+    "id": "62791",
+    "name": "Lethe Shade",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Take 50% less Damage over Time if you've started taking Damage over Time in the past second\n100% more Duration of Ailments on you"
+    ],
+    "reminder": [
+      "(Ailments are Bleeding, Ignited, Scorched, Chilled, Frozen, Brittle, Shocked, Sapped, and Poisoned)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "33783"
+    ],
+    "in": []
+  },
+  {
+    "id": "56116",
+    "name": "Magebane",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Dexterity provides no inherent bonus to Evasion Rating\n+1% Chance to Suppress Spell Damage per 15 Dexterity"
+    ],
+    "reminder": [
+      "(40% of Damage from Suppressed Hits and Ailments they inflict is prevented)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "10829"
+    ],
+    "in": []
+  },
+  {
+    "id": "12953",
+    "name": "Disciple of Kitava",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Every second, Consume a nearby Corpse to Recover 5% of Life and Mana\n10% more Damage taken if you haven't Consumed a Corpse Recently"
+    ],
+    "reminder": [
+      "(Recently refers to the past 4 seconds)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": []
+  },
+  {
+    "id": "11455",
+    "name": "Chaos Inoculation",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Maximum Life becomes 1, Immune to Chaos Damage"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "60440"
+    ]
+  },
+  {
+    "id": "60069",
+    "name": "Hollow Palm Technique",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "You count as Dual Wielding while you are Unencumbered\n40% more Attack Speed with Melee Skills while you are Unencumbered\nAdds 14 to 20 Attack Physical Damage to Melee Skills per 10 Dexterity while you are Unencumbered"
+    ],
+    "reminder": [
+      "(You are Unencumbered while you have no Gloves, no Main Hand Item, and no Off Hand Item Equipped)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": []
+  },
+  {
+    "id": "11239",
+    "name": "Wind Dancer",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "20% less Attack Damage taken if you haven't been Hit by an Attack Recently\n10% more chance to Evade Attacks if you have been Hit by an Attack Recently\n20% more Attack Damage taken if you have been Hit by an Attack Recently"
+    ],
+    "reminder": [
+      "(Recently refers to the past 4 seconds)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "39718"
+    ],
+    "in": []
+  },
+  {
+    "id": "41970",
+    "name": "Ancestral Bond",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "You can't deal Damage with Skills yourself\n+1 to maximum number of Summoned Totems"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "64210"
+    ]
+  },
+  {
+    "id": "58556",
+    "name": "Divine Shield",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Cannot Recover Energy Shield to above Armour\n3% of Physical Damage prevented from Hits Recently is Regenerated as Energy Shield per second"
+    ],
+    "reminder": [
+      "(Recently refers to the past 4 seconds)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "44202"
+    ],
+    "in": []
+  },
+  {
+    "id": "57257",
+    "name": "The Impaler",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "When your Hits Impale Enemies, also Impale other Enemies near them\nInflict 5 additional Impales on Enemies you Impale\nFor 5 seconds after you Impale Enemies, they cannot be Impaled again, and Impales cannot be Called from them"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "6741"
+    ],
+    "in": []
+  },
+  {
+    "id": "56075",
+    "name": "Eldritch Battery",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Spend Energy Shield before Mana for Skill Mana Costs\nEnergy Shield protects Mana instead of Life\n50% less Energy Shield Recharge Rate"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "33310"
+    ]
+  },
+  {
+    "id": "54922",
+    "name": "Arrow Dancing",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Evasion Rating is Doubled against Projectile Attacks\n25% less Evasion Rating against Melee Attacks"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "32555"
+    ]
+  },
+  {
+    "id": "49639",
+    "name": "Supreme Ego",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Auras from your Skills can only affect you\nAura Skills have 1% more Aura Effect per 2% of maximum Mana they Reserve\n40% more Mana Reservation of Aura Skills"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "49978"
+    ],
+    "in": []
+  },
+  {
+    "id": "44941",
+    "name": "Avatar of Fire",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "50% of Physical, Cold and Lightning Damage Converted to Fire Damage\nDeal no Non-Fire Damage"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "10221"
+    ],
+    "in": []
+  },
+  {
+    "id": "50679",
+    "name": "Versatile Combatant",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "-10% to maximum Chance to Block Attack Damage\n-10% to maximum Chance to Block Spell Damage\n+2% Chance to Block Spell Damage for each 1% Overcapped Chance to Block Attack Damage"
+    ],
+    "reminder": [
+      "(Overcapped Chance to Block is the amount by which Uncapped Chance to Block is higher than Maximum Chance to Block)",
+      "(Uncapped Chance to Block is the value Chance to Block would have if ignoring Maximum Chance to Block)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "24083"
+    ],
+    "in": []
+  },
+  {
+    "id": "50288",
+    "name": "Iron Will",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Strength's Damage bonus applies to all Spell Damage as well"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "46910"
+    ]
+  },
+  {
+    "id": "24720",
+    "name": "Imbalanced Guard",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "100% chance to Defend with 200% of Armour\nMaximum Damage Reduction for any Damage Type is 50%"
+    ],
+    "reminder": [
+      "(Armour is treated as this percentage of its actual value, only for calculating damage mitigation)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "487"
+    ]
+  },
+  {
+    "id": "34098",
+    "name": "Mind Over Matter",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "40% of Damage is taken from Mana before Life"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "60398"
+    ],
+    "in": []
+  },
+  {
+    "id": "13019",
+    "name": "Bloodsoaked Blade",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Tinctures inflict Weeping Wounds instead of Mana Burn\nEffects that interact with Mana Burn interact with Weeping Wounds instead"
+    ],
+    "reminder": [
+      "(Weeping Wounds cause you to lose 1% of your maximum Life per second per stack. Tinctures deactivate when you have 1 life remaining)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "56589"
+    ]
+  },
+  {
+    "id": "43988",
+    "name": "Hex Master",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Your Hexes have infinite Duration\n20% less Effect of your Curses"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "27415"
+    ]
+  },
+  {
+    "id": "45175",
+    "name": "Necromantic Aegis",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "All bonuses from an Equipped Shield apply to your Minions instead of you"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "10490"
+    ]
+  },
+  {
+    "id": "21210",
+    "name": "Arsenal of Vengeance",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Damaging Retaliation Skills become Usable every sixth Hit from Enemies instead"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "34400"
+    ]
+  },
+  {
+    "id": "10808",
+    "name": "Vaal Pact",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Life Leech from Melee Damage is Instant\nCannot Recover Life other than from Leech"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "20010"
+    ]
+  },
+  {
+    "id": "37081",
+    "name": "Pitfighter",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "1% increased Fishing Line Strength"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": []
+  },
+  {
+    "id": "40907",
+    "name": "Unwavering Stance",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Cannot Evade enemy Attacks\nCannot be Stunned"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "43374"
+    ],
+    "in": []
+  },
+  {
+    "id": "39713",
+    "name": "Glancing Blows",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Chance to Block Attack Damage is doubled\nChance to Block Spell Damage is doubled\nYou take 65% of Damage from Blocked Hits"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "15631"
+    ],
+    "in": []
+  },
+  {
+    "id": "23090",
+    "name": "Call to Arms",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Your Warcries do not grant Buffs or Charges to You\n100% more Warcry Duration"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "14930"
+    ]
+  },
+  {
+    "id": "12128",
+    "name": "Bitter Frost",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Enemies Chilled by your Hits have Cold Damage taken increased by Chill Effect\nEnemies in your Chilling Areas have Cold Damage taken increased by Chill Effect\nCannot deal non-Cold Damage"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "19501"
+    ]
+  },
+  {
+    "id": "54307",
+    "name": "Acrobatics",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Modifiers to Chance to Suppress Spell Damage instead apply to Chance to Dodge Spell Hits at 50% of their value\nMaximum Chance to Dodge Spell Hits is 75%"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "36287"
+    ],
+    "in": []
+  },
+  {
+    "id": "32118",
+    "name": "Veteran's Awareness",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "+10% to all Elemental Resistances and maximum Elemental Resistances while affected by a Non-Vaal Guard Skill\n20% additional Physical Damage Reduction while affected by a Non-Vaal Guard Skill\n20% more Damage taken if a Non-Vaal Guard Buff was lost Recently"
+    ],
+    "reminder": [
+      "(Maximum Resistances cannot be raised above 90%)",
+      "(Recently refers to the past 4 seconds)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": []
+  },
+  {
+    "id": "30847",
+    "name": "Nature's Patience",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Gain 2 Grasping Vines each second while stationary\n2% chance to deal Double Damage per Grasping Vine\n1% less Damage taken per Grasping Vine"
+    ],
+    "reminder": [
+      "(Up to 10 Vines can grasp you, inflicting 8% less Movement Speed per Vine. Broken by moving)"
+    ],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": []
+  },
+  {
+    "id": "19732",
+    "name": "The Agnostic",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Removes all Energy Shield\nWhile not on Full Life, Sacrifice 20% of Mana per Second to Recover that much Life"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [
+      "26270"
+    ],
+    "in": []
+  },
+  {
+    "id": "23950",
+    "name": "Wicked Ward",
+    "kind": "keystone",
+    "ascendancy": "",
+    "stats": [
+      "Energy Shield Recharge is not interrupted by Damage if Recharge began Recently\n40% less Energy Shield Recharge Rate"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "mastery_effects": [],
+    "is_blighted": false,
+    "is_proxy": false,
+    "out": [],
+    "in": [
+      "49651"
+    ]
+  }
+]

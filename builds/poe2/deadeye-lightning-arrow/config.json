@@ -1,0 +1,156 @@
+{
+  "name": "Deadeye Lightning Arrow & Lightning Rod 1.0",
+  "class": "Ranger",
+  "ascendancy": "Deadeye",
+  "level": 90,
+  "tree_version": "1_0",
+  "nodes": [
+    "50459", "56651", "35234", "35660", "18548", "28992", "43923", "19104", "29582", "35987", "29843", "20831", "22795", "42781", "16460", "24825", "29479", "55227", "15829",
+    "6772", "60505", "28050", "63888", "61356", "12498", "30341", "50469", "32701", "26598", "54176", "55463", "27875", "21280", "30047", "18882", "26786", "64352", "44345", "48833", "4", "11578", "5564", "63585", "21746", "43691", "24647", "56045", "61196", "12925", "36479",
+    "35901", "41096", "31345", "55400", "30372", "42065", "27500", "11825", "54984", "34015", "48116", "21112", "328", "60764", "14658", "12253", "35696", "1020", "54631", "30132", "24070", "58397", "2334", "65091", "51707", "24287", "15625", "23253", "22811", "62464", "17854", "43877", "47895", "56493",
+    "2582", "56847", "28835", "28044", "20649", "62998", "63600", "36364", "26068", "37389", "28061", "35878", "50884", "42794", "31433", "37951", "3994", "9089", "34908", "24786", "30657", "32891", "331", "42103",
+    "46990", "3987", "30", "61461", "42416", "46854", "12033", "49165", "59913"
+  ],
+  "tree_specs": [
+    {
+      "title": "1. Act 1-2 (Lv 18) - Honed Instincts, Blur & Gathering Winds",
+      "nodes": [
+        "50459", "56651", "35234", "35660", "18548", "28992", "43923", "19104", "29582", "35987", "29843", "20831", "22795", "42781", "16460", "24825", "29479", "55227", "15829",
+        "46990", "3987", "30"
+      ]
+    },
+    {
+      "title": "2. Act 3 (Lv 38) - Master Fletching, Shock & Electrocute",
+      "nodes": [
+        "50459", "56651", "35234", "35660", "18548", "28992", "43923", "19104", "29582", "35987", "29843", "20831", "22795", "42781", "16460", "24825", "29479", "55227", "15829",
+        "6772", "60505", "28050", "63888", "61356", "12498", "30341", "50469", "32701", "26598", "54176", "55463", "27875", "21280", "30047", "18882", "26786", "64352", "44345", "48833", "4", "11578", "5564", "63585", "21746", "43691", "24647", "56045", "61196", "12925", "36479",
+        "46990", "3987", "30", "61461", "42416"
+      ]
+    },
+    {
+      "title": "3. Act 4-6 (Lv 65) - Feathered Fletching, Endless Munitions & Deflection",
+      "nodes": [
+        "50459", "56651", "35234", "35660", "18548", "28992", "43923", "19104", "29582", "35987", "29843", "20831", "22795", "42781", "16460", "24825", "29479", "55227", "15829",
+        "6772", "60505", "28050", "63888", "61356", "12498", "30341", "50469", "32701", "26598", "54176", "55463", "27875", "21280", "30047", "18882", "26786", "64352", "44345", "48833", "4", "11578", "5564", "63585", "21746", "43691", "24647", "56045", "61196", "12925", "36479",
+        "35901", "41096", "31345", "55400", "30372", "42065", "27500", "11825", "54984", "34015", "48116", "21112", "328", "60764", "14658", "12253", "35696", "1020", "54631", "30132", "24070", "58397", "2334", "65091", "51707", "24287", "15625", "23253", "22811", "62464", "17854", "43877", "47895", "56493",
+        "46990", "3987", "30", "61461", "42416", "46854", "12033"
+      ]
+    },
+    {
+      "title": "4. Endgame (Lv 90) - Full Electric Arrow Deadeye",
+      "active": true,
+      "nodes": [
+        "50459", "56651", "35234", "35660", "18548", "28992", "43923", "19104", "29582", "35987", "29843", "20831", "22795", "42781", "16460", "24825", "29479", "55227", "15829",
+        "6772", "60505", "28050", "63888", "61356", "12498", "30341", "50469", "32701", "26598", "54176", "55463", "27875", "21280", "30047", "18882", "26786", "64352", "44345", "48833", "4", "11578", "5564", "63585", "21746", "43691", "24647", "56045", "61196", "12925", "36479",
+        "35901", "41096", "31345", "55400", "30372", "42065", "27500", "11825", "54984", "34015", "48116", "21112", "328", "60764", "14658", "12253", "35696", "1020", "54631", "30132", "24070", "58397", "2334", "65091", "51707", "24287", "15625", "23253", "22811", "62464", "17854", "43877", "47895", "56493",
+        "2582", "56847", "28835", "28044", "20649", "62998", "63600", "36364", "26068", "37389", "28061", "35878", "50884", "42794", "31433", "37951", "3994", "9089", "34908", "24786", "30657", "32891", "331", "42103",
+        "46990", "3987", "30", "61461", "42416", "46854", "12033", "49165", "59913"
+      ]
+    }
+  ],
+  "main_socket_group": 1,
+  "skills": [
+    {
+      "label": "Lightning Arrow (Clear & Main)",
+      "enabled": true,
+      "gems": [
+        { "name": "Lightning Arrow", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Elemental Armament II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Rapid Attacks II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Lightning Attunement", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Innervate", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Lightning Penetration", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Lightning Rod (Single-Target Bossing)",
+      "enabled": true,
+      "gems": [
+        { "name": "Lightning Rod", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Multishot II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Concentrated Area", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Elemental Armament II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Lightning Attunement", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Lightning Penetration", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Electrocuting Arrow (Boss Electrocute & +20% Extra Lightning)",
+      "enabled": true,
+      "gems": [
+        { "name": "Electrocuting Arrow", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Neural Overload", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Rapid Attacks II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Magnified Area II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Lightning Penetration", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Barrage (Frenzy-Empowered Rod Burst)",
+      "enabled": true,
+      "gems": [
+        { "name": "Barrage", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Second Wind II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Cooldown Recovery II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Efficiency II", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Called Shots (Auto Voltaic Mark)",
+      "enabled": true,
+      "gems": [
+        { "name": "Called Shots", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Voltaic Mark", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Mark of Siphoning II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Magnified Area II", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Herald of Thunder",
+      "enabled": true,
+      "gems": [
+        { "name": "Herald of Thunder", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Elemental Armament II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Lightning Penetration", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Lightning Exposure", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Magnified Area II", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Wind Dancer",
+      "enabled": true,
+      "gems": [
+        { "name": "Wind Dancer", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Clarity II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Precision II", "level": 1, "quality": 0, "enabled": true }
+      ]
+    },
+    {
+      "label": "Combat Frenzy",
+      "enabled": true,
+      "gems": [
+        { "name": "Combat Frenzy", "level": 20, "quality": 20, "enabled": true },
+        { "name": "Charge Profusion II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Cannibalism II", "level": 1, "quality": 0, "enabled": true },
+        { "name": "Vitality II", "level": 1, "quality": 0, "enabled": true }
+      ]
+    }
+  ],
+  "items": {
+    "Weapon 1": "Rarity: RARE\nStormsong Bow\nGemini Bow\nImplicits: 1\n+50% Surpassing chance to fire an additional Arrow\n172% increased Physical Damage\nAdds 32 to 54 Physical Damage\nAdds 8 to 218 Lightning Damage\n18% increased Attack Speed\n+4 to Level of all Projectile Skills\nGain 40 Mana per enemy killed",
+    "Weapon 2": "Rarity: RARE\nVoltaic Quiver\nPrimed Quiver\nImplicits: 1\n10% increased Attack Speed\n55% increased Damage with Bow Skills\nAdds 2 to 66 Lightning damage to Attacks\n44% increased Projectile Speed\n15% increased Attack Speed\n+1 to Level of all Projectile Skills\n+31 to Dexterity",
+    "Helmet": "Rarity: RARE\nGale Hood\nFreebooter Cap\n+160 to maximum Life\n96% increased Evasion Rating\n40% increased Evasion Rating\n+45 to maximum Life\n+43% to Fire Resistance\n+43% to Cold Resistance\n+25% to Chaos Resistance",
+    "Body Armour": "Rarity: RARE\nTempest Garb\nCorsair Coat\nImplicits: 1\n5% increased Movement Speed\n+205 to maximum Life\n105% increased Evasion Rating\n+58 to Spirit\nGain Deflection Rating equal to 25% of Evasion Rating\n+43% to Lightning Resistance\n+25% to Chaos Resistance",
+    "Gloves": "Rarity: RARE\nSpark Grips\nPolished Bracers\n+135 to maximum Life\nAdds 2 to 66 Lightning damage to Attacks\n96% increased Evasion Rating\n15% increased Attack Speed\n+14 to Strength and Intelligence\n+25% to Chaos Resistance",
+    "Boots": "Rarity: RARE\nZephyr Stride\nDrakeskin Boots\n35% increased Movement Speed\n+135 to maximum Life\n96% increased Evasion Rating\n+43% to Cold Resistance\n+43% to Lightning Resistance\n+25% to Chaos Resistance",
+    "Amulet": "Rarity: RARE\nThunder Talisman\nSolar Amulet\nImplicits: 1\n+15 to Spirit\n+135 to maximum Life\n+48 to Spirit\n+140 to maximum Mana\n+3 to Level of all Projectile Skills\n+17% to all Elemental Resistances\n+31 to Dexterity",
+    "Ring 1": "Rarity: RARE\nArc Loop\nTopaz Ring\nImplicits: 1\n+30% to Lightning Resistance\n+110 to maximum Life\nAdds 2 to 66 Lightning damage to Attacks\n+170 to maximum Mana\n+43% to Fire Resistance\n+43% to Cold Resistance\n+31 to Intelligence",
+    "Ring 2": "Rarity: RARE\nSurge Band\nRuby Ring\nImplicits: 1\n+30% to Fire Resistance\n+110 to maximum Life\nAdds 2 to 66 Lightning damage to Attacks\n+170 to maximum Mana\n+43% to Lightning Resistance\n+25% to Chaos Resistance\nLeech 6.5% of Physical Attack Damage as Mana",
+    "Belt": "Rarity: RARE\nStorm Sash\nFine Belt\nImplicits: 2\nHas 3 Charm Slots\nFlasks gain 0.17 charges per Second\n+160 to maximum Life\n38% increased Flask Life Recovery rate\nLife Flasks gain 0.17 charges per Second\n+43% to Fire Resistance\n+43% to Cold Resistance\n+35 to Strength"
+  },
+  "config": {
+    "enemyIsBoss": "Pinnacle",
+    "conditionEnemyShocked": true,
+    "useFrenzyCharges": true
+  }
+}

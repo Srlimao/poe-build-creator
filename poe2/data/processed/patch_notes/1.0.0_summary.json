@@ -1,0 +1,674 @@
+{
+  "patch": "1.0.0",
+  "title": "Content Update 1.0.0 \u2014 Path of Exile 2: Full Release",
+  "total_entries": 1438,
+  "counts_by_category": {
+    "quest": 10,
+    "endgame": 49,
+    "other": 54,
+    "class": 2,
+    "ascendancy": 158,
+    "item": 173,
+    "skill": 249,
+    "unique": 184,
+    "player": 42,
+    "passive": 37,
+    "support": 303,
+    "bugfix": 177
+  },
+  "counts_by_change_type": {
+    "changed": 1010,
+    "added": 219,
+    "reworked": 67,
+    "rebalanced": 64,
+    "removed": 46,
+    "renamed": 32
+  },
+  "counts_by_section": {
+    "The Complete Six-Act Campaign": 6,
+    "Conquerors of Wraeclast League": 15,
+    "New Platforms and Languages": 2,
+    "New Class: The Duelist": 28,
+    "New Class: The Shadow": 34,
+    "Other New Skills": 4,
+    "Unique Items": 184,
+    "Player Changes": 42,
+    "Ascendancy Changes": 154,
+    "Passive Skill Tree Changes": 37,
+    "Skill Changes": 193,
+    "Support Gem Changes": 303,
+    "Item Changes": 169,
+    "Endgame Changes": 19,
+    "League Changes": 10,
+    "Monster Changes": 5,
+    "Quest Changes": 4,
+    "User Interface Changes": 33,
+    "Microtransaction Changes": 6,
+    "General Changes and Improvements": 13,
+    "Bug Fixes": 177
+  },
+  "new_classes": [
+    "Duelist",
+    "Shadow"
+  ],
+  "new_ascendancies": [
+    "Knight",
+    "Master at Arms",
+    "Assassin",
+    "Infiltrator"
+  ],
+  "new_keystones": [
+    "Emergency Aid",
+    "Trarthan Ingenuity",
+    "Arcane Archery",
+    "Withering Disintegration",
+    "Indomitable Will",
+    "Embrace the Night"
+  ],
+  "new_skills": [
+    "Arcane Parry",
+    "Blade Conduit",
+    "Blade Plunge",
+    "Bloodied Blade",
+    "Charged Slash",
+    "Cyclone",
+    "Earthrend",
+    "Echoing Strikes",
+    "Engage",
+    "Eviscerate",
+    "Gladiator's Prowess",
+    "Haemorrhage",
+    "Intimidate",
+    "Perforate",
+    "Rain of Steel",
+    "Rending Dash",
+    "Sand Scour",
+    "Sandblast",
+    "Seething Metal",
+    "Slicing Winds",
+    "Shock and Awe",
+    "Skewer",
+    "Worldcutter",
+    "Blade of Night",
+    "Blade Vortex",
+    "Cloak of Darkness",
+    "Cluster Trap",
+    "Cobra Lash",
+    "Concussive Trap",
+    "Contingency Plan",
+    "Detonate",
+    "Duplicity",
+    "Eclipse",
+    "Electrocution Trap",
+    "Ethereal Knives",
+    "Fire Trap",
+    "Freezing Trap",
+    "Grim Bargain",
+    "Jagged Edge",
+    "Nightmare",
+    "Null Trap",
+    "Pestilent Volley",
+    "Poison Trap",
+    "Scrap Collector",
+    "Shadow Assault",
+    "Shadow Extraction",
+    "Shroud",
+    "Viper's Bite",
+    "Viper Strike",
+    "Weaver's Trap",
+    "Whirling Blades",
+    "Whispers of the Damned",
+    "Molten Forge",
+    "Blood Rage",
+    "Spirits of Solerai",
+    "Soul Extraction",
+    "Soul Extraction. Tear the souls of enemies in front of you, dealing Chaos Damage. Removes Decay on the enemy to do massively increased Damage",
+    "Soul Rend, available on a new base item Rending Staff. This skill removes Decay on targets to deal massively increased damage similarly to Soul Extraction"
+  ],
+  "new_supports": [
+    "Darktongue's Reproach",
+    "Greatwolf's Bane",
+    "Hyrri's Draw",
+    "Innocence's Ambition",
+    "Lundara's Gale",
+    "Meginord's Pride",
+    "Ngamahu's Fire",
+    "Sevira's Devotion",
+    "Sevira's Malice",
+    "Silas' Hunger",
+    "Solerai's Spite",
+    "Viridi's Lead",
+    "Abundant Remnants I",
+    "Abundant Remnants II",
+    "Amplification",
+    "Ancestral Advantage",
+    "Ancestral Inferno",
+    "Armour Implosion",
+    "Atmospheric Mana",
+    "Beguiling Shades",
+    "Blade Eruption",
+    "Blood Reave",
+    "Bloodthirst",
+    "Breaking Pin",
+    "Cleaving Stance",
+    "Cold Inhibitor",
+    "Combustion",
+    "Conceal",
+    "Decay",
+    "Defensive Stance",
+    "Dismember I",
+    "Dismember II",
+    "Durability II",
+    "Elemental Penetration",
+    "Eroding Sands",
+    "Escalating Totems",
+    "Excision",
+    "Explosive Retreat",
+    "Fire Inhibitor",
+    "Font of Anger",
+    "From the Icy Brink",
+    "Galvanising Blades I",
+    "Galvanising Blades II",
+    "Glorious Carnage",
+    "Gouge",
+    "Grounding Rod",
+    "Growing Storm",
+    "Imminent Doom",
+    "Impaling Blade I",
+    "Impaling Blade II",
+    "Impaling Blade III",
+    "Infernal Empowerment",
+    "Infusion Inhibitor",
+    "Lightning Inhibitor",
+    "Lunar Bombardment",
+    "Multitrap",
+    "Open Wound",
+    "Open Wound II",
+    "Overchannel",
+    "Overpowering Fury",
+    "Pinned",
+    "Planned Fuse",
+    "Prolonged Electrocution",
+    "Puppet Master I",
+    "Puppet Master II",
+    "Quench",
+    "Reprieve",
+    "Resilient Shades I",
+    "Resilient Shades II",
+    "Sandstorm",
+    "Searing Flame III",
+    "Sharpened Blades",
+    "Shattering Parry",
+    "Sitting Duck",
+    "Skitterbots",
+    "Spectral Staggershot",
+    "Spectral Twinshot",
+    "Splintering Ice",
+    "Unstable Ground",
+    "Vampirism",
+    "Volatile Shades",
+    "Wind Blades"
+  ],
+  "new_uniques": [
+    "Abyssus",
+    "Aegis Aurora",
+    "Agnar",
+    "Ancestral Commander",
+    "Ashcaller",
+    "Belmund's Bandolier",
+    "Belmund's Bane",
+    "Blue Tongue",
+    "Bonemeld",
+    "Conqueror's Demand",
+    "Cradle of Blood",
+    "Daresso's Defiance",
+    "Dead Ringer",
+    "Death's Hand",
+    "Domhan's Despair",
+    "Dreadroar",
+    "Duskblight",
+    "Edge of Confluence",
+    "Elysium",
+    "Ervig's Ruin",
+    "Feast of Entropy",
+    "Fellflight",
+    "Fidelio",
+    "Gatecrasher",
+    "Greentusk",
+    "Hand of the Lords",
+    "Hand of Weeping Black",
+    "Hiltless",
+    "Hinekora's Will",
+    "Iter Exilium",
+    "Kaom's Roots",
+    "Keepers' Oblation",
+    "Makoto",
+    "Nighthowl",
+    "Nightwalker",
+    "Oro's Sacrifice",
+    "Penance",
+    "Reach of Night",
+    "Redbeak",
+    "Reins of the Lord",
+    "Requiem",
+    "Riptide",
+    "Rod of Enervation",
+    "Screamcatcher",
+    "Seven-League Step",
+    "Shattered Moon",
+    "Shiversting",
+    "Siegebreaker",
+    "Solerai's Radiance",
+    "Sorrowshroud",
+    "Spinehail",
+    "Stalwart Ode",
+    "The Celestial Brace",
+    "The Flame of Hope",
+    "The Hallowed Monarch",
+    "The Honoured Dead",
+    "The Leviathan",
+    "The River",
+    "The Sands of Time",
+    "The Thaumic Draw",
+    "The Wanderer",
+    "The Watcher in the Dark",
+    "Torchoak Step",
+    "Windripper",
+    "Winter's Bite",
+    "Zalatl's Ire"
+  ],
+  "removed_entities": [
+    {
+      "category": "player",
+      "name": "",
+      "summary": "The Volatility buff is no longer obtainable. All sources of it have been removed, and support gems relating to it will be deleted upon logging in."
+    },
+    {
+      "category": "skill",
+      "name": "Refutation",
+      "summary": "Refutation: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Admixture",
+      "summary": "Admixture: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Alignment I, II, and III",
+      "summary": "Alignment I, II, and III: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Armour Break I, II, III",
+      "summary": "Armour Break I, II, III: Can no longer be obtained. Existing gems now grant the same benefit as Break Endurance, and now have the same family as Break Endurance."
+    },
+    {
+      "category": "support",
+      "name": "Barbs III",
+      "summary": "Barbs III: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Bleed I, II, III, and IV",
+      "summary": "Bleed I, II, III, and IV: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Blindside",
+      "summary": "Blindside: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Bounty II",
+      "summary": "Bounty II: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Branching Fissures",
+      "summary": "Branching Fissures: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Brutus' Brain",
+      "summary": "Brutus' Brain: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Catha's Brilliance",
+      "summary": "Catha's Brilliance: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Catharsis",
+      "summary": "Catharsis: Can no longer be obtained, existing versions of this gem will be deleted upon logging in."
+    },
+    {
+      "category": "support",
+      "name": "Cold Penetration",
+      "summary": "Cold Penetration: Can no longer be obtained, existing items have been converted into the new Elemental Penetration Support."
+    },
+    {
+      "category": "support",
+      "name": "Commiserate",
+      "summary": "Commiserate: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Crackling Barrier",
+      "summary": "Crackling Barrier: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Excise",
+      "summary": "Excise: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Execrate",
+      "summary": "Execrate: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Fire Penetration",
+      "summary": "Fire Penetration: Can no longer be obtained, existing items have been converted into the new Elemental Penetration Support."
+    },
+    {
+      "category": "support",
+      "name": "Fire Penetration II",
+      "summary": "Fire Penetration II: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Incision",
+      "summary": "Incision: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Inexorable Critical I",
+      "summary": "Inexorable Critical I: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Inexorable Critical II",
+      "summary": "Inexorable Critical II: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Lighting Penetration",
+      "summary": "Lighting Penetration: Can no longer be obtained, existing items have been converted into the new Elemental Penetration Support."
+    },
+    {
+      "category": "support",
+      "name": "Overreach",
+      "summary": "Overreach: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Persistent Ground III",
+      "summary": "Persistent Ground III: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Pin II",
+      "summary": "Pin II: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Pin III",
+      "summary": "Pin III: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Pinpoint Critical",
+      "summary": "Pinpoint Critical: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Poison I, II, and III",
+      "summary": "Poison I, II, and III: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Practical Magic II",
+      "summary": "Practical Magic II: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Projectile Acceleration III",
+      "summary": "Projectile Acceleration III: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Rapid Attacks III",
+      "summary": "Rapid Attacks III: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Reinforced Totems I and II",
+      "summary": "Reinforced Totems I and II: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Remnant Potency III",
+      "summary": "Remnant Potency III: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Rending Apex",
+      "summary": "Rending Apex: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Syzygy",
+      "summary": "Syzygy: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Upwelling I and II",
+      "summary": "Upwelling I and II: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Urgent Totems III",
+      "summary": "Urgent Totems III: Can no longer be obtained."
+    },
+    {
+      "category": "support",
+      "name": "Volatility",
+      "summary": "Volatility: Can no longer be obtained, and existing items will be deleted upon logging in."
+    },
+    {
+      "category": "item",
+      "name": "Legacy of Kingsguard",
+      "summary": "The Legacy of Kingsguard Rune has been disabled, existing items are unaffected by these changes."
+    },
+    {
+      "category": "item",
+      "name": "",
+      "summary": "Vision Runes can no longer be obtained."
+    },
+    {
+      "category": "item",
+      "name": "",
+      "summary": "Weapon- and skill-type-specific critical damage bonus modifiers are no longer obtainable on jewels."
+    },
+    {
+      "category": "item",
+      "name": "",
+      "summary": "Poison Chance is no longer obtainable from Corruption Implicit Modifiers or Jewels."
+    },
+    {
+      "category": "endgame",
+      "name": "",
+      "summary": "The following Ritual Omens are no longer obtainable: Omen of Chaotic Rarity, Omen of Chaotic Quantity, Omen of Chaotic Monsters, and Omen of Chaotic Effectiveness."
+    },
+    {
+      "category": "quest",
+      "name": "Disabled Interlude Quests",
+      "summary": "The following Quests have been disabled due to the removal of the Interludes: Recruit the Ezomytes, Recruit the Maraketh, Recruit the Vaal, Clearing the Way, Howling Winds, and Siege of Oriath."
+    }
+  ],
+  "renamed_entities": [
+    {
+      "category": "skill",
+      "from": "Galvanic Shards",
+      "to": "Shockburst Shards"
+    },
+    {
+      "category": "skill",
+      "from": "Shockburst Rounds",
+      "to": "Galvanic Rounds"
+    },
+    {
+      "category": "skill",
+      "from": "Mirage Archer",
+      "to": "Projected Mirage"
+    },
+    {
+      "category": "support",
+      "from": "Accelerated Growth II",
+      "to": "Malignant Growth"
+    },
+    {
+      "category": "support",
+      "from": "Ambush Support",
+      "to": "Find Weakness"
+    },
+    {
+      "category": "support",
+      "from": "Ammo Conservation III",
+      "to": "Measured Ammo Conservation"
+    },
+    {
+      "category": "support",
+      "from": "Bidding III",
+      "to": "Master's Will"
+    },
+    {
+      "category": "support",
+      "from": "Blind I",
+      "to": "Surprise Attack"
+    },
+    {
+      "category": "support",
+      "from": "Blind II",
+      "to": "Blinding Potency"
+    },
+    {
+      "category": "support",
+      "from": "Brutality III",
+      "to": "Pure Brutality"
+    },
+    {
+      "category": "support",
+      "from": "Crescendo III",
+      "to": "Ancestral Crescendo"
+    },
+    {
+      "category": "support",
+      "from": "Empowered Sparks I",
+      "to": "Charged Sparks"
+    },
+    {
+      "category": "support",
+      "from": "Empowered Sparks II",
+      "to": "Polar Sparks"
+    },
+    {
+      "category": "support",
+      "from": "Eternal Flame III",
+      "to": "Inferno"
+    },
+    {
+      "category": "support",
+      "from": "Fresh Clip I",
+      "to": "Fresh Clip"
+    },
+    {
+      "category": "support",
+      "from": "Fresh Clip II",
+      "to": "Rapid Clip"
+    },
+    {
+      "category": "support",
+      "from": "Inhibitor",
+      "to": "Charge Inhibitor"
+    },
+    {
+      "category": "support",
+      "from": "Jagged Ground II",
+      "to": "Tectonic Ground"
+    },
+    {
+      "category": "support",
+      "from": "Overcharge",
+      "to": "Overamplification"
+    },
+    {
+      "category": "support",
+      "from": "Pin I",
+      "to": "Pin"
+    },
+    {
+      "category": "support",
+      "from": "Profanity II",
+      "to": "Pervasive Profanity"
+    },
+    {
+      "category": "support",
+      "from": "Projectile Acceleration II",
+      "to": "Phasing"
+    },
+    {
+      "category": "support",
+      "from": "Rapid Attacks III",
+      "to": "Frantic Rapid Attacks"
+    },
+    {
+      "category": "support",
+      "from": "Refraction III",
+      "to": "Subjugation"
+    },
+    {
+      "category": "support",
+      "from": "Remnant Potency II",
+      "to": "Remnant Resonance Support"
+    },
+    {
+      "category": "support",
+      "from": "Stun III",
+      "to": "Relentless Stun"
+    },
+    {
+      "category": "support",
+      "from": "Swift Affliction III",
+      "to": "Acute Affliction"
+    },
+    {
+      "category": "support",
+      "from": "Thrill of the Kill",
+      "to": "Thrill of the Kill I"
+    },
+    {
+      "category": "support",
+      "from": "Upheaval II",
+      "to": "Seismic Upheaval"
+    },
+    {
+      "category": "item",
+      "from": "Legacy of a Worthy Foe",
+      "to": "Legacy of Eyes of the Runefather"
+    },
+    {
+      "category": "item",
+      "from": "Rune of Acrobatics",
+      "to": "Rune of Liberation"
+    },
+    {
+      "category": "other",
+      "from": "",
+      "to": "the Forgemaster's Bench"
+    }
+  ]
+}

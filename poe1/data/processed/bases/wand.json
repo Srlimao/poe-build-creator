@@ -1,0 +1,1470 @@
+[
+  {
+    "name": "Accumulator Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandE3",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 237
+    },
+    "implicits": "Gain 2 Endurance, Frenzy or Power Charges every 6 seconds",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 27,
+      "PhysicalMax": 50,
+      "CritChanceBase": 8.5,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Assembler Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandE1",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "int": 101
+    },
+    "implicits": "Gain an Endurance, Frenzy or Power Charge every 6 seconds",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 15,
+      "PhysicalMax": 28,
+      "CritChanceBase": 8.5,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Blasting Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandK2",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "int": 131
+    },
+    "implicits": "Cannot roll Caster Modifiers",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 21,
+      "PhysicalMax": 39,
+      "CritChanceBase": 8.5,
+      "AttackRateBase": 1.6,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Calling Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandMinion1",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 20,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon",
+      "weapon_can_roll_minion_modifiers"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "int": 81
+    },
+    "implicits": "Minions deal (12-16)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 13,
+      "PhysicalMax": 23,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Carved Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand3",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 12,
+      "int": 47
+    },
+    "implicits": "(11-15)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 9,
+      "PhysicalMax": 16,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.6,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Coiled Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand10",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 49,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 49,
+      "int": 158
+    },
+    "implicits": "Adds (1-2) to (22-24) Lightning Damage to Spells and Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "caster_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 18,
+      "PhysicalMax": 55,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.45,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Congregator Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandE2",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "int": 168
+    },
+    "implicits": "Gain an Endurance, Frenzy or Power Charge every 6 seconds",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 23,
+      "PhysicalMax": 43,
+      "CritChanceBase": 8.5,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Convening Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandMinion2",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon",
+      "weapon_can_roll_minion_modifiers"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "int": 183
+    },
+    "implicits": "Minions deal (20-24)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 25,
+      "PhysicalMax": 47,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Convoking Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandAtlas1",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 72,
+    "socket_limit": 3,
+    "tags": [
+      "atlas_base_type",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "top_tier_base_item_type",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "wandatlas1",
+      "weapon",
+      "weapon_can_roll_minion_modifiers"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 72,
+      "int": 242
+    },
+    "implicits": "Minions deal (26-30)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 28,
+      "PhysicalMax": 52,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crystal Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand9",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "int": 146
+    },
+    "implicits": "Adds (4-8) to (10-12) Cold Damage to Spells and Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "caster_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 24,
+      "PhysicalMax": 45,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.45,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Demon's Horn",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand12",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 56,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 56,
+      "int": 179
+    },
+    "implicits": "(30-34)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 31,
+      "PhysicalMax": 57,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.4,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Driftwood Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand1",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "int": 14
+    },
+    "implicits": "(8-12)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 5,
+      "PhysicalMax": 9,
+      "CritChanceBase": 8.3,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Engraved Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand8",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "int": 131
+    },
+    "implicits": "(22-26)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 19,
+      "PhysicalMax": 36,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.6,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Faun's Horn",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand7",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 35,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 35,
+      "int": 116
+    },
+    "implicits": "Adds (5-10) to (11-13) Fire Damage to Spells and Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "caster_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 21,
+      "PhysicalMax": 38,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.4,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Goat's Horn",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand2",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 6,
+      "int": 29
+    },
+    "implicits": "Adds (1-2) to (3-4) Fire Damage to Spells and Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "caster_damage",
+        "damage",
+        "elemental",
+        "fire",
+        "attack",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 7,
+      "PhysicalMax": 13,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.4,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Heathen Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandM2",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "int": 184
+    },
+    "implicits": "10% increased Cast Speed",
+    "implicit_mod_types": [
+      [
+        "caster",
+        "speed"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 28,
+      "PhysicalMax": 52,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.45,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Imbued Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand13",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "int": 188
+    },
+    "implicits": "(33-37)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 27,
+      "PhysicalMax": 50,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.6,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Kinetic Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandK3",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "top_tier_base_item_type",
+      "wand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "int": 188
+    },
+    "implicits": "Cannot roll Caster Modifiers",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 29,
+      "PhysicalMax": 54,
+      "CritChanceBase": 8.5,
+      "AttackRateBase": 1.6,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Omen Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand11",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 53,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 53,
+      "int": 200
+    },
+    "implicits": "(27-31)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 24,
+      "PhysicalMax": 45,
+      "CritChanceBase": 8.7,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Opal Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand14",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "top_tier_base_item_type",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "int": 212
+    },
+    "implicits": "(31-35)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 30,
+      "PhysicalMax": 56,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.45,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Pagan Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandM1",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 34,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 34,
+      "int": 118
+    },
+    "implicits": "10% increased Cast Speed",
+    "implicit_mod_types": [
+      [
+        "caster",
+        "speed"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 20,
+      "PhysicalMax": 37,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.45,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Profane Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandM3",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 237
+    },
+    "implicits": "14% increased Cast Speed",
+    "implicit_mod_types": [
+      [
+        "caster",
+        "speed"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 30,
+      "PhysicalMax": 56,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.45,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Prophecy Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand16",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 68,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "top_tier_base_item_type",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "int": 245
+    },
+    "implicits": "(36-40)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 26,
+      "PhysicalMax": 48,
+      "CritChanceBase": 8.7,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Quartz Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand4",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 18,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 18,
+      "int": 65
+    },
+    "implicits": "Adds (2-3) to (4-7) Cold Damage to Spells and Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "caster_damage",
+        "damage",
+        "elemental",
+        "cold",
+        "attack",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 12,
+      "PhysicalMax": 23,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.45,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sage Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand6",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "int": 119
+    },
+    "implicits": "(17-21)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 17,
+      "PhysicalMax": 32,
+      "CritChanceBase": 8.7,
+      "AttackRateBase": 1.5,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Somatic Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/WandK1",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 12,
+      "int": 47
+    },
+    "implicits": "Cannot roll Caster Modifiers",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMin": 9,
+      "PhysicalMax": 18,
+      "CritChanceBase": 8.5,
+      "AttackRateBase": 1.6,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Spiraled Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand5",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 24,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 24,
+      "int": 83
+    },
+    "implicits": "Adds (1-2) to (9-11) Lightning Damage to Spells and Attacks",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "caster_damage",
+        "damage",
+        "elemental",
+        "lightning",
+        "attack",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 11,
+      "PhysicalMax": 32,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.45,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tornado Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/Wand15",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "ranged",
+      "top_tier_base_item_type",
+      "wand",
+      "wand_can_roll_caster_modifiers",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "wand_tangle",
+      "adjudicator": "wand_adjudicator",
+      "cleansing": "wand_cleansing",
+      "basilisk": "wand_basilisk",
+      "eyrie": "wand_eyrie",
+      "shaper": "wand_shaper",
+      "crusader": "wand_crusader",
+      "elder": "wand_elder"
+    },
+    "requirements": {
+      "level": 65,
+      "int": 212
+    },
+    "implicits": "(35-39)% increased Spell Damage",
+    "implicit_mod_types": [
+      [
+        "caster_damage",
+        "damage",
+        "caster"
+      ]
+    ],
+    "weapon": {
+      "PhysicalMin": 22,
+      "PhysicalMax": 65,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.45,
+      "Range": 120
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

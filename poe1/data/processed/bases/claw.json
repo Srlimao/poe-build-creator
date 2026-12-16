@@ -1,0 +1,1475 @@
+[
+  {
+    "name": "Awl",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw3",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 12,
+      "int": 25,
+      "dex": 25
+    },
+    "implicits": "Grants 7 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 7,
+      "PhysicalMax": 23,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.55
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Blinder",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw5",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 22,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 22,
+      "int": 41,
+      "dex": 41
+    },
+    "implicits": "Grants 12 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 12,
+      "PhysicalMax": 31,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.55
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cat's Paw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw4",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 17,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 17,
+      "int": 27,
+      "dex": 39
+    },
+    "implicits": "Grants 8 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 12,
+      "PhysicalMax": 22,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Double Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/ClawM1",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 36,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "int": 67,
+      "dex": 67
+    },
+    "implicits": "Grants 15 Life per Enemy Hit\nGrants 6 Mana per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "mana",
+        "attack"
+      ],
+      [
+        "resource",
+        "life",
+        "mana",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 15,
+      "PhysicalMax": 44,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Eagle Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw15",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "int": 94,
+      "dex": 94
+    },
+    "implicits": "2% of Physical Attack Damage Leeched as Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 17,
+      "PhysicalMax": 69,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Eye Gouger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw19",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 64,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 64,
+      "int": 113,
+      "dex": 113
+    },
+    "implicits": "Grants 50 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 26,
+      "PhysicalMax": 68,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fright Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw8",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 34,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 34,
+      "int": 61,
+      "dex": 61
+    },
+    "implicits": "Grants 20 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 12,
+      "PhysicalMax": 46,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gemini Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/ClawM3",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 72,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 72,
+      "int": 121,
+      "dex": 121
+    },
+    "implicits": "Grants 38 Life per Enemy Hit\nGrants 14 Mana per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "mana",
+        "attack"
+      ],
+      [
+        "resource",
+        "life",
+        "mana",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 23,
+      "PhysicalMax": 68,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gouger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw10",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 40,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "int": 70,
+      "dex": 70
+    },
+    "implicits": "Grants 24 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 15,
+      "PhysicalMax": 51,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Great White Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw16",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 58,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "int": 117,
+      "dex": 81
+    },
+    "implicits": "Grants 46 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 30,
+      "PhysicalMax": 78,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.3
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gut Ripper",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw12",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 46,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 46,
+      "int": 80,
+      "dex": 80
+    },
+    "implicits": "Grants 44 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 20,
+      "PhysicalMax": 53,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Hellion's Paw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw18",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 62,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "int": 95,
+      "dex": 131
+    },
+    "implicits": "1.6% of Physical Attack Damage Leeched as Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 29,
+      "PhysicalMax": 55,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Imperial Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw21",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 68,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "int": 95,
+      "dex": 131
+    },
+    "implicits": "Grants 46 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 25,
+      "PhysicalMax": 65,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Malign Fangs",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/ClawE2",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 50,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "int": 86,
+      "dex": 86
+    },
+    "implicits": "Adds (43-55) to (81-104) Chaos Damage",
+    "implicit_mod_types": [
+      [
+        "chaos_damage",
+        "damage",
+        "chaos",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 20,
+      "PhysicalMax": 37,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Nailed Fist",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw1",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 3,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "dex": 11,
+      "int": 11
+    },
+    "implicits": "Grants 3 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 4,
+      "PhysicalMax": 11,
+      "CritChanceBase": 7.3,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Noble Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw14",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 52,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 52,
+      "int": 73,
+      "dex": 105
+    },
+    "implicits": "Grants 40 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 21,
+      "PhysicalMax": 56,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Prehistoric Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw13",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 49,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 49,
+      "int": 100,
+      "dex": 69
+    },
+    "implicits": "2% of Physical Attack Damage Leeched as Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 26,
+      "PhysicalMax": 68,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.3
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Shadow Fangs",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/ClawE1",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "int": 54,
+      "dex": 54
+    },
+    "implicits": "Adds (26-38) to (52-70) Chaos Damage",
+    "implicit_mod_types": [
+      [
+        "chaos_damage",
+        "damage",
+        "chaos",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 13,
+      "PhysicalMax": 24,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sharktooth Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw2",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 7,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 7,
+      "int": 20,
+      "dex": 14
+    },
+    "implicits": "Grants 6 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 6,
+      "PhysicalMax": 17,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sparkling Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw7",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 30,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "int": 44,
+      "dex": 64
+    },
+    "implicits": "Grants 15 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 14,
+      "PhysicalMax": 38,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Terror Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw22",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 113,
+      "dex": 113
+    },
+    "implicits": "2% of Physical Attack Damage Leeched as Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 18,
+      "PhysicalMax": 71,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Thresher Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw9",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 37,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 37,
+      "int": 77,
+      "dex": 53
+    },
+    "implicits": "Grants 25 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 20,
+      "PhysicalMax": 53,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.3
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Throat Stabber",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw17",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 60,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 60,
+      "int": 113,
+      "dex": 113
+    },
+    "implicits": "Grants 40 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 21,
+      "PhysicalMax": 73,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tiger's Paw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw11",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 43,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 43,
+      "int": 61,
+      "dex": 88
+    },
+    "implicits": "1.6% of Physical Attack Damage Leeched as Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 23,
+      "PhysicalMax": 43,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Timeworn Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw6",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 26,
+      "int": 56,
+      "dex": 39
+    },
+    "implicits": "Grants 19 Life per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 16,
+      "PhysicalMax": 43,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.3
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Twin Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/ClawM2",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "maraketh",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 57,
+      "int": 103,
+      "dex": 103
+    },
+    "implicits": "Grants 28 Life per Enemy Hit\nGrants 10 Mana per Enemy Hit",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "mana",
+        "attack"
+      ],
+      [
+        "resource",
+        "life",
+        "mana",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 21,
+      "PhysicalMax": 64,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.5
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Claw",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/Claw20",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 66,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "top_tier_base_item_type",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 66,
+      "int": 131,
+      "dex": 95
+    },
+    "implicits": "2% of Physical Attack Damage Leeched as Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 29,
+      "PhysicalMax": 76,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.3
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Void Fangs",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Claws/ClawE3",
+    "slot": "claw",
+    "type": "Claw",
+    "sub_type": "",
+    "item_class": "Claw",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "tags": [
+      "claw",
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "influence_tags": {
+      "tangle": "claw_tangle",
+      "adjudicator": "claw_adjudicator",
+      "cleansing": "claw_cleansing",
+      "basilisk": "claw_basilisk",
+      "eyrie": "claw_eyrie",
+      "shaper": "claw_shaper",
+      "crusader": "claw_crusader",
+      "elder": "claw_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 113,
+      "dex": 113
+    },
+    "implicits": "Adds (46-63) to (92-113) Chaos Damage",
+    "implicit_mod_types": [
+      [
+        "chaos_damage",
+        "damage",
+        "chaos",
+        "attack"
+      ]
+    ],
+    "weapon": {
+      "Range": 11,
+      "PhysicalMin": 22,
+      "PhysicalMax": 41,
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6
+    },
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

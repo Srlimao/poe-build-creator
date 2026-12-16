@@ -1,0 +1,32 @@
+{
+  "name": "PoE1 Build Template",
+  "class": "Marauder",
+  "ascendancy": "Juggernaut",
+  "level": 90,
+  "bandit": "None",
+  "pantheon": {
+    "major": "TheBrineKing",
+    "minor": "Abberath"
+  },
+  "tree_version": "3_30",
+  "nodes": [],
+  "mastery_effects": {},
+  "main_socket_group": 1,
+  "skills": [
+    {
+      "label": "Main Skill",
+      "slot": "Body Armour",
+      "enabled": true,
+      "gems": [
+        { "name": "Ground Slam", "level": 20, "quality": 20, "enabled": true }
+      ]
+    }
+  ],
+  "items": {},
+  "config": {
+    "enemyIsBoss": "Pinnacle",
+    "usePowerCharges": false,
+    "useFrenzyCharges": false,
+    "useEnduranceCharges": false
+  }
+}

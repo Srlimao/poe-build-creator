@@ -1,0 +1,101 @@
+<PathOfBuilding>
+  <Build level="90" targetVersion="3_0" className="Marauder" ascendClassName="Juggernaut" bandit="Oak" pantheonMajorGod="TheBrineKing" pantheonMinorGod="Abberath" mainSocketGroup="1" characterLevelAutoMode="false" />
+  <Tree activeSpec="1">
+    <Spec title="Smoke Test Ground Slam Juggernaut" treeVersion="3_30" classId="1" ascendClassId="1" nodes="47175,31628,9511,23881,26523,44606,50862,50422,50570,29353,63282,31961,6446,55649,44429,53118,50904,6981,36543,49412,24383,5152,61198,58449,38777,2454,14606,17765,49153,1734,63417,5819,51998,53816" masteryEffects="" />
+  </Tree>
+  <Skills activeSkillSet="1">
+    <SkillSet id="1">
+      <Skill enabled="true" includeInFullDPS="true" label="Main Ground Slam" slot="Weapon 1" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Ground Slam" skillId="GroundSlam" gemId="Metadata/Items/Gems/SkillGemGroundSlam" variantId="GroundSlam" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Brutality" skillId="SupportBrutality" gemId="Metadata/Items/Gems/SkillGemSupportBrutality" variantId="SupportBrutality" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Melee Physical Damage" skillId="SupportMeleePhysicalDamage" gemId="Metadata/Items/Gems/SkillGemSupportMeleePhysicalDamage" variantId="SupportMeleePhysicalDamage" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Impale" skillId="SupportImpale" gemId="Metadata/Items/Gems/SkillGemSupportImpale" variantId="SupportImpale" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Maim" skillId="SupportMaim" gemId="Metadata/Items/Gems/SkillGemSupportMaim" variantId="SupportMaim" level="20" quality="20" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Auras" slot="Body Armour" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Determination" skillId="Determination" gemId="Metadata/Items/Gems/SkillGemDetermination" variantId="Determination" level="20" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Pride" skillId="Pride" gemId="Metadata/Items/Gems/SkillGemPride" variantId="Pride" level="20" quality="0" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Items activeItemSet="1">
+    <ItemSet id="1" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="1" />
+      <Slot name="Body Armour" itemId="2" />
+      <Slot name="Boots" itemId="3" />
+      <Slot name="Amulet" itemId="4" />
+      <Slot name="Ring 1" itemId="5" />
+    </ItemSet>
+    <Item id="1">
+Rarity: RARE
+Blood Splitter
+Vaal Axe
+Quality: 20
+Item Level: 84
+Implicits: 1
+25% chance to Maim on Hit
+Adds 40 to 78 Physical Damage
+162% increased Physical Damage
+26% increased Attack Speed
+</Item>
+    <Item id="2">
+Rarity: RARE
+Titan Carapace
+Astral Plate
+Quality: 20
+Item Level: 84
+Implicits: 1
++12% to all Elemental Resistances
++168 to maximum Life
+96% increased Armour
++44% to Fire Resistance
++44% to Cold Resistance
++44% to Lightning Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Goliath Stride
+Titan Greaves
+Quality: 20
+Item Level: 84
+Implicits: 0
+30% increased Movement Speed
++120 to maximum Life
++43% to Fire Resistance
++43% to Cold Resistance
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+The Anvil
+Amber Amulet
+Item Level: 80
+Implicits: 1
++25 to Strength
+13% Chance to Block Attack Damage
+10% reduced Attack Speed
+10% reduced Cast Speed
++450 to Armour
+40 Life gained when you Block
++3% to maximum Chance to Block Attack Damage
+Reflects 260 Physical Damage to Attackers on Block
+</Item>
+    <Item id="5">
+Rarity: RARE
+Havoc Band
+Two-Stone Ring
+Item Level: 84
+Implicits: 1
++16% to Fire and Lightning Resistances
++108 to maximum Life
++44% to Fire Resistance
++44% to Lightning Resistance
++33% to Chaos Resistance
+</Item>
+  </Items>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1">
+      <Input name="enemyIsBoss" string="Pinnacle" />
+      <Input name="useEnduranceCharges" boolean="true" />
+    </ConfigSet>
+  </Config>
+</PathOfBuilding>

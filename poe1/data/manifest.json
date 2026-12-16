@@ -1,0 +1,39 @@
+{
+  "updated_at": "2026-11-25T19:56:35.619738+00:00",
+  "pob": {
+    "pob_version": "2.69.0",
+    "latest_tree_version": "3_30",
+    "commit": "5606cc6",
+    "source_mode": "cached"
+  },
+  "repoe": {
+    "repoe_version": "3.30.0.4.3",
+    "repoe_exported_version": "3.30.0.4.3"
+  },
+  "counts": {
+    "uniques": 1329,
+    "unique_files": 22,
+    "bases": 1271,
+    "base_files": 23,
+    "mods": 22449,
+    "gems": 836,
+    "special_gems": 371,
+    "passive_nodes": 3468,
+    "keystones": 57,
+    "notables": 808,
+    "anoints": 471,
+    "essences": 107,
+    "fossils": 445,
+    "crafting_bench": 782,
+    "bosses": 22,
+    "pantheons": 12,
+    "minions": 64,
+    "spectres": 1843,
+    "indexed_files": 16,
+    "sqlite_uniques": 1329,
+    "sqlite_bases": 1271,
+    "sqlite_mods": 22449,
+    "sqlite_gems": 836,
+    "sqlite_passives": 3468
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "name": "PoE2 Build Template",
+  "class": "Warrior",
+  "ascendancy": "Titan",
+  "level": 90,
+  "tree_version": "1_0",
+  "nodes": [],
+  "main_socket_group": 1,
+  "skills": [
+    {
+      "label": "Main Skill",
+      "enabled": true,
+      "gems": [
+        { "name": "Rolling Slam", "level": 20, "quality": 20, "enabled": true }
+      ]
+    }
+  ],
+  "items": {},
+  "config": {
+    "enemyIsBoss": "Pinnacle",
+    "usePowerCharges": false,
+    "useFrenzyCharges": false,
+    "useEnduranceCharges": false
+  }
+}

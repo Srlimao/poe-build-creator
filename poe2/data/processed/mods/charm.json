@@ -1,0 +1,2106 @@
+[
+  {
+    "id": "FlaskChargesUsed1",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Apprentice",
+    "text": "(15-17)% reduced Charges per use",
+    "lines": [
+      "(15-17)% reduced Charges per use"
+    ],
+    "level": 1,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed2",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Practitioner",
+    "text": "(18-20)% reduced Charges per use",
+    "lines": [
+      "(18-20)% reduced Charges per use"
+    ],
+    "level": 14,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed3__",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Mixologist",
+    "text": "(21-23)% reduced Charges per use",
+    "lines": [
+      "(21-23)% reduced Charges per use"
+    ],
+    "level": 34,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed4__",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Distiller",
+    "text": "(24-26)% reduced Charges per use",
+    "lines": [
+      "(24-26)% reduced Charges per use"
+    ],
+    "level": 49,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed5",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Brewer",
+    "text": "(27-29)% reduced Charges per use",
+    "lines": [
+      "(27-29)% reduced Charges per use"
+    ],
+    "level": 64,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskChargesUsed6",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Chemist",
+    "text": "(30-32)% reduced Charges per use",
+    "lines": [
+      "(30-32)% reduced Charges per use"
+    ],
+    "level": 83,
+    "mod_group": "FlaskChargesUsed",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskChargesUsed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmGuardWhileActive2",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Dawnlit",
+    "text": "Also grants (85-128) Guard",
+    "lines": [
+      "Also grants (85-128) Guard"
+    ],
+    "level": 21,
+    "mod_group": "CharmGuardWhileActive",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "FlaskChanceRechargeOnKill1",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Medic",
+    "text": "(21-25)% Chance to gain a Charge when you kill an enemy",
+    "lines": [
+      "(21-25)% Chance to gain a Charge when you kill an enemy"
+    ],
+    "level": 8,
+    "mod_group": "FlaskChanceRechargeOnKill",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmGuardWhileActive3",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Bright",
+    "text": "Also grants (148-200) Guard",
+    "lines": [
+      "Also grants (148-200) Guard"
+    ],
+    "level": 36,
+    "mod_group": "CharmGuardWhileActive",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "FlaskChanceRechargeOnKill2",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Doctor",
+    "text": "(26-30)% Chance to gain a Charge when you kill an enemy",
+    "lines": [
+      "(26-30)% Chance to gain a Charge when you kill an enemy"
+    ],
+    "level": 26,
+    "mod_group": "FlaskChanceRechargeOnKill",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmGuardWhileActive4",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Vibrant",
+    "text": "Also grants (205-260) Guard",
+    "lines": [
+      "Also grants (205-260) Guard"
+    ],
+    "level": 48,
+    "mod_group": "CharmGuardWhileActive",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "FlaskChanceRechargeOnKill3",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Surgeon",
+    "text": "(31-35)% Chance to gain a Charge when you kill an enemy",
+    "lines": [
+      "(31-35)% Chance to gain a Charge when you kill an enemy"
+    ],
+    "level": 45,
+    "mod_group": "FlaskChanceRechargeOnKill",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmGuardWhileActive5",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Lustrous",
+    "text": "Also grants (265-350) Guard",
+    "lines": [
+      "Also grants (265-350) Guard"
+    ],
+    "level": 60,
+    "mod_group": "CharmGuardWhileActive",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "CharmGuardWhileActive6",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Sunburst",
+    "text": "Also grants (355-500) Guard",
+    "lines": [
+      "Also grants (355-500) Guard"
+    ],
+    "level": 75,
+    "mod_group": "CharmGuardWhileActive",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "CharmGuardWhileActive1",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Sunny",
+    "text": "Also grants (44-66) Guard",
+    "lines": [
+      "Also grants (44-66) Guard"
+    ],
+    "level": 10,
+    "mod_group": "CharmGuardWhileActive",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent1",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Constant",
+    "text": "(23-30)% increased Charges gained",
+    "lines": [
+      "(23-30)% increased Charges gained"
+    ],
+    "level": 1,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmGainManaOnUse8",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Raindancer's",
+    "text": "Recover (230-300) Mana when Used",
+    "lines": [
+      "Recover (230-300) Mana when Used"
+    ],
+    "level": 76,
+    "mod_group": "CharmGainManaOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ]
+  },
+  {
+    "id": "CharmGainManaOnUse7",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Oceanic",
+    "text": "Recover (185-225) Mana when Used",
+    "lines": [
+      "Recover (185-225) Mana when Used"
+    ],
+    "level": 67,
+    "mod_group": "CharmGainManaOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent2_",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Continuous",
+    "text": "(31-38)% increased Charges gained",
+    "lines": [
+      "(31-38)% increased Charges gained"
+    ],
+    "level": 13,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmIncreasedDuration1",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Investigator's",
+    "text": "(16-20)% increased Duration",
+    "lines": [
+      "(16-20)% increased Duration"
+    ],
+    "level": 1,
+    "mod_group": "CharmIncreasedDuration",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "CharmGainManaOnUse6",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Flooded",
+    "text": "Recover (150-180) Mana when Used",
+    "lines": [
+      "Recover (150-180) Mana when Used"
+    ],
+    "level": 58,
+    "mod_group": "CharmGainManaOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent3_",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Endless",
+    "text": "(39-46)% increased Charges gained",
+    "lines": [
+      "(39-46)% increased Charges gained"
+    ],
+    "level": 33,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskFillChargesPerMinute1",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Foliage",
+    "text": "Gains 0.15 Charges per Second",
+    "lines": [
+      "Gains 0.15 Charges per Second"
+    ],
+    "level": 8,
+    "mod_group": "FlaskGainChargePerMinute",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskGainCharge"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "CharmIncreasedDuration2",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Analyst's",
+    "text": "(21-25)% increased Duration",
+    "lines": [
+      "(21-25)% increased Duration"
+    ],
+    "level": 20,
+    "mod_group": "CharmIncreasedDuration",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent4_",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Bottomless",
+    "text": "(47-54)% increased Charges gained",
+    "lines": [
+      "(47-54)% increased Charges gained"
+    ],
+    "level": 48,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskFillChargesPerMinute2",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Verdant",
+    "text": "Gains 0.2 Charges per Second",
+    "lines": [
+      "Gains 0.2 Charges per Second"
+    ],
+    "level": 26,
+    "mod_group": "FlaskGainChargePerMinute",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskGainCharge"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "CharmIncreasedDuration3",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Examiner's",
+    "text": "(26-30)% increased Duration",
+    "lines": [
+      "(26-30)% increased Duration"
+    ],
+    "level": 42,
+    "mod_group": "CharmIncreasedDuration",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent5__",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Perpetual",
+    "text": "(55-62)% increased Charges gained",
+    "lines": [
+      "(55-62)% increased Charges gained"
+    ],
+    "level": 63,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskFillChargesPerMinute3",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Sylvan",
+    "text": "Gains 0.25 Charges per Second",
+    "lines": [
+      "Gains 0.25 Charges per Second"
+    ],
+    "level": 45,
+    "mod_group": "FlaskGainChargePerMinute",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskGainCharge"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "CharmIncreasedDuration4",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Clinician's",
+    "text": "(31-35)% increased Duration",
+    "lines": [
+      "(31-35)% increased Duration"
+    ],
+    "level": 61,
+    "mod_group": "CharmIncreasedDuration",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "FlaskChargesAddedIncreasePercent6",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Eternal",
+    "text": "(63-70)% increased Charges gained",
+    "lines": [
+      "(63-70)% increased Charges gained"
+    ],
+    "level": 82,
+    "mod_group": "FlaskIncreasedChargesAdded",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRechargeRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmGainManaOnUse5",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Aqueous",
+    "text": "Recover (115-145) Mana when Used",
+    "lines": [
+      "Recover (115-145) Mana when Used"
+    ],
+    "level": 47,
+    "mod_group": "CharmGainManaOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ]
+  },
+  {
+    "id": "CharmIncreasedDuration5",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Experimenter's",
+    "text": "(36-40)% increased Duration",
+    "lines": [
+      "(36-40)% increased Duration"
+    ],
+    "level": 78,
+    "mod_group": "CharmIncreasedDuration",
+    "mod_tags": [
+      "charm"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoverySpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges1",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Wide",
+    "text": "(23-30)% increased Charges",
+    "lines": [
+      "(23-30)% increased Charges"
+    ],
+    "level": 1,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmGainManaOnUse4",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Tidebound",
+    "text": "Recover (80-110) Mana when Used",
+    "lines": [
+      "Recover (80-110) Mana when Used"
+    ],
+    "level": 36,
+    "mod_group": "CharmGainManaOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ]
+  },
+  {
+    "id": "CharmGainLifeOnUse1",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Herbal",
+    "text": "Recover (8-12) Life when Used",
+    "lines": [
+      "Recover (8-12) Life when Used"
+    ],
+    "level": 1,
+    "mod_group": "CharmGainLifeOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges2__",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Copious",
+    "text": "(31-38)% increased Charges",
+    "lines": [
+      "(31-38)% increased Charges"
+    ],
+    "level": 12,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmGainManaOnUse3",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Mistbound",
+    "text": "Recover (55-75) Mana when Used",
+    "lines": [
+      "Recover (55-75) Mana when Used"
+    ],
+    "level": 26,
+    "mod_group": "CharmGainManaOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ]
+  },
+  {
+    "id": "CharmGainManaOnUse1",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Drizzling",
+    "text": "Recover (16-24) Mana when Used",
+    "lines": [
+      "Recover (16-24) Mana when Used"
+    ],
+    "level": 1,
+    "mod_group": "CharmGainManaOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ]
+  },
+  {
+    "id": "CharmGainLifeOnUse2",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Floral",
+    "text": "Recover (35-52) Life when Used",
+    "lines": [
+      "Recover (35-52) Life when Used"
+    ],
+    "level": 14,
+    "mod_group": "CharmGainLifeOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "CharmGainManaOnUse2",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Soaked",
+    "text": "Recover (33-50) Mana when Used",
+    "lines": [
+      "Recover (33-50) Mana when Used"
+    ],
+    "level": 14,
+    "mod_group": "CharmGainManaOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "mana"
+    ]
+  },
+  {
+    "id": "CharmGainLifeOnUse8",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Evergreen",
+    "text": "Recover (285-350) Life when Used",
+    "lines": [
+      "Recover (285-350) Life when Used"
+    ],
+    "level": 76,
+    "mod_group": "CharmGainLifeOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "CharmGainLifeOnUse3",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Blooming",
+    "text": "Recover (63-92) Life when Used",
+    "lines": [
+      "Recover (63-92) Life when Used"
+    ],
+    "level": 26,
+    "mod_group": "CharmGainLifeOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "CharmGainLifeOnUse7",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Natural",
+    "text": "Recover (235-280) Life when Used",
+    "lines": [
+      "Recover (235-280) Life when Used"
+    ],
+    "level": 67,
+    "mod_group": "CharmGainLifeOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "CharmGainLifeOnUse6",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Botanic",
+    "text": "Recover (185-230) Life when Used",
+    "lines": [
+      "Recover (185-230) Life when Used"
+    ],
+    "level": 58,
+    "mod_group": "CharmGainLifeOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges5",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Abundant",
+    "text": "(55-62)% increased Charges",
+    "lines": [
+      "(55-62)% increased Charges"
+    ],
+    "level": 62,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "CharmGainLifeOnUse5",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Petaled",
+    "text": "Recover (134-180) Life when Used",
+    "lines": [
+      "Recover (134-180) Life when Used"
+    ],
+    "level": 47,
+    "mod_group": "CharmGainLifeOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "CharmGainLifeOnUse4",
+    "pool": "charm",
+    "generation_type": "prefix",
+    "affix": "Sprouting",
+    "text": "Recover (96-130) Life when Used",
+    "lines": [
+      "Recover (96-130) Life when Used"
+    ],
+    "level": 36,
+    "mod_group": "CharmGainLifeOnUse",
+    "mod_tags": [
+      "charm",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskRecoveryAmount"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "utility_flask",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "charm",
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges6",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Ample",
+    "text": "(63-70)% increased Charges",
+    "lines": [
+      "(63-70)% increased Charges"
+    ],
+    "level": 81,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges4__",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Bountiful",
+    "text": "(47-54)% increased Charges",
+    "lines": [
+      "(47-54)% increased Charges"
+    ],
+    "level": 47,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  },
+  {
+    "id": "FlaskExtraCharges3_",
+    "pool": "charm",
+    "generation_type": "suffix",
+    "affix": "of the Plentiful",
+    "text": "(39-46)% increased Charges",
+    "lines": [
+      "(39-46)% increased Charges"
+    ],
+    "level": 32,
+    "mod_group": "FlaskIncreasedMaxCharges",
+    "mod_tags": [
+      "flask"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "flask",
+    "groups": [
+      "FlaskNumCharges"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "flask"
+    ]
+  }
+]

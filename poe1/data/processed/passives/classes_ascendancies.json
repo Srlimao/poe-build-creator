@@ -1,0 +1,610 @@
+{
+  "classes": [
+    {
+      "base_int": 20,
+      "base_str": 20,
+      "ascendancies": [
+        {
+          "id": "Ascendant",
+          "name": "Ascendant"
+        },
+        {
+          "id": "Reliquarian",
+          "name": "Reliquarian"
+        },
+        {
+          "id": "Luminary",
+          "name": "Luminary"
+        }
+      ],
+      "name": "Scion",
+      "base_dex": 20
+    },
+    {
+      "base_int": 14,
+      "base_str": 32,
+      "ascendancies": [
+        {
+          "flavourTextRect": {
+            "x": 215,
+            "y": 165,
+            "height": 436,
+            "width": 1063
+          },
+          "name": "Juggernaut",
+          "flavourText": "     What divides the conqueror \n from the conquered? Perseverance.",
+          "id": "Juggernaut",
+          "flavourTextColour": "af5a32"
+        },
+        {
+          "flavourTextRect": {
+            "x": 760,
+            "y": 345,
+            "height": 429,
+            "width": 976
+          },
+          "name": "Berserker",
+          "flavourText": "The savage path is \nalways swift and sure.",
+          "id": "Berserker",
+          "flavourTextColour": "af5a32"
+        },
+        {
+          "flavourTextRect": {
+            "x": 185,
+            "y": 245,
+            "height": 449,
+            "width": 1076
+          },
+          "name": "Chieftain",
+          "flavourText": "   The Ancestors speak \nthrough your clenched fists.",
+          "id": "Chieftain",
+          "flavourTextColour": "af5a32"
+        }
+      ],
+      "name": "Marauder",
+      "base_dex": 14
+    },
+    {
+      "base_int": 14,
+      "base_str": 14,
+      "ascendancies": [
+        {
+          "flavourTextRect": {
+            "x": 365,
+            "y": 965,
+            "height": 1250,
+            "width": 900
+          },
+          "name": "Warden",
+          "flavourText": "A sacred duty. An ancestral promise.\nDeliver the fury of the wilds and\ntear evil asunder.",
+          "id": "Raider",
+          "flavourTextColour": "7cb376"
+        },
+        {
+          "flavourTextRect": {
+            "x": 335,
+            "y": 1045,
+            "height": 1330,
+            "width": 870
+          },
+          "name": "Deadeye",
+          "flavourText": "A woman can change the world \nwith a single well-placed arrow.",
+          "id": "Deadeye",
+          "flavourTextColour": "7cb376"
+        },
+        {
+          "flavourTextRect": {
+            "x": 265,
+            "y": 975,
+            "height": 1250,
+            "width": 900
+          },
+          "name": "Pathfinder",
+          "flavourText": "There are venoms and virtues aplenty in \n the wilds, if you know where to look.",
+          "id": "Pathfinder",
+          "flavourTextColour": "7cb376"
+        }
+      ],
+      "name": "Ranger",
+      "base_dex": 32
+    },
+    {
+      "base_int": 32,
+      "base_str": 14,
+      "ascendancies": [
+        {
+          "flavourTextRect": {
+            "x": 665,
+            "y": 385,
+            "height": 389,
+            "width": 906
+          },
+          "name": "Occultist",
+          "flavourText": " Throw off the chains\nof fear and embrace that\n which was forbidden.",
+          "id": "Occultist",
+          "flavourTextColour": "9ac3c9"
+        },
+        {
+          "flavourTextRect": {
+            "x": 125,
+            "y": 475,
+            "height": 768,
+            "width": 510
+          },
+          "name": "Elementalist",
+          "flavourText": "Feed a storm with savage intent \nand not even the strongest walls\nwill hold it back.",
+          "id": "Elementalist",
+          "flavourTextColour": "9ac3c9"
+        },
+        {
+          "flavourTextRect": {
+            "x": 720,
+            "y": 303,
+            "height": 1000,
+            "width": 1000
+          },
+          "name": "Necromancer",
+          "flavourText": "Embrace the serene\npower that is undeath.",
+          "id": "Necromancer",
+          "flavourTextColour": "9ac3c9"
+        }
+      ],
+      "name": "Witch",
+      "base_dex": 14
+    },
+    {
+      "base_int": 14,
+      "base_str": 23,
+      "ascendancies": [
+        {
+          "flavourTextRect": {
+            "x": 470,
+            "y": 310,
+            "height": 429,
+            "width": 976
+          },
+          "name": "Slayer",
+          "flavourText": " No judge. No jury.\nJust the executioner.",
+          "id": "Slayer",
+          "flavourTextColour": "96afc8"
+        },
+        {
+          "flavourTextRect": {
+            "x": 670,
+            "y": 395,
+            "height": 429,
+            "width": 976
+          },
+          "name": "Gladiator",
+          "flavourText": "Raise your hand to the \nroaring crowd and pledge \nyour allegiance to glory.",
+          "id": "Gladiator",
+          "flavourTextColour": "96afc8"
+        },
+        {
+          "flavourTextRect": {
+            "x": 735,
+            "y": 625,
+            "height": 429,
+            "width": 976
+          },
+          "name": "Champion",
+          "flavourText": "Champion that which \n you love. He who fights\n for nothing, dies\n for nothing.",
+          "id": "Champion",
+          "flavourTextColour": "96afc8"
+        }
+      ],
+      "name": "Duelist",
+      "base_dex": 23
+    },
+    {
+      "base_int": 23,
+      "base_str": 23,
+      "ascendancies": [
+        {
+          "flavourTextRect": {
+            "x": 285,
+            "y": 940,
+            "height": 429,
+            "width": 926
+          },
+          "name": "Inquisitor",
+          "flavourText": " Truth is elusive, yet God has\nprovided us with all the tools \n necessary to find it.",
+          "id": "Inquisitor",
+          "flavourTextColour": "cfbd8a"
+        },
+        {
+          "flavourTextRect": {
+            "x": 100,
+            "y": 720,
+            "height": 399,
+            "width": 936
+          },
+          "name": "Hierophant",
+          "flavourText": "Drink deeply from God's\n chalice, for the faithful\n will never find it empty.",
+          "id": "Hierophant",
+          "flavourTextColour": "cfbd8a"
+        },
+        {
+          "flavourTextRect": {
+            "x": 170,
+            "y": 780,
+            "height": 429,
+            "width": 976
+          },
+          "name": "Guardian",
+          "flavourText": "When bound by faith\n and respect, the flock\n will overwhelm the wolf.",
+          "id": "Guardian",
+          "flavourTextColour": "cfbd8a"
+        }
+      ],
+      "name": "Templar",
+      "base_dex": 14
+    },
+    {
+      "base_int": 23,
+      "base_str": 14,
+      "ascendancies": [
+        {
+          "flavourTextRect": {
+            "x": 650,
+            "y": 845,
+            "height": 429,
+            "width": 976
+          },
+          "name": "Assassin",
+          "flavourText": "Death is a banquet. \n It's up to the murderer \n to write the menu.",
+          "id": "Assassin",
+          "flavourTextColour": "72818d"
+        },
+        {
+          "flavourTextRect": {
+            "x": 315,
+            "y": 150,
+            "height": 429,
+            "width": 976
+          },
+          "name": "Trickster",
+          "flavourText": "  Everyone knows how to die. \n Some just need a little nudge \nto get them started.",
+          "id": "Trickster",
+          "flavourTextColour": "72818d"
+        },
+        {
+          "flavourTextRect": {
+            "x": 355,
+            "y": 970,
+            "height": 429,
+            "width": 976
+          },
+          "name": "Saboteur",
+          "flavourText": "The artist need not be present \n to make a lasting impression.",
+          "id": "Saboteur",
+          "flavourTextColour": "72818d"
+        }
+      ],
+      "name": "Shadow",
+      "base_dex": 23
+    }
+  ],
+  "alternate_ascendancies": [
+    {
+      "flavourTextRect": {
+        "x": 485,
+        "y": 226,
+        "height": 1000,
+        "width": 1000
+      },
+      "name": "Warden of the Maji",
+      "flavourText": "A Warden of the Maji has sworn\nto walk the righteous path.",
+      "id": "Warden",
+      "flavourTextColour": "b0d9b3"
+    },
+    {
+      "flavourTextRect": {
+        "x": 327,
+        "y": 252,
+        "height": 1000,
+        "width": 1000
+      },
+      "name": "Warlock of the Mists",
+      "flavourText": "  A Warlock of the Mists\n seeks mastery over\nthe darkness.",
+      "id": "Warlock",
+      "flavourTextColour": "bf999c"
+    },
+    {
+      "flavourTextRect": {
+        "x": 919,
+        "y": 464,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Wildwood Primalist",
+      "flavourText": "A Primalist of the\nWildwood answers\nto no one.",
+      "id": "Primalist",
+      "flavourTextColour": "cfbd8a"
+    },
+    {
+      "flavourTextRect": {
+        "x": 500,
+        "y": 960,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Chaos Bloodline",
+      "flavourText": "Your entire existence is merely\na jest to entertain Chaos.",
+      "id": "Trialmaster",
+      "flavourTextColour": "c1a76b"
+    },
+    {
+      "flavourTextRect": {
+        "x": 516,
+        "y": 954,
+        "height": 1100,
+        "width": 1050
+      },
+      "name": "Oshabi Bloodline",
+      "flavourText": " Wraeclast's Lifeforce flows\nthrough your veins.",
+      "id": "Oshabi",
+      "flavourTextColour": "92c0e2"
+    },
+    {
+      "flavourTextRect": {
+        "x": 500,
+        "y": 950,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Nameless Bloodline",
+      "flavourText": "Crawling out of the dark,\nyou seek the exquisite\nlight of meaning.",
+      "id": "KingInTheMists",
+      "flavourTextColour": "7f7ab7"
+    },
+    {
+      "flavourTextRect": {
+        "x": 330,
+        "y": 920,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Catarina Bloodline",
+      "flavourText": "Distant screaming echoes...\nthe Well of Souls, calling\nto you from below...",
+      "id": "Catarina",
+      "flavourTextColour": "b4eecc"
+    },
+    {
+      "flavourTextRect": {
+        "x": 530,
+        "y": 1025,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Aul Bloodline",
+      "flavourText": "The Crystal King traded his\npeople for dark power.\nNow, it is yours.",
+      "id": "Aul",
+      "flavourTextColour": "dcfaff"
+    },
+    {
+      "flavourTextRect": {
+        "x": 925,
+        "y": 530,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Lycia Bloodline",
+      "flavourText": "The Original Sin\nwas not your doing,\nbut it is still your\nburden to bear.",
+      "id": "Lycia",
+      "flavourTextColour": "e8c2a7"
+    },
+    {
+      "flavourTextRect": {
+        "x": 570,
+        "y": 470,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Olroth Bloodline",
+      "flavourText": "Yours is a legacy of\nheroes... fallen, or\notherwise.",
+      "id": "Olroth",
+      "flavourTextColour": "90a8c6"
+    },
+    {
+      "flavourTextRect": {
+        "x": 520,
+        "y": 200,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Farrul Bloodline",
+      "flavourText": "You and your pack run wild\nand free, brawling\nas you see fit.",
+      "id": "Farrul",
+      "flavourTextColour": "ffcbaf"
+    },
+    {
+      "flavourTextRect": {
+        "x": 850,
+        "y": 800,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Delirious Bloodline",
+      "flavourText": "Laughter echoes from\nthe darkest depths\nof your mind.",
+      "id": "Delirious",
+      "flavourTextColour": "cfbd8a"
+    },
+    {
+      "flavourTextRect": {
+        "x": 340,
+        "y": 960,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Breachlord Bloodline",
+      "flavourText": "Deep within you, the chains\nof life itself were forged\nwith intent...",
+      "id": "Breachlord",
+      "flavourTextColour": "dcafff"
+    },
+    {
+      "flavourTextRect": {
+        "x": 420,
+        "y": 890,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Saresh Bloodline",
+      "flavourText": "Conquer not the darkness within.\nUse it. Make it your strength.",
+      "id": "Necromantic",
+      "flavourTextColour": "b4eecc"
+    },
+    {
+      "flavourTextRect": {
+        "x": 540,
+        "y": 930,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Velka Bloodline",
+      "flavourText": "Tsoatha awaits the drowned\nand damned, in depths\nbeyond the mortal ken.",
+      "id": "Brinerot",
+      "flavourTextColour": "b4eecc"
+    },
+    {
+      "flavourTextRect": {
+        "x": 500,
+        "y": 920,
+        "height": 1250,
+        "width": 900
+      },
+      "name": "Abyssal Bloodline",
+      "flavourText": " Return to the Source. \nFrom there, be remade.",
+      "id": "Abyssal",
+      "flavourTextColour": "b7d68a"
+    }
+  ],
+  "characters": [
+    {
+      "base_stats": {
+        "dexterity": 14,
+        "intelligence": 14,
+        "life": 38,
+        "mana": 34,
+        "strength": 32,
+        "unarmed": {
+          "attack_time": 833,
+          "max_physical_damage": 8,
+          "min_physical_damage": 2,
+          "range": 8
+        }
+      },
+      "integer_id": 1,
+      "metadata_id": "Metadata/Characters/Str/Str",
+      "name": "Marauder"
+    },
+    {
+      "base_stats": {
+        "dexterity": 14,
+        "intelligence": 32,
+        "life": 38,
+        "mana": 34,
+        "strength": 14,
+        "unarmed": {
+          "attack_time": 833,
+          "max_physical_damage": 5,
+          "min_physical_damage": 2,
+          "range": 8
+        }
+      },
+      "integer_id": 3,
+      "metadata_id": "Metadata/Characters/Int/Int",
+      "name": "Witch"
+    },
+    {
+      "base_stats": {
+        "dexterity": 20,
+        "intelligence": 20,
+        "life": 38,
+        "mana": 34,
+        "strength": 20,
+        "unarmed": {
+          "attack_time": 833,
+          "max_physical_damage": 6,
+          "min_physical_damage": 2,
+          "range": 8
+        }
+      },
+      "integer_id": 0,
+      "metadata_id": "Metadata/Characters/StrDexInt/StrDexInt",
+      "name": "Scion"
+    },
+    {
+      "base_stats": {
+        "dexterity": 32,
+        "intelligence": 14,
+        "life": 38,
+        "mana": 34,
+        "strength": 14,
+        "unarmed": {
+          "attack_time": 833,
+          "max_physical_damage": 5,
+          "min_physical_damage": 2,
+          "range": 8
+        }
+      },
+      "integer_id": 2,
+      "metadata_id": "Metadata/Characters/Dex/Dex",
+      "name": "Ranger"
+    },
+    {
+      "base_stats": {
+        "dexterity": 23,
+        "intelligence": 14,
+        "life": 38,
+        "mana": 34,
+        "strength": 23,
+        "unarmed": {
+          "attack_time": 833,
+          "max_physical_damage": 6,
+          "min_physical_damage": 2,
+          "range": 8
+        }
+      },
+      "integer_id": 4,
+      "metadata_id": "Metadata/Characters/StrDex/StrDex",
+      "name": "Duelist"
+    },
+    {
+      "base_stats": {
+        "dexterity": 23,
+        "intelligence": 23,
+        "life": 38,
+        "mana": 34,
+        "strength": 14,
+        "unarmed": {
+          "attack_time": 833,
+          "max_physical_damage": 5,
+          "min_physical_damage": 2,
+          "range": 8
+        }
+      },
+      "integer_id": 6,
+      "metadata_id": "Metadata/Characters/DexInt/DexInt",
+      "name": "Shadow"
+    },
+    {
+      "base_stats": {
+        "dexterity": 14,
+        "intelligence": 23,
+        "life": 38,
+        "mana": 34,
+        "strength": 23,
+        "unarmed": {
+          "attack_time": 833,
+          "max_physical_damage": 6,
+          "min_physical_damage": 2,
+          "range": 8
+        }
+      },
+      "integer_id": 5,
+      "metadata_id": "Metadata/Characters/StrInt/StrInt",
+      "name": "Templar"
+    }
+  ]
+}

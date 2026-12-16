@@ -1,0 +1,163 @@
+<PathOfBuilding2>
+  <Build level="88" targetVersion="0_1" className="Mercenary" ascendClassName="Tactician" mainSocketGroup="1" characterLevelAutoMode="false" />
+  <Tree activeSpec="4">
+    <Spec title="1. Act 1-2 (Lv 18) - Block, Regen &amp; A Solid Plan" treeVersion="1_0" classId="9" ascendClassId="1" nodes="50986,59779,42350,61438,28510,45969,25374,16168,54232,7721,18629,64327,36252,29162,15044" />
+    <Spec title="2. Act 3 (Lv 38) - Mass Rejuvenation &amp; Warlord Leader" treeVersion="1_0" classId="9" ascendClassId="1" nodes="50986,59779,42350,61438,28510,45969,25374,16168,54232,7721,18629,64327,53589,48670,51299,35265,17294,19330,27501,34340,31903,38876,61490,10305,45586,14761,36252,29162,15044,54892,44371" />
+    <Spec title="3. Act 4-6 (Lv 64) - Enveloping Presence &amp; Stay Light" treeVersion="1_0" classId="9" ascendClassId="1" nodes="50986,59779,42350,61438,28510,45969,25374,16168,54232,7721,18629,64327,53589,48670,51299,35265,17294,19330,27501,34340,31903,38876,61490,10305,45586,14761,44659,36629,16725,27373,53405,17468,22616,14654,52807,61836,65243,36252,29162,15044,54892,44371,30151,32637" />
+    <Spec title="4. Endgame (Lv 88) - Full Aura &amp; Bolstering Presence" treeVersion="1_0" classId="9" ascendClassId="1" nodes="50986,59779,42350,61438,28510,45969,25374,53589,48670,51299,35265,17294,19330,27501,34340,31903,38876,61490,10305,45586,14761,16168,54232,7721,18629,64327,44659,36629,16725,27373,53405,17468,22616,14654,52807,61836,65243,22928,38323,6015,35426,8406,48305,6898,17517,17655,64299,36252,29162,15044,54892,44371,30151,32637,42845,10371" />
+  </Tree>
+  <Skills activeSkillSet="1">
+    <SkillSet id="1">
+      <Skill enabled="true" includeInFullDPS="true" label="Blasphemy (Temporal Chains)" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Blasphemy" skillId="BlasphemyPlayer" gemId="Metadata/Items/Gems/SkillGemBlasphemy" variantId="Blasphemy" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Temporal Chains" skillId="TemporalChainsPlayer" gemId="Metadata/Items/Gems/SkillGemTemporalChains" variantId="TemporalChains" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Vitality II" skillId="SupportVitalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemVitalitySupportTwo" variantId="VitalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Overwhelming Presence" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Overwhelming Presence" skillId="OverwhelmingPresencePlayer" gemId="Metadata/Items/Gems/SkillGemOverwhelmingPresence" variantId="OverwhelmingPresence" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Warm Blooded" skillId="SupportWarmbloodedPlayer" gemId="Metadata/Items/Gems/SkillGemWarmBloodedSupport" variantId="WarmBloodedSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Time of Need (Auto Heal &amp; Cleanse)" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Time of Need" skillId="TimeOfNeedPlayer" gemId="Metadata/Items/Gems/SkillGemTimeOfNeed" variantId="TimeOfNeed" level="20" quality="20" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Arctic Armour" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Arctic Armour" skillId="ArcticArmourPlayer" gemId="Metadata/Items/Gems/SkillGemArcticArmour" variantId="ArcticArmour" level="20" quality="20" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Withering Presence" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Withering Presence" skillId="WitheringPresencePlayer" gemId="Metadata/Items/Gems/SkillGemWitheringPresence" variantId="WitheringPresence" level="20" quality="20" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Items activeItemSet="1">
+    <ItemSet id="1" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="1" />
+      <Slot name="Weapon 2" itemId="2" />
+      <Slot name="Helmet" itemId="3" />
+      <Slot name="Body Armour" itemId="4" />
+      <Slot name="Gloves" itemId="5" />
+      <Slot name="Boots" itemId="6" />
+      <Slot name="Amulet" itemId="7" />
+      <Slot name="Ring 1" itemId="8" />
+      <Slot name="Ring 2" itemId="9" />
+      <Slot name="Belt" itemId="10" />
+    </ItemSet>
+    <Item id="1">
+Rarity: RARE
+League-Start Aura Sceptre
+Stoic Sceptre
+Implicits: 1
+Grants Skill: Level 20 Discipline
+58% increased Spirit
+Allies in your Presence deal 98% increased Damage
+Allies in your Presence have +16% to all Elemental Resistances
+Allies in your Presence Regenerate 31 Life per second
++32 to Strength
+</Item>
+    <Item id="2">
+Rarity: RARE
+Aegis Wall
+Vaal Tower Shield
+28% increased Block chance
++160 to maximum Life
+105% increased Armour
++43% to Lightning Resistance
++43% to Fire Resistance
++25% to Chaos Resistance
+</Item>
+    <Item id="3">
+Rarity: UNIQUE
+Alpha's Howl
+Armoured Cap
+90% increased Evasion Rating
++100 to Spirit
++65% to Cold Resistance
+Presence Radius is doubled
+</Item>
+    <Item id="4">
+Rarity: RARE
+Bastion Plate
+Ornate Plate
+Implicits: 1
+Regenerate 2% of maximum Life per second
++48 to Spirit
++165 to maximum Life
+105% increased Armour
++43% to Fire Resistance
++43% to Cold Resistance
++25% to Chaos Resistance
+</Item>
+    <Item id="5">
+Rarity: RARE
+Titan Mitts
+Vaal Mitts
++110 to maximum Life
+96% increased Armour
++32 to Strength
++43% to Fire Resistance
++43% to Lightning Resistance
+</Item>
+    <Item id="6">
+Rarity: RARE
+Titan Greaves
+Vaal Greaves
+30% increased Movement Speed
++110 to maximum Life
+96% increased Armour
++43% to Cold Resistance
++25% to Chaos Resistance
+</Item>
+    <Item id="7">
+Rarity: RARE
+Beacon Talisman
+Solar Amulet
+Implicits: 1
++13 to Spirit
++48 to Spirit
++135 to maximum Life
++24 to all Attributes
++43% to Cold Resistance
++43% to Lightning Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Iron Band
+Ruby Ring
+Implicits: 1
++25% to Fire Resistance
++110 to maximum Life
++32 to Intelligence
++43% to Fire Resistance
++25% to Chaos Resistance
+</Item>
+    <Item id="9">
+Rarity: RARE
+Frost Band
+Sapphire Ring
+Implicits: 1
++25% to Cold Resistance
++110 to maximum Life
++32 to Intelligence
++43% to Lightning Resistance
++25% to Chaos Resistance
+</Item>
+    <Item id="10">
+Rarity: RARE
+Heavy Belt
+Plate Belt
+Implicits: 1
++100 to Armour
++160 to maximum Life
++35 to Strength
++43% to Fire Resistance
++25% to Chaos Resistance
+</Item>
+  </Items>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1">
+      <Input name="enemyIsBoss" string="Pinnacle" />
+      <Input name="usePowerCharges" boolean="false" />
+      <Input name="useFrenzyCharges" boolean="false" />
+      <Input name="useEnduranceCharges" boolean="false" />
+    </ConfigSet>
+  </Config>
+</PathOfBuilding2>

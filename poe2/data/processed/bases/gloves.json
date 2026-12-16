@@ -1,0 +1,6697 @@
+[
+  {
+    "name": "Suede Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "gloves"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Suede Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex1Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 10,
+      "Ward": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Suede Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex1VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 63,
+      "Ward": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Firm Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 11,
+      "dex": 16
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hunting Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex2Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 105
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stalking Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex2Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 148
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Stalking Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex2EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 139,
+      "Ward": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Firm Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex2Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 11,
+      "dex": 16
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 31,
+      "Ward": 16
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Firm Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex2VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 63,
+      "Ward": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bound Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Swift Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex3Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 51,
+      "dex": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 118
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bound Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex3Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 42,
+      "Ward": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sectioned Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 28,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 68
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Refined Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex4Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 67
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 124
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Refined Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex4CruelVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 54,
+      "dex": 67
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 119,
+      "Ward": 24
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grand Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex4Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 87
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 155
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Grand Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex4EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 87
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 109,
+      "Ward": 63
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sectioned Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex4Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 28,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 28,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 68,
+      "Ward": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Sectioned Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex4VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 76,
+      "Ward": 18
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spined Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 79
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spiked Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex5Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 135
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Spiked Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex5CruelVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 113,
+      "Ward": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Barbed Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex5Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 94
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 163
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Barbed Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex5EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 94
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 148,
+      "Ward": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Spined Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex5Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 79,
+      "Ward": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Spined Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex5VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 72,
+      "Ward": 18
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fine Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 105
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Polished Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex6Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 170
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Polished Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex6EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 77,
+      "Ward": 120
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Fine Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex6Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 105,
+      "Ward": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Fine Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex6VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 52,
+      "Ward": 52
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hardened Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex7",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 120
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Hardened Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex7Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 117
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Engraved Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex8",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 148
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Engraved Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex8Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 133,
+      "Ward": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gauze Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 4,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "gloves"
+    ],
+    "requirements": {
+      "dex": 6,
+      "int": 6
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 9,
+      "EnergyShield": 6
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bandage Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 58,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "War Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 94,
+      "EnergyShield": 29
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged War Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 28,
+      "Evasion": 76,
+      "EnergyShield": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gauze Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 4,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "dex": 6,
+      "int": 6
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 11,
+      "Evasion": 9,
+      "EnergyShield": 6
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Gauze Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt1VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 27,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 90
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Linen Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 13,
+      "int": 13
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 23,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cambric Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 51,
+      "dex": 35,
+      "int": 35
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 65,
+      "EnergyShield": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elegant Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 48,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 85,
+      "EnergyShield": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Elegant Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "dex": 48,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 63,
+      "Evasion": 60,
+      "EnergyShield": 18
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Linen Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "dex": 13,
+      "int": 13
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 17,
+      "Evasion": 23,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Linen Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt2VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "dex": 27,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 23,
+      "Evasion": 37,
+      "EnergyShield": 12
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spiral Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 24,
+      "int": 24
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 43,
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Adorned Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 41,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 74,
+      "EnergyShield": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Adorned Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3CruelVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "dex": 41,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 39,
+      "Evasion": 65,
+      "EnergyShield": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 52,
+      "int": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 90,
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Vaal Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 52,
+      "int": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 28,
+      "Evasion": 85,
+      "EnergyShield": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Spiral Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "dex": 24,
+      "int": 24
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 24,
+      "Evasion": 43,
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Spiral Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt3VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 67,
+      "Evasion": 38,
+      "EnergyShield": 12
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Buckled Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 58,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Secured Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 55,
+      "int": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 94,
+      "EnergyShield": 29
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Secured Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "dex": 55,
+      "int": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 138,
+      "Evasion": 34,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Buckled Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "dex": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 27,
+      "Evasion": 58,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Furtive Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 66,
+      "EnergyShield": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Furtive Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt5Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "dex": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 117
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Furtive Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt5VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 55,
+      "dex": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 24,
+      "Evasion": 56,
+      "EnergyShield": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Utility Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Evasion": 81,
+      "EnergyShield": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Utility Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 141
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Utility Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt6VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "dex": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 56,
+      "Evasion": 49,
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Fists of Stone",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancy",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves"
+    ],
+    "requirements": {},
+    "implicits": "{unscalable}Has +3 to Evasion Rating per player level\n{unscalable}Has +1 to maximum Energy Shield per player level",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {},
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Fists of Stone",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexIntAscendancyVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "runeforged"
+    ],
+    "requirements": {},
+    "implicits": "{unscalable}Has +2 to Evasion Rating per player level\n{unscalable}Has +1 to maximum Energy Shield per player level\n{unscalable}Has +1 to maximum Runic Ward per player level",
+    "implicit_mod_types": [
+      {},
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {},
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Torn Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 9
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Torn Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt1Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 9,
+      "Ward": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Torn Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt1VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 18,
+      "Ward": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sombre Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 12,
+      "int": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ominous Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt2Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grim Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt2Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Grim Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt2EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 42,
+      "Ward": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sombre Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt2Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 12,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 12,
+      "int": 17
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 15,
+      "Ward": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Sombre Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt2VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 39,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 39,
+      "int": 49
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 24,
+      "Ward": 18
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stitched Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 16,
+      "int": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 18
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Embellished Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt3Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 37
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Stitched Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt3Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 16,
+      "int": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 18,
+      "Ward": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Stitched Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt3VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 30,
+      "Ward": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jewelled Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "maraketh_basetype"
+    ],
+    "requirements": {
+      "level": 26,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Baroque Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt4Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "int": 67
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Baroque Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt4CruelVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 54,
+      "int": 67
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 34,
+      "Ward": 36
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Opulent Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt4Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "int": 87
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 48
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Opulent Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt4EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 70,
+      "int": 87
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 33,
+      "Ward": 63
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Jewelled Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt4Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 26,
+      "int": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 23,
+      "Ward": 20
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Jewelled Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt4VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "maraketh_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 38,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 21,
+      "Ward": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Intricate Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gold Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt5Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "int": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 42
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gold Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt5CruelVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 59,
+      "int": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 33,
+      "Ward": 52
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt5Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 94
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 51
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Vaal Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt5EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 94
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 49,
+      "Ward": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Intricate Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt5Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "int": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 27,
+      "Ward": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Intricate Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt5VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "int": 68
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 47,
+      "Ward": 24
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pauascale Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 34
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sirenscale Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt6Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "karui_basetype"
+    ],
+    "requirements": {
+      "level": 80,
+      "int": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 54
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Sirenscale Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt6EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 80,
+      "int": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 21,
+      "Ward": 128
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Pauascale Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt6Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 34,
+      "Ward": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Pauascale Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt6VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "karui_basetype",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 55,
+      "int": 68
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 30,
+      "Ward": 31
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Embroidered Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt7",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 38
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Embroidered Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt7Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 117
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Embroidered Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt7VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 52,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 52,
+      "int": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 26,
+      "Ward": 35
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Adorned Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt8",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Adorned Gloves",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesInt8Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "int_armour",
+      "runeforged"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 141
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stocky Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Stocky Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr1Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 15,
+      "Ward": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Stocky Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr1VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 50,
+      "Ward": 45
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Riveted Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 11,
+      "str": 16
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 38
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Plated Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr2Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 116
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Knightly Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr2Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 162
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Knightly Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr2EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 153,
+      "Ward": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Riveted Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr2Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 11,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 11,
+      "str": 16
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 38,
+      "Ward": 16
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Riveted Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr2VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 80,
+      "Ward": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tempered Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Elegant Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr3Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 130
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Tempered Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr3Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 22
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 49,
+      "Ward": 17
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Tempered Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr3VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 95,
+      "Ward": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bolstered Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 27,
+      "str": 35
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 75
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr4Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 67
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 137
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ancient Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr4CruelVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 67
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 110,
+      "Ward": 48
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr4Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 87
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 171
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ornate Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr4EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 87
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 120,
+      "Ward": 63
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bolstered Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr4Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 27,
+      "str": 35
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 75,
+      "Ward": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Bolstered Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr4VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 80,
+      "Ward": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Moulded Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 89
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Feathered Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr5Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 149
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Feathered Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr5CruelVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 137,
+      "Ward": 32
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr5Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 94
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 179
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Vaal Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr5EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 94
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 169,
+      "Ward": 28
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Moulded Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr5Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 89,
+      "Ward": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Moulded Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr5VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 68
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 70,
+      "Ward": 61
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Detailed Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 116
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Massive Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr6Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 187
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Massive Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr6EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 78,
+      "Ward": 127
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Detailed Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr6Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 116,
+      "Ward": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Titan Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr7",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 132
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Titan Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr7Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 117
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Titan Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr7VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 114,
+      "Ward": 49
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grand Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr8",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 162
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Grand Mitts",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr8Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 80
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 141
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ringmail Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 6,
+      "str": 6,
+      "dex": 6
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 14,
+      "Evasion": 11
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ironmail Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "dex": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 64,
+      "Evasion": 58
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Steelmail Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 89,
+      "Evasion": 81
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Steelmail Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 28,
+      "Armour": 84,
+      "Evasion": 76
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ringmail Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 6,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 6,
+      "str": 6,
+      "dex": 6
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 12,
+      "Armour": 14,
+      "Evasion": 11
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Ringmail Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex1VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 27,
+      "dex": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 18,
+      "Armour": 44,
+      "Evasion": 39
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Layered Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 13,
+      "dex": 13
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 27,
+      "Evasion": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Captain Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 35,
+      "dex": 35
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 72,
+      "Evasion": 65
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Commander Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 48,
+      "dex": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 94,
+      "Evasion": 85
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Commander Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 48,
+      "dex": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 63,
+      "Armour": 66,
+      "Evasion": 60
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Layered Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 13,
+      "dex": 13
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 17,
+      "Armour": 27,
+      "Evasion": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Layered Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex2VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 27,
+      "dex": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 14,
+      "Armour": 52,
+      "Evasion": 47
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Doubled Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 24,
+      "dex": 24
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 49,
+      "Evasion": 43
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Zealot Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 41,
+      "dex": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 82,
+      "Evasion": 74
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Zealot Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3CruelVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 41,
+      "dex": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 26,
+      "Armour": 78,
+      "Evasion": 71
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cultist Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 52,
+      "dex": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 98,
+      "Evasion": 90
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Cultist Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 52,
+      "dex": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 35,
+      "Armour": 89,
+      "Evasion": 81
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Doubled Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 24,
+      "dex": 24
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 24,
+      "Armour": 49,
+      "Evasion": 43
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Doubled Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex3VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 38,
+      "dex": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 24,
+      "Armour": 61,
+      "Evasion": 56
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Plate Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "dex": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 64,
+      "Evasion": 58
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Blacksteel Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 55,
+      "dex": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 103,
+      "Evasion": 94
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Blacksteel Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 55,
+      "dex": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 141,
+      "Armour": 36,
+      "Evasion": 33
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Plate Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "dex": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 27,
+      "Armour": 64,
+      "Evasion": 58
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Plate Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex4VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 38,
+      "dex": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 12,
+      "Armour": 69,
+      "Evasion": 63
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Burnished Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 73,
+      "Evasion": 66
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Burnished Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex5Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 117
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Burnished Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex5VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 52,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "dex": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 58,
+      "Armour": 36,
+      "Evasion": 33
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 89,
+      "Evasion": 81
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ornate Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDex6Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "dex": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 141
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grand Manchettes",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 32,
+      "dex": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShield": 17,
+      "Armour": 60,
+      "Evasion": 54
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Grand Manchettes",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 32,
+      "dex": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 123,
+      "EnergyShield": 4,
+      "Armour": 15,
+      "Evasion": 14
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Grand Manchettes",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDexInt1VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_dex_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 32,
+      "dex": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 70,
+      "EnergyShield": 8,
+      "Armour": 30,
+      "Evasion": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Gauntlets",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrDexUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_dex_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 52,
+      "dex": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 89,
+      "Evasion": 81
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rope Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 5,
+      "str": 6,
+      "int": 6
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 13,
+      "EnergyShield": 6
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Braided Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 64,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Bound Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 89,
+      "EnergyShield": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Bound Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 28,
+      "Armour": 84,
+      "EnergyShield": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Rope Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 5,
+      "str": 6,
+      "int": 6
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 11,
+      "Armour": 13,
+      "EnergyShield": 6
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Rope Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt1VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "ezomyte_basetype",
+      "gloves",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 27,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 36,
+      "Armour": 33,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Aged Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 13,
+      "int": 13
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 27,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Heirloom Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 51,
+      "str": 35,
+      "int": 35
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 72,
+      "EnergyShield": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 48,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 89,
+      "EnergyShield": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ancient Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 70,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 70,
+      "str": 48,
+      "int": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 63,
+      "Armour": 66,
+      "EnergyShield": 18
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Aged Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 13,
+      "int": 13
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 17,
+      "Armour": 27,
+      "EnergyShield": 10
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Aged Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt2VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 38,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "maraketh_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 38,
+      "str": 27,
+      "int": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 18,
+      "Armour": 44,
+      "EnergyShield": 13
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Goldcast Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 24,
+      "int": 24
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 49,
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Cruel",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 41,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 82,
+      "EnergyShield": 23
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Ornate Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3CruelVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 59,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 59,
+      "str": 41,
+      "int": 41
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 45,
+      "Armour": 69,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gleaming Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 52,
+      "int": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 94,
+      "EnergyShield": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Gleaming Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 75,
+      "str": 52,
+      "int": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 28,
+      "Armour": 93,
+      "EnergyShield": 26
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Goldcast Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 24,
+      "int": 24
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 24,
+      "Armour": 49,
+      "EnergyShield": 15
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Goldcast Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt3VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_int_armour",
+      "vaal_basetype"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 37,
+      "Armour": 77,
+      "EnergyShield": 22
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Kalguuran Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 64,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Adherent Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Endgame",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 55,
+      "int": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 98,
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Adherent Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4EndgameVerisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 80,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 80,
+      "str": 55,
+      "int": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 134,
+      "Armour": 39,
+      "EnergyShield": 11
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Kalguuran Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 32,
+      "int": 32
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 27,
+      "Armour": 64,
+      "EnergyShield": 19
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runemastered Verisium Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt4VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 55,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 55,
+      "str": 38,
+      "int": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 12,
+      "Armour": 73,
+      "EnergyShield": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Righteous Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 73,
+      "EnergyShield": 21
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Righteous Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt5Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 36,
+      "int": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 117
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Signet Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 89,
+      "EnergyShield": 25
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runeforged Signet Cuffs",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrInt6Verisium",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "runeforged",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 44,
+      "int": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Ward": 141
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Tethering Bands",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStrIntUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "gloves",
+      "karui_basetype",
+      "str_int_armour"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 55,
+      "int": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "Armour": 98,
+      "EnergyShield": 27
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

@@ -1,0 +1,197 @@
+<PathOfBuilding2>
+  <Build level="80" targetVersion="0_1" className="Witch" ascendClassName="Lich" mainSocketGroup="1" characterLevelAutoMode="false" />
+  <Tree activeSpec="1">
+    <Spec title="Witch Lich ED/Contagion Starter (Medium Gear)" treeVersion="0_5" classId="1" ascendClassId="3" nodes="54447,116,517,858,2138,2254,3041,3215,3242,3251,3492,4456,4748,4847,4925,5314,6294,6715,7424,8540,8569,8616,9642,10131,11672,11679,12367,12419,13769,14446,14543,14666,14739,14934,15885,17973,18913,19112,19240,19779,26762,27491,28229,29009,29695,30346,31644,34058,35380,36358,36994,39037,39987,41372,42077,42999,43736,44373,44871,45230,46554,46604,46819,47177,47555,48030,48736,49235,49512,50485,51184,52429,52454,53697,56063,57710,58022,58387,58930,59362,59636,61403,62436,62677,63074,63891,23710,33141,33570,36696,28431,39241,58932,62797,23352" />
+  </Tree>
+  <Skills activeSkillSet="1">
+    <SkillSet id="1">
+      <Skill enabled="true" includeInFullDPS="true" label="Main — Essence Drain" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Essence Drain" skillId="EssenceDrainPlayer" gemId="Metadata/Items/Gems/SkillGemEssenceDrain" variantId="EssenceDrain" level="18" quality="0" enabled="true" count="1">
+          <StatSetIndex grantedEffect="EssenceDrainPlayer" index="2" />
+          <StatSetCalcsIndex grantedEffect="EssenceDrainPlayer" index="2" />
+        </Gem>
+        <Gem nameSpec="Swift Affliction II" skillId="SupportSwiftAfflictionPlayerTwo" gemId="Metadata/Items/Gems/SkillGemSwiftAfflictionSupportTwo" variantId="SwiftAfflictionSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Considered Casting" skillId="SupportConsideredCastingPlayer" gemId="Metadata/Items/Gems/SkillGemConsideredCastingSupport" variantId="ConsideredCastingSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Deliberation" skillId="SupportDeliberationPlayer" gemId="Metadata/Items/Gems/SkillGemDeliberationSupport" variantId="DeliberationSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Chaos Mastery" skillId="SupportChaosMasteryPlayer" gemId="Metadata/Items/Gems/SkillGemChaosMasterySupport" variantId="ChaosMasterySupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Clear — Contagion" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Contagion" skillId="ContagionPlayer" gemId="Metadata/Items/Gems/SkillGemContagion" variantId="Contagion" level="18" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration I" skillId="ProlongedDurationSupportPlayer" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupport" variantId="ProlongedDurationSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Unleash" skillId="UnleashPlayer" gemId="Metadata/Items/Gems/SkillGemUnleash" variantId="Unleash" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Boss Totem — Dark Effigy" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Dark Effigy" skillId="DarkEffigyPlayer" gemId="Metadata/Items/Gems/SkillGemDarkEffigy" variantId="DarkEffigy" level="18" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Overabundance I" skillId="SupportIncreaseLimitPlayer" gemId="Metadata/Items/Gems/SkillGemIncreaseLimitSupport" variantId="IncreaseLimitSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration I" skillId="ProlongedDurationSupportPlayer" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupport" variantId="ProlongedDurationSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Chaos Mastery" skillId="SupportChaosMasteryPlayer" gemId="Metadata/Items/Gems/SkillGemChaosMasterySupport" variantId="ChaosMasterySupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" label="Curse — Despair" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Despair" skillId="DespairPlayer" gemId="Metadata/Items/Gems/SkillGemDespair" variantId="Despair" level="18" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Heightened Curse" skillId="SupportCurseEffectPlayer" gemId="Metadata/Items/Gems/SkillGemCurseEffectSupport" variantId="CurseEffectSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cursed Ground" skillId="SupportCursedGroundPlayer" gemId="Metadata/Items/Gems/SkillGemCursedGroundSupport" variantId="CursedGroundSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Decaying Hex" skillId="SupportDecayingHexPlayer" gemId="Metadata/Items/Gems/SkillGemDecayingHexSupport" variantId="DecayingHexSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" label="Spirit — Withering Presence" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Withering Presence" skillId="WitheringPresencePlayer" gemId="Metadata/Items/Gems/SkillGemWitheringPresence" variantId="WitheringPresence" level="18" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration I" skillId="ProlongedDurationSupportPlayer" gemId="Metadata/Items/Gems/SkillGemProlongedDurationSupport" variantId="ProlongedDurationSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Clarity I" skillId="SupportClarityPlayer" gemId="Metadata/Items/Gems/SkillGemClaritySupport" variantId="ClaritySupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" label="Spirit — Blasphemy (Temporal Chains)" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Blasphemy" skillId="BlasphemyPlayer" gemId="Metadata/Items/Gems/SkillGemBlasphemy" variantId="Blasphemy" level="18" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Temporal Chains" skillId="TemporalChainsPlayer" gemId="Metadata/Items/Gems/SkillGemTemporalChains" variantId="TemporalChains" level="18" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="false" label="Spirit — Convalescence (Emergency ES Recharge)" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Convalescence" skillId="ConvalescencePlayer" gemId="Metadata/Items/Gems/SkillGemConvalescence" variantId="Convalescence" level="18" quality="0" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Items activeItemSet="1">
+    <ItemSet id="1" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="1" />
+      <Slot name="Weapon 2" itemId="2" />
+      <Slot name="Body Armour" itemId="3" />
+      <Slot name="Helmet" itemId="4" />
+      <Slot name="Gloves" itemId="5" />
+      <Slot name="Boots" itemId="6" />
+      <Slot name="Amulet" itemId="7" />
+      <Slot name="Ring 1" itemId="8" />
+      <Slot name="Ring 2" itemId="9" />
+      <Slot name="Belt" itemId="10" />
+    </ItemSet>
+    <Item id="1">
+Rarity: RARE
+Blight Branch
+Primordial Wand
+Item Level: 75
+Implicits: 1
+Grants Skill: Level 18 Wither
+70% increased Chaos Damage
+82% increased Spell Damage
++3 to Level of all Chaos Spell Skills
+18% increased Cast Speed
+</Item>
+    <Item id="2">
+Rarity: RARE
+Gloom Grimoire
+Leyline Focus
+Quality: 20
+Item Level: 75
+Implicits: 0
+68% increased Chaos Damage
+85% increased Energy Shield
++67 to maximum Energy Shield
++1 to Level of all Spell Skills
++28% to Fire Resistance
+</Item>
+    <Item id="3">
+Rarity: RARE
+Dusk Shroud
+Flowing Raiment
+Quality: 20
+Item Level: 75
+Implicits: 1
+45% increased Mana Regeneration Rate
++45 to Spirit
+85% increased Energy Shield
++67 to maximum Energy Shield
++33% to Cold Resistance
++33% to Lightning Resistance
+</Item>
+    <Item id="4">
+Rarity: RARE
+Wraith Crown
+Sorcerous Tiara
+Quality: 20
+Item Level: 75
+Implicits: 0
+85% increased Energy Shield
++108 to maximum Life
++33% to Fire Resistance
++28% to Lightning Resistance
++17% to Chaos Resistance
+</Item>
+    <Item id="5">
+Rarity: RARE
+Hollow Mitts
+Opulent Gloves
+Quality: 20
+Item Level: 75
+Implicits: 0
+74% increased Energy Shield
++92 to maximum Life
++28% to Fire Resistance
++33% to Cold Resistance
++22 to Intelligence
+</Item>
+    <Item id="6">
+Rarity: RARE
+Ash Striders
+Luxurious Slippers
+Quality: 20
+Item Level: 75
+Implicits: 0
+25% increased Movement Speed
+74% increased Energy Shield
++33% to Lightning Resistance
++17% to Chaos Resistance
+</Item>
+    <Item id="7">
+Rarity: RARE
+Soul Pendant
+Solar Amulet
+Item Level: 75
+Implicits: 1
++13 to Spirit
++40 to Spirit
+42% increased maximum Energy Shield
++2 to Level of all Spell Skills
++26 to Intelligence
+</Item>
+    <Item id="8">
+Rarity: RARE
+Blight Loop
+Amethyst Ring
+Item Level: 75
+Implicits: 1
++11% to Chaos Resistance
++92 to maximum Life
+20% increased Chaos Damage
++33% to Fire Resistance
++33% to Cold Resistance
++26 to Intelligence
+</Item>
+    <Item id="9">
+Rarity: RARE
+Dread Coil
+Amethyst Ring
+Item Level: 75
+Implicits: 1
++11% to Chaos Resistance
++92 to maximum Life
+20% increased Chaos Damage
++28% to Cold Resistance
++33% to Lightning Resistance
+17% increased Cast Speed
+</Item>
+    <Item id="10">
+Rarity: RARE
+Marrow Sash
+Fine Belt
+Item Level: 75
+Implicits: 2
+Has 2 Charm Slots
+Flasks gain 0.17 charges per Second
++135 to maximum Life
++33% to Fire Resistance
++33% to Cold Resistance
++33% to Lightning Resistance
+</Item>
+  </Items>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1">
+      <Input name="enemyIsBoss" string="Boss" />
+    </ConfigSet>
+  </Config>
+</PathOfBuilding2>

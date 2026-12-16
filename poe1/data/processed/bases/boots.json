@@ -1,0 +1,3489 @@
+[
+  {
+    "name": "Ambush Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 47,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 47,
+      "int": 45,
+      "dex": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 95,
+      "EnergyShieldBaseMax": 20,
+      "EnergyShieldBaseMin": 18,
+      "EvasionBaseMin": 85
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 46,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 46,
+      "str": 82
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 174,
+      "ArmourBaseMin": 151
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Antique Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 37,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 37,
+      "str": 67
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 144,
+      "ArmourBaseMin": 122
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Arcanist Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt8",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 61,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 61,
+      "int": 119
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 47,
+      "EnergyShieldBaseMax": 55
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Assassin's Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt8",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 63,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 63,
+      "int": 62,
+      "dex": 62
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 139,
+      "EnergyShieldBaseMax": 28,
+      "EnergyShieldBaseMin": 25,
+      "EvasionBaseMin": 121
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Basemetal Treads",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrRitual1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 20,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "str": 39
+    },
+    "implicits": "30% increased Stun and Block Recovery\n20% reduced Stun Threshold",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 78,
+      "ArmourBaseMin": 68
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Brimstone Treads",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrRitual3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 80,
+      "str": 124
+    },
+    "implicits": "50% increased Stun and Block Recovery\n20% reduced Stun Threshold",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 271,
+      "ArmourBaseMin": 236
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bronzescale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 30,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "dex": 30,
+      "str": 30
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 63,
+      "ArmourBaseMin": 55,
+      "ArmourBaseMax": 63,
+      "EvasionBaseMin": 55
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Carnal Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt7",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "int": 52,
+      "dex": 52
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 117,
+      "EnergyShieldBaseMax": 24,
+      "EnergyShieldBaseMin": 20,
+      "EvasionBaseMin": 99
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Chain Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 5,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 5,
+      "int": 8,
+      "str": 8
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 3,
+      "ArmourBaseMin": 11,
+      "ArmourBaseMax": 15,
+      "EnergyShieldBaseMax": 5
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Chimerascale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex9",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "dex": 85,
+      "str": 85
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 203,
+      "ArmourBaseMin": 176,
+      "ArmourBaseMax": 203,
+      "EvasionBaseMin": 176
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Clasped Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 27,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 27,
+      "int": 27,
+      "dex": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 57,
+      "EnergyShieldBaseMax": 12,
+      "EnergyShieldBaseMin": 11,
+      "EvasionBaseMin": 50
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cloudwhisper Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexRitual1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 20,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "dex": 39
+    },
+    "implicits": "1 to (5-6) Added Attack Lightning Damage per 200 Accuracy Rating\n25% less Accuracy Rating",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ],
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 78,
+      "EvasionBaseMin": 68
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Conjurer Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt7",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 53,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 53,
+      "int": 94
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 36,
+      "EnergyShieldBaseMax": 42
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crusader Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt8",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 64,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 64,
+      "int": 62,
+      "str": 62
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 25,
+      "ArmourBaseMin": 121,
+      "ArmourBaseMax": 139,
+      "EnergyShieldBaseMax": 28
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Darksteel Treads",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrRitual2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 50,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "str": 89
+    },
+    "implicits": "40% increased Stun and Block Recovery\n20% reduced Stun Threshold",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 189,
+      "ArmourBaseMin": 164
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Deerskin Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 22,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 22,
+      "dex": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 92,
+      "EvasionBaseMin": 74
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Dragonscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex8",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 65,
+      "dex": 62,
+      "str": 62
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 139,
+      "ArmourBaseMin": 121,
+      "ArmourBaseMax": 139,
+      "EvasionBaseMin": 121
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Dreamquest Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/BootsIntRitual3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 80,
+      "int": 124
+    },
+    "implicits": "10% reduced Movement Speed\n(45-50)% increased Cooldown Recovery Rate of Movement Skills",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ],
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 50,
+      "EnergyShieldBaseMax": 57
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Duskwalk Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/BootsIntRitual1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 20,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "int": 39
+    },
+    "implicits": "10% reduced Movement Speed\n(45-50)% increased Cooldown Recovery Rate of Movement Skills",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ],
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 15,
+      "EnergyShieldBaseMax": 18
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Eelskin Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 39,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 39,
+      "dex": 70
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 148,
+      "EvasionBaseMin": 129
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fugitive Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsAtlas4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "atlas_base_type",
+      "boots",
+      "bootsatlasdexint",
+      "default",
+      "dex_int_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 76,
+      "dex": 56
+    },
+    "implicits": "+(17-23)% to Chaos Resistance",
+    "implicit_mod_types": [
+      [
+        "chaos",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 129,
+      "EnergyShieldBaseMax": 37,
+      "EnergyShieldBaseMin": 32,
+      "EvasionBaseMin": 112
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Goathide Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 12,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 12,
+      "dex": 26
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 54,
+      "EvasionBaseMin": 42
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Caligae",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDemigods1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "",
+    "item_class": "Boots",
+    "drop_level": 12,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "demigods",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(8-16)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {},
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Goliath Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr7",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 54,
+      "str": 95
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 209,
+      "ArmourBaseMin": 177
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Harpyskin Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex10",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "dex": 153
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 353,
+      "EvasionBaseMin": 307
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Hydrascale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex7",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 59,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "dex": 56,
+      "str": 56
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 122,
+      "ArmourBaseMin": 106,
+      "ArmourBaseMax": 122,
+      "EvasionBaseMin": 106
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Infiltrator Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt10",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "int": 85,
+      "dex": 85
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 203,
+      "EnergyShieldBaseMax": 41,
+      "EnergyShieldBaseMin": 35,
+      "EvasionBaseMin": 176
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "str": 8
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 9,
+      "ArmourBaseMin": 6
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ironscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 18,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 18,
+      "dex": 19,
+      "str": 19
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 44,
+      "ArmourBaseMin": 34,
+      "ArmourBaseMax": 44,
+      "EvasionBaseMin": 34
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Leatherscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 6,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 6,
+      "dex": 9,
+      "str": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 17,
+      "ArmourBaseMin": 12,
+      "ArmourBaseMax": 17,
+      "EvasionBaseMin": 12
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Legion Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt7",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 58,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "int": 54,
+      "str": 54
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 21,
+      "ArmourBaseMin": 104,
+      "ArmourBaseMax": 120,
+      "EnergyShieldBaseMax": 25
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Leviathan Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr11",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "str": 177
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 413,
+      "ArmourBaseMin": 359
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Martyr Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt9",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "int": 85,
+      "str": 85
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 35,
+      "ArmourBaseMin": 176,
+      "ArmourBaseMax": 203,
+      "EnergyShieldBaseMax": 41
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mesh Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 28,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 28,
+      "int": 28,
+      "str": 28
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 11,
+      "ArmourBaseMin": 51,
+      "ArmourBaseMax": 64,
+      "EnergyShieldBaseMax": 14
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Murder Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt9",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 69,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "int": 42,
+      "dex": 82
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 213,
+      "EnergyShieldBaseMax": 21,
+      "EnergyShieldBaseMin": 18,
+      "EvasionBaseMin": 185
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Nightwind Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/BootsIntRitual2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 50,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "int": 89
+    },
+    "implicits": "10% reduced Movement Speed\n(45-50)% increased Cooldown Recovery Rate of Movement Skills",
+    "implicit_mod_types": [
+      [
+        "speed"
+      ],
+      [
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 34,
+      "EnergyShieldBaseMax": 39
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Nubuck Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 34,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 34,
+      "dex": 62
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 126,
+      "EvasionBaseMin": 113
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Paladin Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt10",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "int": 98,
+      "str": 98
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 41,
+      "ArmourBaseMin": 205,
+      "ArmourBaseMax": 236,
+      "EnergyShieldBaseMax": 47
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Phantom Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt11",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "int": 98,
+      "dex": 98
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 236,
+      "EnergyShieldBaseMax": 47,
+      "EnergyShieldBaseMin": 41,
+      "EvasionBaseMin": 205
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Plated Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 23,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 23,
+      "str": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 96,
+      "ArmourBaseMin": 77
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Precursor Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr10",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "str": 153
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 353,
+      "ArmourBaseMin": 307
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rawhide Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 3,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "dex": 11
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 18,
+      "EvasionBaseMin": 13
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Reinforced Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 33,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 33,
+      "str": 61
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 120,
+      "ArmourBaseMin": 109
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ringmail Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 13,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 13,
+      "int": 15,
+      "str": 15
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 6,
+      "ArmourBaseMin": 25,
+      "ArmourBaseMax": 32,
+      "EnergyShieldBaseMax": 8
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Riveted Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 36,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "int": 35,
+      "str": 35
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 14,
+      "ArmourBaseMin": 65,
+      "ArmourBaseMax": 71,
+      "EnergyShieldBaseMax": 15
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsExpedition1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Ward",
+    "item_class": "Boots",
+    "drop_level": 24,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "ward_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 24,
+      "dex": 20,
+      "int": 20,
+      "str": 20
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "WardBaseMax": 28,
+      "WardBaseMin": 24
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Sabatons",
+    "base_id": "Metadata/Items/Armours/Boots/BootsExpedition3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Ward",
+    "item_class": "Boots",
+    "drop_level": 69,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "ward_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "dex": 46,
+      "int": 46,
+      "str": 46
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "WardBaseMax": 117,
+      "WardBaseMin": 102
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Sollerets",
+    "base_id": "Metadata/Items/Armours/Boots/BootsExpedition2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Ward",
+    "item_class": "Boots",
+    "drop_level": 48,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "ward_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 48,
+      "dex": 37,
+      "int": 37,
+      "str": 37
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "WardBaseMax": 71,
+      "WardBaseMin": 62
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sage Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt10",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "int": 153
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 62,
+      "EnergyShieldBaseMax": 71
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Samite Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 44,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 44,
+      "int": 79
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 30,
+      "EnergyShieldBaseMax": 35
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Satin Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 38,
+      "int": 69
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 26,
+      "EnergyShieldBaseMax": 30
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Scholar Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 32,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 32,
+      "int": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 23,
+      "EnergyShieldBaseMax": 25
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Serpentscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 42,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 42,
+      "dex": 40,
+      "str": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 90,
+      "ArmourBaseMin": 76,
+      "ArmourBaseMax": 90,
+      "EvasionBaseMin": 76
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Shackled Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 34,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 34,
+      "int": 34,
+      "dex": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 71,
+      "EnergyShieldBaseMax": 15,
+      "EnergyShieldBaseMin": 13,
+      "EvasionBaseMin": 62
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Shagreen Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex7",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "dex": 97
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 216,
+      "EvasionBaseMin": 180
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sharkskin Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 44,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 44,
+      "dex": 79
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 171,
+      "EvasionBaseMin": 145
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Silk Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 22,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 22,
+      "int": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 17,
+      "EnergyShieldBaseMax": 21
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Slink Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex9",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 69,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "dex": 120
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 283,
+      "EvasionBaseMin": 246
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Soldier Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 49,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 49,
+      "int": 47,
+      "str": 47
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 18,
+      "ArmourBaseMin": 88,
+      "ArmourBaseMax": 99,
+      "EnergyShieldBaseMax": 20
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sorcerer Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt9",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 67,
+      "int": 123
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 51,
+      "EnergyShieldBaseMax": 59
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Stealth Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex8",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 62,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "dex": 117
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 253,
+      "EvasionBaseMin": 220
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Steel Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 9,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 9,
+      "str": 21
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 42,
+      "ArmourBaseMin": 32
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Steelscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex4",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 36,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "dex": 35,
+      "str": 35
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 75,
+      "ArmourBaseMin": 65,
+      "ArmourBaseMax": 75,
+      "EvasionBaseMin": 65
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Stormrider Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexRitual3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 80,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 80,
+      "dex": 124
+    },
+    "implicits": "1 to (5-6) Added Attack Lightning Damage per 200 Accuracy Rating\n25% less Accuracy Rating",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ],
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 271,
+      "EvasionBaseMin": 236
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Strapped Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 16,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 16,
+      "int": 18,
+      "dex": 18
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 39,
+      "EnergyShieldBaseMax": 9,
+      "EnergyShieldBaseMin": 7,
+      "EvasionBaseMin": 30
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Titan Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr9",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 68,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "str": 120
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 278,
+      "ArmourBaseMin": 241
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Trapper Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 41,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 41,
+      "int": 40,
+      "dex": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 85,
+      "EnergyShieldBaseMax": 18,
+      "EnergyShieldBaseMin": 16,
+      "EvasionBaseMin": 74
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Toned Boots (Armour/Energy Shield)",
+    "base_id": "Metadata/Items/Armours/Boots/BootsAtlas3",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "atlas_base_type",
+      "boots",
+      "bootsatlas3",
+      "default",
+      "not_for_sale",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 62,
+      "str": 62
+    },
+    "implicits": "+(16-20)% to Fire and Lightning Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 26,
+      "ArmourBaseMin": 126,
+      "ArmourBaseMax": 145,
+      "EnergyShieldBaseMax": 30
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Toned Boots (Armour/Evasion)",
+    "base_id": "Metadata/Items/Armours/Boots/BootsAtlas2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "atlas_base_type",
+      "boots",
+      "bootsatlas2",
+      "default",
+      "not_for_sale",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 62,
+      "str": 62
+    },
+    "implicits": "+(16-20)% to Fire and Cold Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "cold",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 145,
+      "ArmourBaseMin": 126,
+      "ArmourBaseMax": 145,
+      "EvasionBaseMin": 126
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Toned Boots (Evasion/Energy Shield)",
+    "base_id": "Metadata/Items/Armours/Boots/BootsAtlas1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "atlas_base_type",
+      "boots",
+      "bootsatlas1",
+      "default",
+      "dex_int_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "int": 62,
+      "dex": 62
+    },
+    "implicits": "+(16-20)% to Cold and Lightning Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "cold",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 145,
+      "EnergyShieldBaseMax": 30,
+      "EnergyShieldBaseMin": 26,
+      "EvasionBaseMin": 126
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStr8",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour",
+    "item_class": "Boots",
+    "drop_level": 62,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "str": 117
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 253,
+      "ArmourBaseMin": 220
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Velour Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDex11",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "dex": 177
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 413,
+      "EvasionBaseMin": 359
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Velvet Slippers",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 9,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 9,
+      "int": 21
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 8,
+      "EnergyShieldBaseMax": 11
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Warlock Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt11",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "int": 177
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 72,
+      "EnergyShieldBaseMax": 83
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Windbreak Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexRitual2",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 50,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 50,
+      "dex": 89
+    },
+    "implicits": "1 to (5-6) Added Attack Lightning Damage per 200 Accuracy Rating\n25% less Accuracy Rating",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ],
+      [
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 189,
+      "EvasionBaseMin": 164
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wool Shoes",
+    "base_id": "Metadata/Items/Armours/Boots/BootsInt1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 3,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "int": 11
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 5,
+      "EnergyShieldBaseMax": 7
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wrapped Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsDexInt1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 6,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 6,
+      "int": 9,
+      "dex": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 17,
+      "EnergyShieldBaseMax": 5,
+      "EnergyShieldBaseMin": 4,
+      "EvasionBaseMin": 12
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wyrmscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex6",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 51,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 51,
+      "dex": 48,
+      "str": 48
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 103,
+      "ArmourBaseMin": 92,
+      "ArmourBaseMax": 103,
+      "EvasionBaseMin": 92
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wyvernscale Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrDex10",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Boots",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "not_for_sale",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "dex": 98,
+      "str": 98
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 236,
+      "ArmourBaseMin": 205,
+      "ArmourBaseMax": 236,
+      "EvasionBaseMin": 205
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Zealot Boots",
+    "base_id": "Metadata/Items/Armours/Boots/BootsStrInt5",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Boots",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "boots_tangle",
+      "adjudicator": "boots_adjudicator",
+      "cleansing": "boots_cleansing",
+      "basilisk": "boots_basilisk",
+      "eyrie": "boots_eyrie",
+      "shaper": "boots_shaper",
+      "crusader": "boots_crusader",
+      "elder": "boots_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "int": 39,
+      "str": 39
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 15,
+      "ArmourBaseMin": 73,
+      "ArmourBaseMax": 87,
+      "EnergyShieldBaseMax": 18
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

@@ -1,0 +1,1147 @@
+[
+  {
+    "name": "Shortsword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 13,
+      "PhysicalMin": 6,
+      "PhysicalMax": 9
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Shortsword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword10",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 48,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 50,
+      "str": 49,
+      "dex": 49
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.65,
+      "Range": 13,
+      "PhysicalMin": 26,
+      "PhysicalMax": 55
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Messer",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 51,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 51,
+      "dex": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 13,
+      "PhysicalMin": 30,
+      "PhysicalMax": 56
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Commander Sword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 54,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 53,
+      "dex": 53
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 36,
+      "PhysicalMax": 60
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Dark Blade",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 57,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 63,
+      "dex": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 13,
+      "PhysicalMin": 43,
+      "PhysicalMax": 65
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Broadsword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword2",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 5,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 6,
+      "str": 9,
+      "dex": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 13,
+      "PhysicalMin": 8,
+      "PhysicalMax": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Vampiric Blade",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 10,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 11,
+      "str": 14,
+      "dex": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 11,
+      "PhysicalMax": 20
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Scimitar",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 16,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 19,
+      "dex": 19
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 13,
+      "PhysicalMin": 14,
+      "PhysicalMax": 23
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Charred Shortsword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 22,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 21,
+      "str": 23,
+      "dex": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.6,
+      "Range": 13,
+      "PhysicalMin": 19,
+      "PhysicalMax": 34
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Sickle Sword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword6",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 27,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 28,
+      "str": 29,
+      "dex": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 18,
+      "PhysicalMax": 38
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Falchion",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 33,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 34,
+      "dex": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 27,
+      "PhysicalMax": 37
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Treasured Blade",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword8",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 37,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 40,
+      "str": 40,
+      "dex": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 13,
+      "PhysicalMin": 27,
+      "PhysicalMax": 45
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Cutlass",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword9",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 45,
+      "dex": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.5,
+      "Range": 13,
+      "PhysicalMin": 33,
+      "PhysicalMax": 49
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Blade",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSwordDemigod",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 13,
+      "PhysicalMin": 6,
+      "PhysicalMax": 9
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Energy Blade One Handed",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/StormBladeOneHand",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.7,
+      "Range": 13,
+      "PhysicalMin": 0,
+      "PhysicalMax": 0
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Corroded Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword1",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 16,
+      "PhysicalMin": 9,
+      "PhysicalMax": 16
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ancient Greatblade",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 47,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 49,
+      "str": 49,
+      "dex": 49
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 16,
+      "PhysicalMin": 55,
+      "PhysicalMax": 103
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Flanged Greatblade",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 51,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 52,
+      "str": 51,
+      "dex": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 16,
+      "PhysicalMin": 51,
+      "PhysicalMax": 106
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Regalia Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 54,
+      "str": 53,
+      "dex": 53
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 16,
+      "PhysicalMin": 61,
+      "PhysicalMax": 92
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ultra Greatsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 56,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 65,
+      "str": 63,
+      "dex": 63
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 16,
+      "PhysicalMin": 72,
+      "PhysicalMax": 119
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Greatsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 5,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 6,
+      "str": 9,
+      "dex": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 16,
+      "PhysicalMin": 13,
+      "PhysicalMax": 23
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Blessed Claymore",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 9,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 11,
+      "str": 14,
+      "dex": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 16,
+      "PhysicalMin": 19,
+      "PhysicalMax": 32
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Broad Greatsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 16,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 16,
+      "str": 19,
+      "dex": 19
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 16,
+      "PhysicalMin": 25,
+      "PhysicalMax": 42
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rippled Greatsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 23,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 22,
+      "str": 24,
+      "dex": 24
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 16,
+      "PhysicalMin": 28,
+      "PhysicalMax": 52
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Arced Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 27,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 28,
+      "str": 29,
+      "dex": 29
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.35,
+      "Range": 16,
+      "PhysicalMin": 31,
+      "PhysicalMax": 58
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Stone Greatsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 33,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 33,
+      "str": 34,
+      "dex": 34
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 16,
+      "PhysicalMin": 40,
+      "PhysicalMax": 67
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Obsidian Greatsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 37,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 36,
+      "str": 37,
+      "dex": 37
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.25,
+      "Range": 16,
+      "PhysicalMin": 49,
+      "PhysicalMax": 73
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Keen Greatsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 45,
+      "str": 45,
+      "dex": 45
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.3,
+      "Range": 16,
+      "PhysicalMin": 45,
+      "PhysicalMax": 94
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Energy Blade Two Handed",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/StormBladeTwoHand",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 7,
+      "AttackRateBase": 1.6,
+      "Range": 16,
+      "PhysicalMin": 0,
+      "PhysicalMax": 0
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Keyblade",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/TwoHandSwordDev",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "sub_type": "",
+    "item_class": "Two Hand Sword",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.2,
+      "Range": 16,
+      "PhysicalMin": 1,
+      "PhysicalMax": 1
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Blade",
+    "base_id": "Metadata/items/Weapons/OneHandWeapons/OneHandSwords/OneHandSwordDemigods1",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "sub_type": "",
+    "item_class": "One Hand Sword",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "demigods",
+      "not_for_sale",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ],
+    "requirements": {},
+    "implicits": "+(16-24) to all Attributes",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.1,
+      "Range": 13,
+      "PhysicalMin": 3,
+      "PhysicalMax": 28
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

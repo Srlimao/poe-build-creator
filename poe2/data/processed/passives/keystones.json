@@ -1,0 +1,610 @@
+[
+  {
+    "id": "25100",
+    "name": "Oasis",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Cannot use Charms\n30% more Recovery from Flasks"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "7526"
+    ]
+  },
+  {
+    "id": "11230",
+    "name": "Ritual Cadence",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Invocation Skills instead Trigger Spells every 2 seconds\nInvocation Skills cannot gain Energy while Triggering Spells\nInvoked Spells consume 50% less Energy"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "17672"
+    ]
+  },
+  {
+    "id": "59451",
+    "name": "Withering Disintegration",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Withered you inflict also increases Chaos Hit Damage Taken\nYou deal no Damage over Time"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "46554"
+    ]
+  },
+  {
+    "id": "42680",
+    "name": "Blackflame Covenant",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Fire Spells Convert 100% of Fire Damage to Chaos Damage\nChaos Damage from Fire Spells Contributes to Flammability and Ignite Magnitudes\nIgnite inflicted with Fire Spells deals Chaos Damage instead of Fire Damage"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "15885"
+    ]
+  },
+  {
+    "id": "33420",
+    "name": "Trarthan Ingenuity",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "You can use Grenade Skills with any Main Hand Martial Weapon\nGrenade Skills require consuming 10 Mana Flask charges"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "56978"
+    ]
+  },
+  {
+    "id": "14793",
+    "name": "Embrace the Night",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "You have no Spirit\nBase Maximum Nightguard is 100\n+10 to Maximum Nightguard per Level\nIf you would lose Energy Shield or Life from taking Damage, Reserve that much Nightguard instead if able\nNightguard Reservation lasts for 5 seconds"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "31765"
+    ]
+  },
+  {
+    "id": "64601",
+    "name": "Hollow Palm Technique",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Can Attack as though using a Quarterstaff while both of your hand slots are empty\nUnarmed Attacks that would use an Equipped Quarterstaff's damage have:\nBase Unarmed Physical damage replaced with damage based on their Skill Level\n1% more Attack Speed per 75 Item Evasion on Equipped Armour Items\n+0.1% to Critical Hit Chance per 10 Item Energy Shield on Equipped Armour Items"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "41877"
+    ]
+  },
+  {
+    "id": "19288",
+    "name": "Glancing Blows",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Chance to Evade is Unlucky\nChance to Deflect is Lucky"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "38814"
+    ]
+  },
+  {
+    "id": "18684",
+    "name": "Avatar of Fire",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "75% of Damage Converted to Fire Damage\nDeal no Non-Fire Damage"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "27296"
+    ]
+  },
+  {
+    "id": "33404",
+    "name": "Eternal Youth",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Life Recharges instead of Energy Shield\n50% less Life Recovery from Flasks"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "57821"
+    ]
+  },
+  {
+    "id": "55208",
+    "name": "Arcane Archery",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "You can equip a Wand while wielding a Bow\n50% less bonuses gained from Equipped Wand"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "144"
+    ]
+  },
+  {
+    "id": "37484",
+    "name": "Primal Hunger",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "100% more Maximum Rage\nRegenerate 1 Rage per second per 4 Rage spent Recently\nNo Rage effect"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "41768"
+    ]
+  },
+  {
+    "id": "33255",
+    "name": "Emergency Aid",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Your Companions use your Life Flasks when reaching Low Life"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "51048"
+    ]
+  },
+  {
+    "id": "52",
+    "name": "Zealot's Oath",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Excess Life Recovery from Regeneration is applied to Energy Shield\nEnergy Shield does not Recharge"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "39131"
+    ]
+  },
+  {
+    "id": "49363",
+    "name": "Wildsurge Incantation",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Storm and Plant Spells:\ndeal 50% more damage\ncost 50% less\nhave 75% less duration"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "46628"
+    ]
+  },
+  {
+    "id": "55048",
+    "name": "Pain Attunement",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life\nHits against you have 50% more Critical Damage Bonus"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "33722"
+    ]
+  },
+  {
+    "id": "32349",
+    "name": "Giant's Blood",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "You can wield Two-Handed Axes, Maces and Swords in one hand\nTriple Attribute requirements of Martial Weapons\nInherent Life granted by Strength is halved"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "3446"
+    ]
+  },
+  {
+    "id": "45918",
+    "name": "Mind Over Matter",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "All Damage is taken from Mana before Life\n50% less Mana Recovery Rate"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "31238"
+    ]
+  },
+  {
+    "id": "56349",
+    "name": "Chaos Inoculation",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Maximum Life is 1\nImmune to Chaos Damage and Bleeding"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "61403"
+    ]
+  },
+  {
+    "id": "47759",
+    "name": "Whispers of Doom",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "You can apply an additional Curse\nDouble Activation Delay of Curses"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "62677"
+    ]
+  },
+  {
+    "id": "56605",
+    "name": "Bulwark",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Dodge Roll cannot Avoid Damage\nTake 30% less Damage from Hits while Dodge Rolling"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "31903"
+    ]
+  },
+  {
+    "id": "28492",
+    "name": "Iron Reflexes",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Converts all Evasion Rating to Armour"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "54099"
+    ]
+  },
+  {
+    "id": "61942",
+    "name": "Lord of the Wilds",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "You can equip a non-Unique Sceptre while wielding a Talisman\n50% less Spirit\nNon-Minion Skills have 50% less Reservation Efficiency"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "32474"
+    ]
+  },
+  {
+    "id": "57513",
+    "name": "Eldritch Battery",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Convert 100% of maximum Energy Shield to maximum Mana\nMana Costs are Doubled"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "29240"
+    ]
+  },
+  {
+    "id": "25520",
+    "name": "Resonance",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Gain Power Charges instead of Frenzy Charges\nGain Frenzy Charges instead of Endurance Charges\nGain Endurance Charges instead of Power Charges"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "42379"
+    ]
+  },
+  {
+    "id": "39935",
+    "name": "Necromantic Talisman",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "All bonuses from Equipped Amulet apply to your Minions instead of you"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "44344"
+    ]
+  },
+  {
+    "id": "51749",
+    "name": "Blood Magic",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "You have no Mana\nSkill Mana Costs Converted to Life Costs"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "30141"
+    ]
+  },
+  {
+    "id": "46742",
+    "name": "Elemental Equilibrium",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Create Lightning Infusion Remnants instead of Fire\nCreate Cold Infusion Remnants instead of Lightning\nCreate Fire Infusion Remnants instead of Cold"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "50104"
+    ]
+  },
+  {
+    "id": "49547",
+    "name": "Scarred Faith",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "5% of Physical Damage prevented Recouped as Energy Shield per monster Power\nEnergy Shield does not Recharge\nYou cannot Recover Energy Shield from Regeneration\nYou cannot Recover Energy Shield to above Armour"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "28002"
+    ]
+  },
+  {
+    "id": "45202",
+    "name": "Ancestral Bond",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Your Totem Limit is doubled\nNo Charge requirement for placing Totems\nTotems reserve 75 Spirit each"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "59093"
+    ]
+  },
+  {
+    "id": "41861",
+    "name": "Trusted Kinship",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "You can have two Companions of different types\n30% more Reservation Efficiency of Companion Skills\n20% less Reservation Efficiency of non-Companion Skills"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "2582"
+    ]
+  },
+  {
+    "id": "9085",
+    "name": "Crimson Assault",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Bleeding you inflict is Aggravated\nBase Bleeding Duration is 1 second\n50% more Magnitude of Bleeding you inflict"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "18923"
+    ]
+  },
+  {
+    "id": "33369",
+    "name": "Vaal Pact",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "50% more amount of Life Leeched\nLeech Life 67% less quickly\nCannot Recover Life other than from Leech\nLife Leech effects are not removed when Unreserved Life is Filled"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "54818"
+    ]
+  },
+  {
+    "id": "44017",
+    "name": "Resolute Technique",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Accuracy Rating is Doubled\nNever deal Critical Hits"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "4527"
+    ]
+  },
+  {
+    "id": "14540",
+    "name": "Unwavering Stance",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Cannot be Light Stunned\nHits taken while Sprinting only cause 35% Heavy Stun buildup\nMovement Speed bonus from Sprinting is halved"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "16845"
+    ]
+  },
+  {
+    "id": "33979",
+    "name": "Conduit",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "If you would gain a Charge, Allies in your Presence gain that Charge instead"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "44733"
+    ]
+  },
+  {
+    "id": "34497",
+    "name": "Heartstopper",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Take 50% less Damage over Time if you've started taking Damage over Time in the past second\nTake 50% more Damage over Time if you haven't started taking Damage over Time in the past second"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "48773"
+    ]
+  },
+  {
+    "id": "16498",
+    "name": "Indomitable Will",
+    "kind": "keystone",
+    "ascendancy": "",
+    "classes_start": [],
+    "stats": [
+      "Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead"
+    ],
+    "reminder": [],
+    "recipe": [],
+    "is_proxy": false,
+    "neighbors": [
+      "34840"
+    ]
+  }
+]

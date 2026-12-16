@@ -1,0 +1,1527 @@
+{
+  "name": "Deadeye Electric Arrows (1.0)",
+  "author": "PoeBuildCreator",
+  "description": "PoE2 1.0 Ranger (Deadeye) electric-arrow build using Lightning Arrow, Lightning Rod, Electrocuting Arrow, Barrage, Voltaic Mark, and Herald of Thunder with 4-stage level progression (Acts 1-6 to Endgame).",
+  "ascendancy": "Ranger1",
+  "passives": [
+    {
+      "id": "projectiles15",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "projectiles22",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed3",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed7",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<yellow>{Early Speed & Feel} - +10% Projectile Speed, +6% Attack Speed, +10 Dexterity."
+    },
+    {
+      "id": "accuracy9",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "accuracy18",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "accuracy8",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranger_huntress_notable1",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "evasion4",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "evasion39",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "projectiles16",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "projectiles23",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity15",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity14",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5 is recommended}}"
+    },
+    {
+      "id": "dexterity87",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "mana_leech7",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "mana_leech18",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Small3",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Notable3",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<green>{1st Ascendancy (Act 2 Trial)} - Permanent Tailwind while attacking and moving."
+    },
+    {
+      "id": "dexterity18",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5 is recommended}}"
+    },
+    {
+      "id": "dexterity19",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity20",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5 is recommended}}"
+    },
+    {
+      "id": "attributes29",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "quivers2",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "quivers3",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "quivers4",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<yellow>{Quiver Scaling} - +20% increased bonuses gained from Equipped Quiver."
+    },
+    {
+      "id": "attributes66",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5 is recommended}}"
+    },
+    {
+      "id": "dexterity39",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity40",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5 is recommended}}"
+    },
+    {
+      "id": "shock8",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "shock7",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "shock12",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "dexterity21",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity67_",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5 is recommended}}"
+    },
+    {
+      "id": "dexterity68",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity66",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5 is recommended}}"
+    },
+    {
+      "id": "lightning11",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "lightning12",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "lightning13",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "lightning14",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "lightning37",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "lightning15",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "lightning36",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "dexterity11",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5 is recommended}}"
+    },
+    {
+      "id": "dexterity10",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5 is recommended}}"
+    },
+    {
+      "id": "dexterity5",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity6",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "intelligence10",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "lightning43",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "lightning41",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Small2",
+      "level_interval": [
+        23,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Notable2_Choice",
+      "level_interval": [
+        23,
+        100
+      ],
+      "additional_text": "<green>{2nd Ascendancy (Act 3 Trial)} - Pick Point Blank for boss burst or Far Shot for safe mapping."
+    },
+    {
+      "id": "dexterity34",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "elemental28",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "lightning_penetration11",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "lightning_penetration9",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "lightning_penetration13",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "lightning_penetration26__",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "attributes36",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity12_",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity54",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity55",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity52",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "bow5",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "bow8",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "bow13",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<yellow>{Core Bow Scaling} - Projectile Speed increases apply directly to Bow Damage."
+    },
+    {
+      "id": "dexterity42",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity41",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "dexterity59",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "quivers7",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "quivers8",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "quivers9",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "dexterity106",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "dexterity102",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "dexterity110",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "evasion16",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "evasion32",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "dexterity82_",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "azmerianimals38",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "azmerianimals39",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "azmerianimals42",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "evasion17_",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "evasion31",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed57",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed59",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed60_",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Small1__",
+      "level_interval": [
+        41,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Notable1",
+      "level_interval": [
+        41,
+        100
+      ],
+      "additional_text": "<green>{3rd Ascendancy (Act 4-5 Trial)} - +1 Projectile doubles Lightning Rod coverage and Lightning Arrow clear."
+    },
+    {
+      "id": "dexterity51",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "heralds12_",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "heralds10",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "heralds16_",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<yellow>{Herald Scaling} - +40% Lightning Damage while affected by Herald of Thunder."
+    },
+    {
+      "id": "shock_mitigation1__",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "shock_mitigation2",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "shock_mitigation3",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "shock_mitigation4_",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<yellow>{Boss Multiplier} - Enemies you Electrocute take 20% increased Damage."
+    },
+    {
+      "id": "attack35",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "attack36",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "elemental54",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "elemental55",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "elemental56",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "elemental_attacks6",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "elemental_attacks8",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "deflect51",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "deflect49",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "deflect50_",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "deflect53",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "dexterity81",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "attributes9",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5 is recommended}}"
+    },
+    {
+      "id": "deflect39",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "deflect38",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "deflect41",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Small7",
+      "level_interval": [
+        66,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger1Notable7",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<green>{4th Ascendancy (Endgame Trial)} - Socket Voltaic Mark inside Called Shots to automate marking."
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gems/SkillGemLightningArrow",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<yellow>{Main Clear & Rod Detonator}\nFires chaining lightning beams that rapidly trigger planted Lightning Rods.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "level_interval": [
+            1,
+            22
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "level_interval": [
+            23,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            1,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPierce",
+          "level_interval": [
+            1,
+            18
+          ],
+          "additional_text": "Early clear helper before Clean Shot"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "level_interval": [
+            10,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemInnervate",
+          "level_interval": [
+            14,
+            100
+          ],
+          "additional_text": "Triggers +25% extra Lightning on Shock/Electrocute in 1.0"
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningPenetration",
+          "level_interval": [
+            23,
+            100
+          ],
+          "additional_text": "Swap to Chain II for fast low-res mapping"
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemLightningRod",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<yellow>{Single-Target Boss Burst}\nPlant under bosses then fire Lightning Arrow to detonate every 100ms.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemScattershot",
+          "level_interval": [
+            1,
+            22
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemScattershotTwo",
+          "level_interval": [
+            23,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+          "level_interval": [
+            1,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "level_interval": [
+            1,
+            22
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "level_interval": [
+            23,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "level_interval": [
+            14,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningPenetration",
+          "level_interval": [
+            23,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemStormcallerArrow",
+      "level_interval": [
+        6,
+        22
+      ],
+      "additional_text": "<blue>{Early Campaign Boss Shock Spreader}\nOptional Act 1-2 bossing bridge until Electrocuting Arrow unlocks at Tier 5.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "level_interval": [
+            6,
+            22
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningInfusion",
+          "level_interval": [
+            10,
+            22
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemElectrocutingArrow",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "<yellow>{Boss Opener & Electrocute}\n1.0 Buff: Hits vs Attached Rods gain +20% Damage as Extra Lightning.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemNeuralOverload",
+          "level_interval": [
+            23,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            14,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            14,
+            35
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            36,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningPenetration",
+          "level_interval": [
+            23,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBarrage",
+      "level_interval": [
+        14,
+        100
+      ],
+      "additional_text": "<orange>{Boss Burst Empower}\nCast before Lightning Rod to repeat shots using Frenzy Charges.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "level_interval": [
+            14,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSecondWindTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemVoltaicMark",
+      "level_interval": [
+        22,
+        100
+      ],
+      "additional_text": "<blue>{Electrocute Mark & Lightning Buff}\nSelf-cast during Acts 2-6; socket inside Called Shots after 4th Ascendancy.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMarkOfSiphoning",
+          "level_interval": [
+            22,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMarkOfSiphoningTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistence",
+          "level_interval": [
+            22,
+            35
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            36,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemEternalMark",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+      "level_interval": [
+        11,
+        100
+      ],
+      "additional_text": "<yellow>{30 Spirit - Enable after Act 1 King in the Mists}\nTriggers lightning bolts on Shocked kills and applies -30% Lightning Exposure.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "level_interval": [
+            11,
+            22
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "level_interval": [
+            23,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            11,
+            35
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            36,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningPenetration",
+          "level_interval": [
+            23,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemLightningExposure",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWindDancer",
+      "level_interval": [
+        20,
+        100
+      ],
+      "additional_text": "<green>{30 Spirit - Enable at 60+ Spirit}\nHuge % More Evasion multiplier and knockback safety burst.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarity",
+          "level_interval": [
+            20,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecision",
+          "level_interval": [
+            20,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecisionTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemCombatFrenzy",
+      "level_interval": [
+        26,
+        100
+      ],
+      "additional_text": "<green>{30 Spirit - Enable at 90+ Spirit}\nGenerates Frenzy Charges on Electrocution to empower Barrage.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemProfusion",
+          "level_interval": [
+            26,
+            55
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemProfusionTwo",
+          "level_interval": [
+            56,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCannibalism",
+          "level_interval": [
+            26,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCannibalismTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitality",
+          "level_interval": [
+            26,
+            40
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitalityTwo",
+          "level_interval": [
+            41,
+            100
+          ]
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{Campaign Rare Bow (Shortbow / Heavy Bow)}\n\n<grey>{Stat Priority\n-------------------\n1. High Physical + Flat Lightning Damage\n2. Increased Attack Speed\n3. +Level of Projectile Skills\nRune: Storm Rune / Iron Rune}"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{Volant Quiver (Arrow Speed) or Primed Quiver}\n\n<grey>{Stat Priority\n-------------------\n1. Flat Lightning Damage to Attacks\n2. Increased Damage with Bow Skills\n3. Increased Attack Speed / Projectile Speed}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{Evasion Base Helmet}\n\n<grey>{Stat Priority\n-------------------\n1. Maximum Life\n2. Elemental Resistances\n3. Increased Evasion Rating}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{Evasion Base Body Armour}\n\n<grey>{Stat Priority\n-------------------\n1. +30 Spirit (lets you run HoT + Wind Dancer + Combat Frenzy early)\n2. Maximum Life\n3. Elemental Resistances & Evasion}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{Evasion Base Gloves}\n\n<grey>{Stat Priority\n-------------------\n1. Flat Lightning Damage to Attacks\n2. Increased Attack Speed\n3. Maximum Life & Resistances}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<green>{Evasion Base Boots}\n\n<grey>{Stat Priority\n-------------------\n1. 15-25% Movement Speed\n2. Maximum Life\n3. Elemental Resistances}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<silver>{Solar Amulet (+Spirit) or Jade/Amber Amulet}\n\n<grey>{Stat Priority\n-------------------\n1. +Spirit (goal: 90+ total Spirit by Act 3)\n2. +Level of Projectile Skills\n3. Life, Resistances & Attributes (Str/Int)}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<silver>{Topaz / Resistance Ring}\n\n<grey>{Stat Priority\n-------------------\n1. Flat Lightning Damage to Attacks\n2. Maximum Life\n3. Elemental Resistances}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<silver>{Ruby / Sapphire Ring}\n\n<grey>{Stat Priority\n-------------------\n1. Flat Lightning Damage to Attacks\n2. Mana Leech or Mana on Kill\n3. Elemental Resistances & Life}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        35
+      ],
+      "additional_text": "<silver>{Any Belt (Charm Slots)}\n\n<grey>{Stat Priority\n-------------------\n1. Maximum Life\n2. Elemental Resistances\nCharms: Thawing (Freeze) + Staunching (Bleed)}"
+    },
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<yellow>{Cavalry Bow / Guardian Bow}\n\n<grey>{Stat Priority\n-------------------\n1. High % Physical + Flat Phys + Flat Lightning\n2. 14%+ Attack Speed\n3. +2-3 to Level of Projectile Skills\nRunes: Greater Storm / Greater Iron Runes}"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<yellow>{Volant Quiver or Primed Quiver}\n\n<grey>{Stat Priority\n-------------------\n1. Increased Projectile Speed (scales Bow Dmg w/ Feathered Fletching)\n2. Flat Lightning + Bow Skill Damage\n3. +1 Projectile Skills & Attack Speed}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<green>{High Evasion Helmet}\n\n<grey>{Stat Priority\n-------------------\n1. Maximum Life (110+)\n2. High Evasion Rating\n3. Cap 75% Fire/Cold/Lightning + Chaos Res}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<green>{High Evasion Coat (5% MS base ideal)}\n\n<grey>{Stat Priority\n-------------------\n1. +45+ Spirit (target 160-200+ total Spirit)\n2. Maximum Life (140+)\n3. High Evasion Rating & Resistances}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<green>{Evasion Gloves}\n\n<grey>{Stat Priority\n-------------------\n1. Adds Lightning Damage to Attacks\n2. 12-16% Attack Speed\n3. Maximum Life & Resistances / Str+Int}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<green>{Evasion Boots}\n\n<grey>{Stat Priority\n-------------------\n1. 30% Movement Speed\n2. Maximum Life & Evasion\n3. Dual Resistances + Chaos Res}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<silver>{Solar Amulet (+10-15 Spirit implicit)}\n\n<grey>{Stat Priority\n-------------------\n1. +2 to Level of Projectile Skills\n2. +40+ Spirit\n3. Maximum Life & All Elemental Resistances\nAnoint: Wrapped Quiver or Lightning Rod}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<silver>{Topaz Ring (+Lightning Res implicit)}\n\n<grey>{Stat Priority\n-------------------\n1. Flat Lightning Damage to Attacks\n2. Maximum Life & Mana\n3. Resistances & Intelligence}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<silver>{Ruby Ring (+Fire Res implicit)}\n\n<grey>{Stat Priority\n-------------------\n1. Flat Lightning Damage to Attacks\n2. Leech Physical Attack Damage as Mana\n3. Maximum Life & Chaos/Cold Resistance}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        36,
+        65
+      ],
+      "additional_text": "<silver>{Fine Belt (Charm Slots + Flask Charges)}\n\n<grey>{Stat Priority\n-------------------\n1. 2-3 Charm Slots (up to 6 total in 1.0)\n2. Maximum Life (120+)\n3. Resistances & Strength}"
+    },
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<yellow>{Gemini Bow (+50% Surpassing Additional Arrow)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. (170-179)% Physical + Flat Phys + Flat Lightning\n2. (17-19)% Attack Speed\n3. +4 to Level of all Projectile Skills\n4. Mana per Enemy Killed\nRunes: Greater Storm / Greater Iron Runes}"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<yellow>{Primed Quiver ((7-10)% Attack Speed implicit)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. (51-59)% Damage with Bow Skills\n2. (42-46)% Projectile Speed (Feathered Fletching)\n3. Adds Lightning Damage to Attacks\n4. (14-16)% Attack Speed + +1 Projectile Skills + Dex}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<green>{Freebooter Cap (Pure Evasion)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. +(150-174) Maximum Life + Hybrid EV/Life\n2. (92-100)% Increased Evasion Rating\n3. Fire / Cold / Chaos Resistance}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<green>{Corsair Coat (5% Movement Speed implicit)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. +(57-61) Spirit (200+ total Spirit)\n2. +(200-214) Maximum Life + (101-110)% Evasion\n3. Deflection Rating = (24-26)% of Evasion\n4. Lightning + Chaos Resistance}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<green>{Polished Bracers (Pure Evasion)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. Adds (1-4) to (60-71) Lightning Damage to Attacks\n2. (14-16)% Attack Speed\n3. Maximum Life + Evasion + Str/Int + Chaos Res}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<green>{Drakeskin Boots (Pure Evasion)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. 35% Increased Movement Speed\n2. Maximum Life + (92-100)% Evasion\n3. Cold / Lightning / Chaos Resistance}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<silver>{Solar Amulet (+15 Spirit implicit)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. +3 to Level of all Projectile Skills\n2. +(47-50) Spirit\n3. Maximum Life + All Ele Res + Dexterity\nAnoint: Lightning Rod (Lucky Lightning Hits)}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<silver>{Topaz Ring (+30% Lightning Res implicit)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. Adds Lightning Damage to Attacks\n2. Maximum Life + Maximum Mana\n3. Fire / Cold Resistance + Intelligence}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<silver>{Ruby Ring (+30% Fire Res implicit)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. Adds Lightning Damage to Attacks\n2. Leech (6-6.9)% Physical Attack Damage as Mana\n3. Maximum Life + Lightning / Chaos Resistance}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        66,
+        100
+      ],
+      "additional_text": "<silver>{Fine Belt (3 Charm Slots + Flask Charges)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. +(150-174) Maximum Life\n2. Flask Life Recovery Rate + Flask Charges/sec\n3. Fire / Cold Resistance + Strength\nCharms: Thawing, Staunching, Stone, Grounding}"
+    }
+  ]
+}

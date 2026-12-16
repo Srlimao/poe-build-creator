@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Reefbane",
+    "base_type": "Fishing Rod",
+    "slot": "fishing",
+    "league": "",
+    "source": "",
+    "requires_level": 0,
+    "variants": [
+      "Pre 2.6.0",
+      "Current"
+    ],
+    "implicits": [],
+    "explicits": [
+      "(30-40)% increased Cast Speed",
+      "Thaumaturgical Lure",
+      "{variant:1}(30-40)% increased Quantity of Fish Caught",
+      "{variant:2}(10-20)% increased Quantity of Fish Caught",
+      "Glows while in an Area containing a Unique Fish"
+    ],
+    "tags": [],
+    "raw_text": "Reefbane\nFishing Rod\nVariant: Pre 2.6.0\nVariant: Current\n(30-40)% increased Cast Speed\nThaumaturgical Lure\n{variant:1}(30-40)% increased Quantity of Fish Caught\n{variant:2}(10-20)% increased Quantity of Fish Caught\nGlows while in an Area containing a Unique Fish",
+    "item_class": "Mace",
+    "inventory_width": 1,
+    "inventory_height": 4
+  },
+  {
+    "name": "Song of the Sirens",
+    "base_type": "Fishing Rod",
+    "slot": "fishing",
+    "league": "",
+    "source": "Fishing",
+    "requires_level": 0,
+    "variants": [],
+    "implicits": [],
+    "explicits": [
+      "Siren Worm Bait",
+      "(50-60)% increased Rarity of Fish Caught",
+      "You can catch Exotic Fish",
+      "(50-40)% reduced Quantity of Fish Caught"
+    ],
+    "tags": [],
+    "raw_text": "Song of the Sirens\nFishing Rod\nSource: Fishing\nImplicits: 0\nSiren Worm Bait\n(50-60)% increased Rarity of Fish Caught\nYou can catch Exotic Fish\n(50-40)% reduced Quantity of Fish Caught",
+    "item_class": "Mace",
+    "inventory_width": 1,
+    "inventory_height": 4
+  }
+]

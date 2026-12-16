@@ -1,0 +1,1794 @@
+[
+  {
+    "name": "Amethyst Ring",
+    "base_id": "Metadata/Items/Rings/Ring10",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 38,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 30
+    },
+    "implicits": "+(13-19)% to Chaos Resistance",
+    "implicit_mod_types": [
+      [
+        "chaos",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bone Ring",
+    "base_id": "Metadata/Items/Rings/Ring16",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 30,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring",
+      "ring_can_roll_minion_modifiers"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 25
+    },
+    "implicits": "Minions have +(10-15)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance",
+        "minion"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Breach Ring",
+    "base_id": "Metadata/Items/Rings/BreachRing",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {},
+    "implicits": "Properties are doubled while in a Breach",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cerulean Ring",
+    "base_id": "Metadata/Items/Rings/RingAtlas4",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 80,
+    "socket_limit": 0,
+    "tags": [
+      "atlas_base_type",
+      "default",
+      "not_for_sale",
+      "ring",
+      "ringatlas4"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 80
+    },
+    "implicits": "(8-10)% increased maximum Mana",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cogwork Ring",
+    "base_id": "Metadata/Items/Rings/RingE1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 68,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "-1 Prefix Modifier allowed\n+1 Suffix Modifier allowed\nImplicit Modifiers Cannot Be Changed\n25% increased Suffix Modifier magnitudes",
+    "implicit_mod_types": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Composite Ring",
+    "base_id": "Metadata/Items/Rings/RingE3",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 68,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "+3 Prefix Modifiers allowed\n-3 Suffix Modifiers allowed\nImplicit Modifiers Cannot Be Changed",
+    "implicit_mod_types": [
+      {},
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Coral Ring",
+    "base_id": "Metadata/Items/Rings/Ring2",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 4,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {},
+    "implicits": "+(20-30) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cryonic Ring",
+    "base_id": "Metadata/Items/Rings/RingB1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "+2% to maximum Cold Resistance\nCannot roll Modifiers of Non-Cold Damage Types",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "cold",
+        "resistance"
+      ],
+      [
+        "elemental",
+        "cold",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Diamond Ring",
+    "base_id": "Metadata/Items/Rings/Ring11",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "(20-30)% increased Global Critical Strike Chance",
+    "implicit_mod_types": [
+      [
+        "critical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Dusk Ring",
+    "base_id": "Metadata/Items/Rings/RingK1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "Left ring slot: 15% reduced Skill Effect Duration\nRight ring slot: 15% increased Skill Effect Duration",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Enthalpic Ring",
+    "base_id": "Metadata/Items/Rings/RingB2",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "+2% to maximum Fire Resistance\nCannot roll Modifiers of Non-Fire Damage Types",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "resistance"
+      ],
+      [
+        "elemental",
+        "fire",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Formless Ring",
+    "base_id": "Metadata/Items/Rings/RingB6",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 42
+    },
+    "implicits": "(5-7)% increased Global Defences",
+    "implicit_mod_types": [
+      [
+        "defences"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fugitive Ring",
+    "base_id": "Metadata/Items/Rings/RingB5",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "+2% to maximum Chaos Resistance\nCannot roll Modifiers of Non-Chaos Damage Types",
+    "implicit_mod_types": [
+      [
+        "chaos",
+        "resistance"
+      ],
+      [
+        "chaos",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Geodesic Ring",
+    "base_id": "Metadata/Items/Rings/RingE2",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 68,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "+1 Prefix Modifier allowed\n-1 Suffix Modifier allowed\nImplicit Modifiers Cannot Be Changed\n25% increased Prefix Modifier magnitudes",
+    "implicit_mod_types": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gloam Ring",
+    "base_id": "Metadata/Items/Rings/RingK3",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring",
+      "ring_can_roll_minion_modifiers"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "Left ring slot: Minions take 15% reduced Damage\nRight ring slot: Minions take 15% increased Damage",
+    "implicit_mod_types": [
+      [
+        "minion"
+      ],
+      [
+        "minion"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gold Ring",
+    "base_id": "Metadata/Items/Rings/Ring4",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "+(6-15)% to Item Rarity",
+    "implicit_mod_types": [
+      [
+        "drop"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Hoop",
+    "base_id": "Metadata/Items/Rings/RingDemigods1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 12,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "demigods",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(8-12) to all Attributes",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Helical Ring",
+    "base_id": "Metadata/Items/Rings/RingE6",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 75,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "-2 Prefix Modifiers allowed\n+1 Suffix Modifier allowed\nImplicit Modifiers Cannot Be Changed\n50% increased Suffix Modifier magnitudes",
+    "implicit_mod_types": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Iolite Ring",
+    "base_id": "Metadata/Items/Rings/RingAtlas5",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 78,
+    "socket_limit": 0,
+    "tags": [
+      "atlas_base_type",
+      "default",
+      "not_for_sale",
+      "ring",
+      "ringatlas5"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 80
+    },
+    "implicits": "(17-23)% increased Chaos Damage",
+    "implicit_mod_types": [
+      [
+        "chaos_damage",
+        "damage",
+        "chaos"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Ring",
+    "base_id": "Metadata/Items/Rings/Ring1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 2,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {},
+    "implicits": "Adds 1 to 4 Physical Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jet Ring",
+    "base_id": "Metadata/Items/Rings/RingVictor1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 15,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "demigods",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {},
+    "implicits": "(5-10)% increased Global Defences",
+    "implicit_mod_types": [
+      [
+        "defences"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Manifold Ring",
+    "base_id": "Metadata/Items/Rings/RingE4",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 75,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "+1 Prefix Modifier allowed\n-2 Suffix Modifiers allowed\nImplicit Modifiers Cannot Be Changed\n50% increased Prefix Modifier magnitudes",
+    "implicit_mod_types": [
+      {},
+      {},
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Moonstone Ring",
+    "base_id": "Metadata/Items/Rings/Ring9",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "(7-10)% increased Cast Speed",
+    "implicit_mod_types": [
+      [
+        "caster",
+        "speed"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Nameless Ring",
+    "base_id": "Metadata/Items/Rings/RingR1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 68,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "50% increased Elemental Ailment Duration on you\n50% reduced Effect of Curses on you",
+    "implicit_mod_types": [
+      [
+        "elemental"
+      ],
+      [
+        "elemental"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Opal Ring",
+    "base_id": "Metadata/Items/Rings/RingAtlas2",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 78,
+    "socket_limit": 0,
+    "tags": [
+      "atlas_base_type",
+      "default",
+      "not_for_sale",
+      "ring",
+      "ringatlas2"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 80
+    },
+    "implicits": "(15-25)% increased Elemental Damage",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Organic Ring",
+    "base_id": "Metadata/Items/Rings/RingB4",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "3% additional Physical Damage Reduction\nCannot roll Modifiers of Non-Physical Damage Types",
+    "implicit_mod_types": [
+      [
+        "physical"
+      ],
+      [
+        "physical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Paua Ring",
+    "base_id": "Metadata/Items/Rings/Ring3",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 5,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {},
+    "implicits": "+(20-30) to maximum Mana",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "mana"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Penumbra Ring",
+    "base_id": "Metadata/Items/Rings/RingK2",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "Left ring slot: 30% reduced Effect of Curses on you\nRight ring slot: 30% increased Effect of Curses on you",
+    "implicit_mod_types": [
+      [
+        "curse"
+      ],
+      [
+        "curse"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Prismatic Ring",
+    "base_id": "Metadata/Items/Rings/Ring8",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 30,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 30
+    },
+    "implicits": "+(8-10)% to all Elemental Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ratcheting Ring",
+    "base_id": "Metadata/Items/Rings/RingE5",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 68,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "experimental_base",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "-3 Prefix Modifiers allowed\n+3 Suffix Modifiers allowed\nImplicit Modifiers Cannot Be Changed",
+    "implicit_mod_types": [
+      {},
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ring",
+    "base_id": "Metadata/Items/Rings/MirrorRing",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ruby Ring",
+    "base_id": "Metadata/Items/Rings/Ring7",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "+(20-30)% to Fire Resistance",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sapphire Ring",
+    "base_id": "Metadata/Items/Rings/Ring6",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 8,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "+(20-30)% to Cold Resistance",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "cold",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Shadowed Ring",
+    "base_id": "Metadata/Items/Rings/RingK5c",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "Left ring slot: 25% of Lightning Damage from Hits taken as Cold Damage\nRight ring slot: 25% of Cold Damage from Hits taken as Lightning Damage",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "cold",
+        "lightning"
+      ],
+      [
+        "elemental",
+        "cold",
+        "lightning"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Steel Ring",
+    "base_id": "Metadata/Items/Rings/RingAtlas1",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 78,
+    "socket_limit": 0,
+    "tags": [
+      "atlas_base_type",
+      "default",
+      "not_for_sale",
+      "ring",
+      "ringatlas1"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 80
+    },
+    "implicits": "Adds (3-4) to (10-14) Physical Damage to Attacks",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical",
+        "attack"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Synaptic Ring",
+    "base_id": "Metadata/Items/Rings/RingB3",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "+2% to maximum Lightning Resistance\nCannot roll Modifiers of Non-Lightning Damage Types",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "lightning",
+        "resistance"
+      ],
+      [
+        "elemental",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tenebrous Ring",
+    "base_id": "Metadata/Items/Rings/RingK4",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 25,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "not_for_sale",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "Left ring slot: 30% reduced Duration of Ailments on You\nRight ring slot: 30% increased Duration of Ailments on You",
+    "implicit_mod_types": [
+      [
+        "ailment"
+      ],
+      [
+        "ailment"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Topaz Ring",
+    "base_id": "Metadata/Items/Rings/Ring5",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 12,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(20-30)% to Lightning Resistance",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Stone Ring",
+    "base_id": "Metadata/Items/Rings/Ring14",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring",
+      "twostonering"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "+(12-16)% to Fire and Cold Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "cold",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Stone Ring (Cold/Lightning)",
+    "base_id": "Metadata/Items/Rings/Ring13",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring",
+      "twostonering"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "+(12-16)% to Cold and Lightning Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "cold",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Stone Ring (Fire/Cold)",
+    "base_id": "Metadata/Items/Rings/Ring14",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring",
+      "twostonering"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "+(12-16)% to Fire and Cold Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "cold",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Two-Stone Ring (Fire/Lightning)",
+    "base_id": "Metadata/Items/Rings/Ring12",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring",
+      "twostonering"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 20
+    },
+    "implicits": "+(12-16)% to Fire and Lightning Resistances",
+    "implicit_mod_types": [
+      [
+        "elemental",
+        "fire",
+        "lightning",
+        "resistance"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Unset Ring",
+    "base_id": "Metadata/Items/Rings/Ring15",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 45,
+    "socket_limit": 0,
+    "tags": [
+      "default",
+      "ring",
+      "unset_ring"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 5
+    },
+    "implicits": "Has 1 Socket",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vermillion Ring",
+    "base_id": "Metadata/Items/Rings/RingAtlas3",
+    "slot": "ring",
+    "type": "Ring",
+    "sub_type": "",
+    "item_class": "Ring",
+    "drop_level": 80,
+    "socket_limit": 0,
+    "tags": [
+      "atlas_base_type",
+      "default",
+      "not_for_sale",
+      "ring",
+      "ringatlas3"
+    ],
+    "influence_tags": {
+      "tangle": "ring_tangle",
+      "adjudicator": "ring_adjudicator",
+      "cleansing": "ring_cleansing",
+      "basilisk": "ring_basilisk",
+      "eyrie": "ring_eyrie",
+      "shaper": "ring_shaper",
+      "crusader": "ring_crusader",
+      "elder": "ring_elder"
+    },
+    "requirements": {
+      "level": 80
+    },
+    "implicits": "(5-7)% increased maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

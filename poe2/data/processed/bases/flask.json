@@ -1,0 +1,1042 @@
+[
+  {
+    "name": "Thawing Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm1",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 12,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "Used when you become Frozen",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "Immune to Freeze"
+      ],
+      "duration": 3,
+      "chargesUsed": 40,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Topaz Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm10",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 5,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 5
+    },
+    "implicits": "Used when you take Lightning damage from a Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "+25% to Lightning Resistance"
+      ],
+      "duration": 4,
+      "chargesUsed": 20,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Amethyst Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm11",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "Used when you take Chaos damage from a Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "+18% to Chaos Resistance"
+      ],
+      "duration": 4,
+      "chargesUsed": 30,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Golden Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm12",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 50,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 50
+    },
+    "implicits": "Used when you kill a Rare or Unique enemy",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "15% increased Rarity of Items found"
+      ],
+      "duration": 1,
+      "chargesUsed": 80,
+      "chargesMax": 80
+    },
+    "shield": null
+  },
+  {
+    "name": "Cleansing Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm13",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "Used when you become Cursed",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        ""
+      ],
+      "duration": 3,
+      "chargesUsed": 20,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Staunching Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm2",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 18,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 18
+    },
+    "implicits": "Used when you start Bleeding",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "You are Immune to Bleeding"
+      ],
+      "duration": 3,
+      "chargesUsed": 30,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Antidote Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm3",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 24,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "Used when you become Poisoned",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "Immune to Poison"
+      ],
+      "duration": 3,
+      "chargesUsed": 20,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Dousing Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm4",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 32,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "Used when you become Ignited",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "Immune to Ignite"
+      ],
+      "duration": 3,
+      "chargesUsed": 30,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Grounding Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm5",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 32,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 32
+    },
+    "implicits": "Used when you become Shocked",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "Immune to Shock"
+      ],
+      "duration": 3,
+      "chargesUsed": 30,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Stone Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm6",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 8,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "Used when you become Stunned",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "Cannot be Stunned"
+      ],
+      "duration": 3,
+      "chargesUsed": 20,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Silver Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm7",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 10,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 10
+    },
+    "implicits": "Used when you are affected by a Slow",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "Your speed is unaffected by Slows"
+      ],
+      "duration": 3,
+      "chargesUsed": 20,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Ruby Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm8",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 5,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 5
+    },
+    "implicits": "Used when you take Fire damage from a Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "+25% to Fire Resistance"
+      ],
+      "duration": 4,
+      "chargesUsed": 20,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Sapphire Charm",
+    "base_id": "Metadata/Items/Flasks/FourCharm9",
+    "slot": "flask",
+    "type": "Charm",
+    "sub_type": "",
+    "item_class": "UtilityFlask",
+    "drop_level": 5,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "utility_flask"
+    ],
+    "requirements": {
+      "level": 5
+    },
+    "implicits": "Used when you take Cold damage from a Hit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": {
+      "buff": [
+        "+25% to Cold Resistance"
+      ],
+      "duration": 4,
+      "chargesUsed": 20,
+      "chargesMax": 40
+    },
+    "shield": null
+  },
+  {
+    "name": "Lesser Life Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskLife1",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Life",
+    "item_class": "LifeFlask",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "life_flask"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesUsed": 10,
+      "duration": 3,
+      "life": 50,
+      "chargesMax": 60
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Medium Life Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskLife2",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Life",
+    "item_class": "LifeFlask",
+    "drop_level": 4,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "life_flask"
+    ],
+    "requirements": {
+      "level": 4
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesUsed": 10,
+      "duration": 5,
+      "life": 90,
+      "chargesMax": 65
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Greater Life Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskLife3",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Life",
+    "item_class": "LifeFlask",
+    "drop_level": 10,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "life_flask"
+    ],
+    "requirements": {
+      "level": 10
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesUsed": 10,
+      "duration": 4,
+      "life": 150,
+      "chargesMax": 70
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grand Life Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskLife4",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Life",
+    "item_class": "LifeFlask",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "life_flask"
+    ],
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesUsed": 10,
+      "duration": 5,
+      "life": 260,
+      "chargesMax": 75
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Giant Life Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskLife5",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Life",
+    "item_class": "LifeFlask",
+    "drop_level": 23,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "life_flask"
+    ],
+    "requirements": {
+      "level": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesUsed": 10,
+      "duration": 4,
+      "life": 340,
+      "chargesMax": 75
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Colossal Life Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskLife6",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Life",
+    "item_class": "LifeFlask",
+    "drop_level": 30,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "life_flask"
+    ],
+    "requirements": {
+      "level": 30
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesUsed": 10,
+      "duration": 4,
+      "life": 450,
+      "chargesMax": 75
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gargantuan Life Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskLife7",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Life",
+    "item_class": "LifeFlask",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "life_flask"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesUsed": 10,
+      "duration": 5,
+      "life": 710,
+      "chargesMax": 75
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Transcendent Life Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskLife8",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Life",
+    "item_class": "LifeFlask",
+    "drop_level": 50,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "life_flask"
+    ],
+    "requirements": {
+      "level": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesUsed": 10,
+      "duration": 4,
+      "life": 840,
+      "chargesMax": 75
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ultimate Life Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskLife9",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Life",
+    "item_class": "LifeFlask",
+    "drop_level": 60,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "life_flask"
+    ],
+    "requirements": {
+      "level": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesUsed": 10,
+      "duration": 3,
+      "life": 920,
+      "chargesMax": 75
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Lesser Mana Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskMana1",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesMax": 60,
+      "duration": 2,
+      "chargesUsed": 10,
+      "mana": 50
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Medium Mana Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskMana2",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 4,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {
+      "level": 4
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesMax": 65,
+      "duration": 3,
+      "chargesUsed": 10,
+      "mana": 70
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Greater Mana Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskMana3",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 10,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {
+      "level": 10
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesMax": 70,
+      "duration": 2.5,
+      "chargesUsed": 10,
+      "mana": 90
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Grand Mana Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskMana4",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 16,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesMax": 75,
+      "duration": 2.5,
+      "chargesUsed": 10,
+      "mana": 110
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Giant Mana Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskMana5",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 23,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {
+      "level": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesMax": 75,
+      "duration": 3.5,
+      "chargesUsed": 10,
+      "mana": 165
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Colossal Mana Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskMana6",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 30,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {
+      "level": 30
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesMax": 75,
+      "duration": 2.5,
+      "chargesUsed": 10,
+      "mana": 165
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Gargantuan Mana Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskMana7",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 40,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {
+      "level": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesMax": 75,
+      "duration": 2,
+      "chargesUsed": 10,
+      "mana": 185
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Transcendent Mana Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskMana8",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 50,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {
+      "level": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesMax": 75,
+      "duration": 3.5,
+      "chargesUsed": 10,
+      "mana": 285
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ultimate Mana Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskMana9",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 60,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {
+      "level": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "chargesMax": 75,
+      "duration": 3,
+      "chargesUsed": 10,
+      "mana": 310
+    },
+    "charm": null,
+    "shield": null
+  }
+]

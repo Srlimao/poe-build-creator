@@ -1,0 +1,4079 @@
+[
+  {
+    "name": "Ancient Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt13",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "int": 116,
+      "dex": 116
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 355,
+      "EnergyShieldBaseMax": 71,
+      "EnergyShieldBaseMin": 62,
+      "EvasionBaseMin": 308
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Archdemon Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrIntRitual3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 75,
+      "int": 79,
+      "str": 79
+    },
+    "implicits": "-2 to Level of Socketed Support Gems\n+2 to Level of Socketed Skill Gems",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 38,
+      "ArmourBaseMin": 185,
+      "ArmourBaseMax": 212,
+      "EnergyShieldBaseMax": 43
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Atonement Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDexRitual2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "dex": 51,
+      "str": 51
+    },
+    "implicits": "+3% to maximum Chaos Resistance\nYou are Crushed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 140,
+      "ArmourBaseMin": 122,
+      "ArmourBaseMax": 140,
+      "EvasionBaseMin": 122
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Aventail Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 37,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 37,
+      "int": 42,
+      "str": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 21,
+      "ArmourBaseMin": 101,
+      "ArmourBaseMax": 119,
+      "EnergyShieldBaseMax": 25
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Barbute Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 18,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 18,
+      "str": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 115,
+      "ArmourBaseMin": 92
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Battered Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 4,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "dex": 8,
+      "str": 8
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 18,
+      "ArmourBaseMin": 13,
+      "ArmourBaseMax": 18,
+      "EvasionBaseMin": 13
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Blizzard Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexIntRitual3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 75,
+      "int": 79,
+      "dex": 79
+    },
+    "implicits": "Adds (75-85) to (115-128) Cold Damage\nYour Hits treat Cold Resistance as 10% higher than actual value",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 212,
+      "EnergyShieldBaseMax": 43,
+      "EnergyShieldBaseMin": 38,
+      "EvasionBaseMin": 185
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bone Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 34,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 34,
+      "int": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 36,
+      "EnergyShieldBaseMax": 40
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Bone Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetAtlas1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 73,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "atlas_base_type",
+      "default",
+      "helmet",
+      "helmetatlas1",
+      "not_for_sale",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 73,
+      "int": 76,
+      "str": 76
+    },
+    "implicits": "Minions deal (20-30)% increased Damage",
+    "implicit_mod_types": [
+      [
+        "damage",
+        "minion"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 40,
+      "ArmourBaseMin": 197,
+      "ArmourBaseMax": 227,
+      "EnergyShieldBaseMax": 46
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Callous Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "int": 51,
+      "dex": 51
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 137,
+      "EnergyShieldBaseMax": 28,
+      "EnergyShieldBaseMin": 25,
+      "EvasionBaseMin": 122
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Close Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 26,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 26,
+      "str": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 150,
+      "ArmourBaseMin": 130
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cone Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 7,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 7,
+      "str": 21
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 50,
+      "ArmourBaseMin": 38
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Conqueror's Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr13",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "str": 194
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 576,
+      "ArmourBaseMin": 501
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Conquest Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex12",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "dex": 116,
+      "str": 116
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 355,
+      "ArmourBaseMin": 308,
+      "ArmourBaseMax": 355,
+      "EvasionBaseMin": 308
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crusader Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 31,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 31,
+      "int": 36,
+      "str": 36
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 18,
+      "ArmourBaseMin": 85,
+      "ArmourBaseMax": 95,
+      "EnergyShieldBaseMax": 20
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Deicide Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt11",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 67,
+      "int": 88,
+      "dex": 73
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 219,
+      "EnergyShieldBaseMax": 54,
+      "EnergyShieldBaseMin": 47,
+      "EvasionBaseMin": 190
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Demon Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrIntRitual2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "int": 51,
+      "str": 51
+    },
+    "implicits": "-1 to Level of Socketed Support Gems\n+1 to Level of Socketed Skill Gems",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 25,
+      "ArmourBaseMin": 122,
+      "ArmourBaseMax": 140,
+      "EnergyShieldBaseMax": 29
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Dire Pelt",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex11",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 73,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 73,
+      "dex": 170
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 496,
+      "EvasionBaseMin": 431
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Divine Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt13",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "int": 132,
+      "str": 132
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 71,
+      "ArmourBaseMin": 355,
+      "ArmourBaseMax": 409,
+      "EnergyShieldBaseMax": 82
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Eternal Burgonet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr11",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 69,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "str": 138
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 429,
+      "ArmourBaseMin": 373
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ezomyte Burgonet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr9",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 60,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 60,
+      "str": 138
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 381,
+      "ArmourBaseMin": 346
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Faithful Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt11",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 73,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 73,
+      "int": 101,
+      "str": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 54,
+      "ArmourBaseMin": 268,
+      "ArmourBaseMax": 308,
+      "EnergyShieldBaseMax": 62
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fencer Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 43,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 43,
+      "dex": 49,
+      "str": 49
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 134,
+      "ArmourBaseMin": 117,
+      "ArmourBaseMax": 134,
+      "EvasionBaseMin": 117
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Festival Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 28,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 28,
+      "int": 33,
+      "dex": 33
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 88,
+      "EnergyShieldBaseMax": 19,
+      "EnergyShieldBaseMin": 17,
+      "EvasionBaseMin": 77
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Fluted Bascinet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 58,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "dex": 64,
+      "str": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 189,
+      "ArmourBaseMin": 160,
+      "ArmourBaseMax": 189,
+      "EvasionBaseMin": 160
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gale Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexIntRitual1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 15,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 15,
+      "int": 20,
+      "dex": 20
+    },
+    "implicits": "Adds (3-4) to (5-6) Cold Damage\nYour Hits treat Cold Resistance as 10% higher than actual value",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 49,
+      "EnergyShieldBaseMax": 12,
+      "EnergyShieldBaseMin": 10,
+      "EvasionBaseMin": 42
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "General's Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr12",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 73,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 73,
+      "str": 170
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 496,
+      "ArmourBaseMin": 431
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Giantslayer Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr14",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "str": 224
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 669,
+      "ArmourBaseMin": 582
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gilded Sallet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 33,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 33,
+      "dex": 38,
+      "str": 38
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 97,
+      "ArmourBaseMin": 90,
+      "ArmourBaseMax": 97,
+      "EvasionBaseMin": 90
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Gladiator Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 35,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 35,
+      "str": 75
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 195,
+      "ArmourBaseMin": 174
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 35,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 35,
+      "int": 40,
+      "dex": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 103,
+      "EnergyShieldBaseMax": 22,
+      "EnergyShieldBaseMin": 20,
+      "EvasionBaseMin": 96
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Wreath",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetWreath1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "",
+    "item_class": "Helmet",
+    "drop_level": 12,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "demigods",
+      "helmet",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 12
+    },
+    "implicits": "+(16-24) to all Attributes",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": {},
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Great Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 53,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 53,
+      "int": 59,
+      "str": 59
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 29,
+      "ArmourBaseMin": 143,
+      "ArmourBaseMax": 161,
+      "EnergyShieldBaseMax": 33
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Great Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 22,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 22,
+      "int": 27,
+      "str": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 14,
+      "ArmourBaseMin": 61,
+      "ArmourBaseMax": 76,
+      "EnergyShieldBaseMax": 17
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Grizzly Pelt",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex12",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "dex": 194
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 576,
+      "EvasionBaseMin": 501
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Harlequin Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt9",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 57,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 57,
+      "int": 64,
+      "dex": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 185,
+      "EnergyShieldBaseMax": 38,
+      "EnergyShieldBaseMin": 32,
+      "EvasionBaseMin": 157
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Haunted Bascinet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex13",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "dex": 132,
+      "str": 132
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 409,
+      "ArmourBaseMin": 355,
+      "ArmourBaseMax": 409,
+      "EvasionBaseMin": 355
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Hubris Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt11",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 69,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 69,
+      "int": 154
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 80,
+      "EnergyShieldBaseMax": 92
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Hunter Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 41,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 41,
+      "dex": 87
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 227,
+      "EvasionBaseMin": 203
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Imp Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrIntRitual1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 15,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 15,
+      "int": 20,
+      "str": 20
+    },
+    "implicits": "-1 to Level of Socketed Support Gems\n+1 to Level of Socketed Skill Gems",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 10,
+      "ArmourBaseMin": 42,
+      "ArmourBaseMax": 49,
+      "EnergyShieldBaseMax": 12
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 8,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 8,
+      "int": 23
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 12,
+      "EnergyShieldBaseMax": 15
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Hat",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 1,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "str": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 13,
+      "ArmourBaseMin": 9
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Iron Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 17,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 17,
+      "int": 21,
+      "dex": 21
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 60,
+      "EnergyShieldBaseMax": 14,
+      "EnergyShieldBaseMin": 11,
+      "EvasionBaseMin": 48
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Jester Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt12",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 73,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 73,
+      "int": 101,
+      "dex": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 308,
+      "EnergyShieldBaseMax": 62,
+      "EnergyShieldBaseMin": 54,
+      "EvasionBaseMin": 268
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Knight Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex11",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 73,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 73,
+      "dex": 101,
+      "str": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 308,
+      "ArmourBaseMin": 268,
+      "ArmourBaseMax": 308,
+      "EvasionBaseMin": 268
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lacquered Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 51,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 51,
+      "dex": 57,
+      "str": 57
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 155,
+      "ArmourBaseMin": 138,
+      "ArmourBaseMax": 155,
+      "EvasionBaseMin": 138
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Leather Cap",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 3,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "dex": 13
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 27,
+      "EvasionBaseMin": 19
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Leather Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 20,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 20,
+      "dex": 46
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 127,
+      "EvasionBaseMin": 101
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lich's Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt14",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "int": 224
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 117,
+      "EnergyShieldBaseMax": 134
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lion Pelt",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex10",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 70,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 70,
+      "dex": 150
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 437,
+      "EvasionBaseMin": 380
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Lunaris Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 39,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 39,
+      "int": 83
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 41,
+      "EnergyShieldBaseMax": 48
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Magistrate Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 58,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 58,
+      "int": 64,
+      "str": 64
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 33,
+      "ArmourBaseMin": 160,
+      "ArmourBaseMax": 189,
+      "EnergyShieldBaseMax": 39
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Majestic Pelt",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex13",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "dex": 224
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 669,
+      "EvasionBaseMin": 582
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mind Cage",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt10",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 65,
+      "int": 138
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 73,
+      "EnergyShieldBaseMax": 84
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Moonlit Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt12",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 73,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 73,
+      "int": 170
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 87,
+      "EnergyShieldBaseMax": 100
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Necromancer Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 54,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 54,
+      "int": 112
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 55,
+      "EnergyShieldBaseMax": 64
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Nightmare Bascinet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex10",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 67,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 67,
+      "dex": 85,
+      "str": 62
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 268,
+      "ArmourBaseMin": 162,
+      "ArmourBaseMax": 187,
+      "EvasionBaseMin": 233
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Noble Tricorne",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 47,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 47,
+      "dex": 99
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 266,
+      "EvasionBaseMin": 232
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Paladin Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt12",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "int": 116,
+      "str": 116
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 62,
+      "ArmourBaseMin": 308,
+      "ArmourBaseMax": 355,
+      "EnergyShieldBaseMax": 71
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Penitent Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDexRitual3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 75,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 75,
+      "dex": 79,
+      "str": 79
+    },
+    "implicits": "+4% to maximum Chaos Resistance\nYou are Crushed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 212,
+      "ArmourBaseMin": 185,
+      "ArmourBaseMax": 212,
+      "EvasionBaseMin": 185
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Pig-Faced Bascinet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex9",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 63,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 63,
+      "dex": 62,
+      "str": 85
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 183,
+      "ArmourBaseMin": 229,
+      "ArmourBaseMax": 263,
+      "EvasionBaseMin": 159
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Plague Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 10,
+      "int": 14,
+      "dex": 14
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 38,
+      "EnergyShieldBaseMax": 10,
+      "EnergyShieldBaseMin": 7,
+      "EvasionBaseMin": 29
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Praetor Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt10",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 68,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "int": 91,
+      "str": 62
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 51,
+      "ArmourBaseMin": 161,
+      "ArmourBaseMax": 185,
+      "EnergyShieldBaseMax": 58
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Prophet Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt9",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 63,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 63,
+      "int": 62,
+      "str": 85
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 32,
+      "ArmourBaseMin": 224,
+      "ArmourBaseMax": 258,
+      "EnergyShieldBaseMax": 37
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Raven Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 38,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 38,
+      "int": 44,
+      "dex": 44
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 119,
+      "EnergyShieldBaseMax": 25,
+      "EnergyShieldBaseMin": 22,
+      "EvasionBaseMin": 104
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Reaver Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 40,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 40,
+      "str": 85
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 233,
+      "ArmourBaseMin": 198
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Regicide Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 52,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 52,
+      "int": 58,
+      "dex": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 158,
+      "EnergyShieldBaseMax": 32,
+      "EnergyShieldBaseMin": 29,
+      "EvasionBaseMin": 141
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Royal Burgonet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr10",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 65,
+      "str": 148
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 434,
+      "ArmourBaseMin": 377
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Crest",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetExpedition2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Ward",
+    "item_class": "Helmet",
+    "drop_level": 49,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "ward_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 49,
+      "dex": 55,
+      "int": 55,
+      "str": 55
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "WardBaseMax": 112,
+      "WardBaseMin": 97
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetExpedition3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Ward",
+    "item_class": "Helmet",
+    "drop_level": 68,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "ward_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 68,
+      "dex": 66,
+      "int": 66,
+      "str": 66
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "WardBaseMax": 189,
+      "WardBaseMin": 164
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Runic Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetExpedition1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Ward",
+    "item_class": "Helmet",
+    "drop_level": 25,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "ward_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 25,
+      "dex": 30,
+      "int": 30,
+      "str": 30
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "WardBaseMax": 47,
+      "WardBaseMin": 41
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rusted Coif",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 5,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 5,
+      "int": 9,
+      "str": 9
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 5,
+      "ArmourBaseMin": 16,
+      "ArmourBaseMax": 22,
+      "EnergyShieldBaseMax": 7
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sallet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 13,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 13,
+      "dex": 18,
+      "str": 18
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 48,
+      "ArmourBaseMin": 37,
+      "ArmourBaseMax": 48,
+      "EvasionBaseMin": 37
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Samnite Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "str": 114
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 325,
+      "ArmourBaseMin": 276
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Scare Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 4,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "dex": 8,
+      "int": 8
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 18,
+      "EnergyShieldBaseMax": 6,
+      "EnergyShieldBaseMin": 4,
+      "EvasionBaseMin": 13
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Secutor Helm",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex5",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 36,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 36,
+      "dex": 42,
+      "str": 42
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 116,
+      "ArmourBaseMin": 98,
+      "ArmourBaseMax": 116,
+      "EvasionBaseMin": 98
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Siege Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStr7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour",
+    "item_class": "Helmet",
+    "drop_level": 48,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 48,
+      "str": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "ArmourBaseMax": 272,
+      "ArmourBaseMin": 237
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Silken Hood",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex8",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 60,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 60,
+      "dex": 138
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 381,
+      "EvasionBaseMin": 346
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sinner Tricorne",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex9",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 64,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 64,
+      "dex": 138
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 425,
+      "EvasionBaseMin": 369
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Solaris Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt9",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 59,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 59,
+      "int": 122
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 60,
+      "EnergyShieldBaseMax": 68
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Soldier Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 12,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 12,
+      "int": 16,
+      "str": 16
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 8,
+      "ArmourBaseMin": 34,
+      "ArmourBaseMax": 45,
+      "EnergyShieldBaseMax": 11
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sorrow Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDexRitual1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 15,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "not_for_sale",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 15,
+      "dex": 20,
+      "str": 20
+    },
+    "implicits": "+2% to maximum Chaos Resistance\nYou are Crushed",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 49,
+      "ArmourBaseMin": 42,
+      "ArmourBaseMax": 49,
+      "EvasionBaseMin": 42
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Steel Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 48,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 48,
+      "int": 101
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 49,
+      "EnergyShieldBaseMax": 55
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Sunfire Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt13",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 78,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 78,
+      "int": 194
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 101,
+      "EnergyShieldBaseMax": 116
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Torture Cage",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 17,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 17,
+      "int": 40
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 20,
+      "EnergyShieldBaseMax": 25
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Torturer's Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt14",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 84,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "not_for_sale",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 84,
+      "int": 132,
+      "dex": 132
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 409,
+      "EnergyShieldBaseMax": 82,
+      "EnergyShieldBaseMin": 71,
+      "EvasionBaseMin": 355
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tribal Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 26,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 26,
+      "int": 58
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 28,
+      "EnergyShieldBaseMax": 33
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Tricorne",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 10,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 10,
+      "dex": 27
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 69,
+      "EvasionBaseMin": 53
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Ursine Pelt",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex7",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 55,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 55,
+      "dex": 114
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 325,
+      "EvasionBaseMin": 276
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vaal Mask",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexInt10",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 62,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "top_tier_base_item_type"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 62,
+      "int": 72,
+      "dex": 79
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 239,
+      "EnergyShieldBaseMax": 43,
+      "EnergyShieldBaseMin": 37,
+      "EvasionBaseMin": 207
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vine Circlet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetInt1",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 3,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "int": 13
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 7,
+      "EnergyShieldBaseMax": 10
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Visored Sallet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrDex3",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Evasion",
+    "item_class": "Helmet",
+    "drop_level": 23,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_dex_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 23,
+      "dex": 28,
+      "str": 28
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 80,
+      "ArmourBaseMin": 64,
+      "ArmourBaseMax": 80,
+      "EvasionBaseMin": 64
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Winter Crown",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDexIntRitual2",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 45,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "helmet",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 45,
+      "int": 51,
+      "dex": 51
+    },
+    "implicits": "Adds (15-20) to (28-35) Cold Damage\nYour Hits treat Cold Resistance as 10% higher than actual value",
+    "implicit_mod_types": [
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ],
+      [
+        "elemental_damage",
+        "damage",
+        "elemental",
+        "cold"
+      ]
+    ],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 140,
+      "EnergyShieldBaseMax": 29,
+      "EnergyShieldBaseMin": 25,
+      "EvasionBaseMin": 122
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Wolf Pelt",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetDex4",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Evasion",
+    "item_class": "Helmet",
+    "drop_level": 30,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "dex_armour",
+      "helmet"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 30,
+      "dex": 66
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EvasionBaseMax": 172,
+      "EvasionBaseMin": 150
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Zealot Helmet",
+    "base_id": "Metadata/Items/Armours/Helmets/HelmetStrInt6",
+    "slot": "helmet",
+    "type": "Helmet",
+    "sub_type": "Armour/Energy Shield",
+    "item_class": "Helmet",
+    "drop_level": 44,
+    "socket_limit": 4,
+    "tags": [
+      "armour",
+      "default",
+      "helmet",
+      "str_int_armour"
+    ],
+    "influence_tags": {
+      "tangle": "helmet_tangle",
+      "adjudicator": "helmet_adjudicator",
+      "cleansing": "helmet_cleansing",
+      "basilisk": "helmet_basilisk",
+      "eyrie": "helmet_eyrie",
+      "shaper": "helmet_shaper",
+      "crusader": "helmet_crusader",
+      "elder": "helmet_elder"
+    },
+    "requirements": {
+      "level": 44,
+      "int": 50,
+      "str": 50
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "EnergyShieldBaseMin": 25,
+      "ArmourBaseMin": 119,
+      "ArmourBaseMax": 137,
+      "EnergyShieldBaseMax": 29
+    },
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]

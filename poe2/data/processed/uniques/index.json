@@ -1,0 +1,3742 @@
+[
+  {
+    "name": "The Anvil",
+    "base_type": "Bloodstone Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "defences",
+      "life",
+      "speed"
+    ]
+  },
+  {
+    "name": "Astramentis",
+    "base_type": "Stellar Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attack",
+      "attribute",
+      "physical"
+    ]
+  },
+  {
+    "name": "Beacon of Azis",
+    "base_type": "Solar Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "mana"
+    ]
+  },
+  {
+    "name": "Carnage Heart",
+    "base_type": "Amber Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "cold",
+      "fire",
+      "life",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Choir of the Storm",
+    "base_type": "Jade Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 55,
+    "tags": [
+      "attribute",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Defiance of Destiny",
+    "base_type": "Jade Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 56,
+    "tags": [
+      "attribute",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "name": "The Everlasting Gaze",
+    "base_type": "Azure Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "defences",
+      "mana"
+    ]
+  },
+  {
+    "name": "Eventide Petals",
+    "base_type": "Veridical Chain",
+    "slot": "amulet",
+    "league": "Runes of Aldur",
+    "requires_level": 55,
+    "tags": [
+      "attribute"
+    ]
+  },
+  {
+    "name": "Eye of Chayula",
+    "base_type": "Gold Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "life"
+    ]
+  },
+  {
+    "name": "Fireflower",
+    "base_type": "Solar Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 52,
+    "tags": [
+      "fire",
+      "mana"
+    ]
+  },
+  {
+    "name": "Fixation of Yix",
+    "base_type": "Stellar Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attack",
+      "attribute",
+      "caster",
+      "life",
+      "speed"
+    ]
+  },
+  {
+    "name": "Hinekora's Sight",
+    "base_type": "Stellar Amulet",
+    "slot": "amulet",
+    "league": "Rise of the Abyssal",
+    "requires_level": 44,
+    "tags": [
+      "attack",
+      "attribute",
+      "defences"
+    ]
+  },
+  {
+    "name": "Idol of Uldurn",
+    "base_type": "Crimson Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 24,
+    "tags": [
+      "attribute",
+      "life"
+    ]
+  },
+  {
+    "name": "Igniferis",
+    "base_type": "Crimson Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "fire",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "name": "Immaculate Adherence",
+    "base_type": "Solar Amulet",
+    "slot": "amulet",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": [
+      "defences",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "name": "Ligurium Talisman",
+    "base_type": "Lapis Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 35,
+    "tags": [
+      "attribute",
+      "defences"
+    ]
+  },
+  {
+    "name": "The Pandemonius",
+    "base_type": "Lapis Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 52,
+    "tags": [
+      "attribute",
+      "cold"
+    ]
+  },
+  {
+    "name": "Revered Resin",
+    "base_type": "Amber Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "life"
+    ]
+  },
+  {
+    "name": "Rondel of Fragility",
+    "base_type": "Lunar Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "cold",
+      "defences",
+      "fire",
+      "lightning",
+      "speed"
+    ]
+  },
+  {
+    "name": "Serpent's Egg",
+    "base_type": "Gold Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "chaos",
+      "mana"
+    ]
+  },
+  {
+    "name": "Stone of Lazhwar",
+    "base_type": "Lapis Amulet",
+    "slot": "amulet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "caster",
+      "mana",
+      "speed"
+    ]
+  },
+  {
+    "name": "Surefooted Sigil",
+    "base_type": "Jade Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "life"
+    ]
+  },
+  {
+    "name": "Strugglescream",
+    "base_type": "Stellar Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 52,
+    "tags": [
+      "attribute"
+    ]
+  },
+  {
+    "name": "Ungil's Harmony",
+    "base_type": "Azure Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 25,
+    "tags": [
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "name": "Xoph's Blood",
+    "base_type": "Amber Amulet",
+    "slot": "amulet",
+    "league": "",
+    "requires_level": 52,
+    "tags": [
+      "attribute",
+      "fire",
+      "life"
+    ]
+  },
+  {
+    "name": "Yoke of Suffering",
+    "base_type": "Bloodstone Amulet",
+    "slot": "amulet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": [
+      "cold",
+      "fire",
+      "life",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Bijouborne",
+    "base_type": "Double Belt",
+    "slot": "belt",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Birthright Buckle",
+    "base_type": "Wide Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Byrnabas",
+    "base_type": "Wide Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Cat O' Nine Tails",
+    "base_type": "Utility Belt",
+    "slot": "belt",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Coward's Legacy",
+    "base_type": "Mail Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Darkness Enthroned",
+    "base_type": "Fine Belt",
+    "slot": "belt",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Gnashing Sash",
+    "base_type": "Wide Belt",
+    "slot": "belt",
+    "league": "Dawn of the Hunt",
+    "requires_level": 60,
+    "tags": []
+  },
+  {
+    "name": "Goregirdle",
+    "base_type": "Plate Belt",
+    "slot": "belt",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Headhunter",
+    "base_type": "Heavy Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Infernoclasp",
+    "base_type": "Plate Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ingenuity",
+    "base_type": "Utility Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Keelhaul",
+    "base_type": "Linen Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Mageblood",
+    "base_type": "Utility Belt",
+    "slot": "belt",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Meginord's Girdle",
+    "base_type": "Rawhide Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Midnight Braid",
+    "base_type": "Rawhide Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ryslatha's Coil",
+    "base_type": "Ornate Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Shavronne's Satchel",
+    "base_type": "Fine Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Soul Tether",
+    "base_type": "Long Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Umbilicus Immortalis",
+    "base_type": "Linen Belt",
+    "slot": "belt",
+    "league": "Rise of the Abyssal",
+    "requires_level": 24,
+    "tags": []
+  },
+  {
+    "name": "Waistgate",
+    "base_type": "Heavy Belt",
+    "slot": "belt",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Zerphi's Genesis",
+    "base_type": "Heavy Belt",
+    "slot": "belt",
+    "league": "",
+    "requires_level": 56,
+    "tags": []
+  },
+  {
+    "name": "Atziri's Splendour",
+    "base_type": "Sacrificial Regalia",
+    "slot": "body",
+    "league": "Fate of the Vaal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Blackbraid",
+    "base_type": "Fur Plate",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Bramblejack",
+    "base_type": "Rusted Cuirass",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Brass Dome",
+    "base_type": "Champion Cuirass",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Edyrn's Tusks",
+    "base_type": "Iron Cuirass",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Geofri's Sanctuary",
+    "base_type": "Revered Vestments",
+    "slot": "body",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Greed's Embrace",
+    "base_type": "Vaal Cuirass",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Road Warrior",
+    "base_type": "Raider Plate",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Kaom's Heart",
+    "base_type": "Conqueror Plate",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Kingsguard",
+    "base_type": "Full Plate",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Titanrot Cataphract",
+    "base_type": "Maraketh Cuirass",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Wandering Reliquary",
+    "base_type": "Steel Plate",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ashrend",
+    "base_type": "Pathfinder Coat",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Auspex",
+    "base_type": "Exquisite Vest",
+    "slot": "body",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Briskwrap",
+    "base_type": "Rhoahide Coat",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Bristleboar",
+    "base_type": "Leather Vest",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Dustbloom",
+    "base_type": "Studded Vest",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Foxshade",
+    "base_type": "Quilted Vest",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Hyrri's Ire",
+    "base_type": "Armoured Vest",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Quatl's Molt",
+    "base_type": "Serpentscale Coat",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Queen of the Forest",
+    "base_type": "Smuggler Coat",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Rat Cage",
+    "base_type": "Scout's Vest",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sands of Silk",
+    "base_type": "Shrouded Vest",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Yriel's Fostering",
+    "base_type": "Strider Vest",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Bitterbloom",
+    "base_type": "Feathered Robe",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Black Doubt",
+    "base_type": "Hexer's Robe",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Cloak of Defiance",
+    "base_type": "Havoc Raiment",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Cloak of Flame",
+    "base_type": "Silk Robe",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Covenant",
+    "base_type": "Altar Robe",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ghostwrithe",
+    "base_type": "Tattered Robe",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Gloamgown",
+    "base_type": "Elementalist Robe",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Necromantle",
+    "base_type": "Bone Raiment",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Prayers for Rain",
+    "base_type": "Keth Raiment",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Silks of Veneration",
+    "base_type": "Enlightened Robe",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Temporalis",
+    "base_type": "Silk Robe",
+    "slot": "body",
+    "league": "",
+    "requires_level": 64,
+    "tags": []
+  },
+  {
+    "name": "Tetzlapokal's Desire",
+    "base_type": "Votive Raiment",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Vis Mortis",
+    "base_type": "Plated Raiment",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Barrow Dweller",
+    "base_type": "Rogue Armour",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Belly of the Beast",
+    "base_type": "Explorer Armour",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Coat of Red",
+    "base_type": "Chain Mail",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Coming Calamity",
+    "base_type": "Heroic Armour",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Doryani's Prototype",
+    "base_type": "Scale Mail",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Fallen Formation",
+    "base_type": "Lamellar Mail",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Irongrasp",
+    "base_type": "Vagabond Armour",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Lightning Coil",
+    "base_type": "Ancestral Mail",
+    "slot": "body",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Pariah's Embrace",
+    "base_type": "Cloaked Mail",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Perfidy",
+    "base_type": "Knight Armour",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Pragmatism",
+    "base_type": "Explorer Armour",
+    "slot": "body",
+    "league": "",
+    "requires_level": 52,
+    "tags": []
+  },
+  {
+    "name": "The Sunken Vessel",
+    "base_type": "Knight Armour",
+    "slot": "body",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Widow's Reign",
+    "base_type": "Knight Armour",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Couture of Crimson",
+    "base_type": "Gilded Vestments",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Decree of Loyalty",
+    "base_type": "Ancient Mail",
+    "slot": "body",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Enfolding Dawn",
+    "base_type": "Pilgrim Vestments",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Reverie",
+    "base_type": "Shaman Mantle",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Icetomb",
+    "base_type": "Mail Vestments",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Mutable Star",
+    "base_type": "Cleric Vestments",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sacrosanctum",
+    "base_type": "Corvus Mantle",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Soul Mantle",
+    "base_type": "Sacrificial Mantle",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Unleashed",
+    "base_type": "Revered Vestments",
+    "slot": "body",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Voll's Protector",
+    "base_type": "{variant:1}Ironclad Vestments",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Waveshaper",
+    "base_type": "Tideseer Mantle",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Apron of Emiran",
+    "base_type": "Hermit Garb",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Cospri's Will",
+    "base_type": "Assassin Garb",
+    "slot": "body",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Dancing Mirage",
+    "base_type": "Wayfarer Jacket",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Forgotten Warden",
+    "base_type": "Primal Markings",
+    "slot": "body",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Gloomform",
+    "base_type": "Waxed Jacket",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Redflare Conduit",
+    "base_type": "Anchorite Garb",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sierran Inheritance",
+    "base_type": "Marabout Garb",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Zerphi's Serape",
+    "base_type": "Scalper's Jacket",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Morior Invictus",
+    "base_type": "Grand Regalia",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Skin of the Loyal",
+    "base_type": "Garment",
+    "slot": "body",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Tabula Rasa",
+    "base_type": "Garment",
+    "slot": "body",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Atziri's Step",
+    "base_type": "Cinched Boots",
+    "slot": "boots",
+    "league": "Fate of the Vaal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Birth of Fury",
+    "base_type": "Stone Greaves",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Corpsewade",
+    "base_type": "Iron Greaves",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Infinite Pursuit",
+    "base_type": "Bronze Greaves",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Legionstride",
+    "base_type": "Rough Greaves",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Trampletoe",
+    "base_type": "Trimmed Greaves",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Briarpatch",
+    "base_type": "Laced Boots",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Bushwhack",
+    "base_type": "Lizardscale Boots",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Gamblesprint",
+    "base_type": "Embossed Boots",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Thunderstep",
+    "base_type": "Steeltoe Boots",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Bones of Ullr",
+    "base_type": "Lattice Sandals",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Luminous Pace",
+    "base_type": "Straw Sandals",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Wanderlust",
+    "base_type": "Wrapped Sandals",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Windscream",
+    "base_type": "Feathered Sandals",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Wondertrap",
+    "base_type": "Silk Slippers",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Darkray Vectors",
+    "base_type": "Braced Sabatons",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Knight-errant",
+    "base_type": "Mail Sabatons",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Obern's Bastion",
+    "base_type": "Stacked Sabatons",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Shankgonne",
+    "base_type": "Covered Sabatons",
+    "slot": "boots",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Decree of Flight",
+    "base_type": "Ancient Leggings",
+    "slot": "boots",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Wake of Destruction",
+    "base_type": "Secured Leggings",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Beetlebite",
+    "base_type": "Velour Shoes",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ghostmarch",
+    "base_type": "Threaded Shoes",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Powertread",
+    "base_type": "Hunting Shoes",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ab Aeterno",
+    "base_type": "Grand Cuisses",
+    "slot": "boots",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Death's Harp",
+    "base_type": "Dualstring Bow",
+    "slot": "bow",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Doomfletch",
+    "base_type": "Composite Bow",
+    "slot": "bow",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Fairgraves' Curse",
+    "base_type": "Artillery Bow",
+    "slot": "bow",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ironbound",
+    "base_type": "Warden Bow",
+    "slot": "bow",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Periphery",
+    "base_type": "Heartwood Shortbow",
+    "slot": "bow",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Lioneye's Glare",
+    "base_type": "Heavy Bow",
+    "slot": "bow",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Quill Rain",
+    "base_type": "Shortbow",
+    "slot": "bow",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Slivertongue",
+    "base_type": "Zealot Bow",
+    "slot": "bow",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Splinterheart",
+    "base_type": "Recurve Bow",
+    "slot": "bow",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Voltaxic Rift",
+    "base_type": "Fanatic Bow",
+    "slot": "bow",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Widowhail",
+    "base_type": "Crude Bow",
+    "slot": "bow",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Double Vision",
+    "base_type": "Dyad Crossbow",
+    "slot": "crossbow",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Last Lament",
+    "base_type": "Desolate Crossbow",
+    "slot": "crossbow",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Mist Whisper",
+    "base_type": "Makeshift Crossbow",
+    "slot": "crossbow",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Rampart Raptor",
+    "base_type": "Tense Crossbow",
+    "slot": "crossbow",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Redemption",
+    "base_type": "Trarthan Cannon",
+    "slot": "crossbow",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Blood of the Warrior",
+    "base_type": "Gargantuan Life Flask",
+    "slot": "flask",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Olroth's Resolve",
+    "base_type": "Ultimate Life Flask",
+    "slot": "flask",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Opportunity",
+    "base_type": "Ultimate Life Flask",
+    "slot": "flask",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Lavianga's Spirits",
+    "base_type": "Gargantuan Mana Flask",
+    "slot": "flask",
+    "league": "Fate of the Vaal",
+    "requires_level": 49,
+    "tags": []
+  },
+  {
+    "name": "Melting Maelstrom",
+    "base_type": "Ultimate Mana Flask",
+    "slot": "flask",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Uhtred's Chalice",
+    "base_type": "Transcendent Mana Flask",
+    "slot": "flask",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Arakaali's Gift",
+    "base_type": "Antidote Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Beira's Anguish",
+    "base_type": "Dousing Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Black Cat",
+    "base_type": "Grounding Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Breath of the Mountains",
+    "base_type": "Sapphire Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Fall of the Axe",
+    "base_type": "Silver Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "For Utopia",
+    "base_type": "Stone Charm",
+    "slot": "flask",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Forsaken Bangle",
+    "base_type": "Amethyst Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Nascent Hope",
+    "base_type": "Thawing Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ngamahu's Chosen",
+    "base_type": "Ruby Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Rite of Passage",
+    "base_type": "Golden Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sanguis Heroum",
+    "base_type": "Staunching Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Valako's Roar",
+    "base_type": "Topaz Charm",
+    "slot": "flask",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Apep's Supremacy",
+    "base_type": "Voodoo Focus",
+    "slot": "focus",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Carrion Call",
+    "base_type": "Engraved Focus",
+    "slot": "focus",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Deathrattle",
+    "base_type": "Twig Focus",
+    "slot": "focus",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Effigy of Cruelty",
+    "base_type": "Antler Focus",
+    "slot": "focus",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Eternal Spark",
+    "base_type": "Crystal Focus",
+    "slot": "focus",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Rathpith Globe",
+    "base_type": "Sacred Focus",
+    "slot": "focus",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Serpent's Lesson",
+    "base_type": "Tonal Focus",
+    "slot": "focus",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Threaded Light",
+    "base_type": "Woven Focus",
+    "slot": "focus",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Atziri's Acuity",
+    "base_type": "Moulded Mitts",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Dreadfist",
+    "base_type": "Bolstered Mitts",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Facebreaker",
+    "base_type": "Stocky Mitts",
+    "slot": "gloves",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Hateforge",
+    "base_type": "Moulded Mitts",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Lochtonial Caress",
+    "base_type": "Tempered Mitts",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Empire's Grasp",
+    "base_type": "Titan Mitts",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Treefingers",
+    "base_type": "Riveted Mitts",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Grip of Winter",
+    "base_type": "Firm Bracers",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Horror's Flight",
+    "base_type": "Engraved Bracers",
+    "slot": "gloves",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Idle Hands",
+    "base_type": "Sectioned Bracers",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Maligaro's Virtuosity",
+    "base_type": "Fine Bracers",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Northpaw",
+    "base_type": "Suede Bracers",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Snakebite",
+    "base_type": "Spined Bracers",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Candlemaker",
+    "base_type": "Sombre Gloves",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Demon Stitcher",
+    "base_type": "Intricate Gloves",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Doedre's Tenure",
+    "base_type": "Stitched Gloves",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Essentia Sanguis",
+    "base_type": "Furtive Wraps",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Kitoko's Current",
+    "base_type": "Jewelled Gloves",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Leopold's Applause",
+    "base_type": "Embroidered Gloves",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Nightscale",
+    "base_type": "Pauascale Gloves",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Painter's Servant",
+    "base_type": "Torn Gloves",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Aerisvane's Wings",
+    "base_type": "Burnished Gauntlets",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Aurseize",
+    "base_type": "Layered Gauntlets",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Death Articulated",
+    "base_type": "Ornate Gauntlets",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Deathblow",
+    "base_type": "Doubled Gauntlets",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Jarngreipr",
+    "base_type": "Ringmail Gauntlets",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Valako's Vice",
+    "base_type": "Plate Gauntlets",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Blueflame Bracers",
+    "base_type": "Goldcast Cuffs",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Gravebind",
+    "base_type": "Rope Cuffs",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Prisoner's Manacles",
+    "base_type": "Kalguuran Cuffs",
+    "slot": "gloves",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Shackles of the Wretched",
+    "base_type": "Aged Cuffs",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Blessed Bonds",
+    "base_type": "Linen Wraps",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 56,
+    "tags": []
+  },
+  {
+    "name": "Hand of Wisdom and Action",
+    "base_type": "Variant: Pre 0.2.0",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Killjoy",
+    "base_type": "Linen Wraps",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Plaguefinger",
+    "base_type": "Gauze Wraps",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Thunderfist",
+    "base_type": "Utility Wraps",
+    "slot": "gloves",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sine Aequo",
+    "base_type": "Grand Manchettes",
+    "slot": "gloves",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Black Sun Crest",
+    "base_type": "Wrapped Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Blood Price",
+    "base_type": "Fierce Greathelm",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Corona of the Red Sun",
+    "base_type": "Warrior Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Deidbell",
+    "base_type": "Elite Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ezomyte Peak",
+    "base_type": "Soldier Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Horns of Bynden",
+    "base_type": "Rusted Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Thrillsteel",
+    "base_type": "Spired Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Wings of Caelyn",
+    "base_type": "Rusted Greathelm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Alpha's Howl",
+    "base_type": "Armoured Cap",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Black Insignia",
+    "base_type": "Corsair Cap",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Constricting Command",
+    "base_type": "Viper Cap",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Elevore",
+    "base_type": "Hunter Hood",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Goldrim",
+    "base_type": "Felt Cap",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Heatshiver",
+    "base_type": "Velvet Cap",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Innsmouth",
+    "base_type": "Shabby Hood",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Myris Uxor",
+    "base_type": "Covert Hood",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Radiant Grief",
+    "base_type": "Lace Hood",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Starkonja's Head",
+    "base_type": "Leatherbound Hood",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Atziri's Disdain",
+    "base_type": "Gold Circlet",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Crown of Eyes",
+    "base_type": "Vermeil Circlet",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Crown of Thorns",
+    "base_type": "Twig Circlet",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Devouring Diadem",
+    "base_type": "Wicker Tiara",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Forbidden Gaze",
+    "base_type": "Chain Tiara",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Indigon",
+    "base_type": "Magus Tiara",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Mask of the Stitched Demon",
+    "base_type": "Feathered Tiara",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sandstorm Visage",
+    "base_type": "Chain Tiara",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 52,
+    "tags": []
+  },
+  {
+    "name": "Scold's Bridle",
+    "base_type": "Jade Tiara",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Visage of Ayah",
+    "base_type": "Beaded Circlet",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Assailum",
+    "base_type": "Closed Helm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Bringer of Rain",
+    "base_type": "Decorated Helm",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Decree of Acuity",
+    "base_type": "Ancient Visor",
+    "slot": "helmet",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Erian's Cobble",
+    "base_type": "Guarded Helm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Greymake",
+    "base_type": "Brimmed Helm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Ironride",
+    "base_type": "Visored Helm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Smiling Knight",
+    "base_type": "Cowled Helm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Vile Knight",
+    "base_type": "Shielded Helm",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Bronzebeard",
+    "base_type": "Horned Crown",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Cornathaum",
+    "base_type": "Heavy Crown",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Crown of the Pale King",
+    "base_type": "Cultist Crown",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Crown of the Victor",
+    "base_type": "Iron Crown",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Deepest Tower",
+    "base_type": "Spiritbone Crown",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Keeper of the Arc",
+    "base_type": "Spiritbone Crown",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 62,
+    "tags": []
+  },
+  {
+    "name": "Vestige of Darkness",
+    "base_type": "Tenebrous Crown",
+    "slot": "helmet",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Veil of the Night",
+    "base_type": "Martyr Crown",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Atsak's Sight",
+    "base_type": "Veiled Mask",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Glimpse of Chaos",
+    "base_type": "Tribal Mask",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 52,
+    "tags": []
+  },
+  {
+    "name": "The Hollow Mask",
+    "base_type": "Hewn Mask",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Leer Cast",
+    "base_type": "Hooded Mask",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Mask of the Sanguimancer",
+    "base_type": "Face Mask",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Mind of the Council",
+    "base_type": "Death Mask",
+    "slot": "helmet",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Three Dragons",
+    "base_type": "Solid Mask",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Vertex",
+    "base_type": "Tribal Mask",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Solus Ipse",
+    "base_type": "Grand Visage",
+    "slot": "helmet",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Adorned",
+    "base_type": "Diamond",
+    "slot": "jewel",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Controlled Metamorphosis",
+    "base_type": "Diamond",
+    "slot": "jewel",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "chaos",
+      "cold",
+      "fire",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Grand Spectrum",
+    "base_type": "Ruby",
+    "slot": "jewel",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "life"
+    ]
+  },
+  {
+    "name": "Grand Spectrum",
+    "base_type": "Emerald",
+    "slot": "jewel",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Grand Spectrum",
+    "base_type": "Sapphire",
+    "slot": "jewel",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "cold",
+      "fire",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Split Personality",
+    "base_type": "Ruby",
+    "slot": "jewel",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Voices",
+    "base_type": "Sapphire",
+    "slot": "jewel",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Heroic Tragedy",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Undying Hate",
+    "base_type": "Timeless Jewel",
+    "slot": "jewel",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Brutus' Lead Sprinkler",
+    "base_type": "Morning Star",
+    "slot": "mace",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Brynhand's Mark",
+    "base_type": "Wooden Club",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Frostbreath",
+    "base_type": "Slim Mace",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Marohi Erqi",
+    "base_type": "Totemic Greatclub",
+    "slot": "mace",
+    "league": "Rise of the Abyssal",
+    "requires_level": 60,
+    "tags": []
+  },
+  {
+    "name": "Mj\u00f6lner",
+    "base_type": "Torment Club",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Nebuloch",
+    "base_type": "Brigand Mace",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Olrovasara",
+    "base_type": "Torment Club",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sadist's Mercy",
+    "base_type": "Flanged Mace",
+    "slot": "mace",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sculpted Suffering",
+    "base_type": "Warpick",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Seeing Stars",
+    "base_type": "{variant:1,2}Plated Mace",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Trenchtimbre",
+    "base_type": "Spiked Club",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Wylund's Stake",
+    "base_type": "Smithing Hammer",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Brain Rattler",
+    "base_type": "Studded Greatclub",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Chober Chaber",
+    "base_type": "Leaden Greathammer",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Empty Roar",
+    "base_type": "Cultist Greathammer",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Hammer of Faith",
+    "base_type": "Giant Maul",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Hoghunt",
+    "base_type": "Felled Greatclub",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Hrimnor's Hymn",
+    "base_type": "Oak Greathammer",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Quecholli",
+    "base_type": "Crumbling Maul",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Serle's Grit",
+    "base_type": "Kalguuran Forgehammer",
+    "slot": "mace",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Tidebreaker",
+    "base_type": "Pointed Maul",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Twisted Empyrean",
+    "base_type": "Aberrant Sledge",
+    "slot": "mace",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Trephina",
+    "base_type": "Forge Maul",
+    "slot": "mace",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Shyaba",
+    "base_type": "Temple Maul",
+    "slot": "mace",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Asphyxia's Wrath",
+    "base_type": "Broadhead Quiver",
+    "slot": "quiver",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Beyond Reach",
+    "base_type": "Visceral Quiver",
+    "slot": "quiver",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Blackgleam",
+    "base_type": "Fire Quiver",
+    "slot": "quiver",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Cadiro's Gambit",
+    "base_type": "Primed Quiver",
+    "slot": "quiver",
+    "league": "Dawn of the Hunt",
+    "requires_level": 66,
+    "tags": []
+  },
+  {
+    "name": "Drillneck",
+    "base_type": "Penetrating Quiver",
+    "slot": "quiver",
+    "league": "Fate of the Vaal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Lethal Draw",
+    "base_type": "Sacral Quiver",
+    "slot": "quiver",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Murkshaft",
+    "base_type": "Toxic Quiver",
+    "slot": "quiver",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Rearguard",
+    "base_type": "Blunt Quiver",
+    "slot": "quiver",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Andvarius",
+    "base_type": "Gold Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "cold",
+      "fire",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Berek's Grip",
+    "base_type": "Two-Stone Ring",
+    "slot": "ring",
+    "league": "Runes of Aldur",
+    "requires_level": 42,
+    "tags": [
+      "attribute",
+      "cold",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Berek's Pass",
+    "base_type": "Two-Stone Ring",
+    "slot": "ring",
+    "league": "Runes of Aldur",
+    "requires_level": 42,
+    "tags": [
+      "attribute",
+      "cold",
+      "fire",
+      "life"
+    ]
+  },
+  {
+    "name": "Berek's Respite",
+    "base_type": "Two-Stone Ring",
+    "slot": "ring",
+    "league": "Runes of Aldur",
+    "requires_level": 42,
+    "tags": [
+      "attribute",
+      "fire",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Blackflame",
+    "base_type": "Amethyst Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "chaos",
+      "fire",
+      "mana"
+    ]
+  },
+  {
+    "name": "Blackheart",
+    "base_type": "Iron Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attack",
+      "chaos",
+      "life",
+      "physical"
+    ]
+  },
+  {
+    "name": "Blistering Bond",
+    "base_type": "Ruby Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "cold",
+      "fire",
+      "life"
+    ]
+  },
+  {
+    "name": "The Burrower",
+    "base_type": "Topaz Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "cold",
+      "lightning",
+      "mana"
+    ]
+  },
+  {
+    "name": "Bursting Decay",
+    "base_type": "Unset Ring",
+    "slot": "ring",
+    "league": "Dawn of the Hunt",
+    "requires_level": 60,
+    "tags": [
+      "chaos",
+      "physical"
+    ]
+  },
+  {
+    "name": "Call of the Brotherhood",
+    "base_type": "Topaz Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 32,
+    "tags": [
+      "attribute",
+      "cold",
+      "lightning",
+      "mana"
+    ]
+  },
+  {
+    "name": "Cracklecreep",
+    "base_type": "Ruby Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "fire",
+      "life",
+      "mana"
+    ]
+  },
+  {
+    "name": "Death Rush",
+    "base_type": "Emerald Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attack",
+      "defences",
+      "life",
+      "physical"
+    ]
+  },
+  {
+    "name": "Doedre's Damning",
+    "base_type": "Lazuli Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "caster",
+      "cold",
+      "fire",
+      "lightning",
+      "mana"
+    ]
+  },
+  {
+    "name": "Dream Fragments",
+    "base_type": "Sapphire Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "cold",
+      "mana"
+    ]
+  },
+  {
+    "name": "Eshtera's Path",
+    "base_type": "Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 40,
+    "tags": [
+      "attribute"
+    ]
+  },
+  {
+    "name": "Evergrasping Ring",
+    "base_type": "Pearl Ring",
+    "slot": "ring",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": [
+      "caster",
+      "chaos",
+      "mana",
+      "speed"
+    ]
+  },
+  {
+    "name": "Gifts from Above",
+    "base_type": "Prismatic Ring",
+    "slot": "ring",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": [
+      "cold",
+      "fire",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Glowswarm",
+    "base_type": "Lazuli Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "mana"
+    ]
+  },
+  {
+    "name": "Heartbound Loop",
+    "base_type": "Pearl Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "caster",
+      "life",
+      "mana",
+      "minion",
+      "physical",
+      "speed"
+    ]
+  },
+  {
+    "name": "Icefang Orbit",
+    "base_type": "Iron Ring",
+    "slot": "ring",
+    "league": "Dawn of the Hunt",
+    "requires_level": 36,
+    "tags": [
+      "attack",
+      "attribute",
+      "cold",
+      "physical"
+    ]
+  },
+  {
+    "name": "Kalandra's Touch",
+    "base_type": "Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Levinstone",
+    "base_type": "Topaz Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "lightning",
+      "mana"
+    ]
+  },
+  {
+    "name": "Ming's Heart",
+    "base_type": "Amethyst Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "chaos",
+      "defences",
+      "life"
+    ]
+  },
+  {
+    "name": "Original Sin",
+    "base_type": "Amethyst Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "chaos"
+    ]
+  },
+  {
+    "name": "Perandus Seal",
+    "base_type": "Gold Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "mana"
+    ]
+  },
+  {
+    "name": "Polcirkeln",
+    "base_type": "Sapphire Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "cold",
+      "mana"
+    ]
+  },
+  {
+    "name": "Prized Pain",
+    "base_type": "Iron Ring",
+    "slot": "ring",
+    "league": "Dawn of the Hunt",
+    "requires_level": 48,
+    "tags": [
+      "attack",
+      "attribute",
+      "physical"
+    ]
+  },
+  {
+    "name": "Safrin's Resolve",
+    "base_type": "Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 40,
+    "tags": [
+      "attribute"
+    ]
+  },
+  {
+    "name": "Seed of Cataclysm",
+    "base_type": "Lazuli Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "caster",
+      "chaos",
+      "mana"
+    ]
+  },
+  {
+    "name": "Snakepit",
+    "base_type": "Pearl Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "caster",
+      "speed"
+    ]
+  },
+  {
+    "name": "The Taming",
+    "base_type": "Prismatic Ring",
+    "slot": "ring",
+    "league": "Runes of Aldur",
+    "requires_level": 42,
+    "tags": [
+      "cold",
+      "fire",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Thief's Torment",
+    "base_type": "Emerald Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 0,
+    "tags": [
+      "attack",
+      "caster",
+      "cold",
+      "fire",
+      "life",
+      "lightning",
+      "mana"
+    ]
+  },
+  {
+    "name": "Veilpiercer",
+    "base_type": "Amethyst Ring",
+    "slot": "ring",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": [
+      "attribute",
+      "caster",
+      "chaos",
+      "mana"
+    ]
+  },
+  {
+    "name": "Venopuncture",
+    "base_type": "Iron Ring",
+    "slot": "ring",
+    "league": "Dawn of the Hunt",
+    "requires_level": 36,
+    "tags": [
+      "attack",
+      "attribute",
+      "cold",
+      "physical"
+    ]
+  },
+  {
+    "name": "Ventor's Gamble",
+    "base_type": "Gold Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 64,
+    "tags": [
+      "cold",
+      "fire",
+      "life",
+      "lightning"
+    ]
+  },
+  {
+    "name": "Vigilant View",
+    "base_type": "Emerald Ring",
+    "slot": "ring",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": [
+      "attack",
+      "attribute",
+      "defences"
+    ]
+  },
+  {
+    "name": "Whisper of the Brotherhood",
+    "base_type": "Sapphire Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 32,
+    "tags": [
+      "attribute",
+      "cold",
+      "mana",
+      "speed"
+    ]
+  },
+  {
+    "name": "Zaida's Longevity",
+    "base_type": "Ring",
+    "slot": "ring",
+    "league": "",
+    "requires_level": 40,
+    "tags": [
+      "attribute"
+    ]
+  },
+  {
+    "name": "The Dark Defiler",
+    "base_type": "Rattling Sceptre",
+    "slot": "sceptre",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Font of Power",
+    "base_type": "Omen Sceptre",
+    "slot": "sceptre",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Guiding Palm",
+    "base_type": "Shrine Sceptre",
+    "slot": "sceptre",
+    "league": "",
+    "requires_level": 65,
+    "tags": []
+  },
+  {
+    "name": "Guiding Palm of the Eye",
+    "base_type": "Shrine Sceptre",
+    "slot": "sceptre",
+    "league": "Dawn of the Hunt",
+    "requires_level": 65,
+    "tags": []
+  },
+  {
+    "name": "Guiding Palm of the Heart",
+    "base_type": "Shrine Sceptre",
+    "slot": "sceptre",
+    "league": "Dawn of the Hunt",
+    "requires_level": 65,
+    "tags": []
+  },
+  {
+    "name": "Guiding Palm of the Mind",
+    "base_type": "Shrine Sceptre",
+    "slot": "sceptre",
+    "league": "Dawn of the Hunt",
+    "requires_level": 65,
+    "tags": []
+  },
+  {
+    "name": "Palm of the Dreamer",
+    "base_type": "Shrine Sceptre",
+    "slot": "sceptre",
+    "league": "Dawn of the Hunt",
+    "requires_level": 65,
+    "tags": []
+  },
+  {
+    "name": "Sacred Flame",
+    "base_type": "Shrine Sceptre",
+    "slot": "sceptre",
+    "league": "",
+    "requires_level": 55,
+    "tags": []
+  },
+  {
+    "name": "Sylvan's Effigy",
+    "base_type": "Stoic Sceptre",
+    "slot": "sceptre",
+    "league": "Runes of Aldur",
+    "requires_level": 62,
+    "tags": []
+  },
+  {
+    "name": "Chernobog's Pillar",
+    "base_type": "Blacksteel Tower Shield",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Dionadair",
+    "base_type": "Splintered Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Doomgate",
+    "base_type": "Braced Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Lycosidae",
+    "base_type": "Rampart Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Nightfall",
+    "base_type": "Fortress Tower Shield",
+    "slot": "shield",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Redblade Banner",
+    "base_type": "Heraldric Tower Shield",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Surrender",
+    "base_type": "{variant:1}Stone Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Svalinn",
+    "base_type": "Crucible Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 60,
+    "tags": []
+  },
+  {
+    "name": "The Wailing Wall",
+    "base_type": "Effigial Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Window to Paradise",
+    "base_type": "Barricade Tower Shield",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Wulfsbane",
+    "base_type": "Painted Tower Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Bloodbarrier",
+    "base_type": "Iron Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Calgyra's Arc",
+    "base_type": "Ornate Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Dunkelhalt",
+    "base_type": "Leather Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Kaltenhalt",
+    "base_type": "Ridged Buckler",
+    "slot": "shield",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Nocturne",
+    "base_type": "Wooden Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Rondel de Ezo",
+    "base_type": "Plated Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Silverthorne",
+    "base_type": "Spiked Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sunsplinter",
+    "base_type": "Array Buckler",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Arvil's Wheel",
+    "base_type": "Hardwood Targe",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Eyes of the Runefather",
+    "base_type": "Venerable Defender",
+    "slot": "shield",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Feathered Fortress",
+    "base_type": "Crescent Targe",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Merit of Service",
+    "base_type": "Pelage Targe",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Alkem Eira",
+    "base_type": "Blazon Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Crest of Ardura",
+    "base_type": "Jingling Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Mahuxotl's Machination",
+    "base_type": "Omen Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 48,
+    "tags": []
+  },
+  {
+    "name": "Oaksworn",
+    "base_type": "Variant: Pre 0.2.0",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Prism Guardian",
+    "base_type": "Sectarian Crest Shield",
+    "slot": "shield",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Rise of the Phoenix",
+    "base_type": "Omen Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Saffell's Frame",
+    "base_type": "Emblem Crest Shield",
+    "slot": "shield",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Atziri's Contempt",
+    "base_type": "Pronged Spear",
+    "slot": "spear",
+    "league": "Fate of the Vaal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Chainsting",
+    "base_type": "Hunting Spear",
+    "slot": "spear",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Daevata's Wind",
+    "base_type": "War Spear",
+    "slot": "spear",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Ordained",
+    "base_type": "Grand Spear",
+    "slot": "spear",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Saitha's Spear",
+    "base_type": "Barbed Spear",
+    "slot": "spear",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Splinter of Lorrata",
+    "base_type": "Hardwood Spear",
+    "slot": "spear",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Skysliver",
+    "base_type": "Winged Spear",
+    "slot": "spear",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Spire of Ire",
+    "base_type": "Helix Spear",
+    "slot": "spear",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Tangletongue",
+    "base_type": "Forked Spear",
+    "slot": "spear",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Tyranny's Grip",
+    "base_type": "Ironhead Spear",
+    "slot": "spear",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Atziri's Rule",
+    "base_type": "Reflecting Staff",
+    "slot": "staff",
+    "league": "Fate of the Vaal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Burden of Shadows",
+    "base_type": "Chiming Staff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 56,
+    "tags": []
+  },
+  {
+    "name": "Dusk Vigil",
+    "base_type": "Ashen Staff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Earthbound",
+    "base_type": "Voltaic Staff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Raven's Flock",
+    "base_type": "Perching Staff",
+    "slot": "staff",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Searing Touch",
+    "base_type": "Pyrophyte Staff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sire of Shards",
+    "base_type": "Chiming Staff",
+    "slot": "staff",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Taryn's Shiver",
+    "base_type": "Gelid Staff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Whispering Ice",
+    "base_type": "Permafrost Staff",
+    "slot": "staff",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Blood Thorn",
+    "base_type": "Wrapped Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Collapsing Horizon",
+    "base_type": "Wyrm Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Duality",
+    "base_type": "Warding Quarterstaff",
+    "slot": "staff",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Matsya",
+    "base_type": "Crescent Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Nazir's Judgement",
+    "base_type": "Steelpoint Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Pillar of the Caged God",
+    "base_type": "Variant: Pre 0.2.0",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Sentry",
+    "base_type": "Gothic Quarterstaff",
+    "slot": "staff",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Unborn Lich",
+    "base_type": "Ravenous Staff",
+    "slot": "staff",
+    "league": "Rise of the Abyssal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Amor Mandragora",
+    "base_type": "Changeling Talisman",
+    "slot": "talisman",
+    "league": "Fate of the Vaal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Flesh Poppet",
+    "base_type": "Vicious Talisman",
+    "slot": "talisman",
+    "league": "Fate of the Vaal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Fury of the King",
+    "base_type": "Ashbark Talisman",
+    "slot": "talisman",
+    "league": "Fate of the Vaal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Hysseg's Claw",
+    "base_type": "Familial Talisman",
+    "slot": "talisman",
+    "league": "Fate of the Vaal",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Spiteful Floret",
+    "base_type": "Nettle Talisman",
+    "slot": "talisman",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Surge of the Tide",
+    "base_type": "Lumbering Talisman",
+    "slot": "talisman",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Adonia's Ego",
+    "base_type": "Siphoning Wand",
+    "slot": "wand",
+    "league": "Dawn of the Hunt",
+    "requires_level": 65,
+    "tags": []
+  },
+  {
+    "name": "Cursecarver",
+    "base_type": "Acrid Wand",
+    "slot": "wand",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Enezun's Charge",
+    "base_type": "Volatile Wand",
+    "slot": "wand",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Lifesprig",
+    "base_type": "Attuned Wand",
+    "slot": "wand",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Liminal Coil",
+    "base_type": "Twisted Wand",
+    "slot": "wand",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Runeseeker's Call",
+    "base_type": "Runic Fork",
+    "slot": "wand",
+    "league": "Runes of Aldur",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "Sanguine Diviner",
+    "base_type": "Bone Wand",
+    "slot": "wand",
+    "league": "",
+    "requires_level": 0,
+    "tags": []
+  },
+  {
+    "name": "The Wicked Quill",
+    "base_type": "Withered Wand",
+    "slot": "wand",
+    "league": "Dawn of the Hunt",
+    "requires_level": 0,
+    "tags": []
+  }
+]

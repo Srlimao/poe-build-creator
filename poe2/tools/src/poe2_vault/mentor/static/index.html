@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PoE2 Gear Mentor</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"DM Sans"', 'system-ui', 'sans-serif'] },
+          colors: { blueprint: { 900: '#031427', 950: '#020b17' } }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-neutral-950 text-neutral-100 font-sans antialiased min-h-screen">
+  <div class="max-w-7xl mx-auto px-4 py-4 space-y-4">
+    <header class="bg-neutral-900 border border-neutral-800 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <div class="h-9 w-9 rounded-xl bg-indigo-500/20 border border-indigo-500/40 flex items-center justify-center text-indigo-300 font-bold">M</div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-base font-semibold tracking-tight">PoE2 Gear Mentor</h1>
+            <span id="lanBadge" class="hidden text-xs font-mono px-2 py-0.5 rounded-lg bg-indigo-500/15 text-indigo-300 border border-indigo-500/30"></span>
+          </div>
+          <p id="scanStep" class="text-xs text-neutral-400">Connecting...</p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <select id="charSelect" class="bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5 text-sm focus:outline-none focus:border-indigo-500"></select>
+        <select id="leagueSelect" class="bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5 text-sm focus:outline-none focus:border-indigo-500"></select>
+
+        <button id="timerToggleBtn" class="rounded-lg px-3 py-1.5 text-sm font-medium bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 hover:bg-emerald-500/30 transition">Start Timer</button>
+        <span id="countdownText" class="font-mono tabular-nums text-sm px-2.5 py-1.5 rounded-lg bg-neutral-950 border border-neutral-800 text-neutral-300">--:--</span>
+        <button id="scanNowBtn" class="rounded-lg px-3 py-1.5 text-sm font-medium bg-indigo-500 text-white hover:bg-indigo-400 transition">Scan Now</button>
+
+        <button id="soundToggleBtn" class="rounded-lg px-2.5 py-1.5 text-xs border border-neutral-800 bg-neutral-950 text-neutral-300 hover:border-neutral-700">Sound: On</button>
+        <button id="notifyToggleBtn" class="rounded-lg px-2.5 py-1.5 text-xs border border-neutral-800 bg-neutral-950 text-neutral-300 hover:border-neutral-700">Desktop Ping</button>
+        <button id="testPingBtn" class="rounded-lg px-2.5 py-1.5 text-xs border border-neutral-800 bg-neutral-950 text-neutral-300 hover:border-neutral-700">Test Ping</button>
+        <button id="settingsOpenBtn" class="rounded-lg px-2.5 py-1.5 text-xs border border-neutral-800 bg-neutral-950 text-neutral-200 hover:border-indigo-500">Settings</button>
+      </div>
+    </header>
+
+    <div id="bannerMsg" class="hidden rounded-xl border border-amber-500/40 bg-amber-500/10 px-4 py-2.5 text-sm text-amber-200"></div>
+
+    <section class="grid grid-cols-1 lg:grid-cols-3 gap-4">
+      <div class="bg-neutral-900 border border-neutral-800 rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-semibold text-neutral-200">Character Telemetry</h2>
+          <span id="charUpdated" class="text-xs font-mono tabular-nums text-neutral-500"></span>
+        </div>
+        <div id="telemetryBox" class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs"></div>
+      </div>
+
+      <div class="lg:col-span-2 bg-neutral-900 border border-neutral-800 rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-semibold text-neutral-200">Mentor Diagnostics</h2>
+          <span id="diagCount" class="text-xs font-mono text-neutral-400">0 notices</span>
+        </div>
+        <div id="diagnosticsBox" class="grid grid-cols-1 md:grid-cols-2 gap-2"></div>
+        <div id="historyBox" class="hidden pt-2 border-t border-neutral-800 text-xs text-neutral-400"></div>
+      </div>
+    </section>
+
+    <main class="grid grid-cols-1 lg:grid-cols-12 gap-4">
+      <section class="lg:col-span-5 bg-neutral-900 border border-neutral-800 rounded-2xl p-4 space-y-3">
+        <div class="flex items-center justify-between">
+          <h2 class="text-sm font-semibold text-neutral-200">Equipment Slots</h2>
+          <span class="text-xs text-neutral-400">20 items / slot</span>
+        </div>
+        <div id="slotsBox" class="space-y-2"></div>
+      </section>
+
+      <section class="lg:col-span-7 bg-neutral-900 border border-neutral-800 rounded-2xl p-4 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <div class="flex items-center gap-2">
+            <h2 class="text-sm font-semibold text-neutral-200">Upgrade Alerts</h2>
+            <span id="alertCount" class="text-xs font-mono px-2 py-0.5 rounded-lg bg-neutral-950 border border-neutral-800 text-neutral-300">0</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <select id="alertSlotFilter" class="bg-neutral-950 border border-neutral-800 rounded-lg px-2 py-1 text-xs"></select>
+            <button id="clearAlertsBtn" class="rounded-lg px-2.5 py-1 text-xs border border-neutral-800 bg-neutral-950 text-neutral-400 hover:text-neutral-200">Clear Feed</button>
+          </div>
+        </div>
+        <div id="alertsBox" class="space-y-2.5 max-h-[680px] overflow-y-auto pr-1"></div>
+      </section>
+    </main>
+
+    <details class="bg-neutral-900 border border-neutral-800 rounded-2xl p-4">
+      <summary class="cursor-pointer text-sm font-semibold text-neutral-300">Activity Log</summary>
+      <div id="logsBox" class="mt-3 space-y-1 max-h-48 overflow-y-auto font-mono text-xs tabular-nums text-neutral-400"></div>
+    </details>
+  </div>
+
+  <div id="settingsModal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-4">
+    <div class="bg-neutral-900 border border-neutral-800 rounded-2xl w-full max-w-xl p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 class="text-base font-semibold">Mentor Settings</h3>
+        <button id="settingsCloseBtn" class="rounded-lg px-2.5 py-1 text-xs border border-neutral-800 hover:border-neutral-700">Close</button>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+        <label class="space-y-1"><span class="text-xs text-neutral-400">Timer Interval (minutes)</span><input id="cfgInterval" type="number" min="1" max="240" class="w-full bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5 font-mono" /></label>
+        <label class="space-y-1"><span class="text-xs text-neutral-400">Fetch Pages / Slot (10 each)</span><input id="cfgPages" type="number" min="1" max="5" class="w-full bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5 font-mono" /></label>
+        <label class="space-y-1"><span class="text-xs text-neutral-400">Global Max Price</span><input id="cfgMaxPrice" type="number" min="0" step="0.5" class="w-full bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5 font-mono" /></label>
+        <label class="space-y-1"><span class="text-xs text-neutral-400">Budget Currency</span>
+          <select id="cfgCurrency" class="w-full bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5">
+            <option value="exalted">Exalted Orb</option><option value="chaos">Chaos Orb</option><option value="divine">Divine Orb</option>
+          </select>
+        </label>
+        <label class="space-y-1"><span class="text-xs text-neutral-400">Min Upgrade Gain (%)</span><input id="cfgMinGain" type="number" min="0" step="0.5" class="w-full bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5 font-mono" /></label>
+        <label class="space-y-1"><span class="text-xs text-neutral-400">Trade Listing Mode</span>
+          <select id="cfgStatus" class="w-full bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5">
+            <option value="securable">Instant Buyout</option><option value="available">Buyout + In Person</option><option value="online">Online</option><option value="any">Any</option>
+          </select>
+        </label>
+        <label class="sm:col-span-2 space-y-1"><span class="text-xs text-neutral-400">Stat Weights (comma-separated)</span><input id="cfgWeights" type="text" class="w-full bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5 font-mono text-xs" /></label>
+        <label class="space-y-1"><span class="text-xs text-neutral-400">Capped Resist Guardrail</span>
+          <select id="cfgResGuard" class="w-full bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5">
+            <option value="reject">Reject Upgrades</option><option value="warn">Show Warning</option><option value="off">Off</option>
+          </select>
+        </label>
+        <label class="space-y-1"><span class="text-xs text-neutral-400">Spirit Guardrail</span>
+          <select id="cfgSpiritGuard" class="w-full bg-neutral-950 border border-neutral-800 rounded-lg px-2.5 py-1.5">
+            <option value="reject">Reject Upgrades</option><option value="warn">Show Warning</option><option value="off">Off</option>
+          </select>
+        </label>
+      </div>
+      <div class="flex flex-wrap items-center gap-4 text-xs text-neutral-300">
+        <label class="flex items-center gap-2"><input id="cfgFallback" type="checkbox" class="rounded" />Auto-weight Defence when PoB2 DPS is 0</label>
+        <label class="flex items-center gap-2"><input id="cfgCorrupted" type="checkbox" class="rounded" />Include Corrupted</label>
+        <label class="flex items-center gap-2"><input id="cfgMirrored" type="checkbox" class="rounded" />Include Mirrored</label>
+      </div>
+      <div class="flex justify-end gap-2 pt-2 border-t border-neutral-800">
+        <button id="settingsSaveBtn" class="rounded-lg px-4 py-2 text-sm font-medium bg-indigo-500 text-white hover:bg-indigo-400">Save Settings</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/static/render.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>

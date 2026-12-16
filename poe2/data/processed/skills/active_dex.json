@@ -1,0 +1,4226 @@
+[
+  {
+    "id": "Metadata/Items/Gems/SkillGemAlchemistsBoon",
+    "name": "Alchemist's Boon",
+    "base_type_name": "Alchemist's Boon",
+    "granted_effect_id": "AlchemistsBoonPlayer",
+    "variant_id": "AlchemistsBoon",
+    "gem_type": "Buff",
+    "tier": 14,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "aura",
+      "buff",
+      "dexterity",
+      "grants_active_skill",
+      "persistent"
+    ],
+    "tag_string": "Persistent, Aura",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, grants you Flask charges passively and causes Life and Mana recovery from your Flasks to also apply to Allies in your Presence.",
+    "skill_types": [
+      "Persistent",
+      "OngoingSkill",
+      "HasReservation",
+      "AttackInPlace",
+      "Buff",
+      "Aura"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemMagneticSalvo",
+    "name": "Magnetic Salvo",
+    "base_type_name": "Magnetic Salvo",
+    "granted_effect_id": "MagneticSalvoPlayer",
+    "variant_id": "MagneticSalvo",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "lightning",
+      "projectile"
+    ],
+    "tag_string": "AoE, Projectile, Lightning",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Aim skyward and fire energy missiles at lingering bolts or arrows created by other Lightning Attacks in front of you. The missiles explode if they land close to a lingering bolt or arrow, dealing more damage in a larger area but destroying that bolt or arrow in the process.",
+    "skill_types": [
+      "Lightning",
+      "GroundTargetedProjectile",
+      "Bow",
+      "RangedAttack",
+      "ProjectileNoCollision",
+      "Area",
+      "Projectile",
+      "Damage",
+      "Attack",
+      "MirageArcherCanUse",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        10
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        80
+      ],
+      [
+        "base_number_of_projectiles",
+        8
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemFreezingSalvo",
+    "name": "Freezing Salvo",
+    "base_type_name": "Freezing Salvo",
+    "granted_effect_id": "FreezingSalvoPlayer",
+    "variant_id": "FreezingSalvo",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "cold",
+      "dexterity",
+      "grants_active_skill",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Cold, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Passively gains Seals over time. Using the skill fires a projectile, and breaks the Seals, Repeating for each of them, and for each additional projectile the skill is given. For each time it Repeats normally, it will also Repeat an additional time targeting a different Ice Fragment in its area of effect if able, Detonating those Ice Fragments immediately. ",
+    "skill_types": [
+      "CannotChain",
+      "HasSeals",
+      "Cold",
+      "Bow",
+      "RangedAttack",
+      "Barrageable",
+      "ProjectileNoCollision",
+      "MirageArcherCanUse",
+      "Area",
+      "UsableWhileMoving",
+      "Projectile",
+      "Damage",
+      "Attack",
+      "GroundTargetedProjectile",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_projectiles",
+        1
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        12
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        30
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_cold",
+        80
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "base_maximum_seals_for_skill",
+        10
+      ],
+      [
+        "skill_rapid_fire_repeats_per_broken_seal",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemHeraldOfPlague",
+    "name": "Herald of Plague",
+    "base_type_name": "Herald of Plague",
+    "granted_effect_id": "HeraldOfPlaguePlayer",
+    "variant_id": "HeraldOfPlague",
+    "gem_type": "Buff",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "buff",
+      "chaos",
+      "dexterity",
+      "grants_active_skill",
+      "herald",
+      "persistent"
+    ],
+    "tag_string": "Persistent, Chaos, Herald",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Claw",
+      "Crossbow",
+      "Dagger",
+      "Flail",
+      "One Hand Axe",
+      "One Hand Mace",
+      "One Hand Sword",
+      "Spear",
+      "Staff",
+      "Talisman",
+      "Two Hand Axe",
+      "Two Hand Mace",
+      "Two Hand Sword"
+    ],
+    "cast_time": 1,
+    "description": "While active, killing a Poisoned enemy spreads its Poison to other nearby enemies, and has a chance to also Hinder them.",
+    "skill_types": [
+      "Persistent",
+      "Herald",
+      "OngoingSkill",
+      "HasReservation",
+      "Chaos",
+      "AttackInPlace",
+      "Buff"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemHeraldOfThunder",
+    "name": "Herald of Thunder",
+    "base_type_name": "Herald of Thunder",
+    "granted_effect_id": "HeraldOfThunderPlayer",
+    "variant_id": "HeraldOfThunder",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "buff",
+      "dexterity",
+      "grants_active_skill",
+      "herald",
+      "lightning",
+      "payoff",
+      "persistent"
+    ],
+    "tag_string": "Attack, Persistent, AoE, Lightning, Herald, Payoff",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Claw",
+      "Crossbow",
+      "Dagger",
+      "Flail",
+      "One Hand Axe",
+      "One Hand Mace",
+      "One Hand Sword",
+      "Spear",
+      "Staff",
+      "Talisman",
+      "Two Hand Axe",
+      "Two Hand Mace",
+      "Two Hand Sword"
+    ],
+    "cast_time": 0,
+    "description": "While active, killing Shocked enemies with a non-Herald Attack Hit will cause subsequent Attack Hits to release lightning bolts which dealAttack damage to all surrounding enemies.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "NoAttackOrCastTime",
+      "Area",
+      "OngoingSkill",
+      "AttackInPlace",
+      "Attack",
+      "Herald",
+      "Lightning"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWindSerpentsFury",
+    "name": "Wind Serpent's Fury",
+    "base_type_name": "Wind Serpent's Fury",
+    "granted_effect_id": "WindSerpentsFuryPlayer",
+    "variant_id": "WindSerpentsFury",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "conditional",
+      "dexterity",
+      "grants_active_skill",
+      "melee",
+      "sustained",
+      "wind"
+    ],
+    "tag_string": "AoE, Melee, Sustained, Conditional, Wind",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Consume all Frenzy Charges to perform a gigantic spear thrust that Knocks Back enemies. For each Frenzy Charge consumed, a Wind Serpent follows in the spear's wake. Each Serpent also damages and Knocks Back enemies.",
+    "skill_types": [
+      "Wind",
+      "Sustained",
+      "RequiresCharges",
+      "Area",
+      "Melee",
+      "Spear",
+      "ConsumesCharges",
+      "Attack",
+      "HasUsageCondition",
+      "SkillConsumesFrenzyChargesOnUse"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        100
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        17
+      ],
+      [
+        "base_knockback_distance",
+        1500
+      ],
+      [
+        "active_skill_requires_X_frenzy_charges",
+        1
+      ],
+      [
+        "knockback_distance_+%_final_vs_unique_enemies",
+        200
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSpiralVolley",
+    "name": "Spiral Volley",
+    "base_type_name": "Spiral Volley",
+    "granted_effect_id": "SpiralVolleyPlayer",
+    "variant_id": "SpiralVolley",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "projectile",
+      "sustained"
+    ],
+    "tag_string": "Projectile, Sustained",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Load your Bow with a volley of enchanted arrows and fire them in a circle as you spin forward, firing directly at targets if possible. Consumes Frenzy Charges to cause the arrows to deal more damage and Chain to other targets. Each target can only be Hit once.",
+    "skill_types": [
+      "Trappable",
+      "Triggerable",
+      "Bow",
+      "RangedAttack",
+      "MirageArcherCanUse",
+      "ConsumesCharges",
+      "Sustained",
+      "SkillConsumesFrenzyChargesOnUse",
+      "Projectile",
+      "Mineable",
+      "Attack",
+      "Totemable",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_projectiles",
+        25
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        60
+      ],
+      [
+        "spiral_volley_damage_+%_final_when_frenzy_charges_consumed",
+        100
+      ],
+      [
+        "spiral_volley_damage_+%_final_per_frenzy_charge_consumed",
+        30
+      ],
+      [
+        "spiral_volley_X_chains_per_frenzy_charge_consumed",
+        1
+      ],
+      [
+        "total_attack_time_+_ms",
+        400
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemDetonatingArrow",
+    "name": "Detonating Arrow",
+    "base_type_name": "Detonating Arrow",
+    "granted_effect_id": "DetonatingArrowPlayer",
+    "variant_id": "DetonatingArrow",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "channelling",
+      "detonator",
+      "dexterity",
+      "fire",
+      "grants_active_skill",
+      "projectile",
+      "repeatable",
+      "stages"
+    ],
+    "tag_string": "AoE, Projectile, Fire, Channelling, Detonator, Staged, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Channel to charge up before firing off a burning arrow. At maximum stages, the arrow will create a Detonating explosion at the end of its flight.",
+    "skill_types": [
+      "GainsStages",
+      "Fire",
+      "RangedAttack",
+      "MirageArcherCanUse",
+      "Detonator",
+      "Area",
+      "Bow",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "Channel",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "detonating_arrow_max_number_of_stages",
+        4
+      ],
+      [
+        "active_skill_override_turn_duration_ms",
+        120
+      ],
+      [
+        "detonating_arrow_all_damage_%_to_gain_as_fire_per_stage",
+        120
+      ],
+      [
+        "channel_start_lock_cancelling_of_attack_time_%",
+        20
+      ],
+      [
+        "channel_skill_end_animation_duration_multiplier_permyriad",
+        2344
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemStormcallerArrow",
+    "name": "Stormcaller Arrow",
+    "base_type_name": "Stormcaller Arrow",
+    "granted_effect_id": "StormcallerArrowPlayer",
+    "variant_id": "StormcallerArrow",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "lightning",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Lightning, Duration, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire an arrow that embeds where it lands for a short duration. At the end of the duration, a Lightning Bolt strikes the arrow, disintegrating it and damaging enemies, with a high chance to Shock. Shocking any enemy with the Bolt also applies Shock to all enemies near the impact.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "CanBecomeArrowRain",
+      "RangedAttack",
+      "Duration",
+      "Area",
+      "MirageArcherCanUse",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "Bow",
+      "Lightning"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        80
+      ],
+      [
+        "base_skill_effect_duration",
+        1500
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "base_number_of_projectiles",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemLightningRod",
+    "name": "Lightning Rod",
+    "base_type_name": "Lightning Rod",
+    "granted_effect_id": "LightningRodPlayer",
+    "variant_id": "LightningRod",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "lightning",
+      "projectile",
+      "repeatable",
+      "sustained"
+    ],
+    "tag_string": "AoE, Projectile, Sustained, Lightning, Duration, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire an arrow that drops from above, creating a Lightning burst. The arrow remains in the ground, and any Chaining Lightning beams can Chain to it. When Chained to, the arrows charge up for a brief period before releasing another Lightning burst. The Lightning Arrow Skill reduces this delay, causing bursts to happen more quickly.",
+    "skill_types": [
+      "MirageArcherCanUse",
+      "Sustained",
+      "UsableWhileMoving",
+      "GroundTargetedProjectile",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "ProjectileNumber",
+      "Duration",
+      "Rain",
+      "Area",
+      "Bow",
+      "ProjectileNoCollision",
+      "Barrageable",
+      "Attack",
+      "ObjectDurability",
+      "Lightning"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        20000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        20
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        20
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        100
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "number_of_lightning_rods_allowed",
+        10
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "lightning_rod_number_of_chains_allowed",
+        8
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemGasArrow",
+    "name": "Gas Arrow",
+    "base_type_name": "Gas Arrow",
+    "granted_effect_id": "GasArrowPlayer",
+    "variant_id": "GasArrow",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "chaos",
+      "dexterity",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Fire, Chaos, Duration, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a noxious arrow at the ground, creating a cloud of flammable poisonous gas at the end of its flight. The cloud will detonate if hit by a Detonator skill or if an Ignited enemy touches it, creating a fiery explosion.",
+    "skill_types": [
+      "MirageArcherCanUse",
+      "Limit",
+      "UsableWhileMoving",
+      "GroundTargetedProjectile",
+      "CanBecomeArrowRain",
+      "RangedAttack",
+      "CreatesGroundEffect",
+      "Duration",
+      "Bow",
+      "Area",
+      "Fire",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "Chaos",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        18
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemElectrocutingArrow",
+    "name": "Electrocuting Arrow",
+    "base_type_name": "Electrocuting Arrow",
+    "granted_effect_id": "ElectrocutingArrowPlayer",
+    "variant_id": "ElectrocutingArrow",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "lightning",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Lightning, Duration, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire an electrifying arrow that explodes in an Area on Hit. Hitting an enemy will attach an Electrocuting Rod to them, causing all incoming Lightning damage to build up Electrocution. This rod is removed when the enemy is next Electrocuted.",
+    "skill_types": [
+      "CannotChain",
+      "Lightning",
+      "GroundTargetedProjectile",
+      "Bow",
+      "RangedAttack",
+      "Duration",
+      "MirageArcherCanUse",
+      "Area",
+      "CanBecomeArrowRain",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "UsableWhileMoving",
+      "ProjectileNoCollision"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        25000
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        80
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        20
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemBarrage",
+    "name": "Barrage",
+    "base_type_name": "Barrage",
+    "granted_effect_id": "BarragePlayer",
+    "variant_id": "Barrage",
+    "gem_type": "Spell",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "buff",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "spell"
+    ],
+    "tag_string": "Buff, Duration",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Spear"
+    ],
+    "cast_time": 0.7,
+    "description": "Ready a volley of arrows or spears, Empowering your next Repeatable Bow or Projectile Spear Attack to Repeat multiple times. Consumes your Frenzy Charges on use to add additional repeats.",
+    "skill_types": [
+      "Spell",
+      "UsableWhileMoving",
+      "Cooldown",
+      "Duration",
+      "ModifiesNextSkill",
+      "SkillConsumesFrenzyChargesOnUse",
+      "UsableWhileMounted",
+      "Buff",
+      "ConsumesCharges",
+      "EmpowersOtherSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        5000
+      ],
+      [
+        "empowered_barrage_maximum_cooldown_ms",
+        30000
+      ],
+      [
+        "empower_barrage_base_number_of_barrage_repeats",
+        2
+      ],
+      [
+        "empower_barrage_number_of_barrage_repeats_per_frenzy_charge",
+        1
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "empower_barrage_damage_-%_final_with_repeated_projectiles",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemTwister",
+    "name": "Twister",
+    "base_type_name": "Twister",
+    "granted_effect_id": "TwisterPlayer",
+    "variant_id": "Twister",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "projectile",
+      "repeatable",
+      "wind"
+    ],
+    "tag_string": "AoE, Projectile, Duration, Repeatable, Wind",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Whip up a twister with a flick of your Spear. The twister moves forward erratically, Blinding and repeatedly Hitting enemies within. If a twister touches a Whirlwind from your other skills, it Consumes the Whirlwind to create additional twisters that deal more damage. Passing over Elemental Ground Surfaces or Consuming an elemental Whirlwind will grant twisters extra damage of that element.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "RangedAttack",
+      "Wind",
+      "Duration",
+      "MirageArcherCanUse",
+      "Area",
+      "Spear",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "InteractsWithElementalGround",
+      "CannotTerrainChain"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        3000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "twister_base_movement_speed",
+        30
+      ],
+      [
+        "twister_damage_+%_final_per_whirling_slash_stage",
+        80
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        5
+      ],
+      [
+        "twister_hit_interval_ms",
+        660
+      ],
+      [
+        "attacks_chance_to_blind_on_hit_%",
+        100
+      ],
+      [
+        "twister_gain_%_elemental_damage_of_corresponding_type",
+        50
+      ],
+      [
+        "minimum_per_projectile_spread_angle_degrees",
+        15
+      ],
+      [
+        "twister_bounce_check_angle",
+        360
+      ],
+      [
+        "main_hand_weapon_range_+",
+        65
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemExplosiveSpear",
+    "name": "Explosive Spear",
+    "base_type_name": "Explosive Spear",
+    "granted_effect_id": "ExplosiveSpearPlayer",
+    "variant_id": "ExplosiveSpear",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "detonator",
+      "dexterity",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Fire, Duration, Detonator, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Hurl a single payload Spear that pierces through enemies and lodges in terrain where it lands. The Spear will explode at the end of its Detonation Time or if Detonated. Consumes a Frenzy Charge if you have one to explode immediately, dealing more damage in a cross-shaped area and creating Ignited Ground.",
+    "skill_types": [
+      "RangedAttack",
+      "CreatesGroundEffect",
+      "Area",
+      "Barrageable",
+      "Attack",
+      "Detonator",
+      "CannotChain",
+      "UsableWhileMoving",
+      "Fire",
+      "Limit",
+      "ProjectilesNumberModifiersNotApplied",
+      "MirageArcherCanUse",
+      "DetonatesAfterTime",
+      "SkillConsumesFrenzyChargesOnUse",
+      "Spear",
+      "Projectile",
+      "UsableWhileMounted",
+      "Duration",
+      "ConsumesCharges",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "base_skill_detonation_time",
+        2500
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        60
+      ],
+      [
+        "remote_spear_mine_minimum_target_distance",
+        10
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemThunderousLeap",
+    "name": "Thunderous Leap",
+    "base_type_name": "Thunderous Leap",
+    "granted_effect_id": "ThunderousLeapPlayer",
+    "variant_id": "ThunderousLeap",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "detonator",
+      "dexterity",
+      "grants_active_skill",
+      "lightning",
+      "melee",
+      "slam",
+      "travel"
+    ],
+    "tag_string": "AoE, Melee, Slam, Lightning, Detonator, Travel",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Leap into the air and plunge your Spear into the ground at the target location, emitting a Lightning-charged shockwave.",
+    "skill_types": [
+      "Detonator",
+      "Lightning",
+      "Jumping",
+      "Travel",
+      "Area",
+      "Spear",
+      "Slam",
+      "Attack",
+      "Melee"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "spear_lightning_warp_teleport_delay_ms",
+        2000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        25
+      ],
+      [
+        "attack_maximum_action_distance_+",
+        60
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        70
+      ],
+      [
+        "total_attack_time_+_ms",
+        1100
+      ],
+      [
+        "active_skill_shock_chance_+%_final",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWindDancer",
+    "name": "Wind Dancer",
+    "base_type_name": "Wind Dancer",
+    "granted_effect_id": "WindDancerPlayer",
+    "variant_id": "WindDancer",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "buff",
+      "dexterity",
+      "grants_active_skill",
+      "melee",
+      "persistent",
+      "stages",
+      "trigger"
+    ],
+    "tag_string": "Attack, Persistent, AoE, Melee, Trigger, Staged",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Claw",
+      "Crossbow",
+      "Dagger",
+      "Flail",
+      "One Hand Axe",
+      "One Hand Mace",
+      "One Hand Sword",
+      "Spear",
+      "Staff",
+      "Talisman",
+      "Two Hand Axe",
+      "Two Hand Mace",
+      "Two Hand Sword"
+    ],
+    "cast_time": 1,
+    "description": "While active, periodically grants stages of a buff that gives you more Evasion per stage. Being Hit by an Enemy while you have this buff consumes all stages to damage and Knock Back enemies around you.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "AttackInPlace",
+      "GainsStages",
+      "OngoingSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "wind_dancer_maximum_number_of_stages",
+        3
+      ],
+      [
+        "wind_dancer_evasion_rating_+%_final_per_stage",
+        10
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemCullTheWeak",
+    "name": "Cull The Weak",
+    "base_type_name": "Cull the Weak",
+    "granted_effect_id": "CullTheWeakPlayer",
+    "variant_id": "CullTheWeak",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "melee",
+      "strike"
+    ],
+    "tag_string": "AoE, Melee, Strike",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Dash to an enemy and run them through, Culling enemies if their life is low enough. If this Attack kills at least one enemy, it grants you a Frenzy Charge, with higher Rarity monsters granting additional Charges. Enemies around you that can be Culled will be highlighted.",
+    "skill_types": [
+      "MeleeSingleTarget",
+      "Melee",
+      "Attack",
+      "GeneratesCharges",
+      "Area"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "melee_conditional_step_distance",
+        15
+      ],
+      [
+        "base_melee_dash_range",
+        75
+      ],
+      [
+        "active_skill_generic_grace_period_time_ms",
+        100
+      ],
+      [
+        "skill_grant_X_frenzy_charges_against_normal_and_magic_monsters",
+        1
+      ],
+      [
+        "skill_grant_X_frenzy_charges_against_rare_monsters",
+        2
+      ],
+      [
+        "skill_grant_X_frenzy_charges_against_unique_monsters",
+        3
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemTameBeast",
+    "name": "Tame Beast",
+    "base_type_name": "Tame Beast",
+    "granted_effect_id": "TameBeastPlayer",
+    "variant_id": "TameBeast",
+    "gem_type": "Minion",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "companion",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "minion",
+      "persistent"
+    ],
+    "tag_string": "Companion, Persistent, Duration",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "Conjure Azmeri wisps to engulf a Rare Beast for a duration, Hindering them. If you defeat the Beast while it is engulfed in wisps, it will be captured by this gem, transforming the gem to instead allow you to summon the Beast as a Reviving Companion.",
+    "skill_types": [
+      "Duration",
+      "Companion",
+      "Minion"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "spell_maximum_action_distance_+%",
+        -82
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "tame_beast_hinder_%",
+        30
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSpearOfSolaris",
+    "name": "Spear of Solaris",
+    "base_type_name": "Spear of Solaris",
+    "granted_effect_id": "SpearOfSolarisPlayer",
+    "variant_id": "SpearOfSolaris",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "conditional",
+      "dexterity",
+      "fire",
+      "grants_active_skill",
+      "projectile",
+      "sustained"
+    ],
+    "tag_string": "AoE, Projectile, Sustained, Fire, Conditional",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Build Glory by inflicting Freeze, Shock or Ignite on enemies. When you have maximum Glory you may call forth the Azmeri goddess Solaris, jumping backwards and throwing your Spear in the air. On landing the spear deals heavy damage in an area, then calls a divine skybeam that pulses periodically and creates expanding Ignited Ground. Modifiers to number of Projectiles fired do not apply to this skill.",
+    "skill_types": [
+      "CannotChain",
+      "GroundTargetedProjectile",
+      "Fire",
+      "RangedAttack",
+      "Sustained",
+      "Rain",
+      "Area",
+      "Spear",
+      "Projectile",
+      "CreatesGroundEffect",
+      "Attack",
+      "HasUsageCondition",
+      "ProjectilesNumberModifiersNotApplied"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        20
+      ],
+      [
+        "attack_maximum_action_distance_+",
+        60
+      ],
+      [
+        "total_attack_time_+_ms",
+        1400
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        75
+      ],
+      [
+        "active_skill_requires_X_glory",
+        20
+      ],
+      [
+        "active_skill_generates_mp_%_glory_per_freeze",
+        100
+      ],
+      [
+        "active_skill_hundred_times_generates_glory_per_ignite",
+        100
+      ],
+      [
+        "active_skill_hundred_times_generates_glory_per_shock",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemElementalSundering",
+    "name": "Elemental Sundering",
+    "base_type_name": "Elemental Sundering",
+    "granted_effect_id": "ElementalSunderingPlayer",
+    "variant_id": "ElementalSundering",
+    "gem_type": "Attack",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "cold",
+      "dexterity",
+      "fire",
+      "grants_active_skill",
+      "lightning",
+      "melee",
+      "nova",
+      "payoff"
+    ],
+    "tag_string": "AoE, Melee, Lightning, Cold, Fire, Nova, Payoff",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Plunge your Spear into the ground to emit a pulse that Consumes Freeze, Shock and Ignite on a number of nearby enemies, Allies and Corpses. The pulse itself deals no damage, but each Ailment Consumed causes an explosion of the corresponding elemental damage type.",
+    "skill_types": [
+      "Lightning",
+      "Cold",
+      "Fire",
+      "SkillConsumesFreeze",
+      "Area",
+      "Spear",
+      "SkillConsumesIgnite",
+      "SkillConsumesShock",
+      "Attack",
+      "Nova",
+      "Melee"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 4,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        50
+      ],
+      [
+        "elemental_sundering_number_of_explosion_allowed",
+        20
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemRapidAssault",
+    "name": "Rapid Assault",
+    "base_type_name": "Rapid Assault",
+    "granted_effect_id": "RapidAssaultPlayer",
+    "variant_id": "RapidAssault",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "physical",
+      "strike"
+    ],
+    "tag_string": "AoE, Melee, Strike, Physical, Duration",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Perform a series of six rapid stabs. The final stab inflicts Bleeding and leaves a spearhead stuck in the target, Maiming them for a duration. Detonator Skills will cause the stuck spearheads to explode, dealing further damage to the target and other nearby enemies.",
+    "skill_types": [
+      "AttackInPlace",
+      "MeleeSingleTarget",
+      "Melee",
+      "Area",
+      "Physical",
+      "Attack",
+      "Spear",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "melee_range_+",
+        6
+      ],
+      [
+        "animation_cancelling_lockout_time_+%",
+        -60
+      ],
+      [
+        "melee_conditional_step_distance",
+        13
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemPlagueBearer",
+    "name": "Plague Bearer",
+    "base_type_name": "Plague Bearer",
+    "granted_effect_id": "PlagueBearerPlayer",
+    "variant_id": "PlagueBearer",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "buff",
+      "chaos",
+      "dexterity",
+      "grants_active_skill",
+      "nova",
+      "persistent",
+      "physical"
+    ],
+    "tag_string": "Persistent, AoE, Physical, Chaos, Nova",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0,
+    "description": "While active, stores a portion of the Poison Damage you deal. Using this Skill unleashes the stored Poison to damage and Poison enemies around you.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "AttackInPlace",
+      "OngoingSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "plague_bearer_gains_%_of_damage_from_inflicted_poisons",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemTrailOfCaltrops",
+    "name": "Trail of Caltrops",
+    "base_type_name": "Trail of Caltrops",
+    "granted_effect_id": "TrailOfCaltropsPlayer",
+    "variant_id": "TrailOfCaltrops",
+    "gem_type": "Attack",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "buff",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "hazard",
+      "persistent",
+      "physical",
+      "projectile",
+      "trigger"
+    ],
+    "tag_string": "Buff, Persistent, AoE, Projectile, Trigger, Physical, Duration, Hazard",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0,
+    "description": "While active, scatters caltrops in your wake when you dodge.",
+    "skill_types": [
+      "Persistent",
+      "CanHaveMultipleOngoingSkillInstances",
+      "OngoingSkill",
+      "HasReservation",
+      "Triggers",
+      "AttackInPlace",
+      "GeneratesEnergy",
+      "Buff"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "caltrops_on_dodge_X_triggers",
+        3
+      ],
+      [
+        "caltrops_on_dodge_first_trigger_at_%_dodge",
+        5
+      ],
+      [
+        "caltrops_on_dodge_trigger_interval_%_dodge",
+        20
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSummonBeast",
+    "name": "Companion: {0}",
+    "base_type_name": "Companion: {0}",
+    "granted_effect_id": "SummonBeastPlayer",
+    "variant_id": "SummonBeast",
+    "gem_type": "Minion",
+    "tier": 0,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "companion",
+      "dexterity",
+      "grants_active_skill",
+      "minion",
+      "persistent"
+    ],
+    "tag_string": "Companion, Persistent",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "Summon a Reviving Beast Companion to aid you in combat.",
+    "skill_types": [
+      "Trappable",
+      "Triggerable",
+      "HasReservation",
+      "AttackInPlace",
+      "Companion",
+      "Multicastable",
+      "CreatesCompanion",
+      "Persistent",
+      "MinionsCanExplode",
+      "CreatesMinion",
+      "Mineable",
+      "Totemable",
+      "Minion"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "minion_base_resummon_time_ms",
+        12000
+      ],
+      [
+        "skill_desired_initial_amount",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemStormLance",
+    "name": "Storm Lance",
+    "base_type_name": "Storm Lance",
+    "granted_effect_id": "StormLancePlayer",
+    "variant_id": "StormLance",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "lightning",
+      "projectile",
+      "repeatable",
+      "sustained"
+    ],
+    "tag_string": "AoE, Projectile, Sustained, Lightning, Duration, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Throw an electrified Spear that lodges in the ground and periodically zaps nearby enemies with Lightning bolts. If the Spear is Detonated by another Skill, it immediately unleashes a volley of bolts and expires. Consumes a Frenzy Charge if possible to fire bolts more frequently for a shorter duration, automatically Detonate at the end of its duration, and create Shocked Ground on Detonation.",
+    "skill_types": [
+      "RangedAttack",
+      "Sustained",
+      "Area",
+      "Damage",
+      "Attack",
+      "Lightning",
+      "SkillConsumesFrenzyChargesOnUse",
+      "Limit",
+      "CreatesGroundEffect",
+      "MirageArcherCanUse",
+      "UsableWhileMoving",
+      "Duration",
+      "Spear",
+      "Projectile",
+      "UsableWhileMounted",
+      "Barrageable",
+      "ConsumesCharges",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 4,
+    "constant_stats": [
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "base_skill_effect_duration",
+        6000
+      ],
+      [
+        "base_number_of_overcharged_spears_allowed",
+        3
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        30
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        20
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        30
+      ],
+      [
+        "overcharged_spear_base_frequency_ms",
+        800
+      ],
+      [
+        "overcharged_spear_detonated_duration_ms",
+        200
+      ],
+      [
+        "overcharged_spear_detonate_number_of_beams",
+        16
+      ],
+      [
+        "base_number_of_projectiles",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemBloodhoundsMark",
+    "name": "Bloodhound's Mark",
+    "base_type_name": "Bloodhound's Mark",
+    "granted_effect_id": "BloodhoundsMarkPlayer",
+    "variant_id": "BloodhoundsMark",
+    "gem_type": "Mark",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "mark",
+      "payoff",
+      "physical",
+      "trigger"
+    ],
+    "tag_string": "Attack, AoE, Trigger, Physical, Duration, Payoff",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0.5,
+    "description": "Mark a target, making them suffer Heavy Stun build up from Blood Loss. The Mark will Activate, Consuming itself to Trigger Blood Explosion, when they are Heavy Stunned, or when they are killed if they suffered enough Blood Loss. The Mark's duration does not expire while the Marked target is suffering Blood Loss.",
+    "skill_types": [
+      "Trappable",
+      "Triggerable",
+      "Cooldown",
+      "Limit",
+      "Duration",
+      "Multicastable",
+      "Mark",
+      "Physical",
+      "UsableWhileMounted",
+      "Mineable",
+      "Totemable",
+      "UsableWhileMoving"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "number_of_marks_allowed_per_type",
+        1
+      ],
+      [
+        "hunters_mark_%_of_max_threshold_to_trigger_explosion_on_death",
+        5
+      ],
+      [
+        "hunters_mark_%_of_phys_damage_over_time_as_build_up",
+        300
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemRake",
+    "name": "Rake",
+    "base_type_name": "Rake",
+    "granted_effect_id": "RakePlayer",
+    "variant_id": "Rake",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "melee",
+      "physical",
+      "strike"
+    ],
+    "tag_string": "AoE, Melee, Strike, Physical",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Dash towards an enemy and perform a lacerating slash, inflicting Bleeding on all enemies struck.",
+    "skill_types": [
+      "Movement",
+      "Area",
+      "Melee",
+      "Physical",
+      "Attack",
+      "Spear",
+      "MeleeSingleTarget"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_melee_dash_range",
+        50
+      ],
+      [
+        "base_additional_damage_from_distance_+%_final",
+        100
+      ],
+      [
+        "melee_conditional_step_distance",
+        8
+      ],
+      [
+        "total_attack_time_+_ms",
+        400
+      ],
+      [
+        "active_skill_bleeding_effect_+%_final",
+        100
+      ],
+      [
+        "attack_maximum_action_distance_+",
+        -3
+      ],
+      [
+        "base_chance_to_inflict_bleeding_%",
+        100
+      ],
+      [
+        "melee_range_+",
+        2
+      ],
+      [
+        "melee_dash_placement_added_range",
+        -7
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemFangsOfFrost",
+    "name": "Fangs of Frost",
+    "base_type_name": "Fangs of Frost",
+    "granted_effect_id": "FangsOfFrostPlayer",
+    "variant_id": "FangsOfFrost",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "cold",
+      "dexterity",
+      "grants_active_skill",
+      "melee",
+      "strike"
+    ],
+    "tag_string": "AoE, Melee, Strike, Cold",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Perform an icy stab that exploits enemies who are already off balance. Hitting a Parried target Consumes the Debuff to cause an explosion of frost and leave Chilled Ground.",
+    "skill_types": [
+      "SkillConsumesParried",
+      "Cold",
+      "AttackInPlace",
+      "CreatesGroundEffect",
+      "MeleeSingleTarget",
+      "Melee",
+      "Attack",
+      "Spear",
+      "Area"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_cold",
+        80
+      ],
+      [
+        "melee_range_+",
+        4
+      ],
+      [
+        "melee_conditional_step_distance",
+        15
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemPrimalStrikes",
+    "name": "Primal Strikes",
+    "base_type_name": "Primal Strikes",
+    "granted_effect_id": "PrimalStrikesPlayer",
+    "variant_id": "PrimalStrikes",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "lightning",
+      "melee",
+      "payoff",
+      "strike"
+    ],
+    "tag_string": "AoE, Melee, Strike, Lightning, Payoff",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Perform a Lightning-charged stab that can be chained into a combination of up to three attacks. The first two attacks conjure a charging Wildwood spirit if they Hit a Shocked enemy and refresh Shock duration. The third attack is a large swipe that inflicts Elemental Exposure, and can Consume Shock to conjure a stampede of spirits.",
+    "skill_types": [
+      "AttackInPlace",
+      "MeleeSingleTarget",
+      "Melee",
+      "PerformsFinalStrike",
+      "SkillConsumesShock",
+      "Attack",
+      "Area",
+      "Lightning"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "statset_index_for_final_animation_combo_index",
+        2
+      ],
+      [
+        "melee_range_+",
+        5
+      ],
+      [
+        "perfect_strike_timing_window_base_ms",
+        200
+      ],
+      [
+        "melee_conditional_step_distance",
+        15
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        40
+      ],
+      [
+        "statset_index_for_second_animation_combo_index",
+        1
+      ],
+      [
+        "primal_strikes_stag_volley_delay_ms",
+        150
+      ],
+      [
+        "primal_strikes_stag_volley_spacing",
+        16
+      ],
+      [
+        "primal_strikes_number_of_stags",
+        1
+      ],
+      [
+        "primal_strikes_stag_stampede_damage_+%_final",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWhirlwindLance",
+    "name": "Whirlwind Lance",
+    "base_type_name": "Whirlwind Lance",
+    "granted_effect_id": "WhirlwindLancePlayer",
+    "variant_id": "WhirlwindLance",
+    "gem_type": "Attack",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "projectile",
+      "repeatable",
+      "wind"
+    ],
+    "tag_string": "AoE, Projectile, Duration, Repeatable, Wind",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Throw a Spear with enough force to kick up a Whirlwind where it lands, Slowing enemies and Blinding them in its area of effect. Entering the Whirlwind collapses it, dealing damage and causing Knockback. Consumes a Frenzy Charge if possible to create the Whirlwind with one more than its normal maximum number of stages.",
+    "skill_types": [
+      "ProjectileSpeed",
+      "RangedAttack",
+      "Duration",
+      "Area",
+      "Barrageable",
+      "Attack",
+      "UsableWhileMoving",
+      "Limit",
+      "Wind",
+      "MirageArcherCanUse",
+      "InteractsWithElementalGround",
+      "Spear",
+      "Projectile",
+      "SkillConsumesFrenzyChargesOnUse",
+      "UsableWhileMounted",
+      "ConsumesCharges",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "main_hand_weapon_range_+",
+        65
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemDisengage",
+    "name": "Disengage",
+    "base_type_name": "Disengage",
+    "granted_effect_id": "DisengagePlayer",
+    "variant_id": "Disengage",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "melee",
+      "strike",
+      "travel"
+    ],
+    "tag_string": "AoE, Melee, Strike, Travel",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Jump back as you rupture the earth in front of you with spearpoints, damaging enemies. Consumes the Parried Debuff on Hitting enemies to release a shockwave and grant you a Frenzy Charge. This skill can be used while using other skills, and causes Strikes and Projectiles to miss you while jumping. This skill cannot be Ancestrally Boosted.",
+    "skill_types": [
+      "Movement",
+      "GeneratesCharges",
+      "CanCancelActions",
+      "Jumping",
+      "Cooldown",
+      "Travel",
+      "Area",
+      "Melee",
+      "SkillConsumesParried",
+      "MeleeSingleTarget",
+      "Attack",
+      "Spear",
+      "CannotSpiritStrike"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "override_turn_duration_ms",
+        50
+      ],
+      [
+        "attack_maximum_action_distance_+",
+        -8
+      ],
+      [
+        "melee_range_+",
+        25
+      ],
+      [
+        "total_attack_time_+_ms",
+        200
+      ],
+      [
+        "leap_maximum_allowed_path_distance",
+        40
+      ],
+      [
+        "disengage_cone_angle",
+        68
+      ],
+      [
+        "disangage_autotargeting_angle_%",
+        90
+      ],
+      [
+        "disengage_cone_radius",
+        163
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemBloodHunt",
+    "name": "Blood Hunt",
+    "base_type_name": "Blood Hunt",
+    "granted_effect_id": "BloodHuntPlayer",
+    "variant_id": "BloodHunt",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "melee",
+      "payoff",
+      "physical",
+      "strike"
+    ],
+    "tag_string": "AoE, Melee, Strike, Physical, Payoff",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Lunge at a target and skewers them. Hitting an enemy that has suffered Blood Loss will cause a blood explosion and also Consume Bleeding. This skill cannot be Ancestrally Boosted.",
+    "skill_types": [
+      "Movement",
+      "Physical",
+      "AttackInPlace",
+      "MeleeSingleTarget",
+      "Melee",
+      "SkillConsumesBleeding",
+      "Area",
+      "Attack",
+      "Spear",
+      "CannotSpiritStrike"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "base_melee_dash_range",
+        50
+      ],
+      [
+        "total_attack_time_+_ms",
+        150
+      ],
+      [
+        "melee_conditional_step_distance",
+        15
+      ],
+      [
+        "blood_hunt_X_blood_loss_consumed_to_explode",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSpearfield",
+    "name": "Spearfield",
+    "base_type_name": "Spearfield",
+    "granted_effect_id": "SpearfieldPlayer",
+    "variant_id": "Spearfield",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "hazard",
+      "melee",
+      "sustained"
+    ],
+    "tag_string": "AoE, Melee, Sustained, Duration, Hazard",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Stab the ground causing multiple spears to burst out of the ground in front of you in a large area. The spears remain for a duration, or explode when enemies touch them, damaging and Maiming them.",
+    "skill_types": [
+      "Hazard",
+      "Area",
+      "Melee",
+      "AttackInPlace",
+      "Duration",
+      "Attack",
+      "Spear",
+      "Sustained"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "spear_wall_maximum_active_spears",
+        70
+      ],
+      [
+        "base_skill_effect_duration",
+        10000
+      ],
+      [
+        "attack_maximum_action_distance_+",
+        40
+      ],
+      [
+        "spear_wall_cm_per_spear",
+        20
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        6
+      ],
+      [
+        "spearfield_maim_slows_an_additional_%",
+        10
+      ],
+      [
+        "hazard_damage_+%_final_for_first_500_ms_when_not_killed_by_self",
+        -80
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemLightningSpear",
+    "name": "Lightning Spear",
+    "base_type_name": "Lightning Spear",
+    "granted_effect_id": "LightningSpearPlayer",
+    "variant_id": "LightningSpear",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "lightning",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Lightning, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Throw a single copy of your spear. When it hits an enemy it bursts, firing secondary lightning bolt Projectiles at multiple other enemies within a large area around it. Consumes a Frenzy Charge if possible to cause the main spear to split into multiple copies on impact, each of which then bursts.",
+    "skill_types": [
+      "Lightning",
+      "UsableWhileMoving",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "SkillConsumesFrenzyChargesOnUse",
+      "MirageArcherCanUse",
+      "UsableWhileMounted",
+      "Area",
+      "Spear",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "ConsumesCharges",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        50
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        80
+      ],
+      [
+        "active_skill_projectile_speed_+%_variation_final",
+        25
+      ],
+      [
+        "active_skill_shock_chance_+%_final",
+        100
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "lightning_spear_additional_number_to_split_when_charged",
+        3
+      ],
+      [
+        "main_hand_weapon_range_+",
+        105
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemEscapeShot",
+    "name": "Escape Shot",
+    "base_type_name": "Escape Shot",
+    "granted_effect_id": "EscapeShotPlayer",
+    "variant_id": "EscapeShot",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "cold",
+      "dexterity",
+      "grants_active_skill",
+      "projectile",
+      "trigger"
+    ],
+    "tag_string": "AoE, Projectile, Trigger, Cold",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Leap backwards, firing an icy arrow which can Chill or Freeze enemies around the location from which you escaped. This arrow will create Ice Fragments on impact.",
+    "skill_types": [
+      "CanCancelActions",
+      "Cold",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "ProjectileNumber",
+      "ProjectileNoCollision",
+      "Area",
+      "MirageArcherCanUse",
+      "GroundTargetedProjectile",
+      "Bow",
+      "Attack",
+      "Jumping",
+      "ProjectilesNumberModifiersNotApplied"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        24
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_cold",
+        80
+      ],
+      [
+        "total_attack_time_+_ms",
+        700
+      ],
+      [
+        "projectile_distance_override",
+        20
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemMirageArcher",
+    "name": "Mirage Archer",
+    "base_type_name": "Mirage Archer",
+    "granted_effect_id": "MetaMirageArcherPlayer",
+    "variant_id": "MirageArcher",
+    "gem_type": "Buff",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "buff",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "meta",
+      "persistent",
+      "trigger"
+    ],
+    "tag_string": "Persistent, Trigger, Duration, Meta",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Crossbow",
+      "Spear"
+    ],
+    "cast_time": 0,
+    "description": "While active, dodge rolling will create a Mirage that uses socketed ranged Attacks for a short duration, then vanish.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "AttackInPlace",
+      "OngoingSkill",
+      "Meta"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemCombatFrenzy",
+    "name": "Combat Frenzy",
+    "base_type_name": "Combat Frenzy",
+    "granted_effect_id": "CombatFrenzyPlayer",
+    "variant_id": "CombatFrenzy",
+    "gem_type": "Buff",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "buff",
+      "dexterity",
+      "grants_active_skill",
+      "persistent"
+    ],
+    "tag_string": "Persistent",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, grants you a Frenzy Charge when you Freeze, Electrocute or Pin an enemy. This can only occur once every few seconds.",
+    "skill_types": [
+      "Persistent",
+      "GeneratesCharges",
+      "OngoingSkill",
+      "HasReservation",
+      "AttackInPlace",
+      "Buff"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemRainOfArrows",
+    "name": "Rain of Arrows",
+    "base_type_name": "Rain of Arrows",
+    "granted_effect_id": "RainOfArrowsPlayer",
+    "variant_id": "RainOfArrows",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "projectile",
+      "sustained"
+    ],
+    "tag_string": "AoE, Projectile, Sustained",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a hail of arrows into the air, causing them to rain from above. Consumes a Frenzy Charge to fire more arrows.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "GroundTargetedProjectile",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "ProjectileNumber",
+      "ProjectileNoCollision",
+      "Rain",
+      "Area",
+      "MirageArcherCanUse",
+      "Bow",
+      "Sustained",
+      "Attack",
+      "ConsumesCharges",
+      "SkillConsumesFrenzyChargesOnUse"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        36
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        7
+      ],
+      [
+        "rain_of_arrows_projectile_count_multiplier_per_frenzy_charge",
+        150
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "base_number_of_arrow_rains_allowed",
+        1
+      ],
+      [
+        "rain_of_arrows_delay_per_arrow",
+        80
+      ],
+      [
+        "rain_hit_delay_ms",
+        120
+      ],
+      [
+        "skill_specific_stat_description_mode",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemLightningArrow",
+    "name": "Lightning Arrow",
+    "base_type_name": "Lightning Arrow",
+    "granted_effect_id": "LightningArrowPlayer",
+    "variant_id": "LightningArrow",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "chaining",
+      "dexterity",
+      "grants_active_skill",
+      "lightning",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Lightning, Chaining, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a charged arrow at the target. On hitting an enemy or wall, the arrow will fire Chaining Lightning beams at nearby enemies.",
+    "skill_types": [
+      "Trappable",
+      "Bow",
+      "Lightning",
+      "Chains",
+      "CanBecomeArrowRain",
+      "RangedAttack",
+      "UsableWhileMoving",
+      "MirageArcherCanUse",
+      "Mineable",
+      "Area",
+      "Triggerable",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "Totemable",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        80
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        32
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "skill_lightning_rod_burst_delay_ms_override_on_damaging_lightning_rod",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemShockchainArrow",
+    "name": "Shockchain Arrow",
+    "base_type_name": "Shockchain Arrow",
+    "granted_effect_id": "ShockchainArrowPlayer",
+    "variant_id": "ShockchainArrow",
+    "gem_type": "Attack",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "chaining",
+      "dexterity",
+      "grants_active_skill",
+      "lightning",
+      "payoff",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Lightning, Chaining, Payoff, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a Lightning-charged arrow that homes in on enemies afflicted by Lightning Ailments. Hitting such an enemy will cause your arrow to release a damaging shockwave and Chain towards nearby targets, with those Chaining Hits also releasing a shockwave. After the final Chain, the arrow lodges into the ground as a Lightning Rod. Consumes Shock from enemies it Hits, but not Electrocution.",
+    "skill_types": [
+      "Trappable",
+      "Triggerable",
+      "Bow",
+      "RangedAttack",
+      "Area",
+      "Chains",
+      "Barrageable",
+      "Attack",
+      "ObjectDurability",
+      "Lightning",
+      "CanBecomeArrowRain",
+      "MirageArcherCanUse",
+      "SkillConsumesShock",
+      "Projectile",
+      "UsableWhileMoving",
+      "Mineable",
+      "Totemable",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        80
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "base_skill_effect_duration",
+        20000
+      ],
+      [
+        "shockchain_arrow_X_additional_chains_on_first_hitting_shocked_or_electrocuted_enemy",
+        3
+      ],
+      [
+        "number_of_lightning_rods_allowed",
+        10
+      ],
+      [
+        "lightning_rod_number_of_chains_allowed",
+        8
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemPoisonBurstArrow",
+    "name": "Poisonburst Arrow",
+    "base_type_name": "Poisonburst Arrow",
+    "granted_effect_id": "PoisonBurstArrowPlayer",
+    "variant_id": "PoisonBurstArrow",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "chaos",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Chaos, Duration, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a virulent arrow that creates a burst of Poison on hit, affecting all enemies in an area.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "CanBecomeArrowRain",
+      "RangedAttack",
+      "Duration",
+      "Area",
+      "MirageArcherCanUse",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "Bow",
+      "Chaos"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemToxicGrowth",
+    "name": "Toxic Growth",
+    "base_type_name": "Toxic Growth",
+    "granted_effect_id": "ToxicGrowthPlayer",
+    "variant_id": "ToxicGrowth",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "chaos",
+      "dexterity",
+      "grants_active_skill",
+      "plant",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Chaos, Repeatable, Plant",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a rain of Toxic Pustules into the air. The Pustules deal damage on impact, then Detonate after a delay. They can also be Poisoned, causing them to Detonate faster and more violently.",
+    "skill_types": [
+      "AttackInPlace",
+      "GroundTargetedProjectile",
+      "Bow",
+      "RangedAttack",
+      "Plant",
+      "MirageArcherCanUse",
+      "Rain",
+      "Area",
+      "Chaos",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "Limit",
+      "DetonatesAfterTime"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        8
+      ],
+      [
+        "base_skill_detonation_time",
+        15000
+      ],
+      [
+        "base_number_of_projectiles",
+        5
+      ],
+      [
+        "fixed_projectile_spread",
+        100
+      ],
+      [
+        "number_of_projectiles_override",
+        1
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        45
+      ],
+      [
+        "active_skill_projectile_speed_+%_variation_final",
+        150
+      ],
+      [
+        "toxic_pustule_max_burst_damage_+%_final_from_stored_poison",
+        300
+      ],
+      [
+        "toxic_pustule_max_additional_burst_base_radius_+",
+        15
+      ],
+      [
+        "range_backflip_conditional_distance",
+        46
+      ],
+      [
+        "number_of_poisonbloom_arrow_bloom_allowed",
+        5
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemToxicDomain",
+    "name": "Toxic Domain",
+    "base_type_name": "Toxic Domain",
+    "granted_effect_id": "ToxicDomainPlayer",
+    "variant_id": "ToxicDomain",
+    "gem_type": "Buff",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "buff",
+      "chaos",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "physical",
+      "plant"
+    ],
+    "tag_string": "Attack, AoE, Physical, Chaos, Duration, Plant",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Crossbow",
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Create an area of Toxic Bloom on the ground around you. While in the Bloom, you have increased Skill costs, Regenerate Life, and your Projectile Attacks attach a Toxic Pustule, which can be Poisoned. Pustules will Detonate after a duration or when enough Poison has been applied, dealing more damage based on the stored Poison damage and applying Poison in an area around it.",
+    "skill_types": [
+      "Buff",
+      "Cooldown",
+      "NoAttackOrCastTime",
+      "Duration",
+      "Area",
+      "Plant",
+      "Physical",
+      "Chaos",
+      "Attack",
+      "DetonatesAfterTime"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "toxic_domain_healing_per_minute_+",
+        100
+      ],
+      [
+        "toxic_domain_mana_cost_+%",
+        25
+      ],
+      [
+        "toxic_domain_pustule_chance_%",
+        100
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        30
+      ],
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "skill_specific_stat_description_mode",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemRhoaMount",
+    "name": "Rhoa Mount",
+    "base_type_name": "Rhoa Mount",
+    "granted_effect_id": "RhoaMountPlayer",
+    "variant_id": "RhoaMount",
+    "gem_type": "Minion",
+    "tier": 14,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "buff",
+      "companion",
+      "dexterity",
+      "grants_active_skill",
+      "minion",
+      "persistent"
+    ],
+    "tag_string": "Buff, Companion, Persistent",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "Harnesses a Companion Rhoa you can mount while you're wielding a Bow or Spear. While mounted you can use Bow, thrown Spear, and Mark Skills, and are much less slowed while using Skills, but being Hit will cause Heavy Stun buildup. While you aren't mounted, the Rhoa will attack your enemies alongside you with its beak, but can be damaged.",
+    "skill_types": [
+      "Persistent",
+      "CreatesMinion",
+      "Buff",
+      "HasReservation",
+      "CreatesCompanion",
+      "AttackInPlace",
+      "Companion",
+      "Minion"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "minion_base_resummon_time_ms",
+        12000
+      ],
+      [
+        "minion_accuracy_rating_+%",
+        100
+      ],
+      [
+        "rhoa_movement_speed_penalty_+%_final_while_performing_action",
+        -100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemIceTippedArrows",
+    "name": "Ice-Tipped Arrows",
+    "base_type_name": "Ice-Tipped Arrows",
+    "granted_effect_id": "IceTippedArrowsPlayer",
+    "variant_id": "IceTippedArrows",
+    "gem_type": "Spell",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "buff",
+      "cold",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "projectile",
+      "spell",
+      "trigger"
+    ],
+    "tag_string": "Attack, Buff, AoE, Projectile, Trigger, Cold, Duration",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Spear"
+    ],
+    "cast_time": 0.7,
+    "description": "Ready your active Bow or Spear, Empowering your next Repeatable Bow or Projectile Spear Attacks to Convert Physical Damage to Cold Damage and Trigger Ice Fragments on Hit. This Skill's cooldown can be bypassed by expending a Frenzy Charge. Cannot Empower Sustained Skills.",
+    "skill_types": [
+      "Spell",
+      "UsableWhileMoving",
+      "GroundTargetedProjectile",
+      "Cooldown",
+      "ProjectileNoCollision",
+      "Duration",
+      "CannotChain",
+      "CannotTerrainChain",
+      "ModifiesNextSkill",
+      "SkillConsumesFrenzyChargesOnUse",
+      "UsableWhileMounted",
+      "Buff",
+      "ConsumesCharges",
+      "EmpowersOtherSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "base_skill_effect_duration",
+        20000
+      ],
+      [
+        "shearing_bolts_number_of_empowered_attacks",
+        4
+      ],
+      [
+        "shearing_bolts_non_skill_base_physical_damage_%_to_convert_to_cold",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemIceShot",
+    "name": "Ice Shot",
+    "base_type_name": "Ice Shot",
+    "granted_effect_id": "IceShotPlayer",
+    "variant_id": "IceShot",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "attack",
+      "cold",
+      "dexterity",
+      "grants_active_skill",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "Projectile, Cold, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire an icy arrow that sprays a cone of ice shards when it hits a target.",
+    "skill_types": [
+      "Trappable",
+      "Triggerable",
+      "Cold",
+      "Bow",
+      "RangedAttack",
+      "MirageArcherCanUse",
+      "Mineable",
+      "UsableWhileMoving",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "Totemable",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_chill_effect_+%_final",
+        50
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_cold",
+        80
+      ],
+      [
+        "active_skill_hit_damage_freeze_multiplier_+%_final",
+        25
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemVoltaicMark",
+    "name": "Voltaic Mark",
+    "base_type_name": "Voltaic Mark",
+    "granted_effect_id": "VoltaicMarkPlayer",
+    "variant_id": "VoltaicMark",
+    "gem_type": "Mark",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "buff",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "lightning",
+      "mark"
+    ],
+    "tag_string": "Buff, Lightning, Duration",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0.5,
+    "description": "Mark a target, making them more susceptible to being Electrocuted. When the Marked target is Electrocuted, the Mark Activates, granting a Buff which gives extra Lightning damage and Consuming the Mark. Marking another target while you have the Buff will remove the Buff.",
+    "skill_types": [
+      "Trappable",
+      "Triggerable",
+      "Cooldown",
+      "Limit",
+      "Duration",
+      "Multicastable",
+      "Buff",
+      "Mark",
+      "Lightning",
+      "UsableWhileMounted",
+      "Mineable",
+      "Totemable",
+      "UsableWhileMoving"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "number_of_marks_allowed_per_type",
+        1
+      ],
+      [
+        "base_secondary_skill_effect_duration",
+        10000
+      ],
+      [
+        "thaumaturgist_mark_damage_buff_damage_%_to_gain_as_lightning",
+        30
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemGlacialLance",
+    "name": "Glacial Lance",
+    "base_type_name": "Glacial Lance",
+    "granted_effect_id": "GlacialLancePlayer",
+    "variant_id": "GlacialLance",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "cold",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Cold, Duration, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Throw a single Piercing lance that leaves icy fragments in its wake. The fragments Chill nearby enemies. Consumes a Frenzy Charge if possible to cause the glacial fragments created by the first Projectile to explode outwards after a short duration, peppering enemies with shrapnel.",
+    "skill_types": [
+      "MirageArcherCanUse",
+      "ProjectilesNumberModifiersNotApplied",
+      "UsableWhileMoving",
+      "Cold",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "SkillConsumesFrenzyChargesOnUse",
+      "Duration",
+      "UsableWhileMounted",
+      "Area",
+      "Spear",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "ConsumesCharges",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_cold",
+        80
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        12
+      ],
+      [
+        "base_skill_effect_duration",
+        6000
+      ],
+      [
+        "base_secondary_skill_effect_duration",
+        1000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "minimum_per_projectile_spread_angle_degrees",
+        30
+      ],
+      [
+        "main_hand_weapon_range_+",
+        105
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemTornadoShot",
+    "name": "Tornado Shot",
+    "base_type_name": "Tornado Shot",
+    "granted_effect_id": "TornadoShotPlayer",
+    "variant_id": "TornadoShot",
+    "gem_type": "Attack",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "physical",
+      "projectile",
+      "repeatable",
+      "wind"
+    ],
+    "tag_string": "AoE, Projectile, Physical, Duration, Repeatable, Wind",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a skyward shot that whips up a Tornado where it lands, dealing Physical damage over time and Hindering enemies standing in it. Arrows, thrown Spears and Crossbow bolts fired at the Tornado are sucked into it, causing the Tornado to spit out a ring of copied Projectiles. Copied Projectiles cannot be copied again, even by further Tornados.",
+    "skill_types": [
+      "Trappable",
+      "Triggerable",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "Duration",
+      "Rain",
+      "Area",
+      "Barrageable",
+      "Attack",
+      "ObjectDurability",
+      "CannotChain",
+      "UsableWhileMoving",
+      "Limit",
+      "ProjectileNumber",
+      "MirageArcherCanUse",
+      "Wind",
+      "Bow",
+      "ProjectileNoCollision",
+      "DamageOverTime",
+      "Mineable",
+      "Totemable",
+      "Physical"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        10
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        30
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "base_number_of_tornado_shots_allowed",
+        1
+      ],
+      [
+        "console_cast_on_self_custom_range",
+        10
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSnipe",
+    "name": "Snipe",
+    "base_type_name": "Snipe",
+    "granted_effect_id": "SnipePlayer",
+    "variant_id": "Snipe",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "channelling",
+      "cold",
+      "dexterity",
+      "grants_active_skill",
+      "payoff",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Cold, Channelling, Payoff, Repeatable",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Channel to charge up your bow before releasing a powerful shot. Releasing with Perfect Timing causes the arrow to explode on impact and Consume Freeze on directly Hitting. Consuming Freeze enhances the explosion.",
+    "skill_types": [
+      "Cold",
+      "Bow",
+      "RangedAttack",
+      "MirageArcherCanUse",
+      "SkillConsumesFreeze",
+      "Area",
+      "PerfectTiming",
+      "Projectile",
+      "Barrageable",
+      "Attack",
+      "Channel",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "active_skill_override_turn_duration_ms",
+        120
+      ],
+      [
+        "skill_animation_duration_multiplier_override",
+        2
+      ],
+      [
+        "perfect_strike_timing_window_base_ms",
+        300
+      ],
+      [
+        "channel_start_lock_cancelling_of_attack_time_%",
+        16
+      ],
+      [
+        "base_minimum_channel_time_ms",
+        300
+      ],
+      [
+        "channel_skill_end_animation_duration_multiplier_permyriad",
+        2500
+      ],
+      [
+        "channel_end_duration_as_%_of_attack_time",
+        133
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemVineArrow",
+    "name": "Vine Arrow",
+    "base_type_name": "Vine Arrow",
+    "granted_effect_id": "VineArrowPlayer",
+    "variant_id": "VineArrow",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "chaos",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "plant",
+      "projectile",
+      "repeatable"
+    ],
+    "tag_string": "AoE, Projectile, Chaos, Duration, Repeatable, Plant",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow"
+    ],
+    "cast_time": 1,
+    "description": "Fire an arrow into the air that lands after a short delay, damaging enemies and causing a plant to spring up at the impact location. The plant sprouts vines that latch onto nearby enemies, Slowing their movement speed and dealing Chaos damage over time. The plant can be Poisoned, causing it to deal more damage.",
+    "skill_types": [
+      "ProjectileSpeed",
+      "RangedAttack",
+      "Duration",
+      "Rain",
+      "Area",
+      "Barrageable",
+      "Attack",
+      "UsableWhileMoving",
+      "Limit",
+      "ProjectileNumber",
+      "ProjectileNoCollision",
+      "MirageArcherCanUse",
+      "Plant",
+      "Bow",
+      "Chaos",
+      "DamageOverTime",
+      "ToggleSpawnedObjectTargetable_DefaultOff"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        8
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        20
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "vine_arrow_area_of_effect_+%_final_when_wet",
+        50
+      ],
+      [
+        "plant_skill_damage_+%_final_when_wet",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemDetonateMinion",
+    "name": "Detonate Minion",
+    "base_type_name": "Explosive Demise",
+    "granted_effect_id": "DestructiveLinkSkeletonBombadierMinion",
+    "variant_id": "DetonateMinion",
+    "gem_type": "Attack",
+    "tier": 0,
+    "natural_max_level": 1,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "fire",
+      "grants_active_skill"
+    ],
+    "tag_string": "AoE, Fire",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "Detonate an allied Minion whose current Life is below a threshold, dealing heavy Attack damage to nearby enemies.",
+    "skill_types": [
+      "Area",
+      "Cooldown",
+      "Attack",
+      "Damage",
+      "Fire"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        24
+      ],
+      [
+        "arsonist_destructive_link_%_of_life_as_fire_damage",
+        8
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSnipersMark",
+    "name": "Sniper's Mark",
+    "base_type_name": "Sniper's Mark",
+    "granted_effect_id": "SnipersMarkPlayer",
+    "variant_id": "SnipersMark",
+    "gem_type": "Mark",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "mark"
+    ],
+    "tag_string": "Duration",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0.5,
+    "description": "Mark a target. The next Critical Hit the target receives Activates the Mark, Consuming it to deal extra damage and grant you a Frenzy Charge.",
+    "skill_types": [
+      "Trappable",
+      "GeneratesCharges",
+      "Triggerable",
+      "Cooldown",
+      "Limit",
+      "Duration",
+      "Multicastable",
+      "Mark",
+      "UsableWhileMounted",
+      "Mineable",
+      "Totemable",
+      "UsableWhileMoving"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "number_of_marks_allowed_per_type",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWhirlingSlash",
+    "name": "Whirling Slash",
+    "base_type_name": "Whirling Slash",
+    "granted_effect_id": "WhirlingSlashPlayer",
+    "variant_id": "WhirlingSlash",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "dex",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "melee",
+      "stages",
+      "strike",
+      "wind"
+    ],
+    "tag_string": "AoE, Melee, Strike, Staged, Wind",
+    "req_str": 0,
+    "req_dex": 100,
+    "req_int": 0,
+    "weapon_types": [
+      "Spear"
+    ],
+    "cast_time": 1,
+    "description": "Perform a circular slash that kicks up a Whirlwind around you, Slowing enemies and Blinding them in its area of effect. Leaving the area collapses the storm, dealing damage and causing Knockback.",
+    "skill_types": [
+      "GainsStages",
+      "AttackInPlace",
+      "Wind",
+      "Area",
+      "Melee",
+      "InteractsWithElementalGround",
+      "Attack",
+      "Spear",
+      "MeleeSingleTarget"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "generic_knockback_+%_final_at_min_distance",
+        50
+      ],
+      [
+        "generic_knockback_+%_final_at_max_distance",
+        -90
+      ],
+      [
+        "generic_knockback_distance_limit",
+        15
+      ],
+      [
+        "melee_conditional_step_distance",
+        26
+      ]
+    ]
+  }
+]

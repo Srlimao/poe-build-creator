@@ -1,0 +1,213 @@
+<PathOfBuilding2>
+  <Build level="90" targetVersion="0_1" className="Ranger" ascendClassName="Deadeye" mainSocketGroup="1" characterLevelAutoMode="false" />
+  <Tree activeSpec="4">
+    <Spec title="1. Act 1-2 (Lv 18) - Honed Instincts, Blur &amp; Gathering Winds" treeVersion="1_0" classId="2" ascendClassId="1" nodes="50459,56651,35234,35660,18548,28992,43923,19104,29582,35987,29843,20831,22795,42781,16460,24825,29479,55227,15829,46990,3987,30" />
+    <Spec title="2. Act 3 (Lv 38) - Master Fletching, Shock &amp; Electrocute" treeVersion="1_0" classId="2" ascendClassId="1" nodes="50459,56651,35234,35660,18548,28992,43923,19104,29582,35987,29843,20831,22795,42781,16460,24825,29479,55227,15829,6772,60505,28050,63888,61356,12498,30341,50469,32701,26598,54176,55463,27875,21280,30047,18882,26786,64352,44345,48833,4,11578,5564,63585,21746,43691,24647,56045,61196,12925,36479,46990,3987,30,61461,42416" />
+    <Spec title="3. Act 4-6 (Lv 65) - Feathered Fletching, Endless Munitions &amp; Deflection" treeVersion="1_0" classId="2" ascendClassId="1" nodes="50459,56651,35234,35660,18548,28992,43923,19104,29582,35987,29843,20831,22795,42781,16460,24825,29479,55227,15829,6772,60505,28050,63888,61356,12498,30341,50469,32701,26598,54176,55463,27875,21280,30047,18882,26786,64352,44345,48833,4,11578,5564,63585,21746,43691,24647,56045,61196,12925,36479,35901,41096,31345,55400,30372,42065,27500,11825,54984,34015,48116,21112,328,60764,14658,12253,35696,1020,54631,30132,24070,58397,2334,65091,51707,24287,15625,23253,22811,62464,17854,43877,47895,56493,46990,3987,30,61461,42416,46854,12033" />
+    <Spec title="4. Endgame (Lv 90) - Full Electric Arrow Deadeye" treeVersion="1_0" classId="2" ascendClassId="1" nodes="50459,56651,35234,35660,18548,28992,43923,19104,29582,35987,29843,20831,22795,42781,16460,24825,29479,55227,15829,6772,60505,28050,63888,61356,12498,30341,50469,32701,26598,54176,55463,27875,21280,30047,18882,26786,64352,44345,48833,4,11578,5564,63585,21746,43691,24647,56045,61196,12925,36479,35901,41096,31345,55400,30372,42065,27500,11825,54984,34015,48116,21112,328,60764,14658,12253,35696,1020,54631,30132,24070,58397,2334,65091,51707,24287,15625,23253,22811,62464,17854,43877,47895,56493,2582,56847,28835,28044,20649,62998,63600,36364,26068,37389,28061,35878,50884,42794,31433,37951,3994,9089,34908,24786,30657,32891,331,42103,46990,3987,30,61461,42416,46854,12033,49165,59913" />
+  </Tree>
+  <Skills activeSkillSet="1">
+    <SkillSet id="1">
+      <Skill enabled="true" includeInFullDPS="true" label="Lightning Arrow (Clear &amp; Main)" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Lightning Arrow" skillId="LightningArrowPlayer" gemId="Metadata/Items/Gems/SkillGemLightningArrow" variantId="LightningArrow" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Elemental Armament II" skillId="SupportElementalArmamentPlayerTwo" gemId="Metadata/Items/Gems/SkillGemElementalArmamentSupportTwo" variantId="ElementalArmamentSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo" variantId="RapidAttacksSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Lightning Attunement" skillId="SupportAddedLightningDamagePlayer" gemId="Metadata/Items/Gems/SkillGemAddedLightningDamageSupport" variantId="AddedLightningDamageSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Innervate" skillId="SupportInnervatePlayer" gemId="Metadata/Items/Gems/SkillGemInnervateSupport" variantId="InnervateSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Lightning Penetration" skillId="SupportLightningPenetrationPlayer" gemId="Metadata/Items/Gems/SkillGemLightningPenetrationSupport" variantId="LightningPenetrationSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Lightning Rod (Single-Target Bossing)" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Lightning Rod" skillId="LightningRodPlayer" gemId="Metadata/Items/Gems/SkillGemLightningRod" variantId="LightningRod" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Multishot II" skillId="SupportMultishotPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMultishotSupportTwo" variantId="MultishotSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Concentrated Area" skillId="SupportConcentratedAreaPlayer" gemId="Metadata/Items/Gems/SkillGemConcentratedAreaSupport" variantId="ConcentratedAreaSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Elemental Armament II" skillId="SupportElementalArmamentPlayerTwo" gemId="Metadata/Items/Gems/SkillGemElementalArmamentSupportTwo" variantId="ElementalArmamentSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Lightning Attunement" skillId="SupportAddedLightningDamagePlayer" gemId="Metadata/Items/Gems/SkillGemAddedLightningDamageSupport" variantId="AddedLightningDamageSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Lightning Penetration" skillId="SupportLightningPenetrationPlayer" gemId="Metadata/Items/Gems/SkillGemLightningPenetrationSupport" variantId="LightningPenetrationSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Electrocuting Arrow (Boss Electrocute &amp; +20% Extra Lightning)" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Electrocuting Arrow" skillId="ElectrocutingArrowPlayer" gemId="Metadata/Items/Gems/SkillGemElectrocutingArrow" variantId="ElectrocutingArrow" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Neural Overload" skillId="SupportNeuralOverloadPlayer" gemId="Metadata/Items/Gems/SkillGemNeuralOverload" variantId="NeuralOverload" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" gemId="Metadata/Items/Gems/SkillGemRapidAttacksSupportTwo" variantId="RapidAttacksSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Lightning Penetration" skillId="SupportLightningPenetrationPlayer" gemId="Metadata/Items/Gems/SkillGemLightningPenetrationSupport" variantId="LightningPenetrationSupport" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Barrage (Frenzy-Empowered Rod Burst)" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Barrage" skillId="BarragePlayer" gemId="Metadata/Items/Gems/SkillGemBarrage" variantId="Barrage" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Second Wind II" skillId="SupportSecondWindPlayerTwo" gemId="Metadata/Items/Gems/SkillGemSecondWindSupportTwo" variantId="SecondWindSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cooldown Recovery II" skillId="SupportCooldownRecoveryPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCooldownRecoverySupportTwo" variantId="CooldownRecoverySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Efficiency II" skillId="SupportEfficiencyPlayerTwo" gemId="Metadata/Items/Gems/SkillGemEfficiencySupportTwo" variantId="EfficiencySupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Called Shots (Auto Voltaic Mark)" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Called Shots" skillId="MetaDeadeyeMarksPlayer" gemId="Metadata/Items/Gems/SkillGemMetaDeadeyeMarks" variantId="MetaDeadeyeMarks" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Voltaic Mark" skillId="VoltaicMarkPlayer" gemId="Metadata/Items/Gems/SkillGemVoltaicMark" variantId="VoltaicMark" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Mark of Siphoning II" skillId="SupportMarkOfSiphoningPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMarkOfSiphoningSupportTwo" variantId="MarkOfSiphoningSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Herald of Thunder" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Herald of Thunder" skillId="HeraldOfThunderPlayer" gemId="Metadata/Items/Gems/SkillGemHeraldOfThunder" variantId="HeraldOfThunder" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Elemental Armament II" skillId="SupportElementalArmamentPlayerTwo" gemId="Metadata/Items/Gems/SkillGemElementalArmamentSupportTwo" variantId="ElementalArmamentSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Lightning Penetration" skillId="SupportLightningPenetrationPlayer" gemId="Metadata/Items/Gems/SkillGemLightningPenetrationSupport" variantId="LightningPenetrationSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Lightning Exposure" skillId="SupportLightningExposurePlayer" gemId="Metadata/Items/Gems/SkillGemLightningExposureSupport" variantId="LightningExposureSupport" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" gemId="Metadata/Items/Gems/SkillGemMagnifiedAreaSupportTwo" variantId="MagnifiedAreaSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Wind Dancer" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Wind Dancer" skillId="WindDancerPlayer" gemId="Metadata/Items/Gems/SkillGemWindDancer" variantId="WindDancer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Clarity II" skillId="SupportClarityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemClaritySupportTwo" variantId="ClaritySupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Precision II" skillId="SupportPrecisionPlayerTwo" gemId="Metadata/Items/Gems/SkillGemPrecisionSupportTwo" variantId="PrecisionSupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Combat Frenzy" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Combat Frenzy" skillId="CombatFrenzyPlayer" gemId="Metadata/Items/Gems/SkillGemCombatFrenzy" variantId="CombatFrenzy" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Charge Profusion II" skillId="SupportChargeProfusionPlayerTwo" gemId="Metadata/Items/Gems/SkillGemChargeProfusionSupportTwo" variantId="ChargeProfusionSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cannibalism II" skillId="SupportCannibalismPlayerTwo" gemId="Metadata/Items/Gems/SkillGemCannibalismSupportTwo" variantId="CannibalismSupportTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Vitality II" skillId="SupportVitalityPlayerTwo" gemId="Metadata/Items/Gems/SkillGemVitalitySupportTwo" variantId="VitalitySupportTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Items activeItemSet="1">
+    <ItemSet id="1" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="1" />
+      <Slot name="Weapon 2" itemId="2" />
+      <Slot name="Helmet" itemId="3" />
+      <Slot name="Body Armour" itemId="4" />
+      <Slot name="Gloves" itemId="5" />
+      <Slot name="Boots" itemId="6" />
+      <Slot name="Amulet" itemId="7" />
+      <Slot name="Ring 1" itemId="8" />
+      <Slot name="Ring 2" itemId="9" />
+      <Slot name="Belt" itemId="10" />
+    </ItemSet>
+    <Item id="1">
+Rarity: RARE
+Stormsong Bow
+Gemini Bow
+Implicits: 1
++50% Surpassing chance to fire an additional Arrow
+172% increased Physical Damage
+Adds 32 to 54 Physical Damage
+Adds 8 to 218 Lightning Damage
+18% increased Attack Speed
++4 to Level of all Projectile Skills
+Gain 40 Mana per enemy killed
+</Item>
+    <Item id="2">
+Rarity: RARE
+Voltaic Quiver
+Primed Quiver
+Implicits: 1
+10% increased Attack Speed
+55% increased Damage with Bow Skills
+Adds 2 to 66 Lightning damage to Attacks
+44% increased Projectile Speed
+15% increased Attack Speed
++1 to Level of all Projectile Skills
++31 to Dexterity
+</Item>
+    <Item id="3">
+Rarity: RARE
+Gale Hood
+Freebooter Cap
++160 to maximum Life
+96% increased Evasion Rating
+40% increased Evasion Rating
++45 to maximum Life
++43% to Fire Resistance
++43% to Cold Resistance
++25% to Chaos Resistance
+</Item>
+    <Item id="4">
+Rarity: RARE
+Tempest Garb
+Corsair Coat
+Implicits: 1
+5% increased Movement Speed
++205 to maximum Life
+105% increased Evasion Rating
++58 to Spirit
+Gain Deflection Rating equal to 25% of Evasion Rating
++43% to Lightning Resistance
++25% to Chaos Resistance
+</Item>
+    <Item id="5">
+Rarity: RARE
+Spark Grips
+Polished Bracers
++135 to maximum Life
+Adds 2 to 66 Lightning damage to Attacks
+96% increased Evasion Rating
+15% increased Attack Speed
++14 to Strength and Intelligence
++25% to Chaos Resistance
+</Item>
+    <Item id="6">
+Rarity: RARE
+Zephyr Stride
+Drakeskin Boots
+35% increased Movement Speed
++135 to maximum Life
+96% increased Evasion Rating
++43% to Cold Resistance
++43% to Lightning Resistance
++25% to Chaos Resistance
+</Item>
+    <Item id="7">
+Rarity: RARE
+Thunder Talisman
+Solar Amulet
+Implicits: 1
++15 to Spirit
++135 to maximum Life
++48 to Spirit
++140 to maximum Mana
++3 to Level of all Projectile Skills
++17% to all Elemental Resistances
++31 to Dexterity
+</Item>
+    <Item id="8">
+Rarity: RARE
+Arc Loop
+Topaz Ring
+Implicits: 1
++30% to Lightning Resistance
++110 to maximum Life
+Adds 2 to 66 Lightning damage to Attacks
++170 to maximum Mana
++43% to Fire Resistance
++43% to Cold Resistance
++31 to Intelligence
+</Item>
+    <Item id="9">
+Rarity: RARE
+Surge Band
+Ruby Ring
+Implicits: 1
++30% to Fire Resistance
++110 to maximum Life
+Adds 2 to 66 Lightning damage to Attacks
++170 to maximum Mana
++43% to Lightning Resistance
++25% to Chaos Resistance
+Leech 6.5% of Physical Attack Damage as Mana
+</Item>
+    <Item id="10">
+Rarity: RARE
+Storm Sash
+Fine Belt
+Implicits: 2
+Has 3 Charm Slots
+Flasks gain 0.17 charges per Second
++160 to maximum Life
+38% increased Flask Life Recovery rate
+Life Flasks gain 0.17 charges per Second
++43% to Fire Resistance
++43% to Cold Resistance
++35 to Strength
+</Item>
+  </Items>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1">
+      <Input name="enemyIsBoss" string="Pinnacle" />
+      <Input name="conditionEnemyShocked" boolean="true" />
+      <Input name="useFrenzyCharges" boolean="true" />
+    </ConfigSet>
+  </Config>
+</PathOfBuilding2>

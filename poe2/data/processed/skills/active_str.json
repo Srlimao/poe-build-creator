@@ -1,0 +1,6878 @@
+[
+  {
+    "id": "Metadata/Items/Gems/SkillGemBerserk",
+    "name": "Berserk",
+    "base_type_name": "Berserk",
+    "granted_effect_id": "BerserkPlayer",
+    "variant_id": "Berserk",
+    "gem_type": "Buff",
+    "tier": 14,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "grants_active_skill",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Persistent",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, strengthens your Rage, but causes you to lose Life while not losing Rage.",
+    "skill_types": [
+      "Persistent",
+      "OngoingSkill",
+      "HasReservation",
+      "AttackInPlace",
+      "Buff"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "skill_base_life_loss_%_per_minute_per_rage_while_not_losing_rage_to_apply",
+        6
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemMortarCannon",
+    "name": "Mortar Cannon",
+    "base_type_name": "Mortar Cannon",
+    "granted_effect_id": "MetaMortarCannonPlayer",
+    "variant_id": "MortarCannon",
+    "gem_type": "Totem",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "grenade",
+      "meta",
+      "strength",
+      "totem"
+    ],
+    "tag_string": "Grenade, Duration, Meta",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Raise a cannon Ballista Totem which uses socketed Grenade Skills, with significantly improved Cooldown Recovery Rate.",
+    "skill_types": [
+      "Trappable",
+      "Meta",
+      "TotemsAreBallistae",
+      "Limit",
+      "SummonsTotem",
+      "Duration",
+      "Grenade",
+      "SummonsAttackTotem",
+      "Mineable",
+      "UsableWhileMoving"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_totem_duration",
+        8000
+      ],
+      [
+        "base_totem_range",
+        120
+      ],
+      [
+        "base_number_of_totems_allowed",
+        1
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemToxicGrenade",
+    "name": "Gas Grenade",
+    "base_type_name": "Gas Grenade",
+    "granted_effect_id": "ToxicGrenadePlayer",
+    "variant_id": "ToxicGrenade",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "chaos",
+      "dexterity",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "grenade",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Projectile, Grenade, Fire, Chaos, Duration",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a bouncing Grenade that causes a burst of Poison gas when its fuse expires, damaging enemies and leaving behind a growing Poison cloud. Burning effects or Detonator skills will cause the cloud to explode in a fiery blast.",
+    "skill_types": [
+      "MirageArcherCanUse",
+      "Cooldown",
+      "UsableWhileMoving",
+      "Fire",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "ProjectileNumber",
+      "Duration",
+      "Limit",
+      "Area",
+      "CreatesGroundEffect",
+      "Projectile",
+      "Chaos",
+      "Attack",
+      "Grenade",
+      "DetonatesAfterTime"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "action_required_target_facing_angle_tolerance_degrees",
+        90
+      ],
+      [
+        "base_skill_detonation_time",
+        2000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "fixed_projectile_spread",
+        30
+      ],
+      [
+        "active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles",
+        15
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemShockGrenade",
+    "name": "Voltaic Grenade",
+    "base_type_name": "Voltaic Grenade",
+    "granted_effect_id": "ShockGrenadePlayer",
+    "variant_id": "ShockGrenade",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "grenade",
+      "lightning",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Projectile, Grenade, Lightning, Duration",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a bouncing Grenade that discharges an Electrocuting Lightning blast when its fuse expires, causing all Lightning Hits against enemies to contribute to Electrocution buildup for a duration.",
+    "skill_types": [
+      "Triggerable",
+      "MirageArcherCanUse",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "ProjectileNumber",
+      "Duration",
+      "UsableWhileMoving",
+      "Area",
+      "Cooldown",
+      "Projectile",
+      "Lightning",
+      "Attack",
+      "Grenade",
+      "DetonatesAfterTime"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "action_required_target_facing_angle_tolerance_degrees",
+        90
+      ],
+      [
+        "base_skill_detonation_time",
+        2500
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_lightning",
+        80
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "fixed_projectile_spread",
+        30
+      ],
+      [
+        "active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles",
+        15
+      ],
+      [
+        "base_secondary_skill_effect_duration",
+        6000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemStaffConsecrate",
+    "name": "Consecrate",
+    "base_type_name": "Consecrate",
+    "granted_effect_id": "StaffConsecratePlayer",
+    "variant_id": "StaffConsecrate",
+    "gem_type": "Spell",
+    "tier": 0,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "nova",
+      "spell",
+      "strength"
+    ],
+    "tag_string": "AoE, Duration, Nova",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 1.25,
+    "description": "Create an area of Consecrated Ground around you.",
+    "skill_types": [
+      "Spell",
+      "Triggerable",
+      "AreaSpell",
+      "Duration",
+      "Cascadable",
+      "Area",
+      "Nova",
+      "CreatesGroundEffect",
+      "UsableWhileMoving"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        22
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemVolcano",
+    "name": "Volcano",
+    "base_type_name": "Volcano",
+    "granted_effect_id": "VolcanoPlayer",
+    "variant_id": "Volcano",
+    "gem_type": "Spell",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "channelling",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "intelligence",
+      "projectile",
+      "spell",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "AoE, Projectile, Sustained, Fire, Duration, Channelling",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 0.8,
+    "description": "Uplift a volcano from the earth, damaging enemies standing on it and releasing a spray of molten Projectiles. While the volcano persists, Slamming it will cause another Projectile spray. Channelling this Skill for longer makes the initial eruption more violent, but does not affect subsequent Projectile sprays.",
+    "skill_types": [
+      "Trappable",
+      "Spell",
+      "UsableWhileMoving",
+      "AreaSpell",
+      "Fire",
+      "Limit",
+      "Duration",
+      "GamepadDeflectable",
+      "Area",
+      "Sustained",
+      "Projectile",
+      "Damage",
+      "Mineable",
+      "Totemable",
+      "Channel"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "volcano_fires_projectiles_every_x_ms",
+        500
+      ],
+      [
+        "volcano_maximum_number_of_stages",
+        4
+      ],
+      [
+        "volcano_initial_explosion_damage_+%_final_per_additional_stage",
+        150
+      ],
+      [
+        "volcano_initial_explosion_number_of_additional_projectiles_per_additional_stage",
+        4
+      ],
+      [
+        "volcano_base_number_of_geysers_allowed",
+        1
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        12
+      ],
+      [
+        "active_skill_projectile_speed_+%_variation_final",
+        80
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        30
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "channel_start_duration_as_%_of_cast_time",
+        50
+      ],
+      [
+        "channel_end_duration_as_%_of_cast_time",
+        50
+      ],
+      [
+        "volcano_gain_stage_every_%_of_cast_time",
+        100
+      ],
+      [
+        "volcano_delay_between_slams_ms",
+        30
+      ],
+      [
+        "volcano_slam_unscalable_limit",
+        10
+      ],
+      [
+        "volcano_sustains_every_%_of_cast_time",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWolfPack",
+    "name": "Wolf Pack",
+    "base_type_name": "Wolf Pack",
+    "granted_effect_id": "WolfPackPlayer",
+    "variant_id": "WolfPack",
+    "gem_type": "Minion",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "companion",
+      "grants_active_skill",
+      "intelligence",
+      "minion",
+      "persistent",
+      "physical",
+      "strength"
+    ],
+    "tag_string": "Companion, Persistent, Physical",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "Activate to summon a pack of Wolf Companions. The pack treated as a single Companion for effects that count or limit Companions, regardless of the number of Wolves in the pack.",
+    "skill_types": [
+      "Persistent",
+      "AttackInPlace",
+      "CreatesMinion",
+      "HasReservation",
+      "CreatesCompanion",
+      "Physical",
+      "Companion",
+      "Minion"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "skill_minion_summon_delay_interval_ms",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemFeralInvocation",
+    "name": "Feral Invocation",
+    "base_type_name": "Feral Invocation",
+    "granted_effect_id": "MetaFeralInvocationPlayer",
+    "variant_id": "FeralInvocation",
+    "gem_type": "Buff",
+    "tier": 14,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "grants_active_skill",
+      "intelligence",
+      "invocation",
+      "meta",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Persistent, Invocation, Meta",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 0,
+    "description": "While active, gains Energy when you spend Mana. Using the Invocation once sufficient Energy is gathered will consume the Energy to create visages which attack once with a socketed Shapeshifting Attack, creating multiple visages if it has enough Energy.",
+    "skill_types": [
+      "Persistent",
+      "Triggers",
+      "Meta",
+      "HasReservation",
+      "Cooldown",
+      "AttackInPlace",
+      "CanHaveMultipleOngoingSkillInstances",
+      "OngoingSkill",
+      "Invocation",
+      "GeneratesEnergy",
+      "Buff"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "generic_ongoing_trigger_maximum_energy",
+        500
+      ],
+      [
+        "feral_invocation_clone_spawn_delay_ms",
+        400
+      ],
+      [
+        "feral_invocation_gain_1_energy_per_X_mana_spent",
+        20
+      ],
+      [
+        "feral_invocation_distance_from_target",
+        20
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemBarkskin",
+    "name": "Barkskin",
+    "base_type_name": "Barkskin",
+    "granted_effect_id": "BarkskinPlayer",
+    "variant_id": "Barkskin",
+    "gem_type": "Buff",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Persistent, Duration",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, taking Hit damage from enemies to your Energy Shield causes you to gain Armour for a short duration. Armour gained from multiple Hits can stack. The total Armour gained from this Skill cannot exceed the Item Armour on your Equipped Armour Items.",
+    "skill_types": [
+      "Persistent",
+      "OngoingSkill",
+      "HasReservation",
+      "AttackInPlace",
+      "Buff",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        6000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWolfPounce",
+    "name": "Pounce",
+    "base_type_name": "Pounce",
+    "granted_effect_id": "WolfPouncePlayer",
+    "variant_id": "WolfPounce",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "mark",
+      "melee",
+      "meta",
+      "minion",
+      "shapeshift",
+      "slam",
+      "strength",
+      "travel",
+      "trigger",
+      "wolf"
+    ],
+    "tag_string": "Minion, Shapeshift, Werewolf, AoE, Melee, Slam, Trigger, Mark, Duration, Travel, Meta",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Werewolf and leap to a target location, damaging enemies in an area around where you land. Predator's Mark will be Triggered targeting the highest Rarity enemy Hit, or if a Mark gem is socketed into this Skill, that Mark will be Triggered instead. Using this Skill allows any Wolf Minions you have to leap immediately.",
+    "skill_types": [
+      "Meta",
+      "Jumping",
+      "Cooldown",
+      "Travel",
+      "Area",
+      "Wolf",
+      "Slam",
+      "Shapeshift",
+      "Melee",
+      "Attack"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "total_attack_time_+_ms",
+        200
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        20
+      ],
+      [
+        "wolf_pounce_mark_shockwave_delay_ms",
+        150
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemBearRampage",
+    "name": "Rampage",
+    "base_type_name": "Rampage",
+    "granted_effect_id": "BearRampagePlayer",
+    "variant_id": "BearRampage",
+    "gem_type": "Attack",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "bear",
+      "channelling",
+      "grants_active_skill",
+      "intelligence",
+      "melee",
+      "shapeshift",
+      "slam",
+      "strength",
+      "sustained",
+      "travel"
+    ],
+    "tag_string": "Shapeshift, Bear, AoE, Melee, Slam, Sustained, Channelling, Travel",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Bear and charge forward, Slamming the ground as you run. Channelling ends after a short amount of time but can be prolonged by spending Rage.",
+    "skill_types": [
+      "ConsumesRage",
+      "Bear",
+      "Travel",
+      "Sustained",
+      "Area",
+      "Melee",
+      "Channel",
+      "Slam",
+      "Attack",
+      "CreatesGroundEffect",
+      "Shapeshift"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        22
+      ],
+      [
+        "base_minimum_channel_time_ms",
+        3000
+      ],
+      [
+        "aftershock_delay_ms",
+        300
+      ],
+      [
+        "shapeshift_minimum_channel_time_ms_+",
+        650
+      ],
+      [
+        "bear_rampage_base_movement_speed",
+        55
+      ],
+      [
+        "bear_skills_additional_base_attack_time_when_performing_from_default_stance",
+        500
+      ],
+      [
+        "channelled_skill_suppress_ongoing_rage_cost_for_first_X_ms",
+        2500
+      ],
+      [
+        "active_skill_on_start_gain_pushiness_+",
+        15
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemThunderstorm",
+    "name": "Thunderstorm",
+    "base_type_name": "Thunderstorm",
+    "granted_effect_id": "ThunderstormPlayer",
+    "variant_id": "Thunderstorm",
+    "gem_type": "Spell",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "lightning",
+      "spell",
+      "storm",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "AoE, Sustained, Lightning, Duration, Storm",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 0.9,
+    "description": "Conjure a thunderstorm which causes lightning strikes and torrential rain in an area. Enemies in the area are Drenched, causing them to become Shocked or Frozen more easily. Plants in the area become Overgrown.",
+    "skill_types": [
+      "Trappable",
+      "Spell",
+      "Triggerable",
+      "AreaSpell",
+      "Limit",
+      "Duration",
+      "Cascadable",
+      "Area",
+      "Storm",
+      "Sustained",
+      "Damage",
+      "UsableWhileMoving",
+      "Totemable",
+      "Lightning"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        23
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        8
+      ],
+      [
+        "lightning_storm_max_number_of_storms",
+        1
+      ],
+      [
+        "lightning_storm_hit_frequency_ms",
+        350
+      ],
+      [
+        "lightning_storm_hit_frequency_variance_ms",
+        150
+      ],
+      [
+        "base_skill_effect_duration",
+        12000
+      ],
+      [
+        "base_secondary_skill_effect_duration",
+        2000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "thunderstorm_wet_debuff_shock_chance_on_+%_final",
+        50
+      ],
+      [
+        "thunderstorm_wet_debuff_hit_damage_freeze_multiplier_+%_final",
+        25
+      ],
+      [
+        "lightning_storm_hit_prevention_duration_ms",
+        500
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWalkingCalamity",
+    "name": "Walking Calamity",
+    "base_type_name": "Walking Calamity",
+    "granted_effect_id": "WalkingCalamityPlayer",
+    "variant_id": "WalkingCalamity",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "bear",
+      "buff",
+      "conditional",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "intelligence",
+      "shapeshift",
+      "strength",
+      "trigger"
+    ],
+    "tag_string": "Shapeshift, Buff, Bear, AoE, Trigger, Fire, Duration, Conditional",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Build Glory by gaining Rage while already at maximum Rage. When you have maximum Glory, roar to the heavens to bring them down upon your enemies. For the duration of the Skill, meteors rain down around you and you Gain Fire damage and Rage regeneration. This Skill's effects are suppressed if you leave Bear form, but will resume if you return to Bear form before the duration expires.",
+    "skill_types": [
+      "Buff",
+      "Fire",
+      "Bear",
+      "Duration",
+      "Area",
+      "Shapeshift",
+      "Attack",
+      "HasUsageCondition",
+      "UsableWhileMoving"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_requires_X_glory",
+        50
+      ],
+      [
+        "base_skill_effect_duration",
+        10000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        80
+      ],
+      [
+        "walking_calamity_spawn_meteor_every_ms",
+        150
+      ],
+      [
+        "walking_calamity_base_rage_regeneration_per_minute",
+        300
+      ],
+      [
+        "walking_calamity_non_skill_base_all_damage_%_to_gain_as_fire",
+        30
+      ],
+      [
+        "walking_calamity_large_meteor_every",
+        15
+      ],
+      [
+        "bear_skills_additional_base_attack_time_when_performing_from_default_stance",
+        300
+      ],
+      [
+        "walking_calamity_large_meteor_same_target_prevention_duration_ms",
+        2000
+      ],
+      [
+        "walking_calamity_meteor_frequency_+%_per_enemy_in_walking_calamity_radius",
+        50
+      ],
+      [
+        "walking_calamity_meteor_frequency_+%_cap",
+        200
+      ],
+      [
+        "walking_calamity_ignore_first_x_enemies_for_frequency_increase",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSavageFury",
+    "name": "Savage Fury",
+    "base_type_name": "Savage Fury",
+    "granted_effect_id": "SavageFuryPlayer",
+    "variant_id": "SavageFury",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Persistent, Duration",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 0,
+    "description": "While active, your Fury builds from Attacking enemies. Using this Skill releases your Fury to send you into a bestial frenzy, gaining damage and Onslaught but constantly losing life and forcing you into animal form. The frenzy ends immediately if you return to human form. You cannot gain Fury while in a frenzy.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "AttackInPlace",
+      "OngoingSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "wild_beast_energy_per_hit",
+        1
+      ],
+      [
+        "wild_beast_maximum_energy",
+        20
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemEternalRage",
+    "name": "Eternal Rage",
+    "base_type_name": "Eternal Rage",
+    "granted_effect_id": "EternalRagePlayer",
+    "variant_id": "EternalRage",
+    "gem_type": "Buff",
+    "tier": 14,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "grants_active_skill",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Persistent",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0,
+    "description": "While active, you constantly regenerate Rage.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "ReserveInAllSets",
+      "OngoingSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemBriarpatch",
+    "name": "Briarpatch",
+    "base_type_name": "Briarpatch",
+    "granted_effect_id": "BriarpatchPlayer",
+    "variant_id": "Briarpatch",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "buff",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "persistent",
+      "physical",
+      "plant",
+      "spell",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "Spell, Persistent, AoE, Sustained, Physical, Duration, Plant",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 0,
+    "description": "While active, a portion of the Physical Attack damage you deal is stored. Casting a Spell uses the stored damage to create a patch of Thorny Ground that deals Spell damage to moving enemies.",
+    "skill_types": [
+      "Persistent",
+      "Spell",
+      "Buff",
+      "HasReservation",
+      "Plant",
+      "AttackInPlace",
+      "Duration",
+      "CreatesGroundEffect",
+      "Area",
+      "OngoingSkill",
+      "Sustained",
+      "Damage",
+      "AreaSpell",
+      "Limit",
+      "Physical"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "briarpatch_stores_permyriad_of_physical_damage_dealt",
+        100
+      ],
+      [
+        "briarpatch_ground_creation_delay_ms",
+        8000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        30
+      ],
+      [
+        "base_skill_effect_duration",
+        6000
+      ],
+      [
+        "base_briarpatch_ground_limit",
+        1
+      ],
+      [
+        "skill_specific_stat_description_mode",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemFuriousSlam",
+    "name": "Furious Slam",
+    "base_type_name": "Furious Slam",
+    "granted_effect_id": "FuriousSlamPlayer",
+    "variant_id": "FuriousSlam",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "bear",
+      "grants_active_skill",
+      "intelligence",
+      "melee",
+      "shapeshift",
+      "slam",
+      "strength"
+    ],
+    "tag_string": "Shapeshift, Bear, AoE, Melee, Slam",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Bear and Slam the ground with great force, causing a pair of shockwaves. Can spend Rage to create larger shockwaves that leave behind Jagged Ground.",
+    "skill_types": [
+      "ConsumesRage",
+      "Area",
+      "Melee",
+      "Triggerable",
+      "Slam",
+      "Attack",
+      "Bear",
+      "Shapeshift"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        20
+      ],
+      [
+        "active_skill_hit_damage_stun_multiplier_+%_final",
+        60
+      ],
+      [
+        "aftershock_delay_ms",
+        500
+      ],
+      [
+        "bear_skills_additional_base_attack_time_when_performing_from_default_stance",
+        400
+      ],
+      [
+        "bear_slam_spend_X_rage_for_stronger_slam",
+        10
+      ],
+      [
+        "cascade_aftershock_spacing_area_%_override",
+        100
+      ],
+      [
+        "cascade_aftershock_angle_offset_override",
+        20
+      ],
+      [
+        "use_time_+_ms_if_shapeshift_required",
+        400
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemFerociousRoar",
+    "name": "Ferocious Roar",
+    "base_type_name": "Ferocious Roar",
+    "granted_effect_id": "FerociousRoarMetaPlayer",
+    "variant_id": "FerociousRoar",
+    "gem_type": "Warcry",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "bear",
+      "grants_active_skill",
+      "intelligence",
+      "meta",
+      "nova",
+      "shapeshift",
+      "strength",
+      "warcry"
+    ],
+    "tag_string": "Shapeshift, Bear, AoE, Nova, Meta",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1.1,
+    "description": "Shapeshift into a Bear and roar in defiance, immediately gaining Rage if there are enemies nearby and Empowering subsequent Attacks to Break Armour. Alternatively, socketing a human-form Warcry into this Skill triggers that Warcry instead, and augments its damage and area. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
+    "skill_types": [
+      "Area",
+      "Meta",
+      "Nova",
+      "Cooldown",
+      "Shapeshift",
+      "Warcry",
+      "Bear"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "bear_warcry_gain_X_centirage_per_enemy_power",
+        200
+      ],
+      [
+        "warcry_empowers_per_X_monster_power",
+        8
+      ],
+      [
+        "warcry_empowers_per_X_monster_power_mp_cap",
+        64
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        70
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemCastOnMeleeKill",
+    "name": "Cast on Melee Kill",
+    "base_type_name": "Cast on Melee Kill",
+    "granted_effect_id": "MetaCastOnMeleeKillPlayer",
+    "variant_id": "CastOnMeleeKill",
+    "gem_type": "Buff",
+    "tier": 0,
+    "natural_max_level": 1,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "grants_active_skill",
+      "intelligence",
+      "meta",
+      "persistent",
+      "strength",
+      "trigger"
+    ],
+    "tag_string": "Persistent, Trigger, Meta",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 0,
+    "description": "While active, gains Energy when you kill enemies with Melee Attacks and triggers socketed spells on reaching maximum Energy.",
+    "skill_types": [
+      "Persistent",
+      "CanHaveMultipleOngoingSkillInstances",
+      "OngoingSkill",
+      "HasReservation",
+      "Triggers",
+      "Buff",
+      "GeneratesEnergy",
+      "Meta"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": 60,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "cast_on_melee_kill_gain_X_centienergy_per_monster_power_on_melee_kill",
+        300
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemMagmaBarrier",
+    "name": "Magma Barrier",
+    "base_type_name": "Magma Barrier",
+    "granted_effect_id": "MagmaBarrierPlayer",
+    "variant_id": "MagmaBarrier",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "buff",
+      "fire",
+      "grants_active_skill",
+      "melee",
+      "persistent",
+      "strength",
+      "trigger"
+    ],
+    "tag_string": "Attack, Persistent, AoE, Melee, Trigger, Fire",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0,
+    "description": "While active, increases your Block Chance passively and imbues your Shield with lava over time. When fully imbued, your next Block with your Shield raised will expend the lava to Trigger the Magma Spray skill and grant you an Endurance Charge.",
+    "skill_types": [
+      "Persistent",
+      "GeneratesCharges",
+      "Buff",
+      "HasReservation",
+      "Fire",
+      "OngoingSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "skill_igneous_shield_grants_block_chance_+%",
+        25
+      ],
+      [
+        "igneous_shield_charge_up_time_ms",
+        8000
+      ],
+      [
+        "igneous_shield_charge_up_time_+%",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemEmergencyReload",
+    "name": "Emergency Reload",
+    "base_type_name": "Emergency Reload",
+    "granted_effect_id": "EmergencyReloadPlayer",
+    "variant_id": "EmergencyReload",
+    "gem_type": "Buff",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "strength"
+    ],
+    "tag_string": "Duration",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 0,
+    "description": "Instantly reload all your Crossbow Ammunition clips and Empower each clip's Ammunition to deal more damage for a duration.",
+    "skill_types": [
+      "IndeterminateEmpowermentAmount",
+      "InstantNoRepeatWhenHeld",
+      "Buff",
+      "EmpowersOtherSkill",
+      "Cooldown",
+      "Instant",
+      "ModifiesNextSkill",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        6000
+      ],
+      [
+        "skill_specific_stat_description_mode",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemCastOnMeleeStun",
+    "name": "Cast on Melee Stun",
+    "base_type_name": "Cast on Melee Stun",
+    "granted_effect_id": "MetaCastOnMeleeStunPlayer",
+    "variant_id": "CastOnMeleeStun",
+    "gem_type": "Buff",
+    "tier": 0,
+    "natural_max_level": 1,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "grants_active_skill",
+      "meta",
+      "persistent",
+      "strength",
+      "trigger"
+    ],
+    "tag_string": "Persistent, Trigger, Meta",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0,
+    "description": "While active, gains Energy when you Stun enemies with Melee Attacks and triggers socketed spells on reaching maximum Energy.",
+    "skill_types": [
+      "Persistent",
+      "CanHaveMultipleOngoingSkillInstances",
+      "OngoingSkill",
+      "HasReservation",
+      "Triggers",
+      "Buff",
+      "GeneratesEnergy",
+      "Meta"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": 60,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "cast_on_melee_stun_gain_X_centienergy_per_monster_power_on_stun",
+        200
+      ],
+      [
+        "cast_on_melee_stun_gain_X_centienergy_per_monster_power_on_heavy_stun",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemAncestralWarriorTotem",
+    "name": "Ancestral Warrior Totem",
+    "base_type_name": "Ancestral Warrior Totem",
+    "granted_effect_id": "AncestralWarriorTotemPlayer",
+    "variant_id": "AncestralWarriorTotem",
+    "gem_type": "Totem",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "conditional",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "meta",
+      "strength",
+      "totem"
+    ],
+    "tag_string": "Attack, AoE, Melee, Duration, Conditional, Meta",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 0.5,
+    "description": "Consume 3 Endurance Charges to Raise a Totem that conjures spirit warriors. Each warrior uses a socketed Mace Skill once, then disappears. Cannot use Channelling Skills or Skills with Cooldowns.",
+    "skill_types": [
+      "Trappable",
+      "Meta",
+      "SummonsTotem",
+      "Duration",
+      "SkillConsumesEnduranceChargesOnUse",
+      "Area",
+      "Melee",
+      "SummonsAttackTotem",
+      "ConsumesCharges",
+      "Mineable",
+      "HasUsageCondition",
+      "RequiresCharges"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_totem_duration",
+        8000
+      ],
+      [
+        "base_totem_range",
+        60
+      ],
+      [
+        "active_skill_requires_X_endurance_charges",
+        3
+      ],
+      [
+        "non_modifiable_totem_limit",
+        10
+      ],
+      [
+        "ancestral_warrior_totem_total_use_time_%_as_idle_after_animation",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemMetaSpellTotem",
+    "name": "Spell Totem",
+    "base_type_name": "Spell Totem",
+    "granted_effect_id": "SummonMetaTotemSpellTotemPlayer",
+    "variant_id": "MetaSpellTotem",
+    "gem_type": "Totem",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "conditional",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "meta",
+      "spell",
+      "strength",
+      "totem"
+    ],
+    "tag_string": "Spell, Duration, Conditional, Meta",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 0.5,
+    "description": "Consume any combination of 3 Power and/or Endurance Charges to raise a Totem that uses socketed Spells. Cannot use Skills with Cooldowns.",
+    "skill_types": [
+      "Trappable",
+      "SkillConsumesPowerChargesOnUse",
+      "Meta",
+      "Limit",
+      "SummonsTotem",
+      "Duration",
+      "UsableWhileMoving",
+      "SkillConsumesEnduranceChargesOnUse",
+      "ConsumesCharges",
+      "Mineable",
+      "HasUsageCondition",
+      "RequiresCharges"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_totem_duration",
+        8000
+      ],
+      [
+        "base_totem_range",
+        80
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "active_skill_requires_X_power_or_endurance_charges",
+        3
+      ],
+      [
+        "spell_totem_maximum_life_+%_final_per_endurance_charge_consumed",
+        20
+      ],
+      [
+        "spell_totem_totem_duration_+%_final_per_endurance_charge_consumed",
+        20
+      ],
+      [
+        "spell_totem_damage_+%_final_per_power_charge_consumed",
+        10
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemFlashGrenade",
+    "name": "Flash Grenade",
+    "base_type_name": "Flash Grenade",
+    "granted_effect_id": "FlashGrenadePlayer",
+    "variant_id": "FlashGrenade",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "grenade",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Projectile, Grenade",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a bouncing Grenade that unleashes a Blinding, Stunning explosion when its fuse expires.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "ProjectileNumber",
+      "MirageArcherCanUse",
+      "Area",
+      "Projectile",
+      "Cooldown",
+      "Attack",
+      "Grenade",
+      "DetonatesAfterTime"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "action_required_target_facing_angle_tolerance_degrees",
+        90
+      ],
+      [
+        "base_skill_detonation_time",
+        850
+      ],
+      [
+        "attacks_chance_to_blind_on_hit_%",
+        100
+      ],
+      [
+        "active_skill_hit_damage_stun_multiplier_+%_final",
+        500
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "fixed_projectile_spread",
+        30
+      ],
+      [
+        "active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles",
+        15
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemOilGrenade",
+    "name": "Oil Grenade",
+    "base_type_name": "Oil Grenade",
+    "granted_effect_id": "OilGrenadePlayer",
+    "variant_id": "OilGrenade",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "grenade",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Projectile, Grenade, Fire, Duration",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a bouncing Grenade that bursts in a spray of Oil when the fuse expires or when it impacts an Enemy, dealing minimal damage but covering the ground and nearby enemies in Oil. Oil created this way can be Ignited by Detonator Skills or Ignited Ground.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "MirageArcherCanUse",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "ProjectileNumber",
+      "Duration",
+      "CreatesGroundEffect",
+      "Area",
+      "Cooldown",
+      "Projectile",
+      "Fire",
+      "Attack",
+      "Grenade",
+      "DetonatesAfterTime"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "ground_oil_art_variation",
+        2000
+      ],
+      [
+        "action_required_target_facing_angle_tolerance_degrees",
+        90
+      ],
+      [
+        "base_skill_detonation_time",
+        1600
+      ],
+      [
+        "base_secondary_skill_effect_duration",
+        6000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "skill_base_oil_movement_speed_+%_final_to_apply",
+        -40
+      ],
+      [
+        "skill_base_oil_exposure_-_to_total_elemental_resistance",
+        20
+      ],
+      [
+        "fixed_projectile_spread",
+        30
+      ],
+      [
+        "active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles",
+        15
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemShieldCharge",
+    "name": "Shield Charge",
+    "base_type_name": "Shield Charge",
+    "granted_effect_id": "ShieldChargePlayer",
+    "variant_id": "ShieldCharge",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "channelling",
+      "grants_active_skill",
+      "melee",
+      "physical",
+      "strength",
+      "travel"
+    ],
+    "tag_string": "AoE, Melee, Physical, Channelling, Travel",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "Channel to charge in the target direction. You will crash into enemies on your path, stopping your charge and dealing damage to enemies in an area, and extra damage to the enemies you collided with. While charging, your Shield is raised and you will Block all incoming Blockable hits.",
+    "skill_types": [
+      "ActiveBlock",
+      "Physical",
+      "RequiresShield",
+      "Travel",
+      "Area",
+      "Melee",
+      "Channel",
+      "Attack",
+      "NonWeaponAttack"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        24
+      ],
+      [
+        "base_minimum_channel_time_ms",
+        1300
+      ],
+      [
+        "base_skill_effect_duration",
+        5000
+      ],
+      [
+        "shield_charge_base_movement_speed",
+        90
+      ],
+      [
+        "shield_charge_extra_distance",
+        80
+      ],
+      [
+        "shield_charge_acceleration_duration_ms",
+        0
+      ],
+      [
+        "shield_charge_hit_damage_stun_multiplier_when_fully_charged_+%_final",
+        400
+      ],
+      [
+        "active_skill_on_start_gain_pushiness_+",
+        10
+      ],
+      [
+        "shield_charge_pushiness_+_while_fully_charged",
+        -30
+      ],
+      [
+        "shield_charge_pushiness_+_while_decelerating",
+        -10
+      ],
+      [
+        "base_additional_damage_from_distance_+%_final",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemFragmentationRounds",
+    "name": "Fragmentation Rounds",
+    "base_type_name": "Load Fragmentation Rounds",
+    "granted_effect_id": "FragmentationRoundsAmmoPlayer",
+    "variant_id": "FragmentationRounds",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "merging",
+      "payoff",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Payoff, Merging",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 0.8,
+    "description": "Load your Crossbow with Piercing bolts that fragment in flight. Bolts that hit a Frozen enemy Consume the Freeze and cause an explosion of shrapnel. Bolts that hit an Ice Crystal cause it to explode. These fragments can Merge.",
+    "skill_types": [
+      "ReservesManually",
+      "Attack",
+      "UsableWhileMoving",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        1
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSiegeCascade",
+    "name": "Siege Cascade",
+    "base_type_name": "Load Siege Cascade",
+    "granted_effect_id": "SiegeCascadeAmmoPlayer",
+    "variant_id": "SiegeCascade",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "projectile",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Sustained",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Load your Crossbow with enemy-seeking payloads which are fired into the air, dropping a bolt near every enemy in the target area. These bolts lodge in the ground and explode after a short delay.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "ReservesManually",
+      "Attack",
+      "MirageArcherCanUse",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        1
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "active_skill_reload_speed_+%_final",
+        -30
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemArmourPiercingRounds",
+    "name": "Armour Piercing Rounds",
+    "base_type_name": "Load Armour Piercing Rounds",
+    "granted_effect_id": "ArmourPiercingBoltsAmmoPlayer",
+    "variant_id": "ArmourPiercingRounds",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "physical",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "Ammunition, Projectile, Physical",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 0.6,
+    "description": "Load your Crossbow with a clip of bolts that can be fired rapidly and Break enemy Armour. Using this Skill again reloads the clip.",
+    "skill_types": [
+      "ReservesManually",
+      "Attack",
+      "UsableWhileMoving",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemExplosiveShot",
+    "name": "Explosive Shot",
+    "base_type_name": "Load Explosive Shot",
+    "granted_effect_id": "ExplosiveShotAmmoPlayer",
+    "variant_id": "ExplosiveShot",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "detonator",
+      "dexterity",
+      "fire",
+      "grants_active_skill",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Fire, Detonator",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1.5,
+    "description": "Load your Crossbow with flaming bolts that explode on impact. The explosion will cause any Grenades in its area of effect to also explode.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "ReservesManually",
+      "Attack",
+      "MirageArcherCanUse",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        1
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "active_skill_reload_speed_+%_final",
+        -30
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemIncendiaryShot",
+    "name": "Incendiary Shot",
+    "base_type_name": "Load Incendiary Shot",
+    "granted_effect_id": "IncendiaryShotAmmoPlayer",
+    "variant_id": "IncendiaryShot",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "dexterity",
+      "fire",
+      "grants_active_skill",
+      "merging",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Fire, Merging",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 0.8,
+    "description": "Load your Crossbow with flaming bolts that fragment in flight, damaging and Igniting enemies on hit and in a small cone behind their final target. These fragments can Merge.",
+    "skill_types": [
+      "ReservesManually",
+      "Attack",
+      "UsableWhileMoving",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        1
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemRapidShot",
+    "name": "Rapid Shot",
+    "base_type_name": "Load Rapid Shot",
+    "granted_effect_id": "RapidShotAmmoPlayer",
+    "variant_id": "RapidShot",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "attack",
+      "dexterity",
+      "fire",
+      "grants_active_skill",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "Ammunition, Projectile, Fire",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1.2,
+    "description": "Load your Crossbow with a large clip of heated bolts. Heat builds up on your Crossbow as you fire them, and reaching maximum Heat will prevent you from firing or reloading these bolts for a short time. However, other Skills can Consume Heat for extra benefits. Using this Skill again reloads the clip.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "ReservesManually",
+      "Attack",
+      "MirageArcherCanUse",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "base_number_of_crossbow_bolts",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemGlacialBolt",
+    "name": "Glacial Bolt",
+    "base_type_name": "Load Glacial Bolt",
+    "granted_effect_id": "GlacialBoltAmmoPlayer",
+    "variant_id": "GlacialBolt",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "cold",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Cold, Duration",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Load your Crossbow with icy bolts that create two walls of Ice Crystals at the end of their flight.",
+    "skill_types": [
+      "ToggleSpawnedObjectTargetable_DefaultOn",
+      "UsableWhileMoving",
+      "ReservesManually",
+      "Attack",
+      "MirageArcherCanUse",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        1
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemPermafrostBolts",
+    "name": "Permafrost Bolts",
+    "base_type_name": "Load Permafrost Bolts",
+    "granted_effect_id": "PermafrostBoltsAmmoPlayer",
+    "variant_id": "PermafrostBolts",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "cold",
+      "dexterity",
+      "grants_active_skill",
+      "merging",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Cold, Merging",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 0.8,
+    "description": "Load your Crossbow with icy bolts that fragment in flight, damaging enemies on hit and in a small cone behind their final target. The icy coating on the bolts makes them extremely potent at Freezing enemies. These fragments can Merge.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "ReservesManually",
+      "Attack",
+      "MirageArcherCanUse",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        1
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemHailstormRounds",
+    "name": "Hailstorm Rounds",
+    "base_type_name": "Load Hailstorm Rounds",
+    "granted_effect_id": "HailstormRoundsAmmoPlayer",
+    "variant_id": "HailstormRounds",
+    "gem_type": "Attack",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "cold",
+      "dexterity",
+      "grants_active_skill",
+      "projectile",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Sustained, Cold",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Passively generate bolts of ice at a frequency equal to reload time, up to a cap. Activate to Load the accumulated bolts into your Crossbow. All loaded bolts are fired at once, causing them to rain down over the target area.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "ReservesManually",
+      "Attack",
+      "MirageArcherCanUse",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "active_skill_reload_speed_+%_final",
+        150
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemExplosiveGrenade",
+    "name": "Explosive Grenade",
+    "base_type_name": "Explosive Grenade",
+    "granted_effect_id": "ExplosiveGrenadePlayer",
+    "variant_id": "ExplosiveGrenade",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "detonator",
+      "dexterity",
+      "fire",
+      "grants_active_skill",
+      "grenade",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Projectile, Grenade, Fire, Detonator",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a bouncing Grenade that unleashes a devastating fiery blast when its fuse expires.",
+    "skill_types": [
+      "Detonator",
+      "UsableWhileMoving",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "ProjectileNumber",
+      "MirageArcherCanUse",
+      "Area",
+      "Cooldown",
+      "Projectile",
+      "Fire",
+      "Attack",
+      "Grenade",
+      "DetonatesAfterTime"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "action_required_target_facing_angle_tolerance_degrees",
+        90
+      ],
+      [
+        "base_skill_detonation_time",
+        3000
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        80
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "fixed_projectile_spread",
+        30
+      ],
+      [
+        "active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles",
+        15
+      ],
+      [
+        "consume_X_heat_on_skill_use",
+        15
+      ],
+      [
+        "active_skill_all_damage_%_as_fire_if_heat_is_consumed",
+        50
+      ],
+      [
+        "base_number_of_projectiles",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemIceShards",
+    "name": "Ice Shards",
+    "base_type_name": "Load Ice Shards",
+    "granted_effect_id": "IceShardsAmmoPlayer",
+    "variant_id": "IceShards",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "cold",
+      "dexterity",
+      "grants_active_skill",
+      "hazard",
+      "projectile",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Sustained, Cold, Hazard",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 0.6,
+    "description": "Load your Crossbow with a clip of icy bolts that rapidly fire at the ground, leaving a shard of ice at the impact location that arms after a duration. After arming, the ice shards explode when enemies step on them, dealing more damage the longer they have been armed, up to a maximum. Using this Skill again reloads the clip.",
+    "skill_types": [
+      "ReservesManually",
+      "Attack",
+      "UsableWhileMoving",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        16
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemPlasmaBlast",
+    "name": "Plasma Blast",
+    "base_type_name": "Load Plasma Blast",
+    "granted_effect_id": "PlasmaBlastAmmoPlayer",
+    "variant_id": "PlasmaBlast",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "channelling",
+      "dexterity",
+      "grants_active_skill",
+      "lightning",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Lightning, Channelling",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Load your Crossbow with unstable bolts that require a lengthy charging period to fire but deal devastating damage, Pierce through enemies, and explode upon hitting terrain. Additional Projectiles are fired in a spread, unlike other Crossbow Skills.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "ReservesManually",
+      "Attack",
+      "MirageArcherCanUse",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        1
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemGalvanicShards",
+    "name": "Galvanic Shards",
+    "base_type_name": "Load Galvanic Shards",
+    "granted_effect_id": "GalvanicShardsAmmoPlayer",
+    "variant_id": "GalvanicShards",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "attack",
+      "chaining",
+      "dexterity",
+      "grants_active_skill",
+      "lightning",
+      "merging",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "Ammunition, Projectile, Lightning, Chaining, Merging",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 0.6,
+    "description": "Load your Crossbow with charged bolts that fragment in flight, releasing Chaining Lightning beams when they Hit enemies. These fragments can Merge.",
+    "skill_types": [
+      "ReservesManually",
+      "Attack",
+      "UsableWhileMoving",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        1
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemStormblastBolts",
+    "name": "Stormblast Bolts",
+    "base_type_name": "Load Stormblast Bolts",
+    "granted_effect_id": "StormblastBoltsAmmoPlayer",
+    "variant_id": "StormblastBolts",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "lightning",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Lightning, Duration",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Load your Crossbow with charged bolts that land around the target location and explode if hit by a Detonator Skill. Using this Skill again reloads the clip.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "ReservesManually",
+      "Attack",
+      "MirageArcherCanUse",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        5
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemShockburstRounds",
+    "name": "Shockburst Rounds",
+    "base_type_name": "Load Shockburst Rounds",
+    "granted_effect_id": "ShockburstRoundsAmmoPlayer",
+    "variant_id": "ShockburstRounds",
+    "gem_type": "Attack",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "area",
+      "attack",
+      "dexterity",
+      "grants_active_skill",
+      "lightning",
+      "payoff",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Ammunition, Projectile, Lightning, Payoff",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 0.8,
+    "description": "Load your Crossbow with a clip of charged bolts which release damaging pulses upon Hitting an enemy affected by a Lightning Ailment. Using this Skill again reloads the clip.",
+    "skill_types": [
+      "ReservesManually",
+      "Attack",
+      "UsableWhileMoving",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "active_skill_reload_speed_+%_final",
+        -20
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSiegeBallista",
+    "name": "Siege Ballista",
+    "base_type_name": "Siege Ballista",
+    "granted_effect_id": "SiegeBallistaPlayer",
+    "variant_id": "SiegeBallista",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "projectile",
+      "repeatable",
+      "strength",
+      "sustained",
+      "totem"
+    ],
+    "tag_string": "Totem, AoE, Projectile, Sustained, Fire, Duration, Repeatable",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Deploy a Ballista Totem that fires bolts skyward, to explode a short time after landing.",
+    "skill_types": [
+      "Trappable",
+      "UsableWhileMoving",
+      "TotemsAreBallistae",
+      "Limit",
+      "SummonsTotem",
+      "Duration",
+      "SummonsAttackTotem",
+      "Mineable",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_totem_range",
+        80
+      ],
+      [
+        "base_totem_duration",
+        8000
+      ],
+      [
+        "base_number_of_totems_allowed",
+        1
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemOilBarrage",
+    "name": "Oil Barrage",
+    "base_type_name": "Oil Barrage",
+    "granted_effect_id": "OilBarragePlayer",
+    "variant_id": "OilBarrage",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "channelling",
+      "grants_active_skill",
+      "intelligence",
+      "projectile",
+      "shapeshift",
+      "strength",
+      "sustained",
+      "wyvern"
+    ],
+    "tag_string": "Shapeshift, Wyvern, AoE, Projectile, Sustained, Channelling",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Wyvern and spit Oil at enemies, creating Oil Ground where the Projectiles land. Consumes Power Charges if possible to instead Channel a sustained barrage of electrified Oil that does not create Oil Ground. Projectiles are fired in sequence, allowing multiple Projectiles to Hit the same target.",
+    "skill_types": [
+      "SkillConsumesPowerChargesOnUse",
+      "Wyvern",
+      "RangedAttack",
+      "Sustained",
+      "CreatesGroundEffect",
+      "Channel",
+      "Area",
+      "Shapeshift",
+      "Projectile",
+      "Damage",
+      "Attack",
+      "ConsumesCharges",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        21
+      ],
+      [
+        "electric_spit_maximum_secondary_explosions",
+        10
+      ],
+      [
+        "projectile_maximum_downwards_angle_degrees",
+        10
+      ],
+      [
+        "base_number_of_projectiles",
+        3
+      ],
+      [
+        "barrage_base_spread_arc_override",
+        25
+      ],
+      [
+        "channel_start_duration_as_%_of_attack_time",
+        350
+      ],
+      [
+        "channel_end_duration_as_%_of_attack_time",
+        1000
+      ],
+      [
+        "display_attack_time_+%",
+        350
+      ],
+      [
+        "electric_spit_empowered_channel_consume_power_charge_per_X_ms",
+        1500
+      ],
+      [
+        "minimum_projectile_target_distance_+",
+        40
+      ],
+      [
+        "active_skill_override_turn_duration_ms",
+        200
+      ],
+      [
+        "ground_oil_art_variation",
+        2000
+      ],
+      [
+        "skill_base_oil_movement_speed_+%_final_to_apply",
+        -20
+      ],
+      [
+        "skill_base_oil_exposure_-_to_total_elemental_resistance",
+        20
+      ],
+      [
+        "base_skill_effect_duration",
+        6000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWarBanner",
+    "name": "War Banner",
+    "base_type_name": "War Banner",
+    "granted_effect_id": "WarBannerReservationPlayer",
+    "variant_id": "WarBanner",
+    "gem_type": "Banner",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "aura",
+      "banner",
+      "buff",
+      "conditional",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Buff, Persistent, AoE, Aura, Duration, Conditional",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, Attacking enemies builds Glory. When you have maximum Glory, you can place an inspiring Banner for a duration with an Aura that grants you and nearby Allies Attack damage, Attack speed and Accuracy.",
+    "skill_types": [
+      "Persistent",
+      "CanHaveMultipleOngoingSkillInstances",
+      "OngoingSkill",
+      "HasReservation",
+      "Banner",
+      "Buff",
+      "Area",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWyvernDevour",
+    "name": "Devour",
+    "base_type_name": "Devour",
+    "granted_effect_id": "WyvernDevourPlayer",
+    "variant_id": "WyvernDevour",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "grants_active_skill",
+      "intelligence",
+      "melee",
+      "shapeshift",
+      "slam",
+      "strength",
+      "wyvern"
+    ],
+    "tag_string": "Shapeshift, Wyvern, AoE, Melee, Slam",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Wyvern and devour a Corpse or Cullable enemy, and additional nearby Corpses. For each enemy or corpse devoured, you regenerate life and gain a Power Charge. If the target is far enough away, you will leap to them and damage nearby enemies where you land. Targeting nearby enemies or corpses will not perform a leap or a Slam.",
+    "skill_types": [
+      "Movement",
+      "GeneratesCharges",
+      "Wyvern",
+      "Jumping",
+      "Triggerable",
+      "Area",
+      "Melee",
+      "GamepadDoNotForceSkillAtLocation",
+      "TargetsDestructibleCorpses",
+      "Attack",
+      "Slam",
+      "Shapeshift"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_melee_dash_range",
+        40
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        18
+      ],
+      [
+        "active_skill_override_turn_duration_ms",
+        200
+      ],
+      [
+        "wyvern_devour_near_target_attack_speed_+%_final",
+        -15
+      ],
+      [
+        "wyvern_devour_far_target_attack_speed_+%_final",
+        20
+      ],
+      [
+        "generic_knockback_+%_final_at_min_distance",
+        -50
+      ],
+      [
+        "generic_knockback_+%_final_at_max_distance",
+        -90
+      ],
+      [
+        "generic_knockback_distance_limit",
+        16
+      ],
+      [
+        "base_knockback_speed_+%",
+        500
+      ],
+      [
+        "skill_added_attack_time_by_distance_ms",
+        500
+      ],
+      [
+        "wyvern_devour_max_extra_corpses_to_consume",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemLunarAssault",
+    "name": "Lunar Assault",
+    "base_type_name": "Lunar Assault",
+    "granted_effect_id": "LunarAssaultPlayer",
+    "variant_id": "LunarAssault",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "cold",
+      "grants_active_skill",
+      "intelligence",
+      "melee",
+      "shapeshift",
+      "strength",
+      "strike",
+      "wolf"
+    ],
+    "tag_string": "Shapeshift, Werewolf, AoE, Melee, Strike, Cold",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Werewolf and swipe with your claws, projecting an arc of moonlight and ice forward in a crescent.",
+    "skill_types": [
+      "Triggerable",
+      "Cold",
+      "AttackInPlace",
+      "Area",
+      "Melee",
+      "Wolf",
+      "Attack",
+      "Shapeshift",
+      "MeleeSingleTarget"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_cold",
+        80
+      ],
+      [
+        "melee_conditional_step_distance",
+        12
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemArtilleryBallista",
+    "name": "Artillery Ballista",
+    "base_type_name": "Artillery Ballista",
+    "granted_effect_id": "ArtilleryBallistaPlayer",
+    "variant_id": "ArtilleryBallista",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "projectile",
+      "strength",
+      "sustained",
+      "totem"
+    ],
+    "tag_string": "Totem, AoE, Projectile, Sustained, Duration",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Deploy a Ballista Totem that rains down a salvo of Pinning, Maiming bolts.",
+    "skill_types": [
+      "Trappable",
+      "UsableWhileMoving",
+      "TotemsAreBallistae",
+      "Limit",
+      "SummonsTotem",
+      "Duration",
+      "SummonsAttackTotem",
+      "Mineable",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_totem_range",
+        80
+      ],
+      [
+        "base_totem_duration",
+        12000
+      ],
+      [
+        "base_number_of_totems_allowed",
+        1
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWolfCrossSlash",
+    "name": "Cross Slash",
+    "base_type_name": "Cross Slash",
+    "granted_effect_id": "WolfCrossSlashPlayer",
+    "variant_id": "WolfCrossSlash",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "grants_active_skill",
+      "intelligence",
+      "melee",
+      "shapeshift",
+      "strength",
+      "wolf"
+    ],
+    "tag_string": "Shapeshift, Werewolf, AoE, Melee",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Werewolf and leap backwards as you gouge the ground with both claws. Enemies can be Hit separately by both gouges. Hitting a Marked enemy with both gouges will Activate the Mark and cause an additional shockwave. Ice Fragments will be pulled into the location where the gouges cross and explode. immediately. This skill can be used while using other skills to interrupt them.",
+    "skill_types": [
+      "Triggerable",
+      "Area",
+      "Melee",
+      "CanCancelActions",
+      "Cooldown",
+      "Attack",
+      "Wolf",
+      "Shapeshift"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        47
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        16
+      ],
+      [
+        "wolf_cross_slash_angle",
+        75
+      ],
+      [
+        "wolf_cross_slash_offset",
+        14
+      ],
+      [
+        "ice_chunk_refire_search_radius",
+        70
+      ],
+      [
+        "ice_chunk_refire_overshoot_min",
+        20
+      ],
+      [
+        "ice_chunk_refire_overshoot_max",
+        50
+      ],
+      [
+        "wolf_pounce_mark_shockwave_delay_ms",
+        150
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSeismicCry",
+    "name": "Seismic Cry",
+    "base_type_name": "Seismic Cry",
+    "granted_effect_id": "SeismicCryPlayer",
+    "variant_id": "SeismicCry",
+    "gem_type": "Warcry",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "grants_active_skill",
+      "nova",
+      "physical",
+      "strength",
+      "warcry"
+    ],
+    "tag_string": "AoE, Physical, Nova",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0.8,
+    "description": "Perform a damaging Warcry, Knocking Back nearby enemies and Heavy Stunning enemies that are Primed for Stun. If an enemy is Heavy Stunned or a currently Heavy Stunned enemy is Hit, this Skill Empowers subsequent Slams to perform an additional Aftershock. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "Cooldown",
+      "Physical",
+      "Area",
+      "Nova",
+      "ConsumesCharges",
+      "Damage",
+      "SkillConsumesEnduranceChargesOnUse",
+      "Warcry",
+      "EmpowersOtherSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "warcry_empowers_per_X_monster_power",
+        10
+      ],
+      [
+        "warcry_empowers_per_X_monster_power_mp_cap",
+        50
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        40
+      ],
+      [
+        "seismic_cry_slam_skill_additional_aftershocks",
+        1
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemEarthshatter",
+    "name": "Earthshatter",
+    "base_type_name": "Earthshatter",
+    "granted_effect_id": "EarthshatterPlayer",
+    "variant_id": "Earthshatter",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "slam",
+      "strength"
+    ],
+    "tag_string": "AoE, Melee, Slam, Duration",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Slam the ground, sending out a fissure that deals area damage to enemies it passes under and thrusts a spike from the ground when it ends. Warcries performed near the spike will cause it to shatter, damaging surrounding enemies.",
+    "skill_types": [
+      "Limit",
+      "Duration",
+      "CanCreateStoneElementals",
+      "Area",
+      "Melee",
+      "Slam",
+      "Attack",
+      "Totemable",
+      "CreatesFissure"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        6000
+      ],
+      [
+        "spike_slam_max_spikes",
+        6
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        10
+      ],
+      [
+        "active_skill_attack_speed_+%_final_while_dual_wielding",
+        -30
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemPerfectStrike",
+    "name": "Perfect Strike",
+    "base_type_name": "Perfect Strike",
+    "granted_effect_id": "PerfectStrikePlayer",
+    "variant_id": "PerfectStrike",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "channelling",
+      "fire",
+      "grants_active_skill",
+      "melee",
+      "strength",
+      "strike"
+    ],
+    "tag_string": "AoE, Melee, Strike, Fire, Channelling",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Channel to charge up your weapon with Fire. Releasing with Perfect Timing will create a damaging wave of intense Fire.",
+    "skill_types": [
+      "Area",
+      "Melee",
+      "Channel",
+      "Fire",
+      "Attack",
+      "PerfectTiming",
+      "MeleeSingleTarget"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "perfect_strike_timing_window_base_ms",
+        300
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        40
+      ],
+      [
+        "active_skill_override_turn_duration_ms",
+        360
+      ],
+      [
+        "active_skill_damage_+%_final_while_dual_wielding",
+        -30
+      ],
+      [
+        "channel_start_lock_cancelling_of_attack_time_%",
+        50
+      ],
+      [
+        "channel_end_duration_as_%_of_attack_time",
+        35
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemIronWard",
+    "name": "Iron Ward",
+    "base_type_name": "Iron Ward",
+    "granted_effect_id": "IronWardPlayer",
+    "variant_id": "IronWard",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "buff",
+      "grants_active_skill",
+      "nova",
+      "persistent",
+      "physical",
+      "strength"
+    ],
+    "tag_string": "Persistent, AoE, Physical, Nova",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, stores a percentage of the Physical damage that is prevented by your Armour or other sources of damage reduction. Using this Skill releases the stored damage as a nova of spikes.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "AttackInPlace",
+      "OngoingSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWingBlast",
+    "name": "Wing Blast",
+    "base_type_name": "Wing Blast",
+    "granted_effect_id": "WingBlastPlayer",
+    "variant_id": "WingBlast",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "grants_active_skill",
+      "intelligence",
+      "melee",
+      "shapeshift",
+      "strength",
+      "wind",
+      "wyvern"
+    ],
+    "tag_string": "Shapeshift, Wyvern, AoE, Melee, Wind",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 0.5,
+    "description": "Shapeshift into a Wyvern and launch yourself backwards with a powerful wingbeat that Knocks Back enemies. Enemies Primed for Heavy Stun will be stunned, release a shockwave, and have a chance to grant you a Power Charge. This skill can be used while using other skills to interrupt them.",
+    "skill_types": [
+      "GeneratesCharges",
+      "Wyvern",
+      "Wind",
+      "Area",
+      "Melee",
+      "Triggerable",
+      "Attack",
+      "CanCancelActions",
+      "Shapeshift"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "generic_knockback_+%_final_at_min_distance",
+        200
+      ],
+      [
+        "generic_knockback_+%_final_at_max_distance",
+        -90
+      ],
+      [
+        "generic_knockback_distance_limit",
+        60
+      ],
+      [
+        "active_skill_hit_damage_stun_multiplier_+%_final",
+        -100
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        60
+      ],
+      [
+        "total_attack_time_+_ms",
+        300
+      ],
+      [
+        "action_required_target_facing_angle_tolerance_degrees",
+        240
+      ],
+      [
+        "active_skill_override_turn_duration_ms",
+        300
+      ],
+      [
+        "active_skill_facing_angle_turn_duration_ms",
+        300
+      ],
+      [
+        "wing_blast_cone_pullback_%",
+        70
+      ],
+      [
+        "wing_blast_chance_to_gain_power_charge_on_stun_%",
+        15
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemBoneshatter",
+    "name": "Boneshatter",
+    "base_type_name": "Boneshatter",
+    "granted_effect_id": "BoneshatterPlayer",
+    "variant_id": "Boneshatter",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "grants_active_skill",
+      "melee",
+      "strength",
+      "strike"
+    ],
+    "tag_string": "AoE, Melee, Strike",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Attack enemies with a melee Strike. The Strike will cause a Heavy Stun on enemies that are Primed for Stun. Upon causing a Heavy Stun it will also create a Shockwave, dealing a large amount of damage in an area.",
+    "skill_types": [
+      "MeleeSingleTarget",
+      "Melee",
+      "Attack",
+      "Totemable",
+      "Area"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "melee_range_+",
+        2
+      ],
+      [
+        "melee_conditional_step_distance",
+        17
+      ],
+      [
+        "active_skill_hit_damage_stun_multiplier_+%_final",
+        -100
+      ],
+      [
+        "active_skill_damage_+%_final_while_dual_wielding",
+        -30
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemTornado",
+    "name": "Tornado",
+    "base_type_name": "Tornado",
+    "granted_effect_id": "TornadoPlayer",
+    "variant_id": "Tornado",
+    "gem_type": "Spell",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "physical",
+      "spell",
+      "storm",
+      "strength",
+      "wind"
+    ],
+    "tag_string": "AoE, Physical, Duration, Wind, Storm",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 0.75,
+    "description": "Create a storm that sucks in enemies and deals Physical damage over time. A Tornado that overlaps an Elemental Ground Surface absorbs that surface's Debuff, applying it to enemies inside the Tornado and causing the Tornado to deal extra damage of that element.",
+    "skill_types": [
+      "Trappable",
+      "Spell",
+      "Triggerable",
+      "AreaSpell",
+      "Physical",
+      "Wind",
+      "Duration",
+      "DamageOverTime",
+      "Area",
+      "Storm",
+      "UsableWhileMoving",
+      "Limit",
+      "InteractsWithElementalGround",
+      "Totemable",
+      "DegenOnlySpellDamage"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "number_of_tornados_allowed",
+        1
+      ],
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        30
+      ],
+      [
+        "tornado_pull_strength_%",
+        12
+      ],
+      [
+        "tornado_pull_interval_ms",
+        50
+      ],
+      [
+        "tornado_movement_speed_+%_final",
+        -50
+      ],
+      [
+        "tornado_slow_%_at_max_range",
+        30
+      ],
+      [
+        "tornado_pushiness",
+        45
+      ],
+      [
+        "tornado_failled_pull_cooldown_ms",
+        1000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemRollingMagma",
+    "name": "Rolling Magma",
+    "base_type_name": "Rolling Magma",
+    "granted_effect_id": "RollingMagmaPlayer",
+    "variant_id": "RollingMagma",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "detonator",
+      "fire",
+      "grants_active_skill",
+      "intelligence",
+      "projectile",
+      "shapeshift",
+      "strength",
+      "wyvern"
+    ],
+    "tag_string": "Shapeshift, Wyvern, AoE, Projectile, Fire, Detonator",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 0.7,
+    "description": "Shapeshift into a Wyvern and lob a ball of magma that deals area damage as it hits the ground. The skillChains, bouncing forward to deal damage multiple times. Impacts on Molten Fissures or Volcanos will activate them as though they were Slammed.",
+    "skill_types": [
+      "Detonator",
+      "UsableWhileMoving",
+      "Fire",
+      "RangedAttack",
+      "Triggerable",
+      "Area",
+      "Wyvern",
+      "Projectile",
+      "Damage",
+      "Attack",
+      "Shapeshift",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "magma_orb_base_bounce_range",
+        10
+      ],
+      [
+        "magma_orb_base_projectile_range",
+        25
+      ],
+      [
+        "magma_orb_minimum_action_distance",
+        25
+      ],
+      [
+        "magma_orb_impact_distance_%",
+        40
+      ],
+      [
+        "magma_orb_target_distance_absolute_minimum",
+        8
+      ],
+      [
+        "magma_orb_target_distance_absolute_maximum",
+        50
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        100
+      ],
+      [
+        "extra_distance_from_target_when_feral_invocated",
+        40
+      ],
+      [
+        "active_skill_ignite_chance_+%_final",
+        100
+      ],
+      [
+        "active_skill_ignite_effect_+%_final",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemVolcanicFissure",
+    "name": "Volcanic Fissure",
+    "base_type_name": "Volcanic Fissure",
+    "granted_effect_id": "VolcanicFissurePlayer",
+    "variant_id": "VolcanicFissure",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "melee",
+      "slam",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "AoE, Melee, Slam, Sustained, Fire, Duration",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Slam the ground, creating a branching Molten Fissure that deals damage as it travels and remains for a duration. Using a different Slam on a Molten Fissure creates a spreading Aftershock.",
+    "skill_types": [
+      "Fire",
+      "Limit",
+      "Duration",
+      "CreatesFissure",
+      "Area",
+      "Melee",
+      "AttackInPlace",
+      "Slam",
+      "Attack",
+      "Totemable",
+      "Sustained"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        12000
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        80
+      ],
+      [
+        "melee_conditional_step_distance",
+        8
+      ],
+      [
+        "active_skill_attack_speed_+%_final_while_dual_wielding",
+        -30
+      ],
+      [
+        "volcanic_fissure_base_maximum_number_of_fissures",
+        8
+      ],
+      [
+        "number_of_branching_fissures",
+        2
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemEarthquake",
+    "name": "Earthquake",
+    "base_type_name": "Earthquake",
+    "granted_effect_id": "EarthquakePlayer",
+    "variant_id": "Earthquake",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "slam",
+      "strength"
+    ],
+    "tag_string": "AoE, Melee, Slam, Duration",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Smash the ground, dealing damage in an area and leaving behind Jagged Ground that slows enemies. The Jagged Ground erupts in a powerful Aftershock after a duration. Cannot create Jagged Ground on top of an existing patch, or if you already have the maximum number of active patches.",
+    "skill_types": [
+      "Triggerable",
+      "AttackInPlace",
+      "Duration",
+      "Area",
+      "Melee",
+      "Limit",
+      "Slam",
+      "Attack",
+      "Totemable",
+      "CreatesGroundEffect"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "skill_jagged_ground_base_duration_ms",
+        4000
+      ],
+      [
+        "jagged_ground_effect_+%",
+        100
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        18
+      ],
+      [
+        "active_skill_base_tertiary_area_of_effect_radius",
+        18
+      ],
+      [
+        "melee_conditional_step_distance",
+        10
+      ],
+      [
+        "active_skill_damage_+%_final_while_dual_wielding",
+        -30
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSunder",
+    "name": "Sunder",
+    "base_type_name": "Sunder",
+    "granted_effect_id": "SunderPlayer",
+    "variant_id": "Sunder",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "payoff",
+      "slam",
+      "strength"
+    ],
+    "tag_string": "AoE, Melee, Slam, Duration, Payoff",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Slam the ground, creating a roiling fissure that damages enemies in a sequence of areas in front of you. A number of enemies hit by the wave will release a shockwave, damaging other enemies. Hitting an enemy with Fully Broken Armour applies Sundered Armour, making it take additional increased Physical damage.",
+    "skill_types": [
+      "ConsumesFullyBrokenArmour",
+      "Area",
+      "Melee",
+      "CreatesFissure",
+      "Slam",
+      "Attack",
+      "Totemable",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "sunder_wave_radius_+_per_step",
+        2
+      ],
+      [
+        "sunder_wave_max_steps",
+        5
+      ],
+      [
+        "sunder_shockwave_limit_per_cascade",
+        7
+      ],
+      [
+        "active_skill_area_of_effect_radius_+%_final",
+        0
+      ],
+      [
+        "melee_conditional_step_distance",
+        11
+      ],
+      [
+        "attack_maximum_action_distance_+",
+        24
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        9
+      ],
+      [
+        "active_skill_damage_+%_final_while_dual_wielding",
+        -30
+      ],
+      [
+        "base_skill_effect_duration",
+        6000
+      ],
+      [
+        "sunder_armor_break_extra_magnitude",
+        20
+      ],
+      [
+        "cascade_aftershock_spacing_area_%_override",
+        90
+      ],
+      [
+        "cascade_aftershock_angle_offset_override",
+        60
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemRollingSlam",
+    "name": "Rolling Slam",
+    "base_type_name": "Rolling Slam",
+    "granted_effect_id": "RollingSlamPlayer",
+    "variant_id": "RollingSlam",
+    "gem_type": "Attack",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "grants_active_skill",
+      "melee",
+      "slam",
+      "strength"
+    ],
+    "tag_string": "AoE, Melee, Slam",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Slam the ground to Stun enemies and knock them away, then continue forward and perform a devastating second Slam.",
+    "skill_types": [
+      "Area",
+      "Melee",
+      "Slam",
+      "Attack",
+      "Totemable"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "total_attack_time_+_ms",
+        1000
+      ],
+      [
+        "melee_conditional_step_distance",
+        15
+      ],
+      [
+        "attack_maximum_action_distance_+",
+        20
+      ],
+      [
+        "totemified_rolling_slam_attack_maximum_action_distance_+",
+        36
+      ],
+      [
+        "dps_display_statset_index",
+        1
+      ],
+      [
+        "active_skill_damage_+%_final_while_dual_wielding",
+        -30
+      ],
+      [
+        "cascade_aftershock_additional_offset_distance",
+        10
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemScavengedPlating",
+    "name": "Scavenged Plating",
+    "base_type_name": "Scavenged Plating",
+    "granted_effect_id": "ScavengedPlatingPlayer",
+    "variant_id": "ScavengedPlating",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "duration",
+      "grants_active_skill",
+      "persistent",
+      "physical",
+      "strength"
+    ],
+    "tag_string": "Persistent, Physical, Duration",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, uses fragments of armour scavenged from enemies to bolster your own. Fully Breaking an enemy's Armour grants you stacks of Scavenged Plating for a duration based on the enemy's Rarity, and you gain Armour and Thorns per stack. Normal enemies grant 1 stack, Magic enemies grant 2 stacks, Rare enemies grant 5 stacks and Unique enemies grant 10 stacks.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "AttackInPlace",
+      "Physical",
+      "OngoingSkill",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "scavenged_plating_maximum_stacks_display",
+        10
+      ],
+      [
+        "scavenged_plating_armour_+%_final_per_stack",
+        4
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemShockwaveTotem",
+    "name": "Shockwave Totem",
+    "base_type_name": "Shockwave Totem",
+    "granted_effect_id": "ShockwaveTotemPlayer",
+    "variant_id": "ShockwaveTotem",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "nova",
+      "slam",
+      "strength",
+      "totem"
+    ],
+    "tag_string": "Totem, AoE, Melee, Slam, Duration, Nova",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Claw",
+      "Crossbow",
+      "Dagger",
+      "Flail",
+      "One Hand Axe",
+      "One Hand Mace",
+      "One Hand Sword",
+      "Spear",
+      "Staff",
+      "Talisman",
+      "Two Hand Axe",
+      "Two Hand Mace",
+      "Two Hand Sword"
+    ],
+    "cast_time": 0.6,
+    "description": "Raise a Totem that Slams the ground around it, repeatedly damaging nearby enemies. Jagged Ground erupts when hit by this Slam, damaging enemies standing on it. The Totem cannot create Jagged Ground. This Skill can be used while Shapeshifted.",
+    "skill_types": [
+      "Trappable",
+      "CannotCreateJaggedGround",
+      "UsableWhileShapeshifted",
+      "SummonsAttackTotem",
+      "Limit",
+      "Mineable",
+      "SummonsTotem",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_totem_duration",
+        12000
+      ],
+      [
+        "base_totem_range",
+        80
+      ],
+      [
+        "base_number_of_totems_allowed",
+        1
+      ],
+      [
+        "cascade_aftershock_angle_offset_override",
+        35
+      ],
+      [
+        "cascade_aftershock_additional_offset_distance",
+        -5
+      ],
+      [
+        "console_cast_on_self_custom_range",
+        15
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemMoltenBlast",
+    "name": "Molten Blast",
+    "base_type_name": "Molten Blast",
+    "granted_effect_id": "MoltenBlastPlayer",
+    "variant_id": "MoltenBlast",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "fire",
+      "grants_active_skill",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Projectile, Fire",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Gouge molten rock from the ground and fling it at the target. The Projectile explodes on collision, damaging enemies and scattering shrapnel in a cone behind it.",
+    "skill_types": [
+      "Trappable",
+      "Triggerable",
+      "Fire",
+      "AttackInPlace",
+      "Area",
+      "RangedAttack",
+      "Projectile",
+      "Damage",
+      "Attack",
+      "Totemable",
+      "ProjectilesFromUser"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        16
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        60
+      ],
+      [
+        "projectile_maximum_range_override",
+        60
+      ],
+      [
+        "active_skill_attack_speed_+%_final_while_dual_wielding",
+        -15
+      ],
+      [
+        "molten_blast_projectile_speed_as_%_of_attack_time",
+        150
+      ],
+      [
+        "molten_blast_target_range",
+        60
+      ],
+      [
+        "attack_maximum_action_distance_+",
+        8
+      ],
+      [
+        "active_skill_ignite_chance_+%_final",
+        200
+      ],
+      [
+        "active_skill_ignite_duration_+%_final",
+        100
+      ],
+      [
+        "base_number_of_projectiles",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemHammerOfTheGods",
+    "name": "Hammer of the Gods",
+    "base_type_name": "Hammer of the Gods",
+    "granted_effect_id": "HammerOfTheGodsPlayer",
+    "variant_id": "HammerOfTheGods",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "conditional",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "slam",
+      "strength"
+    ],
+    "tag_string": "AoE, Melee, Slam, Duration, Conditional",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Build Glory by Heavy Stunning enemies. When you have maximum Glory you may entreat the Ancestors to crush your enemies, manifesting a massive hammer that falls from the sky onto your target, Slamming into the ground after a short duration and dealing immense damage based on your weapon.",
+    "skill_types": [
+      "HasUsageCondition",
+      "Area",
+      "Melee",
+      "UsableWhileMoving",
+      "Slam",
+      "Attack",
+      "Totemable",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        2500
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        24
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "active_skill_damage_+%_final_while_dual_wielding",
+        -30
+      ],
+      [
+        "active_skill_requires_X_glory",
+        20
+      ],
+      [
+        "active_skill_generates_mp_%_glory_per_heavy_stun",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemStampede",
+    "name": "Stampede",
+    "base_type_name": "Stampede",
+    "granted_effect_id": "StampedePlayer",
+    "variant_id": "Stampede",
+    "gem_type": "Attack",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "slam",
+      "strength",
+      "travel"
+    ],
+    "tag_string": "AoE, Melee, Slam, Duration, Travel",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Charges forward, cracking the earth and leaving a patch of Jagged Ground with every footstep. At the end of your charge, a massive leaping Slam damages enemies and causes all nearby patches of Jagged Ground to explode, damaging enemies standing on them. Once you begin your charge, the use speed of this Skill is affected by movement speed instead of Attack speed.",
+    "skill_types": [
+      "Jumping",
+      "Travel",
+      "Area",
+      "Melee",
+      "Duration",
+      "Slam",
+      "Attack",
+      "Totemable",
+      "CreatesGroundEffect"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 3,
+    "constant_stats": [
+      [
+        "shield_charge_base_movement_speed",
+        70
+      ],
+      [
+        "shield_charge_extra_distance",
+        53
+      ],
+      [
+        "shield_charge_acceleration_duration_ms",
+        0
+      ],
+      [
+        "active_skill_on_start_gain_pushiness_+",
+        20
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        12
+      ],
+      [
+        "active_skill_damage_+%_final_while_dual_wielding",
+        -30
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        32
+      ],
+      [
+        "skill_jagged_ground_base_duration_ms",
+        6000
+      ],
+      [
+        "attack_maximum_action_distance_+",
+        45
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemShieldWall",
+    "name": "Shield Wall",
+    "base_type_name": "Shield Wall",
+    "granted_effect_id": "ShieldWallPlayer",
+    "variant_id": "ShieldWall",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "physical",
+      "strength"
+    ],
+    "tag_string": "AoE, Melee, Physical, Duration",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "Ram your Shield into the ground, throwing up a wall of earth. Enemies can attack your wall segments, and your Slams, Warcries, and Shield Charge will instantly shatter them all. The segments explode when shattered, damaging enemies in front of and around them.",
+    "skill_types": [
+      "Physical",
+      "RequiresShield",
+      "Duration",
+      "CanCreateStoneElementals",
+      "Area",
+      "Melee",
+      "Limit",
+      "Attack",
+      "Wall",
+      "NonWeaponAttack"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        6000
+      ],
+      [
+        "wall_expand_delay_ms",
+        40
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        40
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        14
+      ],
+      [
+        "base_number_of_shield_walls_allowed",
+        2
+      ],
+      [
+        "shield_wall_damage_+%_final_for_first_500_ms_when_not_killed_by_self",
+        -80
+      ],
+      [
+        "shield_wall_damage_+%_final_when_slammed",
+        100
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemFortifyingCry",
+    "name": "Fortifying Cry",
+    "base_type_name": "Fortifying Cry",
+    "granted_effect_id": "FortifyingCryPlayer",
+    "variant_id": "FortifyingCry",
+    "gem_type": "Warcry",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "grants_active_skill",
+      "melee",
+      "nova",
+      "physical",
+      "strength",
+      "trigger",
+      "warcry"
+    ],
+    "tag_string": "Attack, AoE, Melee, Trigger, Physical, Duration, Nova",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0.8,
+    "description": "Perform a Warcry that grants Guard and Triggers Shield Wave when subsequent Shield Attacks deal damage. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "Cooldown",
+      "Physical",
+      "Duration",
+      "Area",
+      "Nova",
+      "ConsumesCharges",
+      "Damage",
+      "SkillConsumesEnduranceChargesOnUse",
+      "Warcry",
+      "EmpowersOtherSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        40
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "shielding_cry_an_additional_empowered_attack_per_X_mp",
+        5
+      ],
+      [
+        "shielding_cry_an_additional_empowered_attack_per_X_mp_mp_cap",
+        50
+      ],
+      [
+        "base_secondary_skill_effect_duration",
+        4000
+      ],
+      [
+        "shielding_cry_grant_X_guard_per_5_mp_mp_cap",
+        20
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemHighVelocityRounds",
+    "name": "High Velocity Rounds",
+    "base_type_name": "Load High Velocity Rounds",
+    "granted_effect_id": "HighVelocityRoundsAmmoPlayer",
+    "variant_id": "HighVelocityRounds",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "ammunition",
+      "attack",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "payoff",
+      "physical",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "Ammunition, Projectile, Physical, Duration, Payoff",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Load your Crossbow with Piercing bolts that apply Riven Armour to enemies with Fully Broken Armour, causing any Hits against those enemies to deal extra damage.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "MirageArcherCanUse",
+      "ReservesManually",
+      "Attack",
+      "ConsumesFullyBrokenArmour",
+      "CrossbowAmmoSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_number_of_crossbow_bolts",
+        1
+      ],
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemHeraldOfBlood",
+    "name": "Herald of Blood",
+    "base_type_name": "Herald of Blood",
+    "granted_effect_id": "HeraldOfBloodPlayer",
+    "variant_id": "HeraldOfBlood",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "buff",
+      "dexterity",
+      "grants_active_skill",
+      "herald",
+      "payoff",
+      "persistent",
+      "physical",
+      "strength"
+    ],
+    "tag_string": "Attack, Persistent, AoE, Physical, Herald, Payoff",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Claw",
+      "Crossbow",
+      "Dagger",
+      "Flail",
+      "One Hand Axe",
+      "One Hand Mace",
+      "One Hand Sword",
+      "Spear",
+      "Staff",
+      "Talisman",
+      "Two Hand Axe",
+      "Two Hand Mace",
+      "Two Hand Sword"
+    ],
+    "cast_time": 1,
+    "description": "While active, killing an enemy with Blood Loss will cause a bloody explosion that deals Physical Attack damage to surrounding enemies. This damage is not based on your Weapon, but is partially based on their accumulated Blood Loss. The explosion destroys their Corpse if the enemy was Normal or Magic, and has a chance to Aggravate Bleeding.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "Physical",
+      "NonWeaponAttack",
+      "AttackInPlace",
+      "Herald",
+      "OngoingSkill",
+      "NoAttackOrCastTime",
+      "SkillConsumesBleeding",
+      "Attack",
+      "Area",
+      "UseGlobalStats"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemHeraldOfAsh",
+    "name": "Herald of Ash",
+    "base_type_name": "Herald of Ash",
+    "granted_effect_id": "HeraldOfAshPlayer",
+    "variant_id": "HeraldOfAsh",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "buff",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "herald",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Persistent, AoE, Fire, Duration, Herald",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "Bow",
+      "Claw",
+      "Crossbow",
+      "Dagger",
+      "Flail",
+      "One Hand Axe",
+      "One Hand Mace",
+      "One Hand Sword",
+      "Spear",
+      "Staff",
+      "Talisman",
+      "Two Hand Axe",
+      "Two Hand Mace",
+      "Two Hand Sword"
+    ],
+    "cast_time": 0,
+    "description": "While active, enemies you sufficiently Overkill with non-Herald Attacks will cause an explosion that Ignites nearby enemies based on the Overkill damage dealt.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "Fire",
+      "AttackInPlace",
+      "CausesBurning",
+      "DamageOverTime",
+      "Area",
+      "OngoingSkill",
+      "Duration",
+      "Herald"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "herald_of_ash_overkill_threshold_%",
+        20
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWyvernFlameBreath",
+    "name": "Flame Breath",
+    "base_type_name": "Flame Breath",
+    "granted_effect_id": "WyvernFlameBreathPlayer",
+    "variant_id": "WyvernFlameBreath",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "channelling",
+      "detonator",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "intelligence",
+      "shapeshift",
+      "strength",
+      "sustained",
+      "wyvern"
+    ],
+    "tag_string": "Shapeshift, Wyvern, AoE, Sustained, Fire, Duration, Channelling, Detonator",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Wyvern and take to the skies, immolating enemies with a jet of fire. Channelling ends after a short amount of time but can be prolonged by spending Rage. Consumes a Power Charge if possible to Empower the Skill, Gaining extra Lightning damage and spending Rage more slowly.",
+    "skill_types": [
+      "ManualCooldownConsumption",
+      "SkillConsumesPowerChargesOnUse",
+      "Wyvern",
+      "Cooldown",
+      "Duration",
+      "Area",
+      "Channel",
+      "Damage",
+      "Attack",
+      "ConsumesRage",
+      "UsableWhileMoving",
+      "Fire",
+      "Detonator",
+      "Sustained",
+      "Shapeshift",
+      "ConsumesCharges",
+      "CreatesGroundEffect"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        70
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        20
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        100
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -40
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "active_skill_override_turn_duration_ms",
+        1600
+      ],
+      [
+        "start_animation_duration_as_%_of_attack_time",
+        400
+      ],
+      [
+        "wyvern_devour_empowered_flame_breath_rage_consumption_+%",
+        -50
+      ],
+      [
+        "wyvern_devour_empowered_flame_breath_base_all_damage_%_to_gain_as_lightning",
+        50
+      ],
+      [
+        "channelled_skill_suppress_ongoing_rage_cost_for_first_X_ms",
+        4000
+      ],
+      [
+        "active_skill_ignite_chance_+%_final",
+        200
+      ],
+      [
+        "active_skill_ignite_effect_+%_final",
+        -60
+      ],
+      [
+        "base_minimum_channel_time_ms",
+        3000
+      ],
+      [
+        "active_skill_energy_generated_+%_final",
+        -98
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemEntangle",
+    "name": "Entangle",
+    "base_type_name": "Entangle",
+    "granted_effect_id": "EntanglePlayer",
+    "variant_id": "Entangle",
+    "gem_type": "Spell",
+    "tier": 1,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "physical",
+      "plant",
+      "repeatable",
+      "spell",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "AoE, Sustained, Physical, Duration, Repeatable, Plant",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 0.9,
+    "description": "Conjures a rootbound fissure that crawls forward, damaging enemies in its path. While the fissure persists, vines lash out from it and attach to nearby enemies, damaging and Slowing them.",
+    "skill_types": [
+      "Trappable",
+      "Spell",
+      "UsableWhileMoving",
+      "Unleashable",
+      "Plant",
+      "Physical",
+      "Duration",
+      "Nature",
+      "Area",
+      "Sustained",
+      "Triggerable",
+      "Damage",
+      "CreatesFissure",
+      "Totemable",
+      "Limit"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        80
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        15
+      ],
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "entangle_apply_vines_every_X_ms",
+        100
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "entangle_duration_speed_+%_when_wet",
+        -25
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemResonatingShield",
+    "name": "Resonating Shield",
+    "base_type_name": "Resonating Shield",
+    "granted_effect_id": "ResonatingShieldPlayer",
+    "variant_id": "ResonatingShield",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "channelling",
+      "grants_active_skill",
+      "melee",
+      "physical",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "AoE, Melee, Sustained, Physical, Channelling",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "Repeatedly hammer your Shield with your weapon causing damaging shockwaves in an area around you. Enemies hit by the shockwave lose Armour for a duration. While Channelling Resonating Shield, your Shield is raised and you will Block all incoming Blockable hits.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "Physical",
+      "RequiresShield",
+      "Sustained",
+      "Area",
+      "Melee",
+      "Channel",
+      "Attack",
+      "ActiveBlock",
+      "NonWeaponAttack"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        23
+      ],
+      [
+        "active_skill_heavy_stun_decay_after_action_delay_ms",
+        2000
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -50
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "armour_broken_skill_event_variation",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemForgeHammer",
+    "name": "Forge Hammer",
+    "base_type_name": "Forge Hammer",
+    "granted_effect_id": "ForgeHammerPlayer",
+    "variant_id": "ForgeHammer",
+    "gem_type": "Attack",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "melee",
+      "slam",
+      "strength"
+    ],
+    "tag_string": "AoE, Melee, Slam, Fire, Duration",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Hurl a fiery hammer that Slams into the ground and lodges there. While the hammer is lodged in the ground, reusing this Skill recalls the hammer and resets the Skill's cooldown. Alternatively, using a Warcry near the lodged hammer causes it to shatter, releasing a number of Molten Fissures in a spiral.",
+    "skill_types": [
+      "ManualCooldownConsumption",
+      "UsableWhileMoving",
+      "Fire",
+      "Limit",
+      "Duration",
+      "CanCreateStoneElementals",
+      "Area",
+      "Melee",
+      "Slam",
+      "Attack",
+      "Cooldown",
+      "CreatesFissure"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "attack_maximum_action_distance_+",
+        40
+      ],
+      [
+        "base_skill_effect_duration",
+        12000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        18
+      ],
+      [
+        "forge_hammer_maximum_hammers",
+        1
+      ],
+      [
+        "forge_hammer_base_maximum_number_of_fissures",
+        10
+      ],
+      [
+        "base_number_of_fissures",
+        5
+      ],
+      [
+        "forge_hammer_hammer_speed",
+        300
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        30
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "active_skill_damage_+%_final_while_dual_wielding",
+        -30
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemBearFuryOfTheMountain",
+    "name": "Fury of the Mountain",
+    "base_type_name": "Fury of the Mountain",
+    "granted_effect_id": "BearFuryOfTheMountainPlayer",
+    "variant_id": "BearFuryOfTheMountain",
+    "gem_type": "Attack",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "bear",
+      "channelling",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "melee",
+      "shapeshift",
+      "slam",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "Shapeshift, Bear, AoE, Melee, Slam, Sustained, Duration, Channelling",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Bear and repeatedly pound the ground, creating Molten Fissures that travel randomly in a wide arc in front of you.",
+    "skill_types": [
+      "ConsumesRage",
+      "Bear",
+      "Duration",
+      "Sustained",
+      "Area",
+      "Melee",
+      "Channel",
+      "Slam",
+      "Attack",
+      "CreatesFissure",
+      "Shapeshift"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        12000
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        80
+      ],
+      [
+        "melee_conditional_step_distance",
+        8
+      ],
+      [
+        "fury_of_the_mountain_base_maximum_number_of_fissures",
+        12
+      ],
+      [
+        "channel_start_duration_as_%_of_attack_time",
+        36
+      ],
+      [
+        "channel_end_duration_as_%_of_attack_time",
+        36
+      ],
+      [
+        "bear_fury_of_the_mountain_front_facing_cone_angle",
+        120
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        10
+      ],
+      [
+        "gain_x_rage_on_attack_hit",
+        3
+      ],
+      [
+        "base_minimum_channel_time_ms",
+        200
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemAncestralCry",
+    "name": "Ancestral Cry",
+    "base_type_name": "Ancestral Cry",
+    "granted_effect_id": "AncestralCryPlayer",
+    "variant_id": "AncestralCry",
+    "gem_type": "Warcry",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "buff",
+      "conditional",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "melee",
+      "nova",
+      "projectile",
+      "slam",
+      "strength",
+      "trigger",
+      "warcry"
+    ],
+    "tag_string": "Attack, Buff, AoE, Melee, Slam, Projectile, Trigger, Fire, Duration, Nova, Conditional",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "Claw",
+      "Dagger",
+      "Flail",
+      "None",
+      "One Hand Axe",
+      "One Hand Mace",
+      "One Hand Sword",
+      "Spear",
+      "Staff",
+      "Talisman",
+      "Two Hand Axe",
+      "Two Hand Mace",
+      "Two Hand Sword"
+    ],
+    "cast_time": 0.8,
+    "description": "Perform a Warcry using Glory gained by Igniting enemies to turn you into an embodiment of Kaom. While embodying Kaom, you Trigger Volcanic Steps while travelling, Melee Strikes and Slams are Ancestrally Boosted, and your Melee Strikes Trigger Volcanic Eruption.",
+    "skill_types": [
+      "Triggers",
+      "Buff",
+      "Fire",
+      "Duration",
+      "UsableWhileMoving",
+      "Area",
+      "ConsumesCharges",
+      "SkillConsumesEnduranceChargesOnUse",
+      "HasUsageCondition",
+      "Nova",
+      "Warcry",
+      "EmpowersOtherSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "ancestral_cry_empowered_attacks_strike_X_additional_enemies",
+        2
+      ],
+      [
+        "skill_empower_limitation_specifier_for_stat_description",
+        1
+      ],
+      [
+        "ancestral_cry_duration_+%_final_per_removable_endurance_charge",
+        50
+      ],
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "active_skill_requires_X_glory",
+        100
+      ],
+      [
+        "active_skill_generates_mp_%_glory_per_ignite",
+        100
+      ],
+      [
+        "ancestral_cry_non_skill_physical_to_fire_convert_%",
+        100
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        40
+      ],
+      [
+        "skill_specific_stat_description_mode",
+        1
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "ancestral_cry_triggers_shockwave_every_X_units_travelled",
+        12
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemLeapSlam",
+    "name": "Leap Slam",
+    "base_type_name": "Leap Slam",
+    "granted_effect_id": "LeapSlamPlayer",
+    "variant_id": "LeapSlam",
+    "gem_type": "Attack",
+    "tier": 7,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "grants_active_skill",
+      "melee",
+      "payoff",
+      "slam",
+      "strength",
+      "travel"
+    ],
+    "tag_string": "AoE, Melee, Slam, Travel, Payoff",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1.4,
+    "description": "Jump into the air, damaging and Knocking Back enemies with your mace where you land. Enemies you would land on are\npushed out of the way.",
+    "skill_types": [
+      "ConsumesFullyBrokenArmour",
+      "Area",
+      "Melee",
+      "Jumping",
+      "Slam",
+      "Attack",
+      "Totemable",
+      "Travel"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "broken_armour_consume_art_variation",
+        1
+      ],
+      [
+        "total_attack_time_+_ms",
+        650
+      ],
+      [
+        "melee_conditional_step_distance",
+        5
+      ],
+      [
+        "moving_melee_conditional_step_distance",
+        15
+      ],
+      [
+        "skill_added_attack_time_by_distance_ms",
+        500
+      ],
+      [
+        "leap_slam_animation_distance_threshold",
+        30
+      ],
+      [
+        "active_skill_consume_enemy_fully_broken_armour_to_gain_hit_damage_stun_multiplier_+%",
+        500
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        25
+      ],
+      [
+        "active_skill_damage_+%_final_while_dual_wielding",
+        -30
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemThrashingVines",
+    "name": "Thrashing Vines",
+    "base_type_name": "Thrashing Vines",
+    "granted_effect_id": "ThrashingVinesPlayer",
+    "variant_id": "ThrashingVines",
+    "gem_type": "Spell",
+    "tier": 9,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "physical",
+      "plant",
+      "spell",
+      "strength",
+      "sustained"
+    ],
+    "tag_string": "AoE, Sustained, Physical, Duration, Plant",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "Spur the growth of huge vines, which emerge randomly within the target area. The vines crash to the ground then retreat, targeting nearby enemies if possible.",
+    "skill_types": [
+      "Trappable",
+      "Spell",
+      "Triggerable",
+      "AreaSpell",
+      "Plant",
+      "Physical",
+      "Sustained",
+      "Cascadable",
+      "Area",
+      "Nature",
+      "Limit",
+      "Damage",
+      "Duration",
+      "Totemable",
+      "GamepadDeflectable"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "awakened_forest_spawn_vines_per_X%_cast_time",
+        50
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        25
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        10
+      ],
+      [
+        "active_skill_base_tertiary_area_of_effect_radius",
+        40
+      ],
+      [
+        "base_minimum_channel_time_ms",
+        500
+      ],
+      [
+        "base_number_of_awakened_forests_allowed",
+        1
+      ],
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "base_secondary_skill_effect_duration",
+        5000
+      ],
+      [
+        "awakened_forest_area_of_effect_+%_final_when_wet",
+        50
+      ],
+      [
+        "plant_skill_damage_+%_final_when_wet",
+        50
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "thrashing_vines_retarget_cooldown_ms",
+        500
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWolfLunarBlessing",
+    "name": "Lunar Blessing",
+    "base_type_name": "Lunar Blessing",
+    "granted_effect_id": "WolfLunarBlessingPlayer",
+    "variant_id": "WolfLunarBlessing",
+    "gem_type": "Warcry",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "buff",
+      "cold",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "shapeshift",
+      "strength",
+      "trigger",
+      "warcry",
+      "wolf"
+    ],
+    "tag_string": "Attack, Shapeshift, Buff, Werewolf, AoE, Trigger, Cold, Duration",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 1,
+    "description": "Shapeshift into a Werewolf and offer your Rage to the moon to receive a blessing, gaining bonus Cold damage for yourself and any Wolf Minions you have from Wolf Pack or Predator's Mark. Spends all Rage to extend the Buff's duration. While the Buff is active, your Werewolf Melee Attacks call down Moonbeams on Hit.",
+    "skill_types": [
+      "Wolf",
+      "Buff",
+      "Cold",
+      "Cooldown",
+      "Shapeshift",
+      "Warcry",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        40
+      ],
+      [
+        "base_skill_effect_duration",
+        5000
+      ],
+      [
+        "skill_lunar_blessing_extend_buff_by_X_ms_per_rage",
+        200
+      ],
+      [
+        "wolf_lunar_blessing_same_target_trigger_beam_attack_prevention_duration_ms",
+        0
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemWolfArcticHowl",
+    "name": "Arctic Howl",
+    "base_type_name": "Arctic Howl",
+    "granted_effect_id": "WolfArcticHowlPlayer",
+    "variant_id": "WolfArcticHowl",
+    "gem_type": "Warcry",
+    "tier": 5,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "buff",
+      "cold",
+      "duration",
+      "grants_active_skill",
+      "intelligence",
+      "nova",
+      "shapeshift",
+      "strength",
+      "warcry",
+      "wolf"
+    ],
+    "tag_string": "Shapeshift, Buff, Werewolf, AoE, Cold, Duration, Nova",
+    "req_str": 50,
+    "req_dex": 0,
+    "req_int": 50,
+    "weapon_types": [
+      "Talisman"
+    ],
+    "cast_time": 0.8,
+    "description": "Shapeshift into a Werewolf and let out an icy howl that damages enemies and Freezes Primed enemies. If an enemy is Frozen or a Frozen enemy is Hit, this Skill Empowers your attacks with added Cold damage, causes Empowered Slams to create Chilled Ground, and grants your Allies added Cold damage. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "Cold",
+      "Cooldown",
+      "ConsumesCharges",
+      "Shapeshift",
+      "Duration",
+      "Buff",
+      "Area",
+      "Wolf",
+      "SkillConsumesEnduranceChargesOnUse",
+      "Damage",
+      "Nova",
+      "Warcry",
+      "EmpowersOtherSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "warcry_empowers_per_X_monster_power_mp_cap",
+        50
+      ],
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        55
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "active_skill_hit_damage_freeze_multiplier_+%_final",
+        -100
+      ],
+      [
+        "warcry_empowers_per_X_monster_power",
+        5
+      ],
+      [
+        "base_secondary_skill_effect_duration",
+        4000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemDefianceBanner",
+    "name": "Defiance Banner",
+    "base_type_name": "Defiance Banner",
+    "granted_effect_id": "DefianceBannerReservationPlayer",
+    "variant_id": "DefianceBanner",
+    "gem_type": "Banner",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "aura",
+      "banner",
+      "buff",
+      "conditional",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Buff, Persistent, AoE, Aura, Duration, Conditional",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, Attacking enemies builds Glory. When you have maximum Glory, you can place an inspiring Banner for a duration with an Aura that grants you and nearby Allies Armour, Evasion and movement speed.",
+    "skill_types": [
+      "Persistent",
+      "CanHaveMultipleOngoingSkillInstances",
+      "OngoingSkill",
+      "HasReservation",
+      "Banner",
+      "Buff",
+      "Area",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemDreadBanner",
+    "name": "Dread Banner",
+    "base_type_name": "Dread Banner",
+    "granted_effect_id": "DreadBannerReservationPlayer",
+    "variant_id": "DreadBanner",
+    "gem_type": "Banner",
+    "tier": 14,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "aura",
+      "banner",
+      "buff",
+      "conditional",
+      "dexterity",
+      "duration",
+      "grants_active_skill",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Buff, Persistent, AoE, Aura, Duration, Conditional",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, Attacking enemies builds Glory. When you have maximum Glory, you can place an inspiring Banner for a duration with an Aura that grants you and nearby Allies Elemental Ailment Threshold, Maximum Elemental Resistances and Flask charges.",
+    "skill_types": [
+      "Persistent",
+      "CanHaveMultipleOngoingSkillInstances",
+      "OngoingSkill",
+      "HasReservation",
+      "Banner",
+      "Buff",
+      "Area",
+      "Duration"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemTimeOfNeed",
+    "name": "Time of Need",
+    "base_type_name": "Time of Need",
+    "granted_effect_id": "TimeOfNeedPlayer",
+    "variant_id": "TimeOfNeed",
+    "gem_type": "Buff",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "grants_active_skill",
+      "intelligence",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Persistent",
+    "req_str": 75,
+    "req_dex": 0,
+    "req_int": 25,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, periodically invokes divine blessings to heal you and remove Curses and Elemental Ailments from you.",
+    "skill_types": [
+      "Persistent",
+      "OngoingSkill",
+      "HasReservation",
+      "AttackInPlace",
+      "Buff",
+      "AffectedByCooldownRate"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemAttrition",
+    "name": "Attrition",
+    "base_type_name": "Attrition",
+    "granted_effect_id": "AttritionPlayer",
+    "variant_id": "Attrition",
+    "gem_type": "Buff",
+    "tier": 4,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "dexterity",
+      "grants_active_skill",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Persistent",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, causes you to deal more Hit damage to Rare and Unique enemies the longer you've been fighting them, and gain Culling Strike against them once you've been fighting them for long enough.",
+    "skill_types": [
+      "Persistent",
+      "OngoingSkill",
+      "HasReservation",
+      "AttackInPlace",
+      "Buff"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "skill_attrition_hit_damage_+%_final_vs_rare_or_unique_enemy_per_second_ever_in_presence_up_to_max",
+        1
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemClusterGrenade",
+    "name": "Cluster Grenade",
+    "base_type_name": "Cluster Grenade",
+    "granted_effect_id": "ClusterGrenadePlayer",
+    "variant_id": "ClusterGrenade",
+    "gem_type": "Attack",
+    "tier": 13,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "dexterity",
+      "fire",
+      "grants_active_skill",
+      "grenade",
+      "projectile",
+      "strength"
+    ],
+    "tag_string": "AoE, Projectile, Grenade, Fire",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 1,
+    "description": "Fire a bouncing Grenade that explodes when its fuse expires, throwing out a ring of mini Grenades that explode when they come to a stop.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "ProjectileSpeed",
+      "RangedAttack",
+      "ProjectileNumber",
+      "ProjectileNoCollision",
+      "MirageArcherCanUse",
+      "Area",
+      "Cooldown",
+      "Projectile",
+      "Fire",
+      "Attack",
+      "Grenade",
+      "DetonatesAfterTime"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "action_allowed_queue_time_override_ms",
+        1000
+      ],
+      [
+        "action_required_target_facing_angle_tolerance_degrees",
+        90
+      ],
+      [
+        "base_skill_detonation_time",
+        2000
+      ],
+      [
+        "active_skill_base_physical_damage_%_to_convert_to_fire",
+        20
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        25
+      ],
+      [
+        "active_skill_base_secondary_area_of_effect_radius",
+        24
+      ],
+      [
+        "fixed_projectile_spread",
+        50
+      ],
+      [
+        "active_skill_projectile_speed_+%_variation_final_if_multiple_projectiles",
+        15
+      ],
+      [
+        "consume_X_heat_on_skill_use",
+        15
+      ],
+      [
+        "active_skill_all_damage_%_as_fire_if_heat_is_consumed",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemShardScavenger",
+    "name": "Shard Scavenger",
+    "base_type_name": "Shard Scavenger",
+    "granted_effect_id": "ShardScavengerPlayer",
+    "variant_id": "ShardScavenger",
+    "gem_type": "Buff",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "buff",
+      "cold",
+      "dexterity",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "lightning",
+      "persistent",
+      "physical",
+      "strength"
+    ],
+    "tag_string": "Persistent, Physical, Lightning, Cold, Fire, Duration",
+    "req_str": 50,
+    "req_dex": 50,
+    "req_int": 0,
+    "weapon_types": [
+      "Crossbow"
+    ],
+    "cast_time": 0,
+    "description": "While active, Consuming Freeze, Shock, Ignite, or Fully Broken Armour on an enemy reloads your Crossbow, restores one cooldown use for your Grenades and grants a Buff causing Crossbow Attacks to not consume bolts for a duration. This can only occur once every few seconds.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "Fire",
+      "Physical",
+      "Duration",
+      "OngoingSkill",
+      "AttackInPlace",
+      "Lightning",
+      "Cold"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemInfernallCry",
+    "name": "Infernal Cry",
+    "base_type_name": "Infernal Cry",
+    "granted_effect_id": "InfernalCryPlayer",
+    "variant_id": "InfernallCry",
+    "gem_type": "Warcry",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "duration",
+      "fire",
+      "grants_active_skill",
+      "nova",
+      "strength",
+      "trigger",
+      "warcry"
+    ],
+    "tag_string": "AoE, Trigger, Fire, Duration, Nova",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 0.8,
+    "description": "Perform a Warcry, Empowering subsequent Melee Attacks if there are enemies nearby. Enemies in the warcry's area are destabilised and will Combust on death. This Skill's cooldown can be bypassed by expending an Endurance Charge.",
+    "skill_types": [
+      "UsableWhileMoving",
+      "Fire",
+      "Duration",
+      "Area",
+      "Nova",
+      "ConsumesCharges",
+      "Cooldown",
+      "SkillConsumesEnduranceChargesOnUse",
+      "Warcry",
+      "EmpowersOtherSkill"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "base_skill_effect_duration",
+        8000
+      ],
+      [
+        "active_skill_base_area_of_effect_radius",
+        40
+      ],
+      [
+        "infernal_cry_explosion_delay_ms",
+        200
+      ],
+      [
+        "movement_speed_+%_final_while_performing_action",
+        -70
+      ],
+      [
+        "movement_speed_acceleration_+%_per_second_while_performing_action",
+        160
+      ],
+      [
+        "movement_speed_while_performing_action_locked_duration_%",
+        50
+      ],
+      [
+        "warcry_empowers_per_X_monster_power",
+        10
+      ],
+      [
+        "warcry_empowers_per_X_monster_power_mp_cap",
+        50
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemArmourBreaker",
+    "name": "Armour Breaker",
+    "base_type_name": "Armour Breaker",
+    "granted_effect_id": "ArmourBreakerPlayer",
+    "variant_id": "ArmourBreaker",
+    "gem_type": "Attack",
+    "tier": 3,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "grants_active_skill",
+      "melee",
+      "physical",
+      "strength",
+      "strike"
+    ],
+    "tag_string": "AoE, Melee, Strike, Physical",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "One Hand Mace",
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Strike with a forceful blow, knocking enemies back and weakening their Armour.",
+    "skill_types": [
+      "MeleeSingleTarget",
+      "Melee",
+      "Physical",
+      "AttackInPlace",
+      "Attack",
+      "Totemable",
+      "Area"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": [
+      [
+        "melee_range_+",
+        2
+      ],
+      [
+        "melee_conditional_step_distance",
+        17
+      ],
+      [
+        "active_skill_attack_speed_+%_final_while_dual_wielding",
+        40
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemSuperchargedSlam",
+    "name": "Supercharged Slam",
+    "base_type_name": "Supercharged Slam",
+    "granted_effect_id": "SuperchargedSlamPlayer",
+    "variant_id": "SuperchargedSlam",
+    "gem_type": "Attack",
+    "tier": 11,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "area",
+      "attack",
+      "channelling",
+      "grants_active_skill",
+      "melee",
+      "slam",
+      "stages",
+      "strength"
+    ],
+    "tag_string": "AoE, Melee, Slam, Channelling, Staged",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [
+      "Two Hand Mace"
+    ],
+    "cast_time": 1,
+    "description": "Channel to charge up a heavy swing, drawing earth from the ground to enlarge your mace. Release to Slam the ground, dealing damage in an area around the impact, followed by Aftershocks dealing damage in a larger area. This Skill has its own Attack time, which is not affected by your weapon's attack speed and cannot be modified.",
+    "skill_types": [
+      "GainsStages",
+      "Area",
+      "Melee",
+      "Channel",
+      "Slam",
+      "Attack",
+      "NoDualWield"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 2,
+    "constant_stats": [
+      [
+        "active_skill_base_area_of_effect_radius",
+        16
+      ],
+      [
+        "channelled_slam_damage_+%_final_per_stage",
+        40
+      ],
+      [
+        "channelled_slam_max_stages",
+        3
+      ],
+      [
+        "skill_animation_duration_multiplier_override",
+        3
+      ],
+      [
+        "channel_skill_end_animation_duration_override_ms",
+        1000
+      ],
+      [
+        "base_minimum_channel_time_ms",
+        1000
+      ]
+    ]
+  },
+  {
+    "id": "Metadata/Items/Gems/SkillGemOverwhelmingPresence",
+    "name": "Overwhelming Presence",
+    "base_type_name": "Overwhelming Presence",
+    "granted_effect_id": "OverwhelmingPresencePlayer",
+    "variant_id": "OverwhelmingPresence",
+    "gem_type": "Buff",
+    "tier": 8,
+    "natural_max_level": 20,
+    "is_support": false,
+    "color": "str",
+    "tags": [
+      "aura",
+      "buff",
+      "grants_active_skill",
+      "persistent",
+      "strength"
+    ],
+    "tag_string": "Persistent, Aura",
+    "req_str": 100,
+    "req_dex": 0,
+    "req_int": 0,
+    "weapon_types": [],
+    "cast_time": 1,
+    "description": "While active, emits an Aura that makes enemies in your Presence easier to Stun and inflict Elemental Ailments upon.",
+    "skill_types": [
+      "Persistent",
+      "Buff",
+      "HasReservation",
+      "OngoingSkill",
+      "AttackInPlace",
+      "AffectsPresence",
+      "Aura"
+    ],
+    "require_skill_types": [],
+    "exclude_skill_types": [],
+    "add_skill_types": [],
+    "support_gems_only": false,
+    "spirit_cost": null,
+    "mana_cost": null,
+    "mana_multiplier": null,
+    "stat_sets_count": 1,
+    "constant_stats": []
+  }
+]

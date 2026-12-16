@@ -1,0 +1,531 @@
+[
+  {
+    "name": "Chain Belt",
+    "base_id": "Metadata/Items/Belts/Belt2",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 2,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {},
+    "implicits": "+(9-20) to maximum Energy Shield",
+    "implicit_mod_types": [
+      [
+        "defences",
+        "energy_shield"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cloth Belt",
+    "base_id": "Metadata/Items/Belts/Belt5",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "(15-25)% increased Stun and Block Recovery",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Cord Belt",
+    "base_id": "Metadata/Items/Belts/BeltFaridun",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 75,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {},
+    "implicits": "Can be Anointed",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Crystal Belt",
+    "base_id": "Metadata/Items/Belts/BeltAtlas2",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 73,
+    "socket_limit": 0,
+    "tags": [
+      "atlas_base_type",
+      "belt",
+      "beltatlas2",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {
+      "level": 79
+    },
+    "implicits": "+(60-100) to maximum Energy Shield",
+    "implicit_mod_types": [
+      [
+        "defences",
+        "energy_shield"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Golden Obi",
+    "base_id": "Metadata/Items/Belts/BeltDemigods1",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 12,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default",
+      "demigods",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {},
+    "implicits": "+(20-30)% to Item Rarity",
+    "implicit_mod_types": [
+      [
+        "drop"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Heavy Belt",
+    "base_id": "Metadata/Items/Belts/Belt4",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 10,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "+(25-35) to Strength",
+    "implicit_mod_types": [
+      [
+        "attribute"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Leather Belt",
+    "base_id": "Metadata/Items/Belts/Belt3",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 10,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {
+      "level": 8
+    },
+    "implicits": "+(25-40) to maximum Life",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mechalarm Belt",
+    "base_id": "Metadata/Items/Belts/BeltE2",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 70,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default",
+      "experimental_base"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {
+      "level": 56
+    },
+    "implicits": "Trigger Level 20 Summon Taunting Contraption when you use a Flask",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Mechanical Belt",
+    "base_id": "Metadata/Items/Belts/BeltE3",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 70,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default",
+      "experimental_base"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {
+      "level": 56
+    },
+    "implicits": "Has 1 Socket",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Micro-Distillery Belt",
+    "base_id": "Metadata/Items/Belts/BeltE1",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 68,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default",
+      "experimental_base"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {
+      "level": 24
+    },
+    "implicits": "Flasks applied to you have 30% increased Effect\nCan't use Flask in Fifth Slot",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Rustic Sash",
+    "base_id": "Metadata/Items/Belts/Belt1",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 2,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {},
+    "implicits": "(12-24)% increased Global Physical Damage",
+    "implicit_mod_types": [
+      [
+        "physical_damage",
+        "damage",
+        "physical"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Studded Belt",
+    "base_id": "Metadata/Items/Belts/Belt6",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 20,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {
+      "level": 16
+    },
+    "implicits": "(20-30)% increased Stun Duration on Enemies",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Stygian Vise",
+    "base_id": "Metadata/Items/Belts/BeltAbyss",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 75,
+    "socket_limit": 0,
+    "tags": [
+      "belt",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {},
+    "implicits": "Has 1 Abyssal Socket",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  },
+  {
+    "name": "Vanguard Belt",
+    "base_id": "Metadata/Items/Belts/BeltAtlas1",
+    "slot": "belt",
+    "type": "Belt",
+    "sub_type": "",
+    "item_class": "Belt",
+    "drop_level": 73,
+    "socket_limit": 0,
+    "tags": [
+      "atlas_base_type",
+      "belt",
+      "beltatlas1",
+      "default",
+      "not_for_sale"
+    ],
+    "influence_tags": {
+      "tangle": "belt_tangle",
+      "adjudicator": "belt_adjudicator",
+      "cleansing": "belt_cleansing",
+      "basilisk": "belt_basilisk",
+      "eyrie": "belt_eyrie",
+      "shaper": "belt_shaper",
+      "crusader": "belt_crusader",
+      "elder": "belt_elder"
+    },
+    "requirements": {
+      "level": 78
+    },
+    "implicits": "+(260-480) to Armour and Evasion Rating",
+    "implicit_mod_types": [
+      [
+        "defences",
+        "armour",
+        "evasion"
+      ]
+    ],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "tincture": null,
+    "shield": null
+  }
+]
