@@ -108,7 +108,7 @@
       "{tags:fire,cold,lightning}+(10-20)% to all Elemental Resistances",
       "{variant:1}{tags:life}100% increased amount of Life Leeched",
       "{variant:2,3}{tags:life}(100-200)% increased amount of Life Leeched",
-      "{variant:3}(25-50)% increased Damage while Leeching"
+      "{variant:3}50% increased Damage while Leeching"
     ],
     "tags": [
       "attribute",
@@ -117,7 +117,7 @@
       "life",
       "lightning"
     ],
-    "raw_text": "Carnage Heart\nAmber Amulet\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\nImplicits: 1\n{tags:attribute}+(10-15) to Strength\n{tags:life}20% reduced maximum Life\n{tags:attribute}+(10-20) to all Attributes\n{tags:fire,cold,lightning}+(10-20)% to all Elemental Resistances\n{variant:1}{tags:life}100% increased amount of Life Leeched\n{variant:2,3}{tags:life}(100-200)% increased amount of Life Leeched\n{variant:3}(25-50)% increased Damage while Leeching",
+    "raw_text": "Carnage Heart\nAmber Amulet\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\nImplicits: 1\n{tags:attribute}+(10-15) to Strength\n{tags:life}20% reduced maximum Life\n{tags:attribute}+(10-20) to all Attributes\n{tags:fire,cold,lightning}+(10-20)% to all Elemental Resistances\n{variant:1}{tags:life}100% increased amount of Life Leeched\n{variant:2,3}{tags:life}(100-200)% increased amount of Life Leeched\n{variant:3}50% increased Damage while Leeching",
     "item_class": "Amulet",
     "inventory_width": 1,
     "inventory_height": 1
@@ -346,8 +346,8 @@
       "{tags:attribute}+(5-7) to all Attributes"
     ],
     "explicits": [
-      "{tags:attack}+(300-600) to Accuracy Rating",
-      "{tags:defences}+(300-600) to Evasion Rating",
+      "{tags:attack}+(500-1000) to Accuracy Rating",
+      "{tags:defences}+(500-1000) to Evasion Rating",
       "Cannot be Blinded"
     ],
     "tags": [
@@ -355,7 +355,7 @@
       "attribute",
       "defences"
     ],
-    "raw_text": "Hinekora's Sight\nStellar Amulet\nLeague: Rise of the Abyssal\nRequires Level 44\nImplicits: 2\nGrants Skill: Level (1-20) Future-Past\n{tags:attribute}+(5-7) to all Attributes\n{tags:attack}+(300-600) to Accuracy Rating\n{tags:defences}+(300-600) to Evasion Rating\nCannot be Blinded",
+    "raw_text": "Hinekora's Sight\nStellar Amulet\nLeague: Rise of the Abyssal\nRequires Level 44\nImplicits: 2\nGrants Skill: Level (1-20) Future-Past\n{tags:attribute}+(5-7) to all Attributes\n{tags:attack}+(500-1000) to Accuracy Rating\n{tags:defences}+(500-1000) to Evasion Rating\nCannot be Blinded",
     "item_class": "Amulet",
     "inventory_width": 1,
     "inventory_height": 1
@@ -405,14 +405,14 @@
       "{tags:mana}(20-30)% increased Mana Regeneration Rate",
       "25% increased Light Radius",
       "Life Recovery from Regeneration is not applied",
-      "Every 4 seconds, Recover 1 Life for every 0.2 Life Recovery per second from Regeneration"
+      "Every 4 seconds, Recover 4 Life for every 0.2 Life Recovery per second from Regeneration"
     ],
     "tags": [
       "fire",
       "life",
       "mana"
     ],
-    "raw_text": "Igniferis\nCrimson Amulet\nImplicits: 1\n{tags:life}(2-4) Life Regeneration per second\n{tags:fire}+(10-20)% to Fire Resistance\n{tags:mana}(20-30)% increased Mana Regeneration Rate\n25% increased Light Radius\nLife Recovery from Regeneration is not applied\nEvery 4 seconds, Recover 1 Life for every 0.2 Life Recovery per second from Regeneration",
+    "raw_text": "Igniferis\nCrimson Amulet\nImplicits: 1\n{tags:life}(2-4) Life Regeneration per second\n{tags:fire}+(10-20)% to Fire Resistance\n{tags:mana}(20-30)% increased Mana Regeneration Rate\n25% increased Light Radius\nLife Recovery from Regeneration is not applied\nEvery 4 seconds, Recover 4 Life for every 0.2 Life Recovery per second from Regeneration",
     "item_class": "Amulet",
     "inventory_width": 1,
     "inventory_height": 1
@@ -433,7 +433,7 @@
       "{tags:defences}Cannot have Energy Shield",
       "{tags:defences}Convert 100% of maximum Energy Shield to maximum Divinity",
       "(0-100)% increased maximum Divinity",
-      "20% reduced maximum Divinity per Corrupted Item Equipped",
+      "50% reduced maximum Divinity per Corrupted Item Equipped",
       "{tags:life,mana}Skills Cost Divinity instead of Mana or Life"
     ],
     "tags": [
@@ -441,7 +441,7 @@
       "life",
       "mana"
     ],
-    "raw_text": "Immaculate Adherence\nSolar Amulet\nLeague: Runes of Aldur\nImplicits: 1\n+(10-15) to Spirit\n{unscalable}{tags:life,mana}100% of Damage is taken from Mana before Life\n{tags:defences}Cannot have Energy Shield\n{tags:defences}Convert 100% of maximum Energy Shield to maximum Divinity\n(0-100)% increased maximum Divinity\n20% reduced maximum Divinity per Corrupted Item Equipped\n{tags:life,mana}Skills Cost Divinity instead of Mana or Life",
+    "raw_text": "Immaculate Adherence\nSolar Amulet\nLeague: Runes of Aldur\nImplicits: 1\n+(10-15) to Spirit\n{unscalable}{tags:life,mana}100% of Damage is taken from Mana before Life\n{tags:defences}Cannot have Energy Shield\n{tags:defences}Convert 100% of maximum Energy Shield to maximum Divinity\n(0-100)% increased maximum Divinity\n50% reduced maximum Divinity per Corrupted Item Equipped\n{tags:life,mana}Skills Cost Divinity instead of Mana or Life",
     "item_class": "Amulet",
     "inventory_width": 1,
     "inventory_height": 1
@@ -459,7 +459,7 @@
     ],
     "explicits": [
       "{tags:defences}+(30-40) to maximum Energy Shield",
-      "+(25-35) to Spirit",
+      "+(30-35) to Spirit",
       "{tags:attribute}+(20-30) to Intelligence",
       "Life Regeneration is applied to Energy Shield instead"
     ],
@@ -467,7 +467,7 @@
       "attribute",
       "defences"
     ],
-    "raw_text": "Ligurium Talisman\nLapis Amulet\nRequires Level 35\nImplicits: 1\n{tags:attribute}+(10-15) to Intelligence\n{tags:defences}+(30-40) to maximum Energy Shield\n+(25-35) to Spirit\n{tags:attribute}+(20-30) to Intelligence\nLife Regeneration is applied to Energy Shield instead",
+    "raw_text": "Ligurium Talisman\nLapis Amulet\nRequires Level 35\nImplicits: 1\n{tags:attribute}+(10-15) to Intelligence\n{tags:defences}+(30-40) to maximum Energy Shield\n+(30-35) to Spirit\n{tags:attribute}+(20-30) to Intelligence\nLife Regeneration is applied to Energy Shield instead",
     "item_class": "Amulet",
     "inventory_width": 1,
     "inventory_height": 1
@@ -515,13 +515,13 @@
     "explicits": [
       "{tags:life}+(40-60) to maximum Life",
       "{tags:life}(20-30)% increased Flask Life Recovery rate",
-      "Life Flasks gain (0.17-0.25) charges per Second"
+      "Life Flasks gain (0.3-0.5) charges per Second"
     ],
     "tags": [
       "attribute",
       "life"
     ],
-    "raw_text": "Revered Resin\nAmber Amulet\nImplicits: 1\n{tags:attribute}+(10-15) to Strength\n{tags:life}+(40-60) to maximum Life\n{tags:life}(20-30)% increased Flask Life Recovery rate\nLife Flasks gain (0.17-0.25) charges per Second",
+    "raw_text": "Revered Resin\nAmber Amulet\nImplicits: 1\n{tags:attribute}+(10-15) to Strength\n{tags:life}+(40-60) to maximum Life\n{tags:life}(20-30)% increased Flask Life Recovery rate\nLife Flasks gain (0.3-0.5) charges per Second",
     "item_class": "Amulet",
     "inventory_width": 1,
     "inventory_height": 1
@@ -538,10 +538,10 @@
       "{tags:defences}+(20-30) to maximum Energy Shield"
     ],
     "explicits": [
-      "{tags:speed}(15-30)% increased Skill Speed",
-      "(20-30)% increased Critical Hit Chance",
-      "{tags:fire,cold,lightning}-30% to all Elemental Resistances",
-      "(30-50)% increased Damage"
+      "{tags:speed}10% increased Skill Speed",
+      "(12-15)% increased Critical Hit Chance",
+      "{tags:fire,cold,lightning}-10% to all Elemental Resistances",
+      "(20-30)% increased Damage"
     ],
     "tags": [
       "cold",
@@ -550,7 +550,7 @@
       "lightning",
       "speed"
     ],
-    "raw_text": "Rondel of Fragility\nLunar Amulet\nImplicits: 1\n{tags:defences}+(20-30) to maximum Energy Shield\n{tags:speed}(15-30)% increased Skill Speed\n(20-30)% increased Critical Hit Chance\n{tags:fire,cold,lightning}-30% to all Elemental Resistances\n(30-50)% increased Damage",
+    "raw_text": "Rondel of Fragility\nLunar Amulet\nImplicits: 1\n{tags:defences}+(20-30) to maximum Energy Shield\n{tags:speed}10% increased Skill Speed\n(12-15)% increased Critical Hit Chance\n{tags:fire,cold,lightning}-10% to all Elemental Resistances\n(20-30)% increased Damage",
     "item_class": "Amulet",
     "inventory_width": 1,
     "inventory_height": 1
@@ -622,7 +622,7 @@
     ],
     "explicits": [
       "{tags:life}+(40-60) to maximum Life",
-      "{tags:attribute}+(5-15) to Dexterity",
+      "{tags:attribute}+(10-15) to Dexterity",
       "+1 metre to Dodge Roll distance",
       "50% increased Evasion Rating if you've Dodge Rolled Recently"
     ],
@@ -630,7 +630,7 @@
       "attribute",
       "life"
     ],
-    "raw_text": "Surefooted Sigil\nJade Amulet\nImplicits: 1\n{tags:attribute}+(10-15) to Dexterity\n{tags:life}+(40-60) to maximum Life\n{tags:attribute}+(5-15) to Dexterity\n+1 metre to Dodge Roll distance\n50% increased Evasion Rating if you've Dodge Rolled Recently",
+    "raw_text": "Surefooted Sigil\nJade Amulet\nImplicits: 1\n{tags:attribute}+(10-15) to Dexterity\n{tags:life}+(40-60) to maximum Life\n{tags:attribute}+(10-15) to Dexterity\n+1 metre to Dodge Roll distance\n50% increased Evasion Rating if you've Dodge Rolled Recently",
     "item_class": "Amulet",
     "inventory_width": 1,
     "inventory_height": 1

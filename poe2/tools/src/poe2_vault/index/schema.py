@@ -96,9 +96,14 @@ CREATE TABLE gems (
     skill_types_json TEXT NOT NULL,
     require_skill_types_json TEXT NOT NULL,
     exclude_skill_types_json TEXT NOT NULL,
+    obtainable INTEGER NOT NULL DEFAULT 1,
+    is_lineage INTEGER NOT NULL DEFAULT 0,
+    crafting_level INTEGER NOT NULL DEFAULT 0,
+    obtainable_status TEXT NOT NULL DEFAULT 'craftable',
     data_json TEXT NOT NULL
 );
 CREATE INDEX idx_gems_support ON gems(is_support);
+CREATE INDEX idx_gems_obtainable ON gems(is_support, obtainable);
 CREATE VIRTUAL TABLE gems_fts USING fts5(name, gem_type, tags_json, description, content='gems', content_rowid='id');
 
 CREATE TABLE passives (

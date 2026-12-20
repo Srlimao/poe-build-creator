@@ -67,7 +67,7 @@ def test_poe2_query_cli_end_to_end() -> None:
         "mod", "check-item",
         "--base", "Conqueror Plate",
         "--ilvl", "82",
-        "--mods", "+(175-189) to maximum Life;+(41-45)% to Fire Resistance",
+        "--mods", "+(225-250) to maximum Life;+(41-45)% to Fire Resistance",
     )
     assert good_check["legal"] is True
 

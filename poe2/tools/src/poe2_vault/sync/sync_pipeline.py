@@ -49,6 +49,7 @@ def run_sync_pipeline(
     no_pob: bool = False,
     tree_source: str = "auto",
     snapshot_engine: bool = False,
+    branch: str = "dev",
 ) -> None:
     """Run the full PoE2 multi-source sync -> extract -> calc-index -> sqlite pipeline."""
     stages = {only} if only else {"fetch", "extract", "docs-index", "sqlite"}
@@ -62,7 +63,7 @@ def run_sync_pipeline(
         if not no_pob:
             console.print("[cyan]1/4 Fetching Path of Building Community (PoE2) source...[/cyan]")
             try:
-                pob_meta = sync_pob_source(use_local=use_local)
+                pob_meta = sync_pob_source(use_local=use_local, branch=branch)
                 console.print(f"    PoB2: {pob_meta}")
             except Exception as exc:
                 console.print(f"[yellow]    Warning: PoB2 fetch failed ({exc}); falling back to cached/GGG/RePoE.[/yellow]")

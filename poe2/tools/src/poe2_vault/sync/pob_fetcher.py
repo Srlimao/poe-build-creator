@@ -31,6 +31,8 @@ def _copy_local_fallback(dest: Path) -> bool:
     for fname in ("Launch.lua", "GameVersions.lua", "manifest.xml"):
         if (local_pob / fname).is_file():
             shutil.copy2(local_pob / fname, src_dir / fname)
+            if fname == "manifest.xml":
+                shutil.copy2(local_pob / fname, dest / fname)
     if (local_pob / "lua").is_dir():
         shutil.copytree(local_pob / "lua", rt_lua, dirs_exist_ok=True)
 
@@ -46,8 +48,26 @@ def _copy_local_fallback(dest: Path) -> bool:
     return True
 
 
+def detect_local_desktop_pob2() -> dict[str, str] | None:
+    """Inspect local desktop PoB2 install manifest if present."""
+    local_pob = get_local_pob2_install()
+    if not local_pob:
+        return None
+    info = {"path": str(local_pob), "pob_version": "unknown", "branch": "unknown"}
+    manifest_path = local_pob / "manifest.xml"
+    if manifest_path.is_file():
+        mtext = manifest_path.read_text(encoding="utf-8", errors="replace")
+        m_ver = re.search(r'number="([^"]+)"', mtext)
+        m_br = re.search(r'branch="([^"]+)"', mtext)
+        if m_ver:
+            info["pob_version"] = m_ver.group(1)
+        if m_br:
+            info["branch"] = m_br.group(1)
+    return info
+
+
 def _detect_versions(pob_src: Path) -> dict[str, str]:
-    info = {"pob_version": "unknown", "latest_tree_version": "0_5", "commit": "local"}
+    info = {"pob_version": "unknown", "latest_tree_version": "0_5", "commit": "local", "branch": "unknown", "dirty": "false"}
     gv_path = pob_src / "src" / "GameVersions.lua"
     if gv_path.is_file():
         text = gv_path.read_text(encoding="utf-8", errors="replace")
@@ -73,40 +93,92 @@ def _detect_versions(pob_src: Path) -> dict[str, str]:
         )
         if res.returncode == 0:
             info["commit"] = res.stdout.strip()
+        br = subprocess.run(
+            ["git", "-C", str(pob_src), "rev-parse", "--abbrev-ref", "HEAD"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if br.returncode == 0:
+            info["branch"] = br.stdout.strip()
+        st = subprocess.run(
+            ["git", "-C", str(pob_src), "status", "--porcelain", "--untracked-files=no"],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        if st.returncode == 0 and st.stdout.strip():
+            info["dirty"] = "true"
     return info
 
 
-def sync_pob_source(use_local: bool = False) -> dict[str, str]:
+def sync_pob_source(
+    use_local: bool = False,
+    branch: str = "dev",
+    reset_dirty: bool = True,
+    pob_src: Path = POB_SRC_ROOT,
+    repo_url: str = POB2_REPO_URL,
+) -> dict[str, str]:
     """Clone or update PoB2 Community into `poe2/engine/pob-src`, with local fallback."""
-    POB_SRC_ROOT.parent.mkdir(parents=True, exist_ok=True)
-    source_mode = "github"
+    pob_src.parent.mkdir(parents=True, exist_ok=True)
+    source_mode = f"github:{branch}"
+    warning = ""
     if use_local:
-        if not _copy_local_fallback(POB_SRC_ROOT):
+        if not _copy_local_fallback(pob_src):
             raise RuntimeError("Local PoB2 install not found in AppData or Program Files.")
         source_mode = "local-appdata"
-    elif (POB_SRC_ROOT / ".git").is_dir():
-        res = subprocess.run(
-            ["git", "-C", str(POB_SRC_ROOT), "pull", "--ff-only"],
+    elif (pob_src / ".git").is_dir():
+        fetch_res = subprocess.run(
+            ["git", "-C", str(pob_src), "fetch", "--depth", "1", "origin", branch],
             capture_output=True,
             text=True,
             check=False,
         )
-        if res.returncode != 0:
+        if fetch_res.returncode != 0:
             source_mode = "github-cached"
-    elif not (POB_SRC_ROOT / "src" / "Modules").is_dir():
+            warning = fetch_res.stderr.strip() or fetch_res.stdout.strip() or "git fetch failed"
+        elif reset_dirty:
+            co_res = subprocess.run(
+                ["git", "-C", str(pob_src), "checkout", "-f", "-B", branch, "FETCH_HEAD"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            cl_res = subprocess.run(
+                ["git", "-C", str(pob_src), "clean", "-fd", "-e", ".headless_user"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            if co_res.returncode != 0 or cl_res.returncode != 0:
+                source_mode = "github-cached"
+                warning = (co_res.stderr or cl_res.stderr or "git checkout/clean failed").strip()
+        else:
+            mg_res = subprocess.run(
+                ["git", "-C", str(pob_src), "merge", "--ff-only", "FETCH_HEAD"],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            if mg_res.returncode != 0:
+                source_mode = "github-cached"
+                warning = mg_res.stderr.strip() or "git merge --ff-only failed"
+    elif not (pob_src / "src" / "Modules").is_dir():
         res = subprocess.run(
-            ["git", "clone", "--depth", "1", POB2_REPO_URL, str(POB_SRC_ROOT)],
+            ["git", "clone", "--depth", "1", "--branch", branch, repo_url, str(pob_src)],
             capture_output=True,
             text=True,
             check=False,
         )
         if res.returncode != 0:
-            if not _copy_local_fallback(POB_SRC_ROOT):
+            if not _copy_local_fallback(pob_src):
                 raise RuntimeError(f"Failed to clone PoB2 and no local install found: {res.stderr}")
             source_mode = "local-appdata"
     else:
         source_mode = "local-cached"
 
-    versions = _detect_versions(POB_SRC_ROOT)
+    versions = _detect_versions(pob_src)
     versions["source_mode"] = source_mode
+    if warning:
+        versions["warning"] = warning
     return versions

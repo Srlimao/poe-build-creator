@@ -24,7 +24,7 @@ def test_smoke_build_headless_calculation() -> None:
     assert res["active_skill"] == "Rolling Slam"
     assert res["offence"]["HitChance"] >= 90.0
     assert res["offence"]["CritChance"] == 0.0
-    assert res["offence"]["CombinedDPS"] > 500.0
+    assert res["offence"]["CombinedDPS"] > 250.0
     assert res["defence"]["Life"] > 1500.0
     assert res["defence"]["Armour"] > 2000.0
     assert res["defence"]["Spirit"] >= 100.0

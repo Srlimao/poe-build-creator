@@ -12,16 +12,21 @@ from poe2_vault.index.query_mods import _eval_spawn_weight
 from poe2_vault.paths import INDEX_DB_PATH, PROCESSED_ROOT, RAW_REPOE_ROOT
 from poe2_vault.pob.build_to_pob_gear_rules import (
     ARMOUR_DEFAULTS,
+    CASTER_ITEM_CLASSES,
+    CASTER_WEAPON_DEFAULTS,
     CLASS_TO_POB_SLOTS,
+    ES_ARMOUR_DEFAULTS,
+    HEADER_TAG_HINTS,
     MOD_PRIORITY_RULES,
     WEAPON_ARMOUR_SLOTS,
     WEAPON_DEFAULTS,
+    extract_concrete_mod_lines,
 )
 from poe2_vault.pob.build_to_pob_lookup import strip_markup
 
 _RANGE_RE = re.compile(r"\((\d+(?:\.\d+)?)\s*-\s*(\d+(?:\.\d+)?)\)")
 _SKIP_LINE_RE = re.compile(r"^\s*(?:unique|chase\s*unique|pivot\s*unique|unique\s*alt|runes?:|anoint:|flasks?:|charms?:)", re.I)
-_ANOINT_RE = re.compile(r"anoint:\s*([^\n]+)", re.I)
+_ANOINT_RE = re.compile(r"(?:anoint:\s*|allocates\s+)([^\n]+)", re.I)
 
 
 def _roll_ranges(text: str) -> str:
@@ -55,10 +60,33 @@ def _load_explicit_and_mod_lookup() -> tuple[list[dict[str, Any]], dict[str, str
     return explicit, by_id
 
 
+def _append_base(
+    bases: list[dict[str, Any]],
+    seen: set[str],
+    name: str,
+    item_class: str,
+    drop_level: int,
+    tags: list[str],
+    implicits: list[str],
+) -> None:
+    slots = CLASS_TO_POB_SLOTS.get(item_class, ())
+    if not name or not slots or name.lower() in seen:
+        return
+    seen.add(name.lower())
+    bases.append({
+        "name": name,
+        "item_class": item_class,
+        "drop_level": drop_level,
+        "tags": tags,
+        "slots": set(slots),
+        "implicits": implicits,
+    })
+
+
 @lru_cache(maxsize=1)
 def _load_base_index() -> tuple[list[dict[str, Any]], list[tuple[str, re.Pattern[str], dict[str, Any]]]]:
     bases: list[dict[str, Any]] = []
-    seen_names: set[str] = set()
+    seen: set[str] = set()
     _, mod_text_by_id = _load_explicit_and_mod_lookup()
 
     if INDEX_DB_PATH.is_file():
@@ -66,24 +94,10 @@ def _load_base_index() -> tuple[list[dict[str, Any]], list[tuple[str, re.Pattern
         conn.row_factory = sqlite3.Row
         try:
             for row in conn.execute("SELECT name, item_class, drop_level, tags_json, data_json FROM bases").fetchall():
-                nm = str(row["name"] or "").strip()
-                if not nm or nm.lower() in seen_names:
-                    continue
-                slots = CLASS_TO_POB_SLOTS.get(str(row["item_class"] or ""), ())
-                if not slots:
-                    continue
-                data = json.loads(row["data_json"])
-                imp_raw = data.get("implicits")
-                implicits = [imp_raw] if isinstance(imp_raw, str) and imp_raw.strip() else list(imp_raw or [])
-                seen_names.add(nm.lower())
-                bases.append({
-                    "name": nm,
-                    "item_class": str(row["item_class"] or ""),
-                    "drop_level": int(row["drop_level"] or 1),
-                    "tags": list(json.loads(row["tags_json"] or "[]")),
-                    "slots": set(slots),
-                    "implicits": implicits,
-                })
+                imp_raw = json.loads(row["data_json"]).get("implicits")
+                imps = [imp_raw] if isinstance(imp_raw, str) and imp_raw.strip() else list(imp_raw or [])
+                _append_base(bases, seen, str(row["name"] or "").strip(), str(row["item_class"] or ""),
+                             int(row["drop_level"] or 1), list(json.loads(row["tags_json"] or "[]")), imps)
         finally:
             conn.close()
 
@@ -92,27 +106,15 @@ def _load_base_index() -> tuple[list[dict[str, Any]], list[tuple[str, re.Pattern
         for v in json.loads(rb_path.read_text(encoding="utf-8")).values():
             if v.get("release_state") != "released":
                 continue
-            nm = str(v.get("name") or "").strip()
-            slots = CLASS_TO_POB_SLOTS.get(str(v.get("item_class") or ""), ())
-            if not nm or not slots or nm.lower() in seen_names:
-                continue
             reqs = v.get("requirements") or {}
             dl = max(int(v.get("drop_level") or 0), int(reqs.get("level") or 0), 1)
             imps = [mod_text_by_id[m] for m in (v.get("implicits") or []) if m in mod_text_by_id]
-            seen_names.add(nm.lower())
-            bases.append({
-                "name": nm,
-                "item_class": str(v.get("item_class") or ""),
-                "drop_level": dl,
-                "tags": list(v.get("tags") or []),
-                "slots": set(slots),
-                "implicits": imps,
-            })
+            _append_base(bases, seen, str(v.get("name") or "").strip(), str(v.get("item_class") or ""),
+                         dl, list(v.get("tags") or []), imps)
 
-    sorted_bases = sorted(bases, key=lambda b: len(b["name"]), reverse=True)
     patterns = [
         (b["name"], re.compile(rf"(?<![A-Za-z0-9]){re.escape(b['name'])}(?![A-Za-z0-9])", re.I), b)
-        for b in sorted_bases
+        for b in sorted(bases, key=lambda b: len(b["name"]), reverse=True)
     ]
     return bases, patterns
 
@@ -152,10 +154,13 @@ def _pick_base(plain_text: str, pob_slot: str, stage_hi: int) -> dict[str, Any] 
         compat = [b for b in bases if pob_slot in b["slots"]]
     if not compat:
         return None
-    if "str+dex" in header.lower() or "str/dex" in header.lower():
-        sd = [b for b in compat if "str_dex_armour" in b["tags"]]
-        if sd:
-            compat = sd
+    h_low = header.lower()
+    for hint, tag in HEADER_TAG_HINTS:
+        if hint in h_low:
+            tagged = [b for b in compat if tag in b["tags"]]
+            if tagged:
+                compat = tagged
+                break
     return max(compat, key=lambda b: b["drop_level"])
 
 
@@ -192,6 +197,9 @@ def _synthesize_explicit_mods(plain_text: str, base_obj: dict[str, Any], ilvl: i
     lines = [ln.strip() for ln in plain_text.splitlines() if ln.strip()]
     prio_idx = next((i for i, ln in enumerate(lines) if "stat priority" in ln.lower()), None)
     scan_lines = lines[prio_idx + 1 :] if prio_idx is not None else (lines[1:] if len(lines) > 1 else lines)
+    concrete = extract_concrete_mod_lines(scan_lines)
+    if concrete:
+        return concrete
 
     prefixes: list[dict[str, Any]] = []
     suffixes: list[dict[str, Any]] = []
@@ -216,7 +224,14 @@ def _synthesize_explicit_mods(plain_text: str, base_obj: dict[str, Any], ilvl: i
                 _try_add(cands)
 
     if len(prefixes) + len(suffixes) < 2:
-        defaults = WEAPON_DEFAULTS if "weapon" in base_tags else ARMOUR_DEFAULTS
+        if base_obj.get("item_class") in CASTER_ITEM_CLASSES:
+            defaults = CASTER_WEAPON_DEFAULTS
+        elif "weapon" in base_tags:
+            defaults = WEAPON_DEFAULTS
+        elif "int_armour" in base_tags or "focus" in base_tags:
+            defaults = ES_ARMOUR_DEFAULTS
+        else:
+            defaults = ARMOUR_DEFAULTS
         for target, gen in defaults:
             if len(prefixes) + len(suffixes) >= 4:
                 break
@@ -238,7 +253,7 @@ def synthesize_rare_item_text(
     stage_idx: int,
 ) -> str | None:
     """Synthesize legal PoB2 Rare item text for a .build inventory_slots entry."""
-    if pob_slot == "Flask 1":
+    if pob_slot.startswith(("Flask", "Charm")):
         return None
     plain = strip_markup(str(slot_entry.get("additional_text") or "")).strip()
     if not plain:

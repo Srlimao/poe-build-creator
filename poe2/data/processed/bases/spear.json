@@ -55,17 +55,20 @@
     "requirements": {
       "level": 51,
       "str": 29,
-      "dex": 71,
-      "int": 50
+      "int": 50,
+      "dex": 71
     },
-    "implicits": "Grants Skill: Spear Throw",
-    "implicit_mod_types": [],
+    "implicits": "Grants Skill: Spear Throw\nStrikes are Ancestrally Boosted, no more than once every 6 seconds",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
     "weapon": {
-      "CritChanceBase": 7,
-      "AttackRateBase": 1.6,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.55,
       "Range": 15,
-      "PhysicalMin": 29,
-      "PhysicalMax": 53
+      "PhysicalMin": 26,
+      "PhysicalMax": 49
     },
     "armour": null,
     "flask": null,
@@ -94,17 +97,20 @@
     "requirements": {
       "level": 78,
       "str": 50,
-      "dex": 127,
-      "int": 90
+      "int": 90,
+      "dex": 127
     },
-    "implicits": "Grants Skill: Spear Throw",
-    "implicit_mod_types": [],
+    "implicits": "Grants Skill: Spear Throw\nStrikes are Ancestrally Boosted, no more than once every 6 seconds",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
     "weapon": {
-      "CritChanceBase": 7,
-      "AttackRateBase": 1.6,
+      "CritChanceBase": 7.5,
+      "AttackRateBase": 1.55,
       "Range": 15,
-      "PhysicalMin": 39,
-      "PhysicalMax": 72
+      "PhysicalMin": 37,
+      "PhysicalMax": 69
     },
     "armour": null,
     "flask": null,
@@ -112,7 +118,7 @@
     "shield": null
   },
   {
-    "name": "Sword Spear",
+    "name": "Bladed Spear",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear11",
     "slot": "spear",
     "type": "Spear",
@@ -126,22 +132,26 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "spear",
       "weapon"
     ],
     "requirements": {
-      "level": 52,
-      "str": 29,
-      "dex": 72
+      "level": 54,
+      "str": 30,
+      "dex": 75
     },
-    "implicits": "Grants Skill: Spear Throw",
-    "implicit_mod_types": [],
+    "implicits": "Grants Skill: Spear Throw\n(15-20)% of Blood Loss on enemies Leeched as Life on Killing Blow",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.6,
+      "AttackRateBase": 1.5,
       "Range": 15,
-      "PhysicalMin": 30,
-      "PhysicalMax": 56
+      "PhysicalMin": 33,
+      "PhysicalMax": 62
     },
     "armour": null,
     "flask": null,
@@ -163,24 +173,72 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "spear",
       "weapon"
     ],
     "requirements": {
-      "level": 55,
-      "str": 31,
-      "dex": 76
+      "level": 58,
+      "str": 32,
+      "dex": 80
     },
-    "implicits": "Grants Skill: Spear Throw",
-    "implicit_mod_types": [],
+    "implicits": "Grants Skill: Spear Throw\n+20 to Spirit",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.6,
+      "AttackRateBase": 1.55,
       "Range": 15,
-      "LightningMin": 11,
-      "LightningMax": 45,
-      "PhysicalMin": 11,
-      "PhysicalMax": 45
+      "LightningMin": 13,
+      "LightningMax": 53,
+      "PhysicalMin": 13,
+      "PhysicalMax": 53
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Temple Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear12Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "sub_type": "",
+    "item_class": "Spear",
+    "drop_level": 76,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "oriath_basetype",
+      "spear",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 76,
+      "str": 44,
+      "int": 50,
+      "dex": 124
+    },
+    "implicits": "Grants Skill: Spear Throw\n+20 to Spirit",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.55,
+      "Range": 15,
+      "LightningMin": 17,
+      "LightningMax": 67,
+      "PhysicalMin": 17,
+      "PhysicalMax": 67
     },
     "armour": null,
     "flask": null,
@@ -203,21 +261,25 @@
       "one_hand_weapon",
       "onehand",
       "spear",
+      "thebeast_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 65,
-      "str": 36,
-      "dex": 89
+      "level": 61,
+      "str": 34,
+      "dex": 84
     },
-    "implicits": "Grants Skill: Spear Throw",
-    "implicit_mod_types": [],
+    "implicits": "Grants Skill: Spear Throw\nPhysical Damage with Hits is Lucky",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.6,
+      "AttackRateBase": 1.45,
       "Range": 15,
-      "PhysicalMin": 37,
-      "PhysicalMax": 68
+      "PhysicalMin": 38,
+      "PhysicalMax": 71
     },
     "armour": null,
     "flask": null,
@@ -311,6 +373,7 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "ezomyte_basetype",
       "one_hand_weapon",
       "onehand",
       "spear",
@@ -361,6 +424,7 @@
     },
     "implicits": "Grants Skill: Spear Throw\n(15-25)% chance to Maim on Hit",
     "implicit_mod_types": [
+      {},
       [
         "attack"
       ]
@@ -402,6 +466,7 @@
     },
     "implicits": "Grants Skill: Spear Throw\n(15-25)% chance to Maim on Hit",
     "implicit_mod_types": [
+      {},
       [
         "attack"
       ]
@@ -431,6 +496,7 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "ezomyte_basetype",
       "one_hand_weapon",
       "onehand",
       "spear",
@@ -443,6 +509,7 @@
     },
     "implicits": "Grants Skill: Spear Throw\n(15-25)% chance to Maim on Hit",
     "implicit_mod_types": [
+      {},
       [
         "attack"
       ]
@@ -487,10 +554,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.7,
+      "AttackRateBase": 1.6,
       "Range": 15,
       "PhysicalMin": 12,
-      "PhysicalMax": 22
+      "PhysicalMax": 23
     },
     "armour": null,
     "flask": null,
@@ -525,10 +592,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.7,
+      "AttackRateBase": 1.6,
       "Range": 15,
-      "PhysicalMin": 35,
-      "PhysicalMax": 65
+      "PhysicalMin": 37,
+      "PhysicalMax": 69
     },
     "armour": null,
     "flask": null,
@@ -561,11 +628,12 @@
     },
     "implicits": "Grants Skill: Spear Throw\n(25-35)% increased Projectile Speed with this Weapon",
     "implicit_mod_types": [
+      {},
       {}
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.6,
+      "AttackRateBase": 1.55,
       "Range": 15,
       "PhysicalMin": 16,
       "PhysicalMax": 27
@@ -600,14 +668,15 @@
     },
     "implicits": "Grants Skill: Spear Throw\n(25-35)% increased Projectile Speed with this Weapon",
     "implicit_mod_types": [
+      {},
       {}
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.6,
+      "AttackRateBase": 1.55,
       "Range": 15,
-      "PhysicalMin": 32,
-      "PhysicalMax": 53
+      "PhysicalMin": 33,
+      "PhysicalMax": 55
     },
     "armour": null,
     "flask": null,
@@ -627,6 +696,7 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "maraketh_basetype",
       "one_hand_weapon",
       "onehand",
       "spear",
@@ -639,14 +709,15 @@
     },
     "implicits": "Grants Skill: Spear Throw\n(25-35)% increased Projectile Speed with this Weapon",
     "implicit_mod_types": [
+      {},
       {}
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.6,
+      "AttackRateBase": 1.55,
       "Range": 15,
-      "PhysicalMin": 46,
-      "PhysicalMax": 77
+      "PhysicalMin": 47,
+      "PhysicalMax": 79
     },
     "armour": null,
     "flask": null,
@@ -677,14 +748,17 @@
       "str": 17,
       "dex": 38
     },
-    "implicits": "Grants Skill: Spear Throw",
-    "implicit_mod_types": [],
+    "implicits": "Grants Skill: Spear Throw\nFinal Strikes can be performed twice in succession",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
       "AttackRateBase": 1.55,
       "Range": 15,
-      "PhysicalMin": 13,
-      "PhysicalMax": 38
+      "PhysicalMin": 12,
+      "PhysicalMax": 35
     },
     "armour": null,
     "flask": null,
@@ -741,6 +815,7 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "maraketh_basetype",
       "one_hand_weapon",
       "onehand",
       "spear",
@@ -751,14 +826,17 @@
       "str": 46,
       "dex": 115
     },
-    "implicits": "Grants Skill: Spear Throw",
-    "implicit_mod_types": [],
+    "implicits": "Grants Skill: Spear Throw\nFinal Strikes can be performed twice in succession",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
       "AttackRateBase": 1.55,
       "Range": 15,
-      "PhysicalMin": 30,
-      "PhysicalMax": 89
+      "PhysicalMin": 24,
+      "PhysicalMax": 71
     },
     "armour": null,
     "flask": null,
@@ -789,8 +867,9 @@
       "str": 20,
       "dex": 47
     },
-    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals Damage (10-20)% faster",
+    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals damage (10-20)% faster",
     "implicit_mod_types": [
+      {},
       [
         "bleed",
         "physical_damage",
@@ -835,8 +914,9 @@
       "str": 33,
       "dex": 81
     },
-    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals Damage (10-20)% faster",
+    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals damage (10-20)% faster",
     "implicit_mod_types": [
+      {},
       [
         "bleed",
         "physical_damage",
@@ -874,6 +954,7 @@
       "one_hand_weapon",
       "onehand",
       "spear",
+      "vaal_basetype",
       "weapon"
     ],
     "requirements": {
@@ -881,8 +962,9 @@
       "str": 50,
       "dex": 127
     },
-    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals Damage (10-20)% faster",
+    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals damage (10-20)% faster",
     "implicit_mod_types": [
+      {},
       [
         "bleed",
         "physical_damage",
@@ -897,7 +979,7 @@
       "AttackRateBase": 1.5,
       "Range": 15,
       "PhysicalMin": 41,
-      "PhysicalMax": 76
+      "PhysicalMax": 77
     },
     "armour": null,
     "flask": null,
@@ -930,6 +1012,7 @@
     },
     "implicits": "Grants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon",
     "implicit_mod_types": [
+      {},
       [
         "attack"
       ]
@@ -971,6 +1054,7 @@
     },
     "implicits": "Grants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon",
     "implicit_mod_types": [
+      {},
       [
         "attack"
       ]
@@ -1003,6 +1087,7 @@
       "one_hand_weapon",
       "onehand",
       "spear",
+      "vaal_basetype",
       "weapon"
     ],
     "requirements": {
@@ -1012,6 +1097,7 @@
     },
     "implicits": "Grants Skill: Spear Throw\n25% increased Melee Strike Range with this weapon",
     "implicit_mod_types": [
+      {},
       [
         "attack"
       ]
@@ -1054,14 +1140,15 @@
     },
     "implicits": "Grants Skill: Spear Throw\nPrevent +(3-7)% of Damage from Deflected Hits",
     "implicit_mod_types": [
+      {},
       {}
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.6,
+      "AttackRateBase": 1.55,
       "Range": 15,
-      "PhysicalMin": 25,
-      "PhysicalMax": 52
+      "PhysicalMin": 26,
+      "PhysicalMax": 53
     },
     "armour": null,
     "flask": null,
@@ -1094,6 +1181,7 @@
     },
     "implicits": "Grants Skill: Spear Throw\nPrevent +(3-7)% of Damage from Deflected Hits",
     "implicit_mod_types": [
+      {},
       {}
     ],
     "weapon": {
@@ -1252,6 +1340,7 @@
     },
     "implicits": "Grants Skill: Spear Throw\n(15-25)% chance to Maim on Hit",
     "implicit_mod_types": [
+      {},
       [
         "attack"
       ]
@@ -1297,10 +1386,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.7,
+      "AttackRateBase": 1.6,
       "Range": 15,
       "LightningMin": 0,
-      "LightningMax": 125
+      "LightningMax": 133
     },
     "armour": null,
     "flask": null,
@@ -1334,14 +1423,15 @@
     },
     "implicits": "Grants Skill: Spear Throw\n(25-35)% increased Projectile Speed with this Weapon",
     "implicit_mod_types": [
+      {},
       {}
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.6,
+      "AttackRateBase": 1.55,
       "Range": 15,
-      "PhysicalMin": 59,
-      "PhysicalMax": 98
+      "PhysicalMin": 61,
+      "PhysicalMax": 101
     },
     "armour": null,
     "flask": null,
@@ -1412,8 +1502,9 @@
       "str": 31,
       "dex": 76
     },
-    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals Damage (10-20)% faster",
+    "implicits": "Grants Skill: Spear Throw\nBleeding you inflict deals damage (10-20)% faster",
     "implicit_mod_types": [
+      {},
       [
         "bleed",
         "physical_damage",

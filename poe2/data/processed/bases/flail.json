@@ -22,11 +22,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 6,
       "PhysicalMax": 9,
       "CritChanceBase": 10,
       "AttackRateBase": 1.45,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 6
     },
     "armour": null,
     "flask": null,
@@ -47,6 +47,7 @@
     "tags": [
       "default",
       "flail",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "weapon"
@@ -59,11 +60,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "ColdMin": 24,
-      "ColdMax": 55,
       "CritChanceBase": 10,
       "AttackRateBase": 1.45,
-      "Range": 13
+      "Range": 13,
+      "ColdMin": 24,
+      "ColdMax": 55
     },
     "armour": null,
     "flask": null,
@@ -86,21 +87,22 @@
       "flail",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 52,
-      "str": 72,
-      "int": 29
+      "level": 54,
+      "str": 75,
+      "int": 30
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 27,
-      "PhysicalMax": 56,
+      "PhysicalMax": 58,
       "CritChanceBase": 12.5,
       "AttackRateBase": 1.4,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 28
     },
     "armour": null,
     "flask": null,
@@ -123,21 +125,22 @@
       "flail",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 58,
-      "str": 80,
+      "level": 57,
+      "str": 79,
       "int": 32
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 35,
       "PhysicalMax": 58,
       "CritChanceBase": 10,
       "AttackRateBase": 1.45,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 35
     },
     "armour": null,
     "flask": null,
@@ -160,21 +163,22 @@
       "flail",
       "one_hand_weapon",
       "onehand",
+      "thebeast_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 65,
-      "str": 89,
-      "int": 36
+      "level": 61,
+      "str": 84,
+      "int": 34
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 36,
-      "PhysicalMax": 66,
+      "PhysicalMax": 63,
       "CritChanceBase": 10,
       "AttackRateBase": 1.45,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 34
     },
     "armour": null,
     "flask": null,
@@ -207,11 +211,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 8,
       "PhysicalMax": 14,
       "CritChanceBase": 10,
       "AttackRateBase": 1.45,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 8
     },
     "armour": null,
     "flask": null,
@@ -245,11 +249,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 10,
       "PhysicalMax": 17,
       "CritChanceBase": 10,
       "AttackRateBase": 1.45,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 10
     },
     "armour": null,
     "flask": null,
@@ -283,11 +287,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 14,
       "PhysicalMax": 23,
       "CritChanceBase": 10,
       "AttackRateBase": 1.45,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 14
     },
     "armour": null,
     "flask": null,
@@ -325,11 +329,11 @@
       ]
     ],
     "weapon": {
-      "PhysicalMin": 8,
       "PhysicalMax": 18,
       "CritChanceBase": 10,
       "AttackRateBase": 1.4,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 8
     },
     "armour": null,
     "flask": null,
@@ -363,11 +367,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 19,
       "PhysicalMax": 32,
       "CritChanceBase": 8,
       "AttackRateBase": 1.5,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 19
     },
     "armour": null,
     "flask": null,
@@ -403,11 +407,11 @@
       {}
     ],
     "weapon": {
-      "PhysicalMin": 23,
       "PhysicalMax": 38,
       "CritChanceBase": 10,
       "AttackRateBase": 1.45,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 23
     },
     "armour": null,
     "flask": null,
@@ -441,11 +445,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 23,
       "PhysicalMax": 44,
       "CritChanceBase": 10,
       "AttackRateBase": 1.45,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 23
     },
     "armour": null,
     "flask": null,
@@ -466,6 +470,7 @@
     "tags": [
       "default",
       "flail",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "weapon"
@@ -478,11 +483,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 31,
       "PhysicalMax": 57,
       "CritChanceBase": 10,
       "AttackRateBase": 1.4,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 31
     },
     "armour": null,
     "flask": null,

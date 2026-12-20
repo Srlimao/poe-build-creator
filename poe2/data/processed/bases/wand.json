@@ -74,8 +74,8 @@
       "wand"
     ],
     "requirements": {
-      "level": 52,
-      "int": 92
+      "level": 54,
+      "int": 96
     },
     "implicits": "Grants Skill: Level (1-20) Chaos Bolt",
     "implicit_mod_types": [],
@@ -107,8 +107,8 @@
       "wand"
     ],
     "requirements": {
-      "level": 56,
-      "int": 99
+      "level": 57,
+      "int": 101
     },
     "implicits": "Grants Skill: Level (1-20) Wither",
     "implicit_mod_types": [],
@@ -135,8 +135,8 @@
       "wand"
     ],
     "requirements": {
-      "level": 65,
-      "int": 114
+      "level": 61,
+      "int": 108
     },
     "implicits": "Grants Skill: Level (1-20) Spellslinger",
     "implicit_mod_types": [],
@@ -381,7 +381,40 @@
       "level": 45,
       "int": 80
     },
-    "implicits": "Grants Skill: Level (1-20) Chaos Bolt",
+    "implicits": "Grants Skill: Level (1-20) Shard of Winter",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Searing Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand9b",
+    "slot": "wand",
+    "type": "Wand",
+    "sub_type": "",
+    "item_class": "Wand",
+    "drop_level": 45,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "fire_implicit_skill",
+      "no_chaos_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "onehand",
+      "wand"
+    ],
+    "requirements": {
+      "level": 45,
+      "int": 80
+    },
+    "implicits": "Grants Skill: Level (1-20) Burning Effigy",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": null,

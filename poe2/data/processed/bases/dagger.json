@@ -22,11 +22,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 5,
       "PhysicalMax": 10,
       "CritChanceBase": 6,
       "AttackRateBase": 1.5,
-      "Range": 10
+      "Range": 14,
+      "PhysicalMin": 5
     },
     "armour": null,
     "flask": null,
@@ -56,11 +56,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 3,
-      "PhysicalMax": 10,
+      "PhysicalMax": 7,
       "CritChanceBase": 15,
-      "AttackRateBase": 1.55,
-      "Range": 10
+      "AttackRateBase": 1.85,
+      "Range": 14,
+      "PhysicalMin": 4
     },
     "armour": null,
     "flask": null,
@@ -68,7 +68,7 @@
     "shield": null
   },
   {
-    "name": "Kris Knife",
+    "name": "Phantom Kris",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
     "slot": "dagger",
     "type": "Dagger",
@@ -81,23 +81,66 @@
     "tags": [
       "dagger",
       "default",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "weapon"
     ],
     "requirements": {
       "level": 49,
-      "dex": 49,
-      "int": 49
+      "dex": 57,
+      "int": 40
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "+(5-7) to Maximum Darkness",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "PhysicalMin": 16,
-      "PhysicalMax": 48,
+      "PhysicalMax": 43,
       "CritChanceBase": 15,
-      "AttackRateBase": 1.65,
-      "Range": 10
+      "AttackRateBase": 1.75,
+      "Range": 14,
+      "PhysicalMin": 14
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spectral Kris",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 76,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 76,
+      "dex": 96,
+      "int": 76
+    },
+    "implicits": "+(5-7) to Maximum Darkness",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 55,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.75,
+      "Range": 14,
+      "PhysicalMin": 18
     },
     "armour": null,
     "flask": null,
@@ -120,21 +163,22 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 52,
-      "dex": 51,
-      "int": 51
+      "level": 54,
+      "dex": 62,
+      "int": 44
     },
-    "implicits": "",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 16,
-      "PhysicalMax": 55,
+      "PhysicalMax": 49,
       "CritChanceBase": 15,
-      "AttackRateBase": 1.55,
-      "Range": 10
+      "AttackRateBase": 1.8,
+      "Range": 14,
+      "PhysicalMin": 14
     },
     "armour": null,
     "flask": null,
@@ -142,7 +186,7 @@
     "shield": null
   },
   {
-    "name": "Arcane Dirk",
+    "name": "Charged Dirk",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12",
     "slot": "dagger",
     "type": "Dagger",
@@ -157,21 +201,68 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 56,
-      "dex": 55,
-      "int": 55
+      "level": 58,
+      "dex": 66,
+      "int": 47
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Impales inflicted with this Weapon are Electrified",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "PhysicalMin": 22,
-      "PhysicalMax": 52,
+      "PhysicalMax": 49,
       "CritChanceBase": 15,
-      "AttackRateBase": 1.55,
-      "Range": 10
+      "AttackRateBase": 1.7,
+      "Range": 14,
+      "LightningMin": 3,
+      "LightningMax": 21,
+      "PhysicalMin": 9
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Storm Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 77,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "oriath_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "dex": 98,
+      "int": 78
+    },
+    "implicits": "Impales inflicted with this Weapon are Electrified",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 60,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.7,
+      "Range": 14,
+      "LightningMin": 4,
+      "LightningMax": 25,
+      "PhysicalMin": 10
     },
     "armour": null,
     "flask": null,
@@ -194,21 +285,24 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "thebeast_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 65,
-      "dex": 63,
-      "int": 63
+      "level": 61,
+      "dex": 69,
+      "int": 49
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Extracts an additional Impale on Hit",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "PhysicalMin": 21,
-      "PhysicalMax": 62,
+      "PhysicalMax": 45,
       "CritChanceBase": 15,
-      "AttackRateBase": 1.55,
-      "Range": 10
+      "AttackRateBase": 1.75,
+      "Range": 14,
+      "PhysicalMin": 15
     },
     "armour": null,
     "flask": null,
@@ -235,25 +329,60 @@
       "weapon"
     ],
     "requirements": {
-      "level": 6,
+      "level": 5,
       "dex": 9,
-      "int": 9
+      "int": 8
     },
-    "implicits": "Leeches 4% of Physical Damage as Mana",
-    "implicit_mod_types": [
-      [
-        "resource",
-        "mana",
-        "physical",
-        "attack"
-      ]
-    ],
+    "implicits": "",
+    "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 4,
-      "PhysicalMax": 15,
-      "CritChanceBase": 15,
-      "AttackRateBase": 1.55,
-      "Range": 10
+      "PhysicalMax": 9,
+      "CritChanceBase": 17,
+      "AttackRateBase": 1.8,
+      "Range": 14,
+      "ColdMin": 1,
+      "ColdMax": 3,
+      "PhysicalMin": 4
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hexed Blade",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 67,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 67,
+      "dex": 78,
+      "int": 57
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 42,
+      "CritChanceBase": 17.5,
+      "AttackRateBase": 1.8,
+      "Range": 14,
+      "ColdMin": 6,
+      "ColdMax": 14,
+      "PhysicalMin": 20
     },
     "armour": null,
     "flask": null,
@@ -280,18 +409,56 @@
       "weapon"
     ],
     "requirements": {
-      "level": 12,
+      "level": 10,
       "dex": 15,
-      "int": 15
+      "int": 11
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 8,
-      "PhysicalMax": 19,
+      "PhysicalMax": 14,
       "CritChanceBase": 15,
-      "AttackRateBase": 1.55,
-      "Range": 10
+      "AttackRateBase": 1.9,
+      "Range": 14,
+      "PhysicalMin": 6
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Honed Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 72,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 72,
+      "dex": 88,
+      "int": 67
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": {
+      "PhysicalMax": 51,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.9,
+      "Range": 14,
+      "PhysicalMin": 22
     },
     "armour": null,
     "flask": null,
@@ -319,17 +486,22 @@
     ],
     "requirements": {
       "level": 16,
-      "dex": 19,
-      "int": 19
+      "dex": 21,
+      "int": 16
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Gain (8-12) Life per enemy killed",
+    "implicit_mod_types": [
+      [
+        "resource",
+        "life"
+      ]
+    ],
     "weapon": {
-      "PhysicalMin": 8,
-      "PhysicalMax": 22,
-      "CritChanceBase": 13.5,
-      "AttackRateBase": 1.65,
-      "Range": 10
+      "PhysicalMax": 21,
+      "CritChanceBase": 14,
+      "AttackRateBase": 1.7,
+      "Range": 14,
+      "PhysicalMin": 8
     },
     "armour": null,
     "flask": null,
@@ -357,17 +529,59 @@
     ],
     "requirements": {
       "level": 20,
-      "dex": 22,
-      "int": 22
+      "dex": 25,
+      "int": 19
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Ambushing Strikes are Lunaris Boosted",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "ColdMin": 11,
-      "ColdMax": 26,
+      "PhysicalMax": 20,
       "CritChanceBase": 15,
-      "AttackRateBase": 1.55,
-      "Range": 10
+      "AttackRateBase": 1.8,
+      "Range": 14,
+      "PhysicalMin": 9
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Crescent Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 79,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 79,
+      "dex": 102,
+      "int": 82
+    },
+    "implicits": "Ambushing Strikes are Lunaris Boosted",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 50,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.8,
+      "Range": 14,
+      "PhysicalMin": 22
     },
     "armour": null,
     "flask": null,
@@ -395,17 +609,59 @@
     ],
     "requirements": {
       "level": 27,
-      "dex": 29,
-      "int": 29
+      "dex": 33,
+      "int": 24
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Damage of Ambushing Hits with this weapon is Lucky",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "PhysicalMin": 11,
-      "PhysicalMax": 34,
-      "CritChanceBase": 13.5,
-      "AttackRateBase": 1.55,
-      "Range": 10
+      "PhysicalMax": 33,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.6,
+      "Range": 14,
+      "PhysicalMin": 8
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ornate Knife",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 77,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "dex": 98,
+      "int": 78
+    },
+    "implicits": "Damage of Ambushing Hits with this weapon is Lucky",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 68,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.6,
+      "Range": 14,
+      "PhysicalMin": 17
     },
     "armour": null,
     "flask": null,
@@ -433,17 +689,59 @@
     ],
     "requirements": {
       "level": 33,
-      "dex": 34,
-      "int": 34
+      "dex": 39,
+      "int": 29
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Ambushing Hits with this weapon inflict Bleeding",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "PhysicalMin": 13,
-      "PhysicalMax": 39,
-      "CritChanceBase": 15,
-      "AttackRateBase": 1.55,
-      "Range": 10
+      "PhysicalMax": 29,
+      "CritChanceBase": 16,
+      "AttackRateBase": 1.8,
+      "Range": 14,
+      "PhysicalMin": 10
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Midnight Dirk",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 74,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 74,
+      "dex": 92,
+      "int": 72
+    },
+    "implicits": "Ambushing Hits with this weapon inflict Bleeding",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 49,
+      "CritChanceBase": 17,
+      "AttackRateBase": 1.8,
+      "Range": 14,
+      "PhysicalMin": 16
     },
     "armour": null,
     "flask": null,
@@ -471,23 +769,61 @@
     ],
     "requirements": {
       "level": 39,
-      "dex": 39,
-      "int": 39
+      "dex": 46,
+      "int": 33
     },
-    "implicits": "25% of Spell Mana Cost Converted to Life Cost",
+    "implicits": "Ambushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to (21-37)% of Damage dealt",
     "implicit_mod_types": [
-      [
-        "resource",
-        "life",
-        "caster"
-      ]
+      {},
+      {}
     ],
     "weapon": {
-      "PhysicalMin": 18,
-      "PhysicalMax": 42,
+      "PhysicalMax": 34,
       "CritChanceBase": 15,
-      "AttackRateBase": 1.5,
-      "Range": 10
+      "AttackRateBase": 1.7,
+      "Range": 14,
+      "PhysicalMin": 13
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Ritual Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 78,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "dex": 100,
+      "int": 80
+    },
+    "implicits": "Ambushing Hits with this Weapon inflict Corrupted Blood on\nHit equal to (21-37)% of Damage dealt",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 53,
+      "CritChanceBase": 16,
+      "AttackRateBase": 1.7,
+      "Range": 14,
+      "PhysicalMin": 20
     },
     "armour": null,
     "flask": null,
@@ -508,25 +844,105 @@
     "tags": [
       "dagger",
       "default",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "weapon"
     ],
     "requirements": {
       "level": 45,
-      "dex": 45,
-      "int": 45
+      "dex": 52,
+      "int": 37
     },
-    "implicits": "Breaks (400-500) Armour on Critical Hit",
+    "implicits": "Ambushing Hits with this weapon Break (400-500) Armour",
     "implicit_mod_types": [
       {}
     ],
     "weapon": {
-      "PhysicalMin": 19,
-      "PhysicalMax": 44,
+      "PhysicalMax": 35,
       "CritChanceBase": 15,
-      "AttackRateBase": 1.5,
-      "Range": 10
+      "AttackRateBase": 1.8,
+      "Range": 14,
+      "PhysicalMin": 17
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Plate Piercer",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 75,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 94,
+      "int": 74
+    },
+    "implicits": "Ambushing Hits with this weapon Break (1500-2000) Armour",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 50,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.8,
+      "Range": 14,
+      "PhysicalMin": 24
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Winged Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+    "slot": "dagger",
+    "type": "Dagger",
+    "sub_type": "",
+    "item_class": "Dagger",
+    "drop_level": 61,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 61,
+      "dex": 69,
+      "int": 49
+    },
+    "implicits": "Projectile Attacks Chain an additional time",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 69,
+      "CritChanceBase": 15,
+      "AttackRateBase": 1.4,
+      "Range": 14,
+      "PhysicalMin": 23
     },
     "armour": null,
     "flask": null,

@@ -84,7 +84,7 @@
     ],
     "implicits": [],
     "explicits": [
-      "10% increased Movement Speed",
+      "15% increased Movement Speed",
       "(100-150)% increased Armour",
       "+(80-100) to maximum Life",
       "(80-100)% increased Chance to be afflicted by Ailments when Hit",
@@ -92,7 +92,7 @@
       "{variant:2}25% increased Movement Speed while affected by an Ailment"
     ],
     "tags": [],
-    "raw_text": "The Infinite Pursuit\nBronze Greaves\nVariant: Pre 0.1.1\nVariant: Current\n10% increased Movement Speed\n(100-150)% increased Armour\n+(80-100) to maximum Life\n(80-100)% increased Chance to be afflicted by Ailments when Hit\n{variant:1}20% increased Movement Speed while affected by an Ailment\n{variant:2}25% increased Movement Speed while affected by an Ailment",
+    "raw_text": "The Infinite Pursuit\nBronze Greaves\nVariant: Pre 0.1.1\nVariant: Current\n15% increased Movement Speed\n(100-150)% increased Armour\n+(80-100) to maximum Life\n(80-100)% increased Chance to be afflicted by Ailments when Hit\n{variant:1}20% increased Movement Speed while affected by an Ailment\n{variant:2}25% increased Movement Speed while affected by an Ailment",
     "item_class": "Boots",
     "inventory_width": 2,
     "inventory_height": 2
@@ -137,13 +137,13 @@
     "implicits": [],
     "explicits": [
       "{variant:1}10% increased Movement Speed",
-      "{variant:2}15% increased Movement Speed",
+      "{variant:2}20% increased Movement Speed",
       "(50-100)% increased Armour",
       "50% increased Attribute Requirements",
       "Deal 30% of Overkill damage to enemies within 2 metres of the enemy killed"
     ],
     "tags": [],
-    "raw_text": "Trampletoe\nTrimmed Greaves\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}10% increased Movement Speed\n{variant:2}15% increased Movement Speed\n(50-100)% increased Armour\n50% increased Attribute Requirements\nDeal 30% of Overkill damage to enemies within 2 metres of the enemy killed",
+    "raw_text": "Trampletoe\nTrimmed Greaves\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}10% increased Movement Speed\n{variant:2}20% increased Movement Speed\n(50-100)% increased Armour\n50% increased Attribute Requirements\nDeal 30% of Overkill damage to enemies within 2 metres of the enemy killed",
     "item_class": "Boots",
     "inventory_width": 2,
     "inventory_height": 2
@@ -223,7 +223,7 @@
   },
   {
     "name": "Thunderstep",
-    "base_type": "Steeltoe Boots",
+    "base_type": "Studded Boots",
     "slot": "boots",
     "league": "",
     "source": "No longer obtainable",
@@ -235,14 +235,14 @@
     "implicits": [],
     "explicits": [
       "{variant:1}(10-15)% increased Movement Speed",
-      "{variant:2}(10-20)% increased Movement Speed",
-      "(40-60)% increased Evasion Rating",
+      "{variant:2}(15-25)% increased Movement Speed",
+      "(80-100)% increased Evasion Rating",
       "+(3-5)% to Maximum Lightning Resistance",
       "{variant:1}+(25-35)% to Lightning Resistance",
       "{variant:2}+(30-50)% to Lightning Resistance"
     ],
     "tags": [],
-    "raw_text": "Thunderstep\nSteeltoe Boots\nSource: No longer obtainable\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(10-15)% increased Movement Speed\n{variant:2}(10-20)% increased Movement Speed\n(40-60)% increased Evasion Rating\n+(3-5)% to Maximum Lightning Resistance\n{variant:1}+(25-35)% to Lightning Resistance\n{variant:2}+(30-50)% to Lightning Resistance",
+    "raw_text": "Thunderstep\nStudded Boots\nSource: No longer obtainable\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(10-15)% increased Movement Speed\n{variant:2}(15-25)% increased Movement Speed\n(80-100)% increased Evasion Rating\n+(3-5)% to Maximum Lightning Resistance\n{variant:1}+(25-35)% to Lightning Resistance\n{variant:2}+(30-50)% to Lightning Resistance",
     "item_class": "Boots",
     "inventory_width": 2,
     "inventory_height": 2
@@ -336,14 +336,14 @@
     "implicits": [],
     "explicits": [
       "{variant:1}(10-15)% increased Movement Speed",
-      "{variant:2}(10-20)% increased Movement Speed",
+      "{variant:2}(15-20)% increased Movement Speed",
       "(50-100)% increased Energy Shield",
       "+(10-20) to Intelligence",
       "{variant:2}Curse Skills have (10-20)% increased Cast Speed",
       "Curses have no Activation Delay"
     ],
     "tags": [],
-    "raw_text": "Windscream\nFeathered Sandals\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(10-15)% increased Movement Speed\n{variant:2}(10-20)% increased Movement Speed\n(50-100)% increased Energy Shield\n+(10-20) to Intelligence\n{variant:2}Curse Skills have (10-20)% increased Cast Speed\nCurses have no Activation Delay",
+    "raw_text": "Windscream\nFeathered Sandals\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(10-15)% increased Movement Speed\n{variant:2}(15-20)% increased Movement Speed\n(50-100)% increased Energy Shield\n+(10-20) to Intelligence\n{variant:2}Curse Skills have (10-20)% increased Cast Speed\nCurses have no Activation Delay",
     "item_class": "Boots",
     "inventory_width": 2,
     "inventory_height": 2
@@ -530,13 +530,13 @@
     "variants": [],
     "implicits": [],
     "explicits": [
-      "(20-30)% increased Movement Speed",
+      "(15-20)% increased Movement Speed",
       "(60-120)% increased Evasion and Energy Shield",
       "Aggravate Bleeding on Enemies when they Enter your Presence",
       "100% increased Thorns damage"
     ],
     "tags": [],
-    "raw_text": "Beetlebite\nVelour Shoes\nSource: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}\n(20-30)% increased Movement Speed\n(60-120)% increased Evasion and Energy Shield\nAggravate Bleeding on Enemies when they Enter your Presence\n100% increased Thorns damage",
+    "raw_text": "Beetlebite\nVelour Shoes\nSource: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}\n(15-20)% increased Movement Speed\n(60-120)% increased Evasion and Energy Shield\nAggravate Bleeding on Enemies when they Enter your Presence\n100% increased Thorns damage",
     "item_class": "Boots",
     "inventory_width": 2,
     "inventory_height": 2
@@ -608,17 +608,17 @@
     ],
     "implicits": [],
     "explicits": [
-      "(15-30)% increased Movement Speed",
+      "30% increased Movement Speed",
       "{variant:1}(60-80)% increased Armour, Evasion and Energy Shield",
       "{variant:2}(100-150)% increased Armour, Evasion and Energy Shield",
       "{variant:3}(200-250)% increased Armour, Evasion and Energy Shield",
       "Dodge Roll avoids all Hits",
       "{variant:3}Gain Overencumbrance for 4 seconds when you Dodge Roll",
-      "{variant:3}Your speed is Unaffected by Slows while Sprinting",
+      "{variant:3}Your speed is unaffected by Slows while Sprinting",
       "{variant:1,2}10% less Movement and Skill Speed per Dodge Roll in the past 20 seconds"
     ],
     "tags": [],
-    "raw_text": "Ab Aeterno\nGrand Cuisses\nSource: Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\n(15-30)% increased Movement Speed\n{variant:1}(60-80)% increased Armour, Evasion and Energy Shield\n{variant:2}(100-150)% increased Armour, Evasion and Energy Shield\n{variant:3}(200-250)% increased Armour, Evasion and Energy Shield\nDodge Roll avoids all Hits\n{variant:3}Gain Overencumbrance for 4 seconds when you Dodge Roll\n{variant:3}Your speed is Unaffected by Slows while Sprinting\n{variant:1,2}10% less Movement and Skill Speed per Dodge Roll in the past 20 seconds",
+    "raw_text": "Ab Aeterno\nGrand Cuisses\nSource: Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\n30% increased Movement Speed\n{variant:1}(60-80)% increased Armour, Evasion and Energy Shield\n{variant:2}(100-150)% increased Armour, Evasion and Energy Shield\n{variant:3}(200-250)% increased Armour, Evasion and Energy Shield\nDodge Roll avoids all Hits\n{variant:3}Gain Overencumbrance for 4 seconds when you Dodge Roll\n{variant:3}Your speed is unaffected by Slows while Sprinting\n{variant:1,2}10% less Movement and Skill Speed per Dodge Roll in the past 20 seconds",
     "item_class": "Boots",
     "inventory_width": 2,
     "inventory_height": 2

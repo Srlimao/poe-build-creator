@@ -71,8 +71,8 @@
       "sceptre"
     ],
     "requirements": {
-      "level": 52,
-      "int": 92
+      "level": 54,
+      "int": 96
     },
     "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
     "implicit_mod_types": [],
@@ -83,7 +83,7 @@
     "shield": null
   },
   {
-    "name": "Pious Sceptre",
+    "name": "Chronal Sceptre",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre12",
     "slot": "sceptre",
     "type": "Sceptre",
@@ -102,7 +102,7 @@
       "level": 58,
       "int": 102
     },
-    "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicits": "Grants Skill: Level (1-20) Transience",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": null,
@@ -127,8 +127,8 @@
       "sceptre"
     ],
     "requirements": {
-      "level": 65,
-      "int": 114
+      "level": 61,
+      "int": 108
     },
     "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
     "implicit_mod_types": [],
@@ -212,8 +212,8 @@
     ],
     "requirements": {
       "level": 16,
-      "str": 12,
-      "int": 25
+      "int": 25,
+      "str": 12
     },
     "implicits": "Grants Skill: Level (1-20) Malice",
     "implicit_mod_types": [],
@@ -270,8 +270,8 @@
     ],
     "requirements": {
       "level": 26,
-      "str": 17,
-      "int": 38
+      "int": 38,
+      "str": 17
     },
     "implicits": "Grants Skill: Level (1-20) Purity of Fire",
     "implicit_mod_types": [],
@@ -300,8 +300,8 @@
     ],
     "requirements": {
       "level": 26,
-      "str": 17,
-      "int": 38
+      "int": 38,
+      "str": 17
     },
     "implicits": "Grants Skill: Level (1-20) Purity of Ice",
     "implicit_mod_types": [],
@@ -330,8 +330,8 @@
     ],
     "requirements": {
       "level": 26,
-      "str": 17,
-      "int": 38
+      "int": 38,
+      "str": 17
     },
     "implicits": "Grants Skill: Level (1-20) Purity of Lightning",
     "implicit_mod_types": [],
@@ -381,6 +381,7 @@
     "spirit": 100,
     "charm_limit": null,
     "tags": [
+      "cold_implicit_skill",
       "default",
       "onehand",
       "sceptre"
@@ -415,10 +416,39 @@
     ],
     "requirements": {
       "level": 45,
-      "str": 26,
-      "int": 63
+      "int": 63,
+      "str": 26
     },
     "implicits": "Grants Skill: Level (1-20) Skeletal Warrior Minion",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Shrine Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptreUnique1",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "sub_type": "",
+    "item_class": "Sceptre",
+    "drop_level": 26,
+    "socket_limit": 3,
+    "spirit": 100,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ],
+    "requirements": {
+      "level": 26,
+      "int": 38,
+      "str": 17
+    },
+    "implicits": "Grants Skill: Level (1-20) Impurity",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": null,

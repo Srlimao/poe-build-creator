@@ -1,0 +1,1505 @@
+{
+  "name": "Explosive Concoction Fire Pathfinder 1.0 (3-Ranger Party)",
+  "author": "PoeBuildCreator",
+  "description": "Off-meta Unarmed Fire Pathfinder built for a 3-Ranger Elemental Party (Lightning Deadeye + Cold Deadeye + Fire Pathfinder). Unlocks Explosive Concoction at Trial 1 (Lv 19+), pairs an empty Main Hand with Sunsplinter (+2 Fire Skills, Max Res, Parry) in Off-Hand, fuels Mana Flask throws via Alchemist's Boon + Belt + Flask passives, and boosts the whole squad via Flame Wall, Elemental Weakness, and -30% Fire Exposure.",
+  "ascendancy": "Ranger3",
+  "passives": [
+    {
+      "id": "projectiles15",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity17",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity16",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity15",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "ranger_huntress_notable2",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "accuracy9",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "accuracy18",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "accuracy8",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "ranger_huntress_notable1",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "flasks19_",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "flasks21",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "flasks22",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "flasks24",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity23_",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity31",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "dexterity33",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "mana_flasks5",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "mana_flasks12",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "exploiting_elemental_ailments8",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "exploiting_elemental_ailments10",
+      "level_interval": [
+        1,
+        100
+      ]
+    },
+    {
+      "id": "dexterity18",
+      "level_interval": [
+        16,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "dexterity19",
+      "level_interval": [
+        16,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity36",
+      "level_interval": [
+        16,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "elemental29",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "elemental24",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "elemental23",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "elemental32",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "projectiles16",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "projectiles23",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "ranged1",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "ranged2",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "ranged4",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "ranged31",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "fire_penetration9",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "fire_penetration12",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "fire_penetration13__",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "fire_penetration28",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "evasion4",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "evasion39",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "dexterity38",
+      "level_interval": [
+        16,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5}}"
+    },
+    {
+      "id": "attack51",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "attack48",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "attack46",
+      "level_interval": [
+        16,
+        100
+      ]
+    },
+    {
+      "id": "attributes67",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity66",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "dexterity65_",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "strength87",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "dexterity64",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "attributes47",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "elemental_attacks1",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "elemental_attacks2",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "elemental_attacks9",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "elemental_attacks7",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "elemental_attacks11",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "dexterity20",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5}}"
+    },
+    {
+      "id": "attributes29",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity34",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "evasion17_",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "evasion31",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "dexterity39",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5}}"
+    },
+    {
+      "id": "attack_speed57",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed59",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed60_",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "accuracy37",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "accuracy38",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "accuracy39",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "accuracy40",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "ranged15",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "ranged12",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "ranged13",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "ranged11",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "ranged36",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "dexterity40",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "dexterity42",
+      "level_interval": [
+        34,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "life_flasks9",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "life_flasks8",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "life_flasks11",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "life_flasks10",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "life_flasks5_",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "attributes36",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<red>{Strength +5}}"
+    },
+    {
+      "id": "dexterity12_",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "dexterity54",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity55",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity82_",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "azmerianimals38",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "azmerianimals39",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "azmerianimals42",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "dexterity41",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "dexterity59",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity106",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "dexterity102",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "dexterity110",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "evasion16",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "evasion32",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "deflect51",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "deflect52_",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "deflect50_",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "deflect53",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "evasion26",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "evasion33",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "attributes26",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "attack18",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "mana_leech2",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "accuracy30",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "attributes43",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "dexterity63",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<blue>{Intelligence +5}}"
+    },
+    {
+      "id": "attributes73",
+      "level_interval": [
+        56,
+        100
+      ],
+      "additional_text": "<m>{<green>{Dexterity +5}}"
+    },
+    {
+      "id": "flasks15",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "flasks17",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "flasks16",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "mana_flasks14",
+      "level_interval": [
+        56,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Small7",
+      "level_interval": [
+        19,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Notable7_Choice",
+      "level_interval": [
+        19,
+        100
+      ],
+      "additional_text": "<yellow>{Select Explosive Concoction}"
+    },
+    {
+      "id": "AscendancyRanger3Small4",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Notable2",
+      "level_interval": [
+        34,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Small3",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Notable1_",
+      "level_interval": [
+        54,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Small5",
+      "level_interval": [
+        70,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyRanger3Notable5",
+      "level_interval": [
+        70,
+        100
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemPoisonBurstArrow",
+      "level_interval": [
+        1,
+        23
+      ],
+      "additional_text": "<yellow>{Act 1-2 Main Poison Clear \u2014 Fire through Flame Wall with Plaguefinger, Widowhail, and Blackgleam so all Fire damage scales Poison! Swap out at Lv 22 Trial 1.}",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            1,
+            23
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "level_interval": [
+            1,
+            23
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBurstingPlague",
+          "level_interval": [
+            6,
+            23
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemComorbidity",
+          "level_interval": [
+            1,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemToxicGrowth",
+      "level_interval": [
+        14,
+        23
+      ],
+      "additional_text": "<yellow>{Act 2 Boss & Rare Burst \u2014 Detonate pods with Poisonburst Arrow. Swap out at Lv 22 Trial 1.}",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemScattershot",
+          "level_interval": [
+            14,
+            23
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemConcentratedEffect",
+          "level_interval": [
+            14,
+            23
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeadlyPoison",
+          "level_interval": [
+            14,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemVineArrow",
+      "level_interval": [
+        6,
+        23
+      ],
+      "additional_text": "<yellow>{Boss DoT & Slow \u2014 Drop on bosses and Poison the plant with Poisonburst Arrow! Swap out at Lv 22 Trial 1.}",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemEncumbrance",
+          "level_interval": [
+            6,
+            23
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemDeadlyPoison",
+          "level_interval": [
+            6,
+            23
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            6,
+            23
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemRagingSpirits",
+      "level_interval": [
+        10,
+        23
+      ],
+      "additional_text": "<yellow>{Act 1-2 Spirit Summon \u2014 Funded by Enfolding Dawn (+100 Spirit) alongside Alchemist's Boon. Auto-summoned by Flame Wall! Swap out at Lv 22 Trial 1.}"
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemAscendancyExplosiveConcoction",
+      "level_interval": [
+        20,
+        100
+      ],
+      "additional_text": "<yellow>{Main Hit & Ignite Nuke (Requires Empty Main Hand). 20% Quality adds +2 Mini Flasks at Ignited targets. Swap Deliberation for Concentrated Area on Pinnacle bosses, or Wildfire for dense clear.}",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmament",
+          "level_interval": [
+            20,
+            36
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrimalArmamentTwo",
+          "level_interval": [
+            34,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemFireInfusion",
+          "level_interval": [
+            20,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempo",
+          "level_interval": [
+            20,
+            51
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            48,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemFireExposure",
+          "level_interval": [
+            34,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemDeliberation",
+          "level_interval": [
+            34,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemFlameWall",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<yellow>{Party Buff & Pre-Ignite \u2014 Drop in front of your two Deadeyes so all three Rangers' projectiles gain added Fire damage and Ignite targets for Explosive Concoction Mini Flasks.}",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemFortress",
+          "level_interval": [
+            1,
+            36
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemFortressTwo",
+          "level_interval": [
+            34,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistence",
+          "level_interval": [
+            1,
+            36
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            34,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspiration",
+          "level_interval": [
+            1,
+            36
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemInspirationTwo",
+          "level_interval": [
+            34,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemArcaneTempo",
+          "level_interval": [
+            1,
+            36
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemArcaneTempoTwo",
+          "level_interval": [
+            34,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemElementalWeakness",
+      "level_interval": [
+        20,
+        100
+      ],
+      "additional_text": "<yellow>{Party Curse Owner \u2014 Lower Fire, Cold, and Lightning Resistances for all 3 Rangers so your friends do not overwrite each other's single-element curses.}",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemHeightenedCurse",
+          "level_interval": [
+            39,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemFocusedCurse",
+          "level_interval": [
+            20,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemCursedGround",
+          "level_interval": [
+            20,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffect",
+          "level_interval": [
+            20,
+            36
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            34,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemAlchemistsBoon",
+      "level_interval": [
+        10,
+        100
+      ],
+      "additional_text": "<yellow>{Core 1.0 Spirit Buff (Tier 4) \u2014 Grants +0.77 Flask Charges/sec at 20/20 AND shares your Life and Mana Flask recovery with both Ranger allies in your Presence.}",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitality",
+          "level_interval": [
+            10,
+            51
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemVitalityTwo",
+          "level_interval": [
+            48,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemHerbalism",
+          "level_interval": [
+            10,
+            51
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemHerbalismTwo",
+          "level_interval": [
+            48,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCannibalism",
+          "level_interval": [
+            20,
+            51
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCannibalismTwo",
+          "level_interval": [
+            48,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecision",
+          "level_interval": [
+            10,
+            51
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecisionTwo",
+          "level_interval": [
+            48,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarity",
+          "level_interval": [
+            10,
+            51
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+          "level_interval": [
+            48,
+            100
+          ]
+        }
+      ]
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        1,
+        23
+      ],
+      "unique_name": "Widowhail",
+      "additional_text": "<yellow>{Pre-Trial Leveling Bow \u2014 Multiplies Blackgleam by 2.5x-3.5x with NO 40% less damage penalty! UNEQUIP at Lv 22 Trial 1.}"
+    },
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        20,
+        100
+      ],
+      "additional_text": "<red>{MUST BE EMPTY (UNARMED)}\n\n<grey>{Explosive Concoction requires no Main Hand weapon equipped.}"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        8,
+        23
+      ],
+      "unique_name": "Blackgleam",
+      "additional_text": "<yellow>{Pre-Trial Leveling Quiver \u2014 Scaled by Widowhail and converted to Poison by Plaguefinger! UNEQUIP at Lv 22 Trial 1.}"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        20,
+        38
+      ],
+      "unique_name": "Rondel de Ezo",
+      "additional_text": "<yellow>{Early Unarmed Off-Hand Buckler (Eq Lv 11) \u2014 Keeps Main Hand EMPTY for Explosive Concoction! Alt: Saffell's Frame (Lv 16, All Ele Res) or Silverthorne (Lv 26, Parry Critical Weakness for your party).}"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        35,
+        61
+      ],
+      "unique_name": "Rise of the Phoenix",
+      "additional_text": "<yellow>{Mid-Game Shield (Eq Lv 36) \u2014 +5% Maximum Fire Resistance and 3% Life Regen/s completely neutralizes Fireflower self-damage at Lv 52!}"
+    },
+    {
+      "inventory_id": "Offhand1",
+      "level_interval": [
+        58,
+        100
+      ],
+      "unique_name": "Sunsplinter",
+      "additional_text": "<yellow>{Endgame BiS Unarmed Off-Hand Buckler (Eq Lv 59) \u2014 Look for +2 to Level of all Fire Skills, +3% Max Fire Res, high Evasion, and Parry! Socket Perfect Iron Rune (or Perfect Body Rune).}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        1,
+        23
+      ],
+      "unique_name": "Innsmouth",
+      "additional_text": "<yellow>{Early Leveling Helm \u2014 Mana Regen + Cold/Chaos Res (Alt at Lv 10: Goldrim if affordable). Swap to Radiant Grief at Lv 22!}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        20,
+        66
+      ],
+      "unique_name": "Radiant Grief",
+      "additional_text": "<yellow>{Auto-Ignites enemies in Presence so every Explosive Concoction immediately spawns Mini Flasks!}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        63,
+        100
+      ],
+      "additional_text": "<yellow>{Freebooter Cap (High Evasion) \u2014 Socket 2x Perfect Body Rune (or Ulaman's Gaze)}\n\n<grey>{1. Maximum Life\n2. % increased Evasion Rating\n3. Flat Accuracy Rating\n4. Deflection equal to % of Evasion\n5. Fire / Chaos Resistance}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        1,
+        23
+      ],
+      "unique_name": "Enfolding Dawn",
+      "additional_text": "<yellow>{Pre-Trial Spirit Chest \u2014 +100 Spirit fuels Raging Spirits + Alchemist's Boon + All Elemental Resistances!}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        20,
+        71
+      ],
+      "unique_name": "Briskwrap",
+      "additional_text": "<yellow>{Mid-Game Pathfinder Chest (Alt: Cloak of Flame for 50% Phys taken as Fire) \u2014 Evasion + 20-30% Deflection + 40-60% Flask Recovery.}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        68,
+        100
+      ],
+      "additional_text": "<yellow>{Corsair Coat (5% Move Speed) \u2014 Socket Perfect Body Rune + Legacy of Briskwrap (30% Evasion as Deflection)}\n\n<grey>{1. Maximum Life\n2. % increased Evasion Rating (doubled by Beastial Skin)\n3. +57-61 Spirit\n4. Deflection equal to 24-26% of Evasion\n5. Cold / Chaos Resistance}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        4,
+        23
+      ],
+      "unique_name": "Plaguefinger",
+      "additional_text": "<yellow>{Core Poison Leveling Gloves \u2014 All Damage from Hits Contributes to Poison Magnitude! Swap off at Lv 22 Trial 1 (disables Ignite for Explosive Concoction).}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        20,
+        51
+      ],
+      "unique_name": "Lochtonial Caress",
+      "additional_text": "<yellow>{Campaign Speed Gloves \u2014 Equip at Lv 22 when dropping Plaguefinger. 10-15% Skill Speed + Life + shares Charges with allies.}"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        48,
+        100
+      ],
+      "additional_text": "<yellow>{Polished Bracers \u2014 Socket Perfect Body Rune + Perfect Iron Rune}\n\n<grey>{1. Adds Fire Damage to Attacks (T1 mandatory!)\n2. Maximum Life\n3. 14-16% Attack Speed\n4. % increased Evasion Rating\n5. Lightning / Chaos Resistance}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        1,
+        12
+      ],
+      "unique_name": "Luminous Pace",
+      "additional_text": "<yellow>{Early ES Boots \u2014 Swap to Wanderlust at Lv 11 for 20% Move Speed + Slow Immunity.}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        10,
+        34
+      ],
+      "unique_name": "Wanderlust",
+      "additional_text": "<yellow>{Early Speed + Slow Immunity before Trial 2 Relentless Pursuit.}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        32,
+        39
+      ],
+      "unique_name": "Birth of Fury",
+      "additional_text": "<yellow>{Optional Auto-Ignite Boots \u2014 20% Move Speed + Ignited Ground (allows swapping off Radiant Grief early).}"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        36,
+        100
+      ],
+      "additional_text": "<yellow>{Drakeskin Boots \u2014 Socket Perfect Body Rune + Perfect Iron Rune}\n\n<grey>{1. 35% Movement Speed\n2. Maximum Life\n3. % increased Evasion Rating\n4. Cold / Lightning / Chaos Resistance}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        1,
+        23
+      ],
+      "unique_name": "Stone of Lazhwar",
+      "additional_text": "<yellow>{Early Int + Mana Amulet \u2014 Covers Flame Wall and Raging Spirits Int requirements.}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        20,
+        53
+      ],
+      "additional_text": "<yellow>{Rare Leveling Amulet \u2014 Life, Elemental Resistances, and Dex/Int/Str as needed.}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        51,
+        76
+      ],
+      "unique_name": "Fireflower",
+      "additional_text": "<yellow>{Mid-Game DPS Spike \u2014 Look for +3 or +4 to Level of all Fire Skills (+10-15 Spirit). Anoint Firestarter when affordable.}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        73,
+        100
+      ],
+      "additional_text": "<yellow>{Solar Amulet (+15 Spirit) \u2014 Anoint Firestarter (Diluted Greed + Concentrated Isolation + Diluted Guilt)}\n\n<grey>{1. +3 to Level of all Projectile Skills\n2. +47-50 Spirit\n3. Maximum Life and % Maximum Life\n4. All Elemental Resistances\n5. Intelligence (for Flame Wall / Elemental Weakness)}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        1,
+        23
+      ],
+      "unique_name": "Blackheart",
+      "additional_text": "<yellow>{Poison Flat Damage Ring 1 \u2014 Adds Phys + Chaos damage straight into Poison hits (stash Glowswarm until Lv 22!).}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        63,
+        100
+      ],
+      "additional_text": "<yellow>{Ruby Ring}\n\n<grey>{1. Adds Fire Damage to Attacks (T1)\n2. Maximum Life\n3. % increased Fire Damage\n4. Strength + Resistances (Lightning / Chaos)}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        1,
+        23
+      ],
+      "unique_name": "Blackheart",
+      "additional_text": "<yellow>{Poison Flat Damage Ring 2 \u2014 Double flat Phys + Chaos for Poisonburst, Toxic Growth, and Vine Arrow!}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        41,
+        71
+      ],
+      "unique_name": "The Taming",
+      "additional_text": "<yellow>{3-Element Party Ring \u2014 +10-20% All Ele Res + up to 60% increased Damage with Ignite + Chill + Shock up.}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        68,
+        100
+      ],
+      "additional_text": "<yellow>{Sapphire Ring}\n\n<grey>{1. Adds Fire Damage to Attacks (T1)\n2. Maximum Life\n3. % increased Fire Damage\n4. Dexterity + Resistances (Fire / Chaos)}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        1,
+        76
+      ],
+      "unique_name": "Keelhaul",
+      "additional_text": "<yellow>{Infinite Mana Flask Belt (Alt at Lv 14: Birthright Buckle) \u2014 1-2 Mana & Life Flask charges/sec. If rolled with Trigger Geyser, socket Concentrated Area or Magnified Area I into Geyser for free boss nukes!}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        73,
+        100
+      ],
+      "additional_text": "<yellow>{Wide Belt (3 Charm Slots, 30% Flask Charges Gained)}\n\n<grey>{1. Flasks gain 0.57-0.62 charges per Second\n2. 23-25% reduced Flask Charges used\n3. 35-40% increased Flask Charges gained\n4. Maximum Life + Flask Mana Recovery Rate + Strength\nCharms: Thawing (Freeze), Staunching (Bleed), Grounding (Shock)}"
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        1,
+        100
+      ],
+      "additional_text": "<yellow>{Ultimate Life Flask + Ultimate Mana Flask (Slot 2)}\n\n<grey>{Both Flasks: Prefix 71-80% more Recovery on Low Life/Mana + Suffix Gains 0.25 Charges per Second (mandatory on Mana Flask to sustain Explosive Concoction!).}"
+    }
+  ]
+}

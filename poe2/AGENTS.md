@@ -23,6 +23,7 @@ Use this playbook whenever designing, auditing, optimizing, or converting a Path
    - Exclude `isMastery`, `isProxy`, `isOnlyImage`, start nodes, and `"root"` from both `passives` and pathfinding adjacency.
    - Use only valid `Inventories` IDs (`Weapon1`, `Offhand1`, `Weapon2`, `Offhand2`, `Helm1`, `BodyArmour1`, `Gloves1`, `Boots1`, `Amulet1`, `Ring1`–`Ring3`, `Belt1`, `Flask1`—never `Flask2` or `Charm1`–`Charm6`).
    - Avoid bare `<` or `>` (like `->`) outside `<tag>{...}` markup in `additional_text`.
+   - Open passive stage brackets ~4–6 levels early (for quest passive points) and **blend every skill, support, and gear transition by 2–3 levels** (overlapping outgoing/incoming `level_interval` ranges).
    - Validate strictly (`0` errors, `0` warnings) with `uv run --project poe2/tools poe2-pob validate-build <file.build> --json --strict`.
 
 ---

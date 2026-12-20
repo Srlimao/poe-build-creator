@@ -1,170 +1,230 @@
 [
   {
-    "id": "CorruptionJewelIntelligence1",
+    "id": "CorruptionMaximumEnduranceCharges1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+(4-6) to Intelligence",
+    "text": "+1 to Maximum Endurance Charges",
     "lines": [
-      "+(4-6) to Intelligence"
+      "+1 to Maximum Endurance Charges"
     ],
     "level": 1,
-    "mod_group": "Intelligence",
+    "mod_group": "MaximumEnduranceCharges",
     "mod_tags": [
-      "attribute"
+      "endurance_charge"
     ],
     "weights": [
       {
-        "tag": "jewel",
+        "tag": "belt",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "misc",
+    "domain": "item",
     "groups": [
-      "Intelligence"
+      "MaximumEnduranceCharges"
     ],
     "repoe_weights": [
       {
-        "tag": "default",
+        "tag": "belt",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "attribute"
+      "endurance_charge"
     ]
   },
   {
-    "id": "CorruptionJewelFireResist1",
+    "id": "CorruptionMaximumFrenzyCharges1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+(5-10)% to Fire Resistance",
+    "text": "+1 to Maximum Frenzy Charges",
     "lines": [
-      "+(5-10)% to Fire Resistance"
+      "+1 to Maximum Frenzy Charges"
     ],
     "level": 1,
-    "mod_group": "FireResistance",
+    "mod_group": "MaximumFrenzyCharges",
     "mod_tags": [
-      "elemental_resistance",
-      "fire_resistance",
-      "elemental",
-      "fire",
-      "resistance"
+      "frenzy_charge"
     ],
     "weights": [
       {
-        "tag": "jewel",
+        "tag": "gloves",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "misc",
+    "domain": "item",
     "groups": [
-      "FireResistance"
+      "MaximumFrenzyCharges"
     ],
     "repoe_weights": [
       {
-        "tag": "default",
+        "tag": "gloves",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "elemental_resistance",
-      "fire_resistance",
-      "elemental",
-      "fire",
-      "resistance"
+      "frenzy_charge"
     ]
   },
   {
-    "id": "CorruptionJewelColdResist1",
+    "id": "CorruptionMaximumPowerCharges1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+(5-10)% to Cold Resistance",
+    "text": "+1 to Maximum Power Charges",
     "lines": [
-      "+(5-10)% to Cold Resistance"
+      "+1 to Maximum Power Charges"
     ],
     "level": 1,
-    "mod_group": "ColdResistance",
+    "mod_group": "MaximumPowerCharges",
     "mod_tags": [
-      "cold_resistance",
-      "elemental_resistance",
-      "elemental",
-      "cold",
-      "resistance"
+      "power_charge"
     ],
     "weights": [
       {
-        "tag": "jewel",
+        "tag": "helmet",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "misc",
+    "domain": "item",
     "groups": [
-      "ColdResistance"
+      "IncreasedMaximumPowerCharges"
     ],
     "repoe_weights": [
       {
-        "tag": "default",
+        "tag": "helmet",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "cold_resistance",
-      "elemental_resistance",
-      "elemental",
-      "cold",
-      "resistance"
+      "power_charge"
     ]
   },
   {
-    "id": "CorruptionJewelLightningResist1",
+    "id": "CorruptionIncreasedAccuracy1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+(5-10)% to Lightning Resistance",
+    "text": "+(50-100) to Accuracy Rating",
     "lines": [
-      "+(5-10)% to Lightning Resistance"
+      "+(50-100) to Accuracy Rating"
     ],
     "level": 1,
-    "mod_group": "LightningResistance",
+    "mod_group": "IncreasedAccuracy",
     "mod_tags": [
-      "elemental_resistance",
-      "lightning_resistance",
-      "elemental",
-      "lightning",
-      "resistance"
+      "attack"
     ],
     "weights": [
       {
-        "tag": "jewel",
+        "tag": "helmet",
         "weight": 1
+      },
+      {
+        "tag": "quiver",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "misc",
+    "domain": "item",
     "groups": [
-      "LightningResistance"
+      "IncreasedAccuracy"
     ],
     "repoe_weights": [
       {
-        "tag": "default",
+        "tag": "helmet",
         "weight": 1
+      },
+      {
+        "tag": "quiver",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "elemental_resistance",
-      "lightning_resistance",
-      "elemental",
-      "lightning",
-      "resistance"
+      "attack"
+    ]
+  },
+  {
+    "id": "CorruptionMovementVelocity1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(3-5)% increased Movement Speed",
+    "lines": [
+      "(3-5)% increased Movement Speed"
+    ],
+    "level": 1,
+    "mod_group": "MovementVelocity",
+    "mod_tags": [
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "boots",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MovementVelocity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "boots",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "speed"
     ]
   },
   {
@@ -208,84 +268,64 @@
     ]
   },
   {
-    "id": "SpecialCorruptionDamageGainedAsChaos1",
-    "pool": "corrupted",
-    "generation_type": "specialcorrupted",
-    "affix": "",
-    "text": "Gain (5-8)% of Damage as Extra Chaos Damage",
-    "lines": [
-      "Gain (5-8)% of Damage as Extra Chaos Damage"
-    ],
-    "level": 1,
-    "mod_group": "DamageGainedAsChaos",
-    "mod_tags": [
-      "chaos_damage",
-      "damage",
-      "chaos"
-    ],
-    "weights": [],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "ChaosDamage"
-    ],
-    "repoe_weights": [],
-    "adds_tags": [],
-    "implicit_tags": [
-      "chaos_damage",
-      "damage",
-      "chaos"
-    ]
-  },
-  {
-    "id": "CorruptionJewelMaimImmunity1",
+    "id": "CorruptionIncreasedStunThreshold1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Immune to Maim",
+    "text": "(20-30)% increased Stun Threshold",
     "lines": [
-      "Immune to Maim"
+      "(20-30)% increased Stun Threshold"
     ],
     "level": 1,
-    "mod_group": "ImmuneToMaim",
+    "mod_group": "IncreasedStunThreshold",
     "mod_tags": [],
     "weights": [
       {
-        "tag": "jewel",
+        "tag": "boots",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "misc",
+    "domain": "item",
     "groups": [
-      "ImmuneToMaim"
+      "IncreasedStunThreshold"
     ],
     "repoe_weights": [
       {
-        "tag": "default",
+        "tag": "boots",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "adds_tags": [],
     "implicit_tags": []
   },
   {
-    "id": "CorruptionCharmChargeGeneration1",
+    "id": "CorruptionIncreasedFreezeThreshold1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Charms gain (0.08-0.17) charges per Second",
+    "text": "(20-30)% increased Freeze Threshold",
     "lines": [
-      "Charms gain (0.08-0.17) charges per Second"
+      "(20-30)% increased Freeze Threshold"
     ],
     "level": 1,
-    "mod_group": "CharmChargeGeneration",
+    "mod_group": "FreezeThreshold",
     "mod_tags": [
-      "charm"
+      "elemental",
+      "cold",
+      "ailment"
     ],
     "weights": [
       {
-        "tag": "amulet",
+        "tag": "boots",
         "weight": 1
       },
       {
@@ -296,11 +336,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "FlaskChargeGeneration"
+      "FreezeThreshold"
     ],
     "repoe_weights": [
       {
-        "tag": "amulet",
+        "tag": "boots",
         "weight": 1
       },
       {
@@ -310,27 +350,26 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "charm"
+      "elemental",
+      "cold",
+      "ailment"
     ]
   },
   {
-    "id": "CorruptionAlliesInPresenceCriticalStrikeMultiplier1",
+    "id": "CorruptionSlowPotency1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Allies in your Presence have (10-15)% increased Critical Damage Bonus",
+    "text": "(20-30)% reduced Slowing Potency of Debuffs on You",
     "lines": [
-      "Allies in your Presence have (10-15)% increased Critical Damage Bonus"
+      "(20-30)% reduced Slowing Potency of Debuffs on You"
     ],
     "level": 1,
-    "mod_group": "AlliesInPresenceCriticalStrikeMultiplier",
-    "mod_tags": [
-      "damage",
-      "critical"
-    ],
+    "mod_group": "SlowPotency",
+    "mod_tags": [],
     "weights": [
       {
-        "tag": "sceptre",
+        "tag": "boots",
         "weight": 1
       },
       {
@@ -341,11 +380,100 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "CriticalStrikeMultiplier"
+      "SlowPotency"
     ],
     "repoe_weights": [
       {
-        "tag": "sceptre",
+        "tag": "boots",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "CorruptionLifeRegenerationPercent1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Regenerate (1-2)% of maximum Life per second",
+    "lines": [
+      "Regenerate (1-2)% of maximum Life per second"
+    ],
+    "level": 1,
+    "mod_group": "LifeRegenerationRatePercentage",
+    "mod_tags": [
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LifeRegenerationRatePercentage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life"
+    ]
+  },
+  {
+    "id": "CorruptionLifeRegenerationRate1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(15-25)% increased Life Regeneration rate",
+    "lines": [
+      "(15-25)% increased Life Regeneration rate"
+    ],
+    "level": 1,
+    "mod_group": "LifeRegenerationRate",
+    "mod_tags": [
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "helmet",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LifeRegenerationRate"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "helmet",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
         "weight": 1
       },
       {
@@ -355,84 +483,8 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "damage",
-      "critical"
-    ]
-  },
-  {
-    "id": "CorruptionJewelHinderImmunity1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "You cannot be Hindered",
-    "lines": [
-      "You cannot be Hindered"
-    ],
-    "level": 1,
-    "mod_group": "YouCannotBeHindered",
-    "mod_tags": [
-      "blue_herring"
-    ],
-    "weights": [
-      {
-        "tag": "jewel",
-        "weight": 1
-      }
-    ],
-    "allowed_types": [],
-    "domain": "misc",
-    "groups": [
-      "YouCannotBeHindered"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "default",
-        "weight": 1
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "blue_herring"
-    ]
-  },
-  {
-    "id": "CorruptionJewelCorruptedBloodImmunity1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "Corrupted Blood cannot be inflicted on you",
-    "lines": [
-      "Corrupted Blood cannot be inflicted on you"
-    ],
-    "level": 1,
-    "mod_group": "CorruptedBloodImmunity",
-    "mod_tags": [
-      "bleed",
-      "physical",
-      "ailment"
-    ],
-    "weights": [
-      {
-        "tag": "jewel",
-        "weight": 1
-      }
-    ],
-    "allowed_types": [],
-    "domain": "misc",
-    "groups": [
-      "CorruptedBlood"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "default",
-        "weight": 1
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "bleed",
-      "physical",
-      "ailment"
+      "resource",
+      "life"
     ]
   },
   {
@@ -468,46 +520,27 @@
     "implicit_tags": []
   },
   {
-    "id": "SpecialCorruptionWarcrySpeed1",
-    "pool": "corrupted",
-    "generation_type": "specialcorrupted",
-    "affix": "",
-    "text": "(15-25)% increased Warcry Speed",
-    "lines": [
-      "(15-25)% increased Warcry Speed"
-    ],
-    "level": 1,
-    "mod_group": "WarcrySpeed",
-    "mod_tags": [
-      "speed"
-    ],
-    "weights": [],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "WarcrySpeed"
-    ],
-    "repoe_weights": [],
-    "adds_tags": [],
-    "implicit_tags": [
-      "speed"
-    ]
-  },
-  {
-    "id": "CorruptionChanceToPierce1",
+    "id": "CorruptionManaRegeneration1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(20-30)% chance to Pierce an Enemy",
+    "text": "(20-30)% increased Mana Regeneration Rate",
     "lines": [
-      "(20-30)% chance to Pierce an Enemy"
+      "(20-30)% increased Mana Regeneration Rate"
     ],
     "level": 1,
-    "mod_group": "ChanceToPierce",
-    "mod_tags": [],
+    "mod_group": "ManaRegeneration",
+    "mod_tags": [
+      "resource",
+      "mana"
+    ],
     "weights": [
       {
-        "tag": "quiver",
+        "tag": "helmet",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
         "weight": 1
       },
       {
@@ -518,11 +551,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "ChanceToPierce"
+      "ManaRegeneration"
     ],
     "repoe_weights": [
       {
-        "tag": "quiver",
+        "tag": "helmet",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
         "weight": 1
       },
       {
@@ -531,70 +568,145 @@
       }
     ],
     "adds_tags": [],
-    "implicit_tags": []
-  },
-  {
-    "id": "CorruptionJewelStrength1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+(4-6) to Strength",
-    "lines": [
-      "+(4-6) to Strength"
-    ],
-    "level": 1,
-    "mod_group": "Strength",
-    "mod_tags": [
-      "attribute"
-    ],
-    "weights": [
-      {
-        "tag": "jewel",
-        "weight": 1
-      }
-    ],
-    "allowed_types": [],
-    "domain": "misc",
-    "groups": [
-      "Strength"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "default",
-        "weight": 1
-      }
-    ],
-    "adds_tags": [],
     "implicit_tags": [
-      "attribute"
+      "resource",
+      "mana"
     ]
   },
   {
-    "id": "SpecialCorruptionCurseEffect1",
+    "id": "CorruptionLocalBlockChance1",
     "pool": "corrupted",
-    "generation_type": "specialcorrupted",
+    "generation_type": "corrupted",
     "affix": "",
-    "text": "(5-10)% increased Curse Magnitudes",
+    "text": "(10-15)% increased Block chance",
     "lines": [
-      "(5-10)% increased Curse Magnitudes"
+      "(10-15)% increased Block chance"
     ],
     "level": 1,
-    "mod_group": "CurseEffectiveness",
+    "mod_group": "LocalIncreasedBlockPercentage",
     "mod_tags": [
-      "caster",
-      "curse"
+      "block"
     ],
-    "weights": [],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "CurseEffectiveness"
+      "IncreasedShieldBlockPercentage"
     ],
-    "repoe_weights": [],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
     "adds_tags": [],
     "implicit_tags": [
-      "caster",
-      "curse"
+      "block"
+    ]
+  },
+  {
+    "id": "CorruptionMaximumBlockChance1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+3% to maximum Block chance",
+    "lines": [
+      "+3% to maximum Block chance"
+    ],
+    "level": 1,
+    "mod_group": "MaximumBlockChance",
+    "mod_tags": [
+      "block"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "MaximumBlockChance"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "block"
+    ]
+  },
+  {
+    "id": "CorruptionGainLifeOnBlock1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(20-25) Life gained when you Block",
+    "lines": [
+      "(20-25) Life gained when you Block"
+    ],
+    "level": 1,
+    "mod_group": "GainLifeOnBlock",
+    "mod_tags": [
+      "block",
+      "resource",
+      "life"
+    ],
+    "weights": [
+      {
+        "tag": "shield",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "GainLifeOnBlock"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "shield",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "block",
+      "resource",
+      "life"
     ]
   },
   {
@@ -620,170 +732,112 @@
     "implicit_tags": []
   },
   {
-    "id": "CorruptionJewelDexterity1",
+    "id": "CorruptionGainManaOnBlock1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+(4-6) to Dexterity",
+    "text": "(10-15) Mana gained when you Block",
     "lines": [
-      "+(4-6) to Dexterity"
+      "(10-15) Mana gained when you Block"
     ],
     "level": 1,
-    "mod_group": "Dexterity",
+    "mod_group": "GainManaOnBlock",
     "mod_tags": [
-      "attribute"
+      "block",
+      "resource",
+      "mana"
     ],
     "weights": [
       {
-        "tag": "jewel",
+        "tag": "shield",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "misc",
+    "domain": "item",
     "groups": [
-      "Dexterity"
+      "GainManaOnBlock"
     ],
     "repoe_weights": [
       {
-        "tag": "default",
+        "tag": "shield",
         "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
       }
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "attribute"
+      "block",
+      "resource",
+      "mana"
     ]
   },
   {
-    "id": "SpecialCorruptionPresenceRadius1",
+    "id": "SpecialCorruptionDamageGainedAsChaos1",
     "pool": "corrupted",
     "generation_type": "specialcorrupted",
     "affix": "",
-    "text": "(15-25)% increased Presence Area of Effect",
+    "text": "Gain (5-8)% of Damage as Extra Chaos Damage",
     "lines": [
-      "(15-25)% increased Presence Area of Effect"
+      "Gain (5-8)% of Damage as Extra Chaos Damage"
     ],
     "level": 1,
-    "mod_group": "PresenceRadius",
+    "mod_group": "DamageGainedAsChaos",
     "mod_tags": [
-      "aura"
+      "chaos_damage",
+      "damage",
+      "chaos"
     ],
     "weights": [],
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "PresenceRadius"
+      "ChaosDamage"
     ],
     "repoe_weights": [],
     "adds_tags": [],
     "implicit_tags": [
-      "aura"
+      "chaos_damage",
+      "damage",
+      "chaos"
     ]
   },
   {
-    "id": "CorruptionChainFromTerrain1",
+    "id": "CorruptionAllResistances1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Projectiles have (10-20)% chance to Chain an additional time from terrain",
+    "text": "+(5-10)% to all Elemental Resistances",
     "lines": [
-      "Projectiles have (10-20)% chance to Chain an additional time from terrain"
+      "+(5-10)% to all Elemental Resistances"
     ],
     "level": 1,
-    "mod_group": "ChainFromTerrain",
-    "mod_tags": [],
-    "weights": [
-      {
-        "tag": "quiver",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "ChainFromTerrain"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "quiver",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": []
-  },
-  {
-    "id": "SpecialCorruptionCooldownRecovery1",
-    "pool": "corrupted",
-    "generation_type": "specialcorrupted",
-    "affix": "",
-    "text": "(8-12)% increased Cooldown Recovery Rate",
-    "lines": [
-      "(8-12)% increased Cooldown Recovery Rate"
-    ],
-    "level": 1,
-    "mod_group": "GlobalCooldownRecovery",
-    "mod_tags": [],
-    "weights": [],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "CooldownRecovery"
-    ],
-    "repoe_weights": [],
-    "adds_tags": [],
-    "implicit_tags": []
-  },
-  {
-    "id": "SpecialCorruptionSkillEffectDuration1",
-    "pool": "corrupted",
-    "generation_type": "specialcorrupted",
-    "affix": "",
-    "text": "(15-25)% increased Skill Effect Duration",
-    "lines": [
-      "(15-25)% increased Skill Effect Duration"
-    ],
-    "level": 1,
-    "mod_group": "SkillEffectDuration",
-    "mod_tags": [],
-    "weights": [],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "SkillEffectDuration"
-    ],
-    "repoe_weights": [],
-    "adds_tags": [],
-    "implicit_tags": []
-  },
-  {
-    "id": "CorruptionAlliesInPresenceIncreasedCastSpeed1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "Allies in your Presence have (5-10)% increased Cast Speed",
-    "lines": [
-      "Allies in your Presence have (5-10)% increased Cast Speed"
-    ],
-    "level": 1,
-    "mod_group": "AlliesInPresenceIncreasedCastSpeed",
+    "mod_group": "AllResistances",
     "mod_tags": [
-      "caster_speed",
-      "caster",
-      "speed"
+      "cold_resistance",
+      "elemental_resistance",
+      "fire_resistance",
+      "lightning_resistance",
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "resistance"
     ],
     "weights": [
       {
-        "tag": "sceptre",
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -794,11 +848,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreasedCastSpeed"
+      "AllResistances"
     ],
     "repoe_weights": [
       {
-        "tag": "sceptre",
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -808,9 +866,78 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "caster_speed",
+      "cold_resistance",
+      "elemental_resistance",
+      "fire_resistance",
+      "lightning_resistance",
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "resistance"
+    ]
+  },
+  {
+    "id": "CorruptionGlobalFireSpellGemsLevel1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+1 to Level of all Fire Spell Skills",
+    "lines": [
+      "+1 to Level of all Fire Spell Skills"
+    ],
+    "level": 1,
+    "mod_group": "GlobalIncreaseFireSpellSkillGemLevel",
+    "mod_tags": [
+      "elemental",
+      "fire",
       "caster",
-      "speed"
+      "gem"
+    ],
+    "weights": [
+      {
+        "tag": "wand",
+        "weight": 1
+      },
+      {
+        "tag": "staff",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreaseSocketedGemLevel"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "wand",
+        "weight": 1
+      },
+      {
+        "tag": "staff",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_chaos_spell_mods",
+      "no_physical_spell_mods"
+    ],
+    "implicit_tags": [
+      "elemental",
+      "fire",
+      "caster",
+      "gem"
     ]
   },
   {
@@ -836,156 +963,21 @@
     "implicit_tags": []
   },
   {
-    "id": "CorruptionAlliesInPresenceAllDamage1",
+    "id": "CorruptionGlobalColdSpellGemsLevel1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Allies in your Presence deal (20-30)% increased Damage",
+    "text": "+1 to Level of all Cold Spell Skills",
     "lines": [
-      "Allies in your Presence deal (20-30)% increased Damage"
+      "+1 to Level of all Cold Spell Skills"
     ],
     "level": 1,
-    "mod_group": "AlliesInPresenceAllDamage",
+    "mod_group": "GlobalIncreaseColdSpellSkillGemLevel",
     "mod_tags": [
-      "damage"
-    ],
-    "weights": [
-      {
-        "tag": "sceptre",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "AllDamage"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "sceptre",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "damage"
-    ]
-  },
-  {
-    "id": "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(15-25)% increased Armour",
-    "lines": [
-      "(15-25)% increased Armour"
-    ],
-    "level": 1,
-    "mod_group": "LocalPhysicalDamageReductionRatingPercent",
-    "mod_tags": [
-      "defences",
-      "armour"
-    ],
-    "weights": [
-      {
-        "tag": "str_armour",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "DefencesPercent"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "str_armour",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "defences",
-      "armour"
-    ]
-  },
-  {
-    "id": "CorruptionEnergyShieldDelay1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(20-30)% faster start of Energy Shield Recharge",
-    "lines": [
-      "(20-30)% faster start of Energy Shield Recharge"
-    ],
-    "level": 1,
-    "mod_group": "EnergyShieldDelay",
-    "mod_tags": [
-      "defences",
-      "energy_shield"
-    ],
-    "weights": [
-      {
-        "tag": "focus",
-        "weight": 0
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "EnergyShieldDelay"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "focus",
-        "weight": 0
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "defences",
-      "energy_shield"
-    ]
-  },
-  {
-    "id": "CorruptionIncreasedCastSpeed1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(10-15)% increased Cast Speed",
-    "lines": [
-      "(10-15)% increased Cast Speed"
-    ],
-    "level": 1,
-    "mod_group": "IncreasedCastSpeed",
-    "mod_tags": [
-      "caster_speed",
+      "elemental",
+      "cold",
       "caster",
-      "speed"
+      "gem"
     ],
     "weights": [
       {
@@ -1004,7 +996,7 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreasedCastSpeed"
+      "IncreaseSocketedGemLevel"
     ],
     "repoe_weights": [
       {
@@ -1020,11 +1012,17 @@
         "weight": 0
       }
     ],
-    "adds_tags": [],
+    "adds_tags": [
+      "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "no_chaos_spell_mods",
+      "no_physical_spell_mods"
+    ],
     "implicit_tags": [
-      "caster_speed",
+      "elemental",
+      "cold",
       "caster",
-      "speed"
+      "gem"
     ]
   },
   {
@@ -1074,20 +1072,29 @@
     ]
   },
   {
-    "id": "CorruptionLocalIncreasedSpiritPercent1",
+    "id": "CorruptionGlobalLightningSpellGemsLevel1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(15-25)% increased Spirit",
+    "text": "+1 to Level of all Lightning Spell Skills",
     "lines": [
-      "(15-25)% increased Spirit"
+      "+1 to Level of all Lightning Spell Skills"
     ],
     "level": 1,
-    "mod_group": "LocalIncreasedSpiritPercent",
-    "mod_tags": [],
+    "mod_group": "GlobalIncreaseLightningSpellSkillGemLevel",
+    "mod_tags": [
+      "elemental",
+      "lightning",
+      "caster",
+      "gem"
+    ],
     "weights": [
       {
-        "tag": "sceptre",
+        "tag": "wand",
+        "weight": 1
+      },
+      {
+        "tag": "staff",
         "weight": 1
       },
       {
@@ -1098,11 +1105,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "LocalIncreasedSpiritPercent"
+      "IncreaseSocketedGemLevel"
     ],
     "repoe_weights": [
       {
-        "tag": "sceptre",
+        "tag": "wand",
+        "weight": 1
+      },
+      {
+        "tag": "staff",
         "weight": 1
       },
       {
@@ -1110,8 +1121,18 @@
         "weight": 0
       }
     ],
-    "adds_tags": [],
-    "implicit_tags": []
+    "adds_tags": [
+      "no_fire_spell_mods",
+      "no_cold_spell_mods",
+      "no_chaos_spell_mods",
+      "no_physical_spell_mods"
+    ],
+    "implicit_tags": [
+      "elemental",
+      "lightning",
+      "caster",
+      "gem"
+    ]
   },
   {
     "id": "CorruptionLocalIncreasedEnergyShieldPercent1",
@@ -1160,30 +1181,28 @@
     ]
   },
   {
-    "id": "CorruptionLocalAddedFireDamage1",
+    "id": "CorruptionGlobalChaosSpellGemsLevel1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Adds (9-14) to (15-22) Fire Damage",
+    "text": "+1 to Level of all Chaos Spell Skills",
     "lines": [
-      "Adds (9-14) to (15-22) Fire Damage"
+      "+1 to Level of all Chaos Spell Skills"
     ],
     "level": 1,
-    "mod_group": "LocalFireDamage",
+    "mod_group": "GlobalIncreaseChaosSpellSkillGemLevel",
     "mod_tags": [
-      "elemental_damage",
-      "damage",
-      "elemental",
-      "fire",
-      "attack"
+      "chaos",
+      "caster",
+      "gem"
     ],
     "weights": [
       {
-        "tag": "bow",
+        "tag": "wand",
         "weight": 1
       },
       {
-        "tag": "one_hand_weapon",
+        "tag": "staff",
         "weight": 1
       },
       {
@@ -1194,15 +1213,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "FireDamage"
+      "IncreaseSocketedGemLevel"
     ],
     "repoe_weights": [
       {
-        "tag": "bow",
+        "tag": "wand",
         "weight": 1
       },
       {
-        "tag": "one_hand_weapon",
+        "tag": "staff",
         "weight": 1
       },
       {
@@ -1210,34 +1229,41 @@
         "weight": 0
       }
     ],
-    "adds_tags": [],
+    "adds_tags": [
+      "no_fire_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods"
+    ],
     "implicit_tags": [
-      "elemental_damage",
-      "damage",
-      "elemental",
-      "fire",
-      "attack"
+      "chaos",
+      "caster",
+      "gem"
     ]
   },
   {
-    "id": "CorruptionLocalIncreasedArmourAndEvasion1",
+    "id": "CorruptionGlobalPhysicalSpellGemsLevel1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(15-25)% increased Armour and Evasion",
+    "text": "+1 to Level of all Physical Spell Skills",
     "lines": [
-      "(15-25)% increased Armour and Evasion"
+      "+1 to Level of all Physical Spell Skills"
     ],
     "level": 1,
-    "mod_group": "LocalArmourAndEvasion",
+    "mod_group": "GlobalIncreasePhysicalSpellSkillGemLevel",
     "mod_tags": [
-      "defences",
-      "armour",
-      "evasion"
+      "physical",
+      "caster",
+      "gem"
     ],
     "weights": [
       {
-        "tag": "str_dex_armour",
+        "tag": "wand",
+        "weight": 1
+      },
+      {
+        "tag": "staff",
         "weight": 1
       },
       {
@@ -1248,11 +1274,89 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "DefencesPercent"
+      "IncreaseSocketedGemLevel"
     ],
     "repoe_weights": [
       {
-        "tag": "str_dex_armour",
+        "tag": "wand",
+        "weight": 1
+      },
+      {
+        "tag": "staff",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [
+      "no_fire_spell_mods",
+      "no_cold_spell_mods",
+      "no_lightning_spell_mods",
+      "no_chaos_spell_mods"
+    ],
+    "implicit_tags": [
+      "physical",
+      "caster",
+      "gem"
+    ]
+  },
+  {
+    "id": "SpecialCorruptionSkillEffectDuration1",
+    "pool": "corrupted",
+    "generation_type": "specialcorrupted",
+    "affix": "",
+    "text": "(15-25)% increased Skill Effect Duration",
+    "lines": [
+      "(15-25)% increased Skill Effect Duration"
+    ],
+    "level": 1,
+    "mod_group": "SkillEffectDuration",
+    "mod_tags": [],
+    "weights": [],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "SkillEffectDuration"
+    ],
+    "repoe_weights": [],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "CorruptionGlobalMinionSkillGemsLevel1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+1 to Level of all Minion Skills",
+    "lines": [
+      "+1 to Level of all Minion Skills"
+    ],
+    "level": 1,
+    "mod_group": "GlobalIncreaseMinionSpellSkillGemLevel",
+    "mod_tags": [
+      "minion",
+      "gem"
+    ],
+    "weights": [
+      {
+        "tag": "helmet",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreaseSocketedGemLevel"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "helmet",
         "weight": 1
       },
       {
@@ -1262,36 +1366,27 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "defences",
-      "armour",
-      "evasion"
+      "minion",
+      "gem"
     ]
   },
   {
-    "id": "CorruptionLocalAddedFireDamageTwoHand1",
+    "id": "CorruptionGlobalMeleeSkillGemsLevel1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Adds (13-20) to (21-31) Fire Damage",
+    "text": "+1 to Level of all Melee Skills",
     "lines": [
-      "Adds (13-20) to (21-31) Fire Damage"
+      "+1 to Level of all Melee Skills"
     ],
     "level": 1,
-    "mod_group": "LocalFireDamage",
+    "mod_group": "GlobalIncreaseMeleeSkillGemLevel",
     "mod_tags": [
-      "elemental_damage",
-      "damage",
-      "elemental",
-      "fire",
       "attack"
     ],
     "weights": [
       {
-        "tag": "bow",
-        "weight": 0
-      },
-      {
-        "tag": "two_hand_weapon",
+        "tag": "gloves",
         "weight": 1
       },
       {
@@ -1302,15 +1397,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "FireDamage"
+      "IncreaseSocketedGemLevel"
     ],
     "repoe_weights": [
       {
-        "tag": "bow",
-        "weight": 0
-      },
-      {
-        "tag": "two_hand_weapon",
+        "tag": "gloves",
         "weight": 1
       },
       {
@@ -1320,118 +1411,6 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "elemental_damage",
-      "damage",
-      "elemental",
-      "fire",
-      "attack"
-    ]
-  },
-  {
-    "id": "CorruptionLocalIncreasedArmourAndEnergyShield1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(15-25)% increased Armour and Energy Shield",
-    "lines": [
-      "(15-25)% increased Armour and Energy Shield"
-    ],
-    "level": 1,
-    "mod_group": "LocalArmourAndEnergyShield",
-    "mod_tags": [
-      "defences",
-      "armour",
-      "energy_shield"
-    ],
-    "weights": [
-      {
-        "tag": "str_int_armour",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "DefencesPercent"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "str_int_armour",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "defences",
-      "armour",
-      "energy_shield"
-    ]
-  },
-  {
-    "id": "CorruptionLocalAddedColdDamage1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "Adds (8-12) to (13-19) Cold Damage",
-    "lines": [
-      "Adds (8-12) to (13-19) Cold Damage"
-    ],
-    "level": 1,
-    "mod_group": "LocalColdDamage",
-    "mod_tags": [
-      "elemental_damage",
-      "damage",
-      "elemental",
-      "cold",
-      "attack"
-    ],
-    "weights": [
-      {
-        "tag": "bow",
-        "weight": 1
-      },
-      {
-        "tag": "one_hand_weapon",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "ColdDamage"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "bow",
-        "weight": 1
-      },
-      {
-        "tag": "one_hand_weapon",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "elemental_damage",
-      "damage",
-      "elemental",
-      "cold",
       "attack"
     ]
   },
@@ -1484,29 +1463,21 @@
     ]
   },
   {
-    "id": "CorruptionFreezeDamageIncrease1",
+    "id": "CorruptionGlobalTrapSkillGemsLevel1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(20-30)% increased Freeze Buildup",
+    "text": "+1 to Level of all Trap Skills",
     "lines": [
-      "(20-30)% increased Freeze Buildup"
+      "+1 to Level of all Trap Skills"
     ],
     "level": 1,
-    "mod_group": "FreezeDamageIncrease",
-    "mod_tags": [
-      "elemental",
-      "cold",
-      "ailment"
-    ],
+    "mod_group": "GlobalIncreaseTrapSkillGemLevel",
+    "mod_tags": [],
     "weights": [
       {
-        "tag": "wand",
-        "weight": 1
-      },
-      {
-        "tag": "staff",
-        "weight": 1
+        "tag": "belt",
+        "weight": 0
       },
       {
         "tag": "default",
@@ -1516,32 +1487,20 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "FreezeDamageIncrease"
+      "IncreaseSocketedGemLevel"
     ],
     "repoe_weights": [
       {
-        "tag": "wand",
-        "weight": 1
-      },
-      {
-        "tag": "staff",
-        "weight": 1
+        "tag": "belt",
+        "weight": 0
       },
       {
         "tag": "default",
         "weight": 0
       }
     ],
-    "adds_tags": [
-      "no_fire_spell_mods",
-      "no_lightning_spell_mods",
-      "no_chaos_spell_mods"
-    ],
-    "implicit_tags": [
-      "elemental",
-      "cold",
-      "ailment"
-    ]
+    "adds_tags": [],
+    "implicit_tags": []
   },
   {
     "id": "CorruptionReducedLocalAttributeRequirements1",
@@ -1616,82 +1575,48 @@
     "implicit_tags": []
   },
   {
-    "id": "CorruptionIgniteChanceIncrease1",
+    "id": "SpecialCorruptionCooldownRecovery1",
     "pool": "corrupted",
-    "generation_type": "corrupted",
+    "generation_type": "specialcorrupted",
     "affix": "",
-    "text": "(20-30)% increased Flammability Magnitude",
+    "text": "(8-12)% increased Cooldown Recovery Rate",
     "lines": [
-      "(20-30)% increased Flammability Magnitude"
+      "(8-12)% increased Cooldown Recovery Rate"
     ],
     "level": 1,
-    "mod_group": "IgniteChanceIncrease",
-    "mod_tags": [
-      "elemental",
-      "fire",
-      "ailment"
-    ],
-    "weights": [
-      {
-        "tag": "wand",
-        "weight": 1
-      },
-      {
-        "tag": "staff",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
+    "mod_group": "GlobalCooldownRecovery",
+    "mod_tags": [],
+    "weights": [],
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IgniteChanceIncrease"
+      "CooldownRecovery"
     ],
-    "repoe_weights": [
-      {
-        "tag": "wand",
-        "weight": 1
-      },
-      {
-        "tag": "staff",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [
-      "no_cold_spell_mods",
-      "no_lightning_spell_mods",
-      "no_chaos_spell_mods"
-    ],
-    "implicit_tags": [
-      "elemental",
-      "fire",
-      "ailment"
-    ]
+    "repoe_weights": [],
+    "adds_tags": [],
+    "implicit_tags": []
   },
   {
-    "id": "CorruptionAdditionalPhysicalDamageReduction1",
+    "id": "CorruptionItemFoundRarityIncrease1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(3-5)% additional Physical Damage Reduction",
+    "text": "(10-15)% increased Rarity of Items found",
     "lines": [
-      "(3-5)% additional Physical Damage Reduction"
+      "(10-15)% increased Rarity of Items found"
     ],
     "level": 1,
-    "mod_group": "ReducedPhysicalDamageTaken",
+    "mod_group": "ItemFoundRarityIncrease",
     "mod_tags": [
-      "physical"
+      "drop"
     ],
     "weights": [
       {
-        "tag": "body_armour",
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -1702,11 +1627,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "ReducedPhysicalDamageTaken"
+      "ItemFoundRarityIncrease"
     ],
     "repoe_weights": [
       {
-        "tag": "body_armour",
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -1716,26 +1645,30 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "physical"
+      "drop"
     ]
   },
   {
-    "id": "CorruptionAdditionalAmmo1",
+    "id": "CorruptionAllDamage1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Loads an additional bolt",
+    "text": "(20-30)% increased Damage",
     "lines": [
-      "Loads an additional bolt"
+      "(20-30)% increased Damage"
     ],
     "level": 1,
-    "mod_group": "AdditionalAmmo",
+    "mod_group": "AllDamage",
     "mod_tags": [
-      "attack"
+      "damage"
     ],
     "weights": [
       {
-        "tag": "crossbow",
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "quiver",
         "weight": 1
       },
       {
@@ -1746,11 +1679,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "AdditionalAmmo"
+      "AllDamage"
     ],
     "repoe_weights": [
       {
-        "tag": "crossbow",
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "quiver",
         "weight": 1
       },
       {
@@ -1760,27 +1697,30 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "attack"
+      "damage"
     ]
   },
   {
-    "id": "CorruptionDamageTakenGainedAsLife1",
+    "id": "CorruptionIncreasedSkillSpeed1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(10-20)% of Damage taken Recouped as Life",
+    "text": "(4-6)% increased Skill Speed",
     "lines": [
-      "(10-20)% of Damage taken Recouped as Life"
+      "(4-6)% increased Skill Speed"
     ],
     "level": 1,
-    "mod_group": "DamageTakenGainedAsLife",
+    "mod_group": "IncreasedSkillSpeed",
     "mod_tags": [
-      "resource",
-      "life"
+      "speed"
     ],
     "weights": [
       {
-        "tag": "body_armour",
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "quiver",
         "weight": 1
       },
       {
@@ -1791,11 +1731,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "DamageTakenGainedAsLife"
+      "IncreasedSpeed"
     ],
     "repoe_weights": [
       {
-        "tag": "body_armour",
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "quiver",
         "weight": 1
       },
       {
@@ -1805,8 +1749,7 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "resource",
-      "life"
+      "speed"
     ]
   },
   {
@@ -1858,176 +1801,27 @@
     ]
   },
   {
-    "id": "CorruptionLifeLeech1",
+    "id": "CorruptionCriticalStrikeMultiplier1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Leech 3% of Physical Attack Damage as Life",
+    "text": "(15-20)% increased Critical Damage Bonus",
     "lines": [
-      "Leech 3% of Physical Attack Damage as Life"
+      "(15-20)% increased Critical Damage Bonus"
     ],
     "level": 1,
-    "mod_group": "LifeLeechPermyriad",
+    "mod_group": "CriticalStrikeMultiplier",
     "mod_tags": [
-      "resource",
-      "life",
-      "physical",
-      "attack"
-    ],
-    "weights": [
-      {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "LifeLeech"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "resource",
-      "life",
-      "physical",
-      "attack"
-    ]
-  },
-  {
-    "id": "CorruptionAdditionalArrows1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "Bow Attacks fire an additional Arrow",
-    "lines": [
-      "Bow Attacks fire an additional Arrow"
-    ],
-    "level": 1,
-    "mod_group": "AdditionalArrows",
-    "mod_tags": [
-      "attack"
-    ],
-    "weights": [
-      {
-        "tag": "bow",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "AdditionalArrows"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "bow",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "attack"
-    ]
-  },
-  {
-    "id": "CorruptionManaLeech1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "Leech 2% of Physical Attack Damage as Mana",
-    "lines": [
-      "Leech 2% of Physical Attack Damage as Mana"
-    ],
-    "level": 1,
-    "mod_group": "ManaLeechPermyriad",
-    "mod_tags": [
-      "resource",
-      "mana",
-      "physical",
-      "attack"
-    ],
-    "weights": [
-      {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "ManaLeech"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "resource",
-      "mana",
-      "physical",
-      "attack"
-    ]
-  },
-  {
-    "id": "CorruptionWeaponElementalDamageTwoHand1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(40-50)% increased Elemental Damage with Attacks",
-    "lines": [
-      "(40-50)% increased Elemental Damage with Attacks"
-    ],
-    "level": 1,
-    "mod_group": "IncreasedWeaponElementalDamagePercent",
-    "mod_tags": [
-      "elemental_damage",
-      "has_attack_mod",
       "damage",
-      "elemental",
-      "fire",
-      "cold",
-      "lightning"
+      "critical"
     ],
     "weights": [
       {
-        "tag": "bow",
-        "weight": 0
+        "tag": "ring",
+        "weight": 1
       },
       {
-        "tag": "two_hand_weapon",
+        "tag": "quiver",
         "weight": 1
       },
       {
@@ -2038,15 +1832,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreasedWeaponElementalDamagePercent"
+      "CriticalStrikeMultiplier"
     ],
     "repoe_weights": [
       {
-        "tag": "bow",
-        "weight": 0
+        "tag": "ring",
+        "weight": 1
       },
       {
-        "tag": "two_hand_weapon",
+        "tag": "quiver",
         "weight": 1
       },
       {
@@ -2056,40 +1850,75 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "elemental_damage",
-      "has_attack_mod",
       "damage",
-      "elemental",
-      "fire",
-      "cold",
-      "lightning"
+      "critical"
     ]
   },
   {
-    "id": "CorruptionMaximumElementalResistance1",
+    "id": "CorruptionGlobalSkillGemLevel1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+1% to all Maximum Elemental Resistances",
+    "text": "+1 to Level of all Skills",
     "lines": [
-      "+1% to all Maximum Elemental Resistances"
+      "+1 to Level of all Skills"
     ],
     "level": 1,
-    "mod_group": "MaximumElementalResistance",
+    "mod_group": "GlobalSkillGemLevel",
     "mod_tags": [
-      "cold_resistance",
-      "elemental_resistance",
-      "fire_resistance",
-      "lightning_resistance",
-      "elemental",
-      "fire",
-      "cold",
-      "lightning",
-      "resistance"
+      "gem"
     ],
     "weights": [
       {
-        "tag": "body_armour",
+        "tag": "amulet",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreaseSocketedGemLevel"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "amulet",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "gem"
+    ]
+  },
+  {
+    "id": "CorruptionStrength1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+(10-15) to Strength",
+    "lines": [
+      "+(10-15) to Strength"
+    ],
+    "level": 1,
+    "mod_group": "Strength",
+    "mod_tags": [
+      "attribute"
+    ],
+    "weights": [
+      {
+        "tag": "belt",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
         "weight": 1
       },
       {
@@ -2104,11 +1933,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "MaximumResistances"
+      "Strength"
     ],
     "repoe_weights": [
       {
-        "tag": "body_armour",
+        "tag": "belt",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
         "weight": 1
       },
       {
@@ -2122,15 +1955,127 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "cold_resistance",
-      "elemental_resistance",
-      "fire_resistance",
-      "lightning_resistance",
-      "elemental",
-      "fire",
-      "cold",
-      "lightning",
-      "resistance"
+      "attribute"
+    ]
+  },
+  {
+    "id": "CorruptionDexterity1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+(10-15) to Dexterity",
+    "lines": [
+      "+(10-15) to Dexterity"
+    ],
+    "level": 1,
+    "mod_group": "Dexterity",
+    "mod_tags": [
+      "attribute"
+    ],
+    "weights": [
+      {
+        "tag": "belt",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "amulet",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "Dexterity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "belt",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "amulet",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attribute"
+    ]
+  },
+  {
+    "id": "CorruptionIntelligence1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+(10-15) to Intelligence",
+    "lines": [
+      "+(10-15) to Intelligence"
+    ],
+    "level": 1,
+    "mod_group": "Intelligence",
+    "mod_tags": [
+      "attribute"
+    ],
+    "weights": [
+      {
+        "tag": "belt",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "amulet",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "Intelligence"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "belt",
+        "weight": 1
+      },
+      {
+        "tag": "ring",
+        "weight": 1
+      },
+      {
+        "tag": "amulet",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attribute"
     ]
   },
   {
@@ -2250,67 +2195,29 @@
     ]
   },
   {
-    "id": "CorruptionWeaponElementalDamage1",
+    "id": "SpecialCorruptionPresenceRadius1",
     "pool": "corrupted",
-    "generation_type": "corrupted",
+    "generation_type": "specialcorrupted",
     "affix": "",
-    "text": "(20-30)% increased Elemental Damage with Attacks",
+    "text": "(15-25)% increased Presence Area of Effect",
     "lines": [
-      "(20-30)% increased Elemental Damage with Attacks"
+      "(15-25)% increased Presence Area of Effect"
     ],
     "level": 1,
-    "mod_group": "IncreasedWeaponElementalDamagePercent",
+    "mod_group": "PresenceRadius",
     "mod_tags": [
-      "elemental_damage",
-      "has_attack_mod",
-      "damage",
-      "elemental",
-      "fire",
-      "cold",
-      "lightning"
+      "aura"
     ],
-    "weights": [
-      {
-        "tag": "bow",
-        "weight": 1
-      },
-      {
-        "tag": "one_hand_weapon",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
+    "weights": [],
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreasedWeaponElementalDamagePercent"
+      "PresenceRadius"
     ],
-    "repoe_weights": [
-      {
-        "tag": "bow",
-        "weight": 1
-      },
-      {
-        "tag": "one_hand_weapon",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
+    "repoe_weights": [],
     "adds_tags": [],
     "implicit_tags": [
-      "elemental_damage",
-      "has_attack_mod",
-      "damage",
-      "elemental",
-      "fire",
-      "cold",
-      "lightning"
+      "aura"
     ]
   },
   {
@@ -2452,44 +2359,20 @@
     ]
   },
   {
-    "id": "CorruptionLocalStunDamageIncrease1",
+    "id": "CorruptionManaFlaskChargeGeneration1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Causes (20-30)% increased Stun Buildup",
+    "text": "Mana Flasks gain (0.08-0.17) charges per Second",
     "lines": [
-      "Causes (20-30)% increased Stun Buildup"
+      "Mana Flasks gain (0.08-0.17) charges per Second"
     ],
     "level": 1,
-    "mod_group": "LocalStunDamageIncrease",
+    "mod_group": "ManaFlaskChargeGeneration",
     "mod_tags": [],
     "weights": [
       {
-        "tag": "mace",
-        "weight": 1
-      },
-      {
-        "tag": "sword",
-        "weight": 1
-      },
-      {
-        "tag": "axe",
-        "weight": 1
-      },
-      {
-        "tag": "flail",
-        "weight": 1
-      },
-      {
-        "tag": "warstaff",
-        "weight": 1
-      },
-      {
-        "tag": "dagger",
-        "weight": 1
-      },
-      {
-        "tag": "spear",
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -2500,35 +2383,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "StunDamageIncrease"
+      "FlaskChargeGeneration"
     ],
     "repoe_weights": [
       {
-        "tag": "mace",
-        "weight": 1
-      },
-      {
-        "tag": "sword",
-        "weight": 1
-      },
-      {
-        "tag": "axe",
-        "weight": 1
-      },
-      {
-        "tag": "flail",
-        "weight": 1
-      },
-      {
-        "tag": "warstaff",
-        "weight": 1
-      },
-      {
-        "tag": "dagger",
-        "weight": 1
-      },
-      {
-        "tag": "spear",
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -2592,24 +2451,22 @@
     ]
   },
   {
-    "id": "CorruptionSpellDamageOnTwoHandWeapon1",
+    "id": "CorruptionCharmChargeGeneration1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(40-60)% increased Spell Damage",
+    "text": "Charms gain (0.08-0.17) charges per Second",
     "lines": [
-      "(40-60)% increased Spell Damage"
+      "Charms gain (0.08-0.17) charges per Second"
     ],
     "level": 1,
-    "mod_group": "WeaponSpellDamage",
+    "mod_group": "CharmChargeGeneration",
     "mod_tags": [
-      "caster_damage",
-      "damage",
-      "caster"
+      "charm"
     ],
     "weights": [
       {
-        "tag": "staff",
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -2620,11 +2477,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "WeaponCasterDamagePrefix"
+      "FlaskChargeGeneration"
     ],
     "repoe_weights": [
       {
-        "tag": "staff",
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -2634,9 +2491,7 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "caster_damage",
-      "damage",
-      "caster"
+      "charm"
     ]
   },
   {
@@ -2928,55 +2783,31 @@
     ]
   },
   {
-    "id": "CorruptionLocalChanceToMaim1",
+    "id": "SpecialCorruptionCurseEffect1",
     "pool": "corrupted",
-    "generation_type": "corrupted",
+    "generation_type": "specialcorrupted",
     "affix": "",
-    "text": "(10-15)% chance to Maim on Hit",
+    "text": "(5-10)% increased Curse Magnitudes",
     "lines": [
-      "(10-15)% chance to Maim on Hit"
+      "(5-10)% increased Curse Magnitudes"
     ],
     "level": 1,
-    "mod_group": "LocalChanceToMaim",
+    "mod_group": "CurseEffectiveness",
     "mod_tags": [
-      "attack"
+      "caster",
+      "curse"
     ],
-    "weights": [
-      {
-        "tag": "bow",
-        "weight": 1
-      },
-      {
-        "tag": "crossbow",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
+    "weights": [],
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "LocalMaimOnHit"
+      "CurseEffectiveness"
     ],
-    "repoe_weights": [
-      {
-        "tag": "bow",
-        "weight": 1
-      },
-      {
-        "tag": "crossbow",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
+    "repoe_weights": [],
     "adds_tags": [],
     "implicit_tags": [
-      "attack"
+      "caster",
+      "curse"
     ]
   },
   {
@@ -3032,92 +2863,30 @@
     ]
   },
   {
-    "id": "CorruptionLocalRageOnHit1",
+    "id": "SpecialCorruptionWarcrySpeed1",
     "pool": "corrupted",
-    "generation_type": "corrupted",
+    "generation_type": "specialcorrupted",
     "affix": "",
-    "text": "Grants 1 Rage on Hit",
+    "text": "(15-25)% increased Warcry Speed",
     "lines": [
-      "Grants 1 Rage on Hit"
+      "(15-25)% increased Warcry Speed"
     ],
     "level": 1,
-    "mod_group": "LocalRageOnHit",
-    "mod_tags": [],
-    "weights": [
-      {
-        "tag": "mace",
-        "weight": 1
-      },
-      {
-        "tag": "sword",
-        "weight": 1
-      },
-      {
-        "tag": "axe",
-        "weight": 1
-      },
-      {
-        "tag": "flail",
-        "weight": 1
-      },
-      {
-        "tag": "warstaff",
-        "weight": 1
-      },
-      {
-        "tag": "dagger",
-        "weight": 1
-      },
-      {
-        "tag": "spear",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
+    "mod_group": "WarcrySpeed",
+    "mod_tags": [
+      "speed"
     ],
+    "weights": [],
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "RageOnHit"
+      "WarcrySpeed"
     ],
-    "repoe_weights": [
-      {
-        "tag": "mace",
-        "weight": 1
-      },
-      {
-        "tag": "sword",
-        "weight": 1
-      },
-      {
-        "tag": "axe",
-        "weight": 1
-      },
-      {
-        "tag": "flail",
-        "weight": 1
-      },
-      {
-        "tag": "warstaff",
-        "weight": 1
-      },
-      {
-        "tag": "dagger",
-        "weight": 1
-      },
-      {
-        "tag": "spear",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
+    "repoe_weights": [],
     "adds_tags": [],
-    "implicit_tags": []
+    "implicit_tags": [
+      "speed"
+    ]
   },
   {
     "id": "CorruptionMaximumLightningResistance1",
@@ -3172,76 +2941,42 @@
     ]
   },
   {
-    "id": "CorruptionLocalChanceToPoison1",
+    "id": "CorruptionJewelCorruptedBloodImmunity1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(10-15)% chance to Poison on Hit with this weapon",
+    "text": "Corrupted Blood cannot be inflicted on you",
     "lines": [
-      "(10-15)% chance to Poison on Hit with this weapon"
+      "Corrupted Blood cannot be inflicted on you"
     ],
     "level": 1,
-    "mod_group": "LocalChanceToPoisonOnHit",
+    "mod_group": "CorruptedBloodImmunity",
     "mod_tags": [
-      "poison",
-      "chaos",
-      "attack",
+      "bleed",
+      "physical",
       "ailment"
     ],
     "weights": [
       {
-        "tag": "sword",
+        "tag": "jewel",
         "weight": 1
-      },
-      {
-        "tag": "spear",
-        "weight": 1
-      },
-      {
-        "tag": "dagger",
-        "weight": 1
-      },
-      {
-        "tag": "warstaff",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "item",
+    "domain": "misc",
     "groups": [
-      "LocalChanceToPoisonOnHit"
+      "CorruptedBlood"
     ],
     "repoe_weights": [
       {
-        "tag": "sword",
-        "weight": 0
-      },
-      {
-        "tag": "spear",
-        "weight": 0
-      },
-      {
-        "tag": "dagger",
-        "weight": 0
-      },
-      {
-        "tag": "warstaff",
-        "weight": 0
-      },
-      {
         "tag": "default",
-        "weight": 0
+        "weight": 1
       }
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "poison",
-      "chaos",
-      "attack",
+      "bleed",
+      "physical",
       "ailment"
     ]
   },
@@ -3336,6 +3071,298 @@
     ]
   },
   {
+    "id": "CorruptionLocalAddedColdDamage1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Adds (8-12) to (13-19) Cold Damage",
+    "lines": [
+      "Adds (8-12) to (13-19) Cold Damage"
+    ],
+    "level": 1,
+    "mod_group": "LocalColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "bow",
+        "weight": 1
+      },
+      {
+        "tag": "one_hand_weapon",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "bow",
+        "weight": 1
+      },
+      {
+        "tag": "one_hand_weapon",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "CorruptionJewelHinderImmunity1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "You cannot be Hindered",
+    "lines": [
+      "You cannot be Hindered"
+    ],
+    "level": 1,
+    "mod_group": "YouCannotBeHindered",
+    "mod_tags": [
+      "blue_herring"
+    ],
+    "weights": [
+      {
+        "tag": "jewel",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "misc",
+    "groups": [
+      "YouCannotBeHindered"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "blue_herring"
+    ]
+  },
+  {
+    "id": "CorruptionLocalAddedColdDamageTwoHand1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Adds (11-17) to (18-26) Cold Damage",
+    "lines": [
+      "Adds (11-17) to (18-26) Cold Damage"
+    ],
+    "level": 1,
+    "mod_group": "LocalColdDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "bow",
+        "weight": 0
+      },
+      {
+        "tag": "two_hand_weapon",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ColdDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "bow",
+        "weight": 0
+      },
+      {
+        "tag": "two_hand_weapon",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold",
+      "attack"
+    ]
+  },
+  {
+    "id": "CorruptionJewelMaimImmunity1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Immune to Maim",
+    "lines": [
+      "Immune to Maim"
+    ],
+    "level": 1,
+    "mod_group": "ImmuneToMaim",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "jewel",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "misc",
+    "groups": [
+      "ImmuneToMaim"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "CorruptionLocalAddedLightningDamage1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Adds (1-2) to (29-43) Lightning Damage",
+    "lines": [
+      "Adds (1-2) to (29-43) Lightning Damage"
+    ],
+    "level": 1,
+    "mod_group": "LocalLightningDamage",
+    "mod_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "bow",
+        "weight": 1
+      },
+      {
+        "tag": "one_hand_weapon",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LightningDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "bow",
+        "weight": 1
+      },
+      {
+        "tag": "one_hand_weapon",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning",
+      "attack"
+    ]
+  },
+  {
+    "id": "CorruptionJewelLightningResist1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+(5-10)% to Lightning Resistance",
+    "lines": [
+      "+(5-10)% to Lightning Resistance"
+    ],
+    "level": 1,
+    "mod_group": "LightningResistance",
+    "mod_tags": [
+      "elemental_resistance",
+      "lightning_resistance",
+      "elemental",
+      "lightning",
+      "resistance"
+    ],
+    "weights": [
+      {
+        "tag": "jewel",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "misc",
+    "groups": [
+      "LightningResistance"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_resistance",
+      "lightning_resistance",
+      "elemental",
+      "lightning",
+      "resistance"
+    ]
+  },
+  {
     "id": "CorruptionLocalAddedLightningDamageTwoHand1",
     "pool": "corrupted",
     "generation_type": "corrupted",
@@ -3396,53 +3423,47 @@
     ]
   },
   {
-    "id": "CorruptionColdPenetration1",
+    "id": "CorruptionJewelColdResist1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Damage Penetrates (10-15)% Cold Resistance",
+    "text": "+(5-10)% to Cold Resistance",
     "lines": [
-      "Damage Penetrates (10-15)% Cold Resistance"
+      "+(5-10)% to Cold Resistance"
     ],
     "level": 1,
-    "mod_group": "ColdResistancePenetration",
+    "mod_group": "ColdResistance",
     "mod_tags": [
-      "elemental_damage",
-      "damage",
+      "cold_resistance",
+      "elemental_resistance",
       "elemental",
-      "cold"
+      "cold",
+      "resistance"
     ],
     "weights": [
       {
-        "tag": "gloves",
+        "tag": "jewel",
         "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "item",
+    "domain": "misc",
     "groups": [
-      "ColdResistancePenetration"
+      "ColdResistance"
     ],
     "repoe_weights": [
       {
-        "tag": "gloves",
-        "weight": 1
-      },
-      {
         "tag": "default",
-        "weight": 0
+        "weight": 1
       }
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "elemental_damage",
-      "damage",
+      "cold_resistance",
+      "elemental_resistance",
       "elemental",
-      "cold"
+      "cold",
+      "resistance"
     ]
   },
   {
@@ -3504,53 +3525,47 @@
     ]
   },
   {
-    "id": "CorruptionLightningPenetration1",
+    "id": "CorruptionJewelFireResist1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Damage Penetrates (10-15)% Lightning Resistance",
+    "text": "+(5-10)% to Fire Resistance",
     "lines": [
-      "Damage Penetrates (10-15)% Lightning Resistance"
+      "+(5-10)% to Fire Resistance"
     ],
     "level": 1,
-    "mod_group": "LightningResistancePenetration",
+    "mod_group": "FireResistance",
     "mod_tags": [
-      "elemental_damage",
-      "damage",
+      "elemental_resistance",
+      "fire_resistance",
       "elemental",
-      "lightning"
+      "fire",
+      "resistance"
     ],
     "weights": [
       {
-        "tag": "gloves",
+        "tag": "jewel",
         "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "item",
+    "domain": "misc",
     "groups": [
-      "LightningResistancePenetration"
+      "FireResistance"
     ],
     "repoe_weights": [
       {
-        "tag": "gloves",
-        "weight": 1
-      },
-      {
         "tag": "default",
-        "weight": 0
+        "weight": 1
       }
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "elemental_damage",
-      "damage",
+      "elemental_resistance",
+      "fire_resistance",
       "elemental",
-      "lightning"
+      "fire",
+      "resistance"
     ]
   },
   {
@@ -3612,44 +3627,40 @@
     ]
   },
   {
-    "id": "CorruptionArmourBreak1",
+    "id": "CorruptionJewelIntelligence1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Break (10-15)% increased Armour",
+    "text": "+(4-6) to Intelligence",
     "lines": [
-      "Break (10-15)% increased Armour"
+      "+(4-6) to Intelligence"
     ],
     "level": 1,
-    "mod_group": "ArmourBreak",
-    "mod_tags": [],
+    "mod_group": "Intelligence",
+    "mod_tags": [
+      "attribute"
+    ],
     "weights": [
       {
-        "tag": "gloves",
+        "tag": "jewel",
         "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
       }
     ],
     "allowed_types": [],
-    "domain": "item",
+    "domain": "misc",
     "groups": [
-      "ArmourBreak"
+      "Intelligence"
     ],
     "repoe_weights": [
       {
-        "tag": "gloves",
-        "weight": 1
-      },
-      {
         "tag": "default",
-        "weight": 0
+        "weight": 1
       }
     ],
     "adds_tags": [],
-    "implicit_tags": []
+    "implicit_tags": [
+      "attribute"
+    ]
   },
   {
     "id": "CorruptionLocalIncreasedAttackSpeed1",
@@ -3698,22 +3709,24 @@
     ]
   },
   {
-    "id": "CorruptionGoldFoundIncrease1",
+    "id": "CorruptionLocalIncreasedArmourAndEvasion1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(5-10)% increased Quantity of Gold Dropped by Slain Enemies",
+    "text": "(15-25)% increased Armour and Evasion",
     "lines": [
-      "(5-10)% increased Quantity of Gold Dropped by Slain Enemies"
+      "(15-25)% increased Armour and Evasion"
     ],
     "level": 1,
-    "mod_group": "GoldFoundIncrease",
+    "mod_group": "LocalArmourAndEvasion",
     "mod_tags": [
-      "drop"
+      "defences",
+      "armour",
+      "evasion"
     ],
     "weights": [
       {
-        "tag": "gloves",
+        "tag": "str_dex_armour",
         "weight": 1
       },
       {
@@ -3724,11 +3737,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "ItemFoundRarityIncrease"
+      "DefencesPercent"
     ],
     "repoe_weights": [
       {
-        "tag": "gloves",
+        "tag": "str_dex_armour",
         "weight": 1
       },
       {
@@ -3738,269 +3751,30 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "drop"
+      "defences",
+      "armour",
+      "evasion"
     ]
   },
   {
-    "id": "CorruptionMaximumEnduranceCharges1",
+    "id": "CorruptionLocalCriticalStrikeMultiplier1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+1 to Maximum Endurance Charges",
+    "text": "+(5-10)% to Critical Damage Bonus",
     "lines": [
-      "+1 to Maximum Endurance Charges"
+      "+(5-10)% to Critical Damage Bonus"
     ],
     "level": 1,
-    "mod_group": "MaximumEnduranceCharges",
+    "mod_group": "LocalCriticalStrikeMultiplier",
     "mod_tags": [
-      "endurance_charge"
-    ],
-    "weights": [
-      {
-        "tag": "belt",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "MaximumEnduranceCharges"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "belt",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "endurance_charge"
-    ]
-  },
-  {
-    "id": "CorruptionMaximumFrenzyCharges1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+1 to Maximum Frenzy Charges",
-    "lines": [
-      "+1 to Maximum Frenzy Charges"
-    ],
-    "level": 1,
-    "mod_group": "MaximumFrenzyCharges",
-    "mod_tags": [
-      "frenzy_charge"
-    ],
-    "weights": [
-      {
-        "tag": "gloves",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "MaximumFrenzyCharges"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "gloves",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "frenzy_charge"
-    ]
-  },
-  {
-    "id": "CorruptionMaximumPowerCharges1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+1 to Maximum Power Charges",
-    "lines": [
-      "+1 to Maximum Power Charges"
-    ],
-    "level": 1,
-    "mod_group": "MaximumPowerCharges",
-    "mod_tags": [
-      "power_charge"
-    ],
-    "weights": [
-      {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "IncreasedMaximumPowerCharges"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "power_charge"
-    ]
-  },
-  {
-    "id": "CorruptionIncreasedAccuracy1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+(50-100) to Accuracy Rating",
-    "lines": [
-      "+(50-100) to Accuracy Rating"
-    ],
-    "level": 1,
-    "mod_group": "IncreasedAccuracy",
-    "mod_tags": [
-      "attack"
-    ],
-    "weights": [
-      {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "quiver",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "IncreasedAccuracy"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "quiver",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "attack"
-    ]
-  },
-  {
-    "id": "CorruptionMovementVelocity1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(3-5)% increased Movement Speed",
-    "lines": [
-      "(3-5)% increased Movement Speed"
-    ],
-    "level": 1,
-    "mod_group": "MovementVelocity",
-    "mod_tags": [
-      "speed"
-    ],
-    "weights": [
-      {
-        "tag": "boots",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "MovementVelocity"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "boots",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "speed"
-    ]
-  },
-  {
-    "id": "CorruptionLocalChanceToBleed1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(10-15)% chance to cause Bleeding on Hit",
-    "lines": [
-      "(10-15)% chance to cause Bleeding on Hit"
-    ],
-    "level": 1,
-    "mod_group": "LocalChanceToBleed",
-    "mod_tags": [
-      "bleed",
-      "physical",
+      "damage",
       "attack",
-      "ailment"
+      "critical"
     ],
     "weights": [
       {
-        "tag": "mace",
-        "weight": 1
-      },
-      {
-        "tag": "sword",
-        "weight": 1
-      },
-      {
-        "tag": "axe",
-        "weight": 1
-      },
-      {
-        "tag": "flail",
+        "tag": "weapon",
         "weight": 1
       },
       {
@@ -4011,24 +3785,12 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "LocalChanceToBleed"
+      "CriticalStrikeMultiplier"
     ],
     "repoe_weights": [
       {
-        "tag": "mace",
-        "weight": 0
-      },
-      {
-        "tag": "sword",
-        "weight": 0
-      },
-      {
-        "tag": "axe",
-        "weight": 0
-      },
-      {
-        "tag": "flail",
-        "weight": 0
+        "tag": "weapon",
+        "weight": 1
       },
       {
         "tag": "default",
@@ -4037,27 +3799,50 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "bleed",
-      "physical",
+      "damage",
       "attack",
-      "ailment"
+      "critical"
     ]
   },
   {
-    "id": "CorruptionIncreasedStunThreshold1",
+    "id": "CorruptionLocalStunDamageIncrease1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(20-30)% increased Stun Threshold",
+    "text": "Causes (20-30)% increased Stun Buildup",
     "lines": [
-      "(20-30)% increased Stun Threshold"
+      "Causes (20-30)% increased Stun Buildup"
     ],
     "level": 1,
-    "mod_group": "IncreasedStunThreshold",
+    "mod_group": "LocalStunDamageIncrease",
     "mod_tags": [],
     "weights": [
       {
-        "tag": "boots",
+        "tag": "mace",
+        "weight": 1
+      },
+      {
+        "tag": "sword",
+        "weight": 1
+      },
+      {
+        "tag": "axe",
+        "weight": 1
+      },
+      {
+        "tag": "flail",
+        "weight": 1
+      },
+      {
+        "tag": "warstaff",
+        "weight": 1
+      },
+      {
+        "tag": "dagger",
+        "weight": 1
+      },
+      {
+        "tag": "spear",
         "weight": 1
       },
       {
@@ -4068,11 +3853,35 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreasedStunThreshold"
+      "StunDamageIncrease"
     ],
     "repoe_weights": [
       {
-        "tag": "boots",
+        "tag": "mace",
+        "weight": 1
+      },
+      {
+        "tag": "sword",
+        "weight": 1
+      },
+      {
+        "tag": "axe",
+        "weight": 1
+      },
+      {
+        "tag": "flail",
+        "weight": 1
+      },
+      {
+        "tag": "warstaff",
+        "weight": 1
+      },
+      {
+        "tag": "dagger",
+        "weight": 1
+      },
+      {
+        "tag": "spear",
         "weight": 1
       },
       {
@@ -4084,24 +3893,22 @@
     "implicit_tags": []
   },
   {
-    "id": "CorruptionIncreasedFreezeThreshold1",
+    "id": "CorruptionAdditionalPhysicalDamageReduction1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(20-30)% increased Freeze Threshold",
+    "text": "(3-5)% additional Physical Damage Reduction",
     "lines": [
-      "(20-30)% increased Freeze Threshold"
+      "(3-5)% additional Physical Damage Reduction"
     ],
     "level": 1,
-    "mod_group": "FreezeThreshold",
+    "mod_group": "ReducedPhysicalDamageTaken",
     "mod_tags": [
-      "elemental",
-      "cold",
-      "ailment"
+      "physical"
     ],
     "weights": [
       {
-        "tag": "boots",
+        "tag": "body_armour",
         "weight": 1
       },
       {
@@ -4112,11 +3919,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "FreezeThreshold"
+      "ReducedPhysicalDamageTaken"
     ],
     "repoe_weights": [
       {
-        "tag": "boots",
+        "tag": "body_armour",
         "weight": 1
       },
       {
@@ -4126,9 +3933,7 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "elemental",
-      "cold",
-      "ailment"
+      "physical"
     ]
   },
   {
@@ -4224,20 +4029,25 @@
     ]
   },
   {
-    "id": "CorruptionSlowPotency1",
+    "id": "CorruptionLifeLeech1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(20-30)% reduced Slowing Potency of Debuffs on You",
+    "text": "Leech 3% of Physical Attack Damage as Life",
     "lines": [
-      "(20-30)% reduced Slowing Potency of Debuffs on You"
+      "Leech 3% of Physical Attack Damage as Life"
     ],
     "level": 1,
-    "mod_group": "SlowPotency",
-    "mod_tags": [],
+    "mod_group": "LifeLeechPermyriad",
+    "mod_tags": [
+      "resource",
+      "life",
+      "physical",
+      "attack"
+    ],
     "weights": [
       {
-        "tag": "boots",
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -4248,11 +4058,130 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "SlowPotency"
+      "LifeLeech"
     ],
     "repoe_weights": [
       {
-        "tag": "boots",
+        "tag": "amulet",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "resource",
+      "life",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "CorruptionLocalChanceToBleed1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(10-15)% chance to inflict Bleeding on Hit",
+    "lines": [
+      "(10-15)% chance to inflict Bleeding on Hit"
+    ],
+    "level": 1,
+    "mod_group": "LocalChanceToBleed",
+    "mod_tags": [
+      "bleed",
+      "physical",
+      "attack",
+      "ailment"
+    ],
+    "weights": [
+      {
+        "tag": "mace",
+        "weight": 0
+      },
+      {
+        "tag": "sword",
+        "weight": 0
+      },
+      {
+        "tag": "axe",
+        "weight": 0
+      },
+      {
+        "tag": "flail",
+        "weight": 0
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LocalChanceToBleed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mace",
+        "weight": 0
+      },
+      {
+        "tag": "sword",
+        "weight": 0
+      },
+      {
+        "tag": "axe",
+        "weight": 0
+      },
+      {
+        "tag": "flail",
+        "weight": 0
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "bleed",
+      "physical",
+      "attack",
+      "ailment"
+    ]
+  },
+  {
+    "id": "CorruptionChanceToPierce1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+(20-30)% Surpassing chance to Pierce a target",
+    "lines": [
+      "+(20-30)% Surpassing chance to Pierce a target"
+    ],
+    "level": 1,
+    "mod_group": "ChanceToPierce",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "quiver",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ChanceToPierce"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "quiver",
         "weight": 1
       },
       {
@@ -4264,21 +4193,39 @@
     "implicit_tags": []
   },
   {
-    "id": "CorruptionLifeRegenerationPercent1",
+    "id": "CorruptionLocalChanceToPoison1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Regenerate (1-2)% of maximum Life per second",
+    "text": "(10-15)% chance to Poison on Hit with this weapon",
     "lines": [
-      "Regenerate (1-2)% of maximum Life per second"
+      "(10-15)% chance to Poison on Hit with this weapon"
     ],
     "level": 1,
-    "mod_group": "LifeRegenerationRatePercentage",
+    "mod_group": "LocalChanceToPoisonOnHit",
     "mod_tags": [
-      "resource",
-      "life"
+      "poison",
+      "chaos",
+      "attack",
+      "ailment"
     ],
     "weights": [
+      {
+        "tag": "sword",
+        "weight": 0
+      },
+      {
+        "tag": "spear",
+        "weight": 0
+      },
+      {
+        "tag": "dagger",
+        "weight": 0
+      },
+      {
+        "tag": "warstaff",
+        "weight": 0
+      },
       {
         "tag": "default",
         "weight": 0
@@ -4287,9 +4234,25 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "LifeRegenerationRatePercentage"
+      "LocalChanceToPoisonOnHit"
     ],
     "repoe_weights": [
+      {
+        "tag": "sword",
+        "weight": 0
+      },
+      {
+        "tag": "spear",
+        "weight": 0
+      },
+      {
+        "tag": "dagger",
+        "weight": 0
+      },
+      {
+        "tag": "warstaff",
+        "weight": 0
+      },
       {
         "tag": "default",
         "weight": 0
@@ -4297,32 +4260,32 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "resource",
-      "life"
+      "poison",
+      "chaos",
+      "attack",
+      "ailment"
     ]
   },
   {
-    "id": "CorruptionLifeRegenerationRate1",
+    "id": "CorruptionManaLeech1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(15-25)% increased Life Regeneration rate",
+    "text": "Leech 2% of Physical Attack Damage as Mana",
     "lines": [
-      "(15-25)% increased Life Regeneration rate"
+      "Leech 2% of Physical Attack Damage as Mana"
     ],
     "level": 1,
-    "mod_group": "LifeRegenerationRate",
+    "mod_group": "ManaLeechPermyriad",
     "mod_tags": [
       "resource",
-      "life"
+      "mana",
+      "physical",
+      "attack"
     ],
     "weights": [
       {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -4333,15 +4296,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "LifeRegenerationRate"
+      "ManaLeech"
     ],
     "repoe_weights": [
       {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
+        "tag": "amulet",
         "weight": 1
       },
       {
@@ -4352,7 +4311,197 @@
     "adds_tags": [],
     "implicit_tags": [
       "resource",
-      "life"
+      "mana",
+      "physical",
+      "attack"
+    ]
+  },
+  {
+    "id": "CorruptionLocalRageOnHit1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Grants 1 Rage on Hit",
+    "lines": [
+      "Grants 1 Rage on Hit"
+    ],
+    "level": 1,
+    "mod_group": "LocalRageOnHit",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "mace",
+        "weight": 1
+      },
+      {
+        "tag": "sword",
+        "weight": 1
+      },
+      {
+        "tag": "axe",
+        "weight": 1
+      },
+      {
+        "tag": "flail",
+        "weight": 1
+      },
+      {
+        "tag": "warstaff",
+        "weight": 1
+      },
+      {
+        "tag": "dagger",
+        "weight": 1
+      },
+      {
+        "tag": "spear",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "RageOnHit"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "mace",
+        "weight": 1
+      },
+      {
+        "tag": "sword",
+        "weight": 1
+      },
+      {
+        "tag": "axe",
+        "weight": 1
+      },
+      {
+        "tag": "flail",
+        "weight": 1
+      },
+      {
+        "tag": "warstaff",
+        "weight": 1
+      },
+      {
+        "tag": "dagger",
+        "weight": 1
+      },
+      {
+        "tag": "spear",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "CorruptionLocalChanceToMaim1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(10-15)% chance to Maim on Hit",
+    "lines": [
+      "(10-15)% chance to Maim on Hit"
+    ],
+    "level": 1,
+    "mod_group": "LocalChanceToMaim",
+    "mod_tags": [
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "bow",
+        "weight": 1
+      },
+      {
+        "tag": "crossbow",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "LocalMaimOnHit"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "bow",
+        "weight": 1
+      },
+      {
+        "tag": "crossbow",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack"
+    ]
+  },
+  {
+    "id": "CorruptionLocalIncreasedArmourAndEnergyShield1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(15-25)% increased Armour and Energy Shield",
+    "lines": [
+      "(15-25)% increased Armour and Energy Shield"
+    ],
+    "level": 1,
+    "mod_group": "LocalArmourAndEnergyShield",
+    "mod_tags": [
+      "defences",
+      "armour",
+      "energy_shield"
+    ],
+    "weights": [
+      {
+        "tag": "str_int_armour",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "DefencesPercent"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "str_int_armour",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "defences",
+      "armour",
+      "energy_shield"
     ]
   },
   {
@@ -4370,11 +4519,11 @@
     "weights": [
       {
         "tag": "bow",
-        "weight": 1
+        "weight": 0
       },
       {
         "tag": "crossbow",
-        "weight": 1
+        "weight": 0
       },
       {
         "tag": "default",
@@ -4404,29 +4553,18 @@
     "implicit_tags": []
   },
   {
-    "id": "CorruptionManaRegeneration1",
+    "id": "CorruptionIncreasedSlowEffect1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(20-30)% increased Mana Regeneration Rate",
+    "text": "Debuffs you inflict have (20-30)% increased Slow Magnitude",
     "lines": [
-      "(20-30)% increased Mana Regeneration Rate"
+      "Debuffs you inflict have (20-30)% increased Slow Magnitude"
     ],
     "level": 1,
-    "mod_group": "ManaRegeneration",
-    "mod_tags": [
-      "resource",
-      "mana"
-    ],
+    "mod_group": "SlowEffect",
+    "mod_tags": [],
     "weights": [
-      {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
-        "weight": 1
-      },
       {
         "tag": "default",
         "weight": 0
@@ -4435,277 +4573,36 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "ManaRegeneration"
+      "SlowEffect"
     ],
     "repoe_weights": [
-      {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
-        "weight": 1
-      },
       {
         "tag": "default",
         "weight": 0
       }
     ],
     "adds_tags": [],
-    "implicit_tags": [
-      "resource",
-      "mana"
-    ]
+    "implicit_tags": []
   },
   {
-    "id": "CorruptionLocalBlockChance1",
+    "id": "CorruptionWeaponElementalDamage1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(10-15)% increased Block chance",
+    "text": "(20-30)% increased Elemental Damage with Attacks",
     "lines": [
-      "(10-15)% increased Block chance"
+      "(20-30)% increased Elemental Damage with Attacks"
     ],
     "level": 1,
-    "mod_group": "LocalIncreasedBlockPercentage",
-    "mod_tags": [
-      "block"
-    ],
-    "weights": [
-      {
-        "tag": "shield",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "IncreasedShieldBlockPercentage"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "shield",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "block"
-    ]
-  },
-  {
-    "id": "CorruptionMaximumBlockChance1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+3% to maximum Block chance",
-    "lines": [
-      "+3% to maximum Block chance"
-    ],
-    "level": 1,
-    "mod_group": "MaximumBlockChance",
-    "mod_tags": [
-      "block"
-    ],
-    "weights": [
-      {
-        "tag": "shield",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "MaximumBlockChance"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "shield",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "block"
-    ]
-  },
-  {
-    "id": "CorruptionGainLifeOnBlock1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(20-25) Life gained when you Block",
-    "lines": [
-      "(20-25) Life gained when you Block"
-    ],
-    "level": 1,
-    "mod_group": "GainLifeOnBlock",
-    "mod_tags": [
-      "block",
-      "resource",
-      "life"
-    ],
-    "weights": [
-      {
-        "tag": "shield",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "GainLifeOnBlock"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "shield",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "block",
-      "resource",
-      "life"
-    ]
-  },
-  {
-    "id": "CorruptionLocalCriticalStrikeMultiplier1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+(5-10)% to Critical Damage Bonus",
-    "lines": [
-      "+(5-10)% to Critical Damage Bonus"
-    ],
-    "level": 1,
-    "mod_group": "LocalCriticalStrikeMultiplier",
-    "mod_tags": [
-      "damage",
-      "attack",
-      "critical"
-    ],
-    "weights": [
-      {
-        "tag": "weapon",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "CriticalStrikeMultiplier"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "weapon",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "damage",
-      "attack",
-      "critical"
-    ]
-  },
-  {
-    "id": "CorruptionGainManaOnBlock1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(10-15) Mana gained when you Block",
-    "lines": [
-      "(10-15) Mana gained when you Block"
-    ],
-    "level": 1,
-    "mod_group": "GainManaOnBlock",
-    "mod_tags": [
-      "block",
-      "resource",
-      "mana"
-    ],
-    "weights": [
-      {
-        "tag": "shield",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "GainManaOnBlock"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "shield",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "block",
-      "resource",
-      "mana"
-    ]
-  },
-  {
-    "id": "CorruptionLocalAddedLightningDamage1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "Adds (1-2) to (29-43) Lightning Damage",
-    "lines": [
-      "Adds (1-2) to (29-43) Lightning Damage"
-    ],
-    "level": 1,
-    "mod_group": "LocalLightningDamage",
+    "mod_group": "IncreasedWeaponElementalDamagePercent",
     "mod_tags": [
       "elemental_damage",
+      "has_attack_mod",
       "damage",
       "elemental",
-      "lightning",
-      "attack"
+      "fire",
+      "cold",
+      "lightning"
     ],
     "weights": [
       {
@@ -4724,7 +4621,7 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "LightningDamage"
+      "IncreasedWeaponElementalDamagePercent"
     ],
     "repoe_weights": [
       {
@@ -4743,39 +4640,27 @@
     "adds_tags": [],
     "implicit_tags": [
       "elemental_damage",
+      "has_attack_mod",
       "damage",
-      "elemental",
-      "lightning",
-      "attack"
-    ]
-  },
-  {
-    "id": "CorruptionAllResistances1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+(5-10)% to all Elemental Resistances",
-    "lines": [
-      "+(5-10)% to all Elemental Resistances"
-    ],
-    "level": 1,
-    "mod_group": "AllResistances",
-    "mod_tags": [
-      "cold_resistance",
-      "elemental_resistance",
-      "fire_resistance",
-      "lightning_resistance",
       "elemental",
       "fire",
       "cold",
-      "lightning",
-      "resistance"
+      "lightning"
+    ]
+  },
+  {
+    "id": "CorruptionLifeFlaskChargeGeneration1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Life Flasks gain (0.08-0.17) charges per Second",
+    "lines": [
+      "Life Flasks gain (0.08-0.17) charges per Second"
     ],
+    "level": 1,
+    "mod_group": "LifeFlaskChargeGeneration",
+    "mod_tags": [],
     "weights": [
-      {
-        "tag": "ring",
-        "weight": 1
-      },
       {
         "tag": "amulet",
         "weight": 1
@@ -4788,13 +4673,9 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "AllResistances"
+      "FlaskChargeGeneration"
     ],
     "repoe_weights": [
-      {
-        "tag": "ring",
-        "weight": 1
-      },
       {
         "tag": "amulet",
         "weight": 1
@@ -4805,34 +4686,279 @@
       }
     ],
     "adds_tags": [],
-    "implicit_tags": [
-      "cold_resistance",
-      "elemental_resistance",
-      "fire_resistance",
-      "lightning_resistance",
-      "elemental",
-      "fire",
-      "cold",
-      "lightning",
-      "resistance"
-    ]
+    "implicit_tags": []
   },
   {
-    "id": "CorruptionGlobalFireSpellGemsLevel1",
+    "id": "CorruptionWeaponElementalDamageTwoHand1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+1 to Level of all Fire Spell Skills",
+    "text": "(40-50)% increased Elemental Damage with Attacks",
     "lines": [
-      "+1 to Level of all Fire Spell Skills"
+      "(40-50)% increased Elemental Damage with Attacks"
     ],
     "level": 1,
-    "mod_group": "GlobalIncreaseFireSpellSkillGemLevel",
+    "mod_group": "IncreasedWeaponElementalDamagePercent",
+    "mod_tags": [
+      "elemental_damage",
+      "has_attack_mod",
+      "damage",
+      "elemental",
+      "fire",
+      "cold",
+      "lightning"
+    ],
+    "weights": [
+      {
+        "tag": "bow",
+        "weight": 0
+      },
+      {
+        "tag": "two_hand_weapon",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "IncreasedWeaponElementalDamagePercent"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "bow",
+        "weight": 0
+      },
+      {
+        "tag": "two_hand_weapon",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "elemental_damage",
+      "has_attack_mod",
+      "damage",
+      "elemental",
+      "fire",
+      "cold",
+      "lightning"
+    ]
+  },
+  {
+    "id": "CorruptionSpellDamageOnWeapon1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(20-30)% increased Spell Damage",
+    "lines": [
+      "(20-30)% increased Spell Damage"
+    ],
+    "level": 1,
+    "mod_group": "WeaponSpellDamage",
+    "mod_tags": [
+      "caster_damage",
+      "damage",
+      "caster"
+    ],
+    "weights": [
+      {
+        "tag": "wand",
+        "weight": 1
+      },
+      {
+        "tag": "focus",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "WeaponCasterDamagePrefix"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "wand",
+        "weight": 1
+      },
+      {
+        "tag": "focus",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "caster_damage",
+      "damage",
+      "caster"
+    ]
+  },
+  {
+    "id": "CorruptionAdditionalArrows1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Bow Attacks fire an additional Arrow",
+    "lines": [
+      "Bow Attacks fire an additional Arrow"
+    ],
+    "level": 1,
+    "mod_group": "AdditionalArrows",
+    "mod_tags": [
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "bow",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AdditionalArrows"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "bow",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack"
+    ]
+  },
+  {
+    "id": "CorruptionSpellDamageOnTwoHandWeapon1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(40-60)% increased Spell Damage",
+    "lines": [
+      "(40-60)% increased Spell Damage"
+    ],
+    "level": 1,
+    "mod_group": "WeaponSpellDamage",
+    "mod_tags": [
+      "caster_damage",
+      "damage",
+      "caster"
+    ],
+    "weights": [
+      {
+        "tag": "staff",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "WeaponCasterDamagePrefix"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "staff",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "caster_damage",
+      "damage",
+      "caster"
+    ]
+  },
+  {
+    "id": "CorruptionAdditionalAmmo1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Loads an additional bolt",
+    "lines": [
+      "Loads an additional bolt"
+    ],
+    "level": 1,
+    "mod_group": "AdditionalAmmo",
+    "mod_tags": [
+      "attack"
+    ],
+    "weights": [
+      {
+        "tag": "crossbow",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AdditionalAmmo"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "crossbow",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack"
+    ]
+  },
+  {
+    "id": "CorruptionIgniteChanceIncrease1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(20-30)% increased Flammability Magnitude",
+    "lines": [
+      "(20-30)% increased Flammability Magnitude"
+    ],
+    "level": 1,
+    "mod_group": "IgniteChanceIncrease",
     "mod_tags": [
       "elemental",
       "fire",
-      "caster",
-      "gem"
+      "ailment"
     ],
     "weights": [
       {
@@ -4851,7 +4977,7 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreaseSocketedGemLevel"
+      "IgniteChanceIncrease"
     ],
     "repoe_weights": [
       {
@@ -4870,41 +4996,29 @@
     "adds_tags": [
       "no_cold_spell_mods",
       "no_lightning_spell_mods",
-      "no_chaos_spell_mods",
-      "no_physical_spell_mods"
+      "no_chaos_spell_mods"
     ],
     "implicit_tags": [
       "elemental",
       "fire",
-      "caster",
-      "gem"
+      "ailment"
     ]
   },
   {
-    "id": "CorruptionLocalAddedColdDamageTwoHand1",
+    "id": "CorruptionLocalIncreasedSpiritPercent1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Adds (11-17) to (18-26) Cold Damage",
+    "text": "(15-25)% increased Spirit",
     "lines": [
-      "Adds (11-17) to (18-26) Cold Damage"
+      "(15-25)% increased Spirit"
     ],
     "level": 1,
-    "mod_group": "LocalColdDamage",
-    "mod_tags": [
-      "elemental_damage",
-      "damage",
-      "elemental",
-      "cold",
-      "attack"
-    ],
+    "mod_group": "LocalIncreasedSpiritPercent",
+    "mod_tags": [],
     "weights": [
       {
-        "tag": "bow",
-        "weight": 0
-      },
-      {
-        "tag": "two_hand_weapon",
+        "tag": "sceptre",
         "weight": 1
       },
       {
@@ -4915,15 +5029,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "ColdDamage"
+      "LocalIncreasedSpiritPercent"
     ],
     "repoe_weights": [
       {
-        "tag": "bow",
-        "weight": 0
-      },
-      {
-        "tag": "two_hand_weapon",
+        "tag": "sceptre",
         "weight": 1
       },
       {
@@ -4932,30 +5042,23 @@
       }
     ],
     "adds_tags": [],
-    "implicit_tags": [
-      "elemental_damage",
-      "damage",
-      "elemental",
-      "cold",
-      "attack"
-    ]
+    "implicit_tags": []
   },
   {
-    "id": "CorruptionGlobalColdSpellGemsLevel1",
+    "id": "CorruptionFreezeDamageIncrease1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+1 to Level of all Cold Spell Skills",
+    "text": "(20-30)% increased Freeze Buildup",
     "lines": [
-      "+1 to Level of all Cold Spell Skills"
+      "(20-30)% increased Freeze Buildup"
     ],
     "level": 1,
-    "mod_group": "GlobalIncreaseColdSpellSkillGemLevel",
+    "mod_group": "FreezeDamageIncrease",
     "mod_tags": [
       "elemental",
       "cold",
-      "caster",
-      "gem"
+      "ailment"
     ],
     "weights": [
       {
@@ -4974,7 +5077,7 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreaseSocketedGemLevel"
+      "FreezeDamageIncrease"
     ],
     "repoe_weights": [
       {
@@ -4993,14 +5096,12 @@
     "adds_tags": [
       "no_fire_spell_mods",
       "no_lightning_spell_mods",
-      "no_chaos_spell_mods",
-      "no_physical_spell_mods"
+      "no_chaos_spell_mods"
     ],
     "implicit_tags": [
       "elemental",
       "cold",
-      "caster",
-      "gem"
+      "ailment"
     ]
   },
   {
@@ -5064,69 +5165,6 @@
     ]
   },
   {
-    "id": "CorruptionGlobalLightningSpellGemsLevel1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+1 to Level of all Lightning Spell Skills",
-    "lines": [
-      "+1 to Level of all Lightning Spell Skills"
-    ],
-    "level": 1,
-    "mod_group": "GlobalIncreaseLightningSpellSkillGemLevel",
-    "mod_tags": [
-      "elemental",
-      "lightning",
-      "caster",
-      "gem"
-    ],
-    "weights": [
-      {
-        "tag": "wand",
-        "weight": 1
-      },
-      {
-        "tag": "staff",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "IncreaseSocketedGemLevel"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "wand",
-        "weight": 1
-      },
-      {
-        "tag": "staff",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [
-      "no_fire_spell_mods",
-      "no_cold_spell_mods",
-      "no_chaos_spell_mods",
-      "no_physical_spell_mods"
-    ],
-    "implicit_tags": [
-      "elemental",
-      "lightning",
-      "caster",
-      "gem"
-    ]
-  },
-  {
     "id": "CorruptionSpellCriticalStrikeChance1",
     "pool": "corrupted",
     "generation_type": "corrupted",
@@ -5183,28 +5221,30 @@
     ]
   },
   {
-    "id": "CorruptionGlobalChaosSpellGemsLevel1",
+    "id": "CorruptionLocalAddedFireDamageTwoHand1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+1 to Level of all Chaos Spell Skills",
+    "text": "Adds (13-20) to (21-31) Fire Damage",
     "lines": [
-      "+1 to Level of all Chaos Spell Skills"
+      "Adds (13-20) to (21-31) Fire Damage"
     ],
     "level": 1,
-    "mod_group": "GlobalIncreaseChaosSpellSkillGemLevel",
+    "mod_group": "LocalFireDamage",
     "mod_tags": [
-      "chaos",
-      "caster",
-      "gem"
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
     ],
     "weights": [
       {
-        "tag": "wand",
-        "weight": 1
+        "tag": "bow",
+        "weight": 0
       },
       {
-        "tag": "staff",
+        "tag": "two_hand_weapon",
         "weight": 1
       },
       {
@@ -5215,15 +5255,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreaseSocketedGemLevel"
+      "FireDamage"
     ],
     "repoe_weights": [
       {
-        "tag": "wand",
-        "weight": 1
+        "tag": "bow",
+        "weight": 0
       },
       {
-        "tag": "staff",
+        "tag": "two_hand_weapon",
         "weight": 1
       },
       {
@@ -5231,16 +5271,13 @@
         "weight": 0
       }
     ],
-    "adds_tags": [
-      "no_fire_spell_mods",
-      "no_cold_spell_mods",
-      "no_lightning_spell_mods",
-      "no_physical_spell_mods"
-    ],
+    "adds_tags": [],
     "implicit_tags": [
-      "chaos",
-      "caster",
-      "gem"
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
     ]
   },
   {
@@ -5306,28 +5343,30 @@
     ]
   },
   {
-    "id": "CorruptionGlobalPhysicalSpellGemsLevel1",
+    "id": "CorruptionLocalAddedFireDamage1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+1 to Level of all Physical Spell Skills",
+    "text": "Adds (9-14) to (15-22) Fire Damage",
     "lines": [
-      "+1 to Level of all Physical Spell Skills"
+      "Adds (9-14) to (15-22) Fire Damage"
     ],
     "level": 1,
-    "mod_group": "GlobalIncreasePhysicalSpellSkillGemLevel",
+    "mod_group": "LocalFireDamage",
     "mod_tags": [
-      "physical",
-      "caster",
-      "gem"
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
     ],
     "weights": [
       {
-        "tag": "wand",
+        "tag": "bow",
         "weight": 1
       },
       {
-        "tag": "staff",
+        "tag": "one_hand_weapon",
         "weight": 1
       },
       {
@@ -5338,15 +5377,15 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreaseSocketedGemLevel"
+      "FireDamage"
     ],
     "repoe_weights": [
       {
-        "tag": "wand",
+        "tag": "bow",
         "weight": 1
       },
       {
-        "tag": "staff",
+        "tag": "one_hand_weapon",
         "weight": 1
       },
       {
@@ -5354,16 +5393,13 @@
         "weight": 0
       }
     ],
-    "adds_tags": [
-      "no_fire_spell_mods",
-      "no_cold_spell_mods",
-      "no_lightning_spell_mods",
-      "no_chaos_spell_mods"
-    ],
+    "adds_tags": [],
     "implicit_tags": [
-      "physical",
-      "caster",
-      "gem"
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "fire",
+      "attack"
     ]
   },
   {
@@ -5429,110 +5465,20 @@
     ]
   },
   {
-    "id": "CorruptionGlobalMinionSkillGemsLevel1",
+    "id": "CorruptionIncreasedCastSpeed1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+1 to Level of all Minion Skills",
+    "text": "(10-15)% increased Cast Speed",
     "lines": [
-      "+1 to Level of all Minion Skills"
+      "(10-15)% increased Cast Speed"
     ],
     "level": 1,
-    "mod_group": "GlobalIncreaseMinionSpellSkillGemLevel",
+    "mod_group": "IncreasedCastSpeed",
     "mod_tags": [
-      "minion",
-      "gem"
-    ],
-    "weights": [
-      {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "IncreaseSocketedGemLevel"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "helmet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "minion",
-      "gem"
-    ]
-  },
-  {
-    "id": "CorruptionGlobalMeleeSkillGemsLevel1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+1 to Level of all Melee Skills",
-    "lines": [
-      "+1 to Level of all Melee Skills"
-    ],
-    "level": 1,
-    "mod_group": "GlobalIncreaseMeleeSkillGemLevel",
-    "mod_tags": [
-      "attack"
-    ],
-    "weights": [
-      {
-        "tag": "gloves",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "IncreaseSocketedGemLevel"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "gloves",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "attack"
-    ]
-  },
-  {
-    "id": "CorruptionSpellDamageOnWeapon1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(20-30)% increased Spell Damage",
-    "lines": [
-      "(20-30)% increased Spell Damage"
-    ],
-    "level": 1,
-    "mod_group": "WeaponSpellDamage",
-    "mod_tags": [
-      "caster_damage",
-      "damage",
-      "caster"
+      "caster_speed",
+      "caster",
+      "speed"
     ],
     "weights": [
       {
@@ -5540,7 +5486,7 @@
         "weight": 1
       },
       {
-        "tag": "focus",
+        "tag": "staff",
         "weight": 1
       },
       {
@@ -5551,7 +5497,7 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "WeaponCasterDamagePrefix"
+      "IncreasedCastSpeed"
     ],
     "repoe_weights": [
       {
@@ -5559,7 +5505,7 @@
         "weight": 1
       },
       {
-        "tag": "focus",
+        "tag": "staff",
         "weight": 1
       },
       {
@@ -5569,26 +5515,29 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "caster_damage",
-      "damage",
-      "caster"
+      "caster_speed",
+      "caster",
+      "speed"
     ]
   },
   {
-    "id": "CorruptionGlobalTrapSkillGemsLevel1",
+    "id": "CorruptionEnergyShieldDelay1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+1 to Level of all Trap Skill Gems",
+    "text": "(20-30)% faster start of Energy Shield Recharge",
     "lines": [
-      "+1 to Level of all Trap Skill Gems"
+      "(20-30)% faster start of Energy Shield Recharge"
     ],
     "level": 1,
-    "mod_group": "GlobalIncreaseTrapSkillGemLevel",
-    "mod_tags": [],
+    "mod_group": "EnergyShieldDelay",
+    "mod_tags": [
+      "defences",
+      "energy_shield"
+    ],
     "weights": [
       {
-        "tag": "belt",
+        "tag": "focus",
         "weight": 0
       },
       {
@@ -5599,11 +5548,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreaseSocketedGemLevel"
+      "EnergyShieldDelay"
     ],
     "repoe_weights": [
       {
-        "tag": "belt",
+        "tag": "focus",
         "weight": 0
       },
       {
@@ -5612,7 +5561,10 @@
       }
     ],
     "adds_tags": [],
-    "implicit_tags": []
+    "implicit_tags": [
+      "defences",
+      "energy_shield"
+    ]
   },
   {
     "id": "CorruptionLocalIncreasedPhysicalDamagePercent1",
@@ -5665,6 +5617,88 @@
     ]
   },
   {
+    "id": "CorruptionAlliesInPresenceAllDamage1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Allies in your Presence deal (20-30)% increased Damage",
+    "lines": [
+      "Allies in your Presence deal (20-30)% increased Damage"
+    ],
+    "level": 1,
+    "mod_group": "AlliesInPresenceAllDamage",
+    "mod_tags": [
+      "damage"
+    ],
+    "weights": [
+      {
+        "tag": "sceptre",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "AllDamage"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "sceptre",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "damage"
+    ]
+  },
+  {
+    "id": "CorruptionWeaponSwapSpeed1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(20-30)% increased Weapon Swap Speed",
+    "lines": [
+      "(20-30)% increased Weapon Swap Speed"
+    ],
+    "level": 1,
+    "mod_group": "WeaponSwapSpeed",
+    "mod_tags": [
+      "attack",
+      "speed"
+    ],
+    "weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "WeaponSwapSpeed"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attack",
+      "speed"
+    ]
+  },
+  {
     "id": "CorruptionAlliesInPresenceIncreasedAttackSpeed1",
     "pool": "corrupted",
     "generation_type": "corrupted",
@@ -5711,26 +5745,23 @@
     ]
   },
   {
-    "id": "CorruptionItemFoundRarityIncrease1",
+    "id": "CorruptionLocalIncreasedPhysicalDamageReductionRatingPercent1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(10-15)% increased Rarity of Items found",
+    "text": "(15-25)% increased Armour",
     "lines": [
-      "(10-15)% increased Rarity of Items found"
+      "(15-25)% increased Armour"
     ],
     "level": 1,
-    "mod_group": "ItemFoundRarityIncrease",
+    "mod_group": "LocalPhysicalDamageReductionRatingPercent",
     "mod_tags": [
-      "drop"
+      "defences",
+      "armour"
     ],
     "weights": [
       {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "amulet",
+        "tag": "str_armour",
         "weight": 1
       },
       {
@@ -5741,15 +5772,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "ItemFoundRarityIncrease"
+      "DefencesPercent"
     ],
     "repoe_weights": [
       {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "amulet",
+        "tag": "str_armour",
         "weight": 1
       },
       {
@@ -5759,122 +5786,29 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "drop"
+      "defences",
+      "armour"
     ]
   },
   {
-    "id": "CorruptionAllDamage1",
+    "id": "CorruptionAlliesInPresenceIncreasedCastSpeed1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(20-30)% increased Damage",
+    "text": "Allies in your Presence have (5-10)% increased Cast Speed",
     "lines": [
-      "(20-30)% increased Damage"
+      "Allies in your Presence have (5-10)% increased Cast Speed"
     ],
     "level": 1,
-    "mod_group": "AllDamage",
+    "mod_group": "AlliesInPresenceIncreasedCastSpeed",
     "mod_tags": [
-      "damage"
-    ],
-    "weights": [
-      {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "quiver",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "AllDamage"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "quiver",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "damage"
-    ]
-  },
-  {
-    "id": "CorruptionManaFlaskChargeGeneration1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "Mana Flasks gain (0.08-0.17) charges per Second",
-    "lines": [
-      "Mana Flasks gain (0.08-0.17) charges per Second"
-    ],
-    "level": 1,
-    "mod_group": "ManaFlaskChargeGeneration",
-    "mod_tags": [],
-    "weights": [
-      {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "FlaskChargeGeneration"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": []
-  },
-  {
-    "id": "CorruptionIncreasedSkillSpeed1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "(4-6)% increased Skill Speed",
-    "lines": [
-      "(4-6)% increased Skill Speed"
-    ],
-    "level": 1,
-    "mod_group": "IncreasedSkillSpeed",
-    "mod_tags": [
+      "caster_speed",
+      "caster",
       "speed"
     ],
     "weights": [
       {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "quiver",
+        "tag": "sceptre",
         "weight": 1
       },
       {
@@ -5885,15 +5819,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "IncreasedSpeed"
+      "IncreasedCastSpeed"
     ],
     "repoe_weights": [
       {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "quiver",
+        "tag": "sceptre",
         "weight": 1
       },
       {
@@ -5903,24 +5833,29 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
+      "caster_speed",
+      "caster",
       "speed"
     ]
   },
   {
-    "id": "CorruptionLifeFlaskChargeGeneration1",
+    "id": "CorruptionDamageTakenGainedAsLife1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "Life Flasks gain (0.08-0.17) charges per Second",
+    "text": "(10-20)% of Damage taken Recouped as Life",
     "lines": [
-      "Life Flasks gain (0.08-0.17) charges per Second"
+      "(10-20)% of Damage taken Recouped as Life"
     ],
     "level": 1,
-    "mod_group": "LifeFlaskChargeGeneration",
-    "mod_tags": [],
+    "mod_group": "DamageTakenGainedAsLife",
+    "mod_tags": [
+      "resource",
+      "life"
+    ],
     "weights": [
       {
-        "tag": "amulet",
+        "tag": "body_armour",
         "weight": 1
       },
       {
@@ -5931,11 +5866,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "FlaskChargeGeneration"
+      "DamageTakenGainedAsLife"
     ],
     "repoe_weights": [
       {
-        "tag": "amulet",
+        "tag": "body_armour",
         "weight": 1
       },
       {
@@ -5944,30 +5879,29 @@
       }
     ],
     "adds_tags": [],
-    "implicit_tags": []
+    "implicit_tags": [
+      "resource",
+      "life"
+    ]
   },
   {
-    "id": "CorruptionCriticalStrikeMultiplier1",
+    "id": "CorruptionAlliesInPresenceCriticalStrikeMultiplier1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(15-20)% increased Critical Damage Bonus",
+    "text": "Allies in your Presence have (10-15)% increased Critical Damage Bonus",
     "lines": [
-      "(15-20)% increased Critical Damage Bonus"
+      "Allies in your Presence have (10-15)% increased Critical Damage Bonus"
     ],
     "level": 1,
-    "mod_group": "CriticalStrikeMultiplier",
+    "mod_group": "AlliesInPresenceCriticalStrikeMultiplier",
     "mod_tags": [
       "damage",
       "critical"
     ],
     "weights": [
       {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "quiver",
+        "tag": "sceptre",
         "weight": 1
       },
       {
@@ -5982,11 +5916,7 @@
     ],
     "repoe_weights": [
       {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "quiver",
+        "tag": "sceptre",
         "weight": 1
       },
       {
@@ -6001,70 +5931,30 @@
     ]
   },
   {
-    "id": "CorruptionGlobalSkillGemLevel1",
+    "id": "CorruptionMaximumElementalResistance1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+1 to Level of all Skills",
+    "text": "+1% to all Maximum Elemental Resistances",
     "lines": [
-      "+1 to Level of all Skills"
+      "+1% to all Maximum Elemental Resistances"
     ],
     "level": 1,
-    "mod_group": "GlobalSkillGemLevel",
+    "mod_group": "MaximumElementalResistance",
     "mod_tags": [
-      "gem"
+      "cold_resistance",
+      "elemental_resistance",
+      "fire_resistance",
+      "lightning_resistance",
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "resistance"
     ],
     "weights": [
       {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "IncreaseSocketedGemLevel"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "gem"
-    ]
-  },
-  {
-    "id": "CorruptionStrength1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "+(10-15) to Strength",
-    "lines": [
-      "+(10-15) to Strength"
-    ],
-    "level": 1,
-    "mod_group": "Strength",
-    "mod_tags": [
-      "attribute"
-    ],
-    "weights": [
-      {
-        "tag": "belt",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
+        "tag": "body_armour",
         "weight": 1
       },
       {
@@ -6079,15 +5969,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "Strength"
+      "MaximumResistances"
     ],
     "repoe_weights": [
       {
-        "tag": "belt",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
+        "tag": "body_armour",
         "weight": 1
       },
       {
@@ -6101,34 +5987,37 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "attribute"
+      "cold_resistance",
+      "elemental_resistance",
+      "fire_resistance",
+      "lightning_resistance",
+      "elemental",
+      "fire",
+      "cold",
+      "lightning",
+      "resistance"
     ]
   },
   {
-    "id": "CorruptionDexterity1",
+    "id": "CorruptionColdPenetration1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+(10-15) to Dexterity",
+    "text": "Damage Penetrates (10-15)% Cold Resistance",
     "lines": [
-      "+(10-15) to Dexterity"
+      "Damage Penetrates (10-15)% Cold Resistance"
     ],
     "level": 1,
-    "mod_group": "Dexterity",
+    "mod_group": "ColdResistancePenetration",
     "mod_tags": [
-      "attribute"
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold"
     ],
     "weights": [
       {
-        "tag": "belt",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "amulet",
+        "tag": "gloves",
         "weight": 1
       },
       {
@@ -6139,19 +6028,11 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "Dexterity"
+      "ColdResistancePenetration"
     ],
     "repoe_weights": [
       {
-        "tag": "belt",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "amulet",
+        "tag": "gloves",
         "weight": 1
       },
       {
@@ -6161,83 +6042,30 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "attribute"
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "cold"
     ]
   },
   {
-    "id": "CorruptionIntelligence1",
+    "id": "CorruptionChainFromTerrain1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "+(10-15) to Intelligence",
+    "text": "Projectiles have (10-20)% chance to Chain an additional time from terrain",
     "lines": [
-      "+(10-15) to Intelligence"
+      "Projectiles have (10-20)% chance to Chain an additional time from terrain"
     ],
     "level": 1,
-    "mod_group": "Intelligence",
-    "mod_tags": [
-      "attribute"
-    ],
-    "weights": [
-      {
-        "tag": "belt",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "allowed_types": [],
-    "domain": "item",
-    "groups": [
-      "Intelligence"
-    ],
-    "repoe_weights": [
-      {
-        "tag": "belt",
-        "weight": 1
-      },
-      {
-        "tag": "ring",
-        "weight": 1
-      },
-      {
-        "tag": "amulet",
-        "weight": 1
-      },
-      {
-        "tag": "default",
-        "weight": 0
-      }
-    ],
-    "adds_tags": [],
-    "implicit_tags": [
-      "attribute"
-    ]
-  },
-  {
-    "id": "CorruptionIncreasedSlowEffect1",
-    "pool": "corrupted",
-    "generation_type": "corrupted",
-    "affix": "",
-    "text": "Debuffs you inflict have (20-30)% increased Slow Magnitude",
-    "lines": [
-      "Debuffs you inflict have (20-30)% increased Slow Magnitude"
-    ],
-    "level": 1,
-    "mod_group": "SlowEffect",
+    "mod_group": "ChainFromTerrain",
     "mod_tags": [],
     "weights": [
       {
+        "tag": "quiver",
+        "weight": 1
+      },
+      {
         "tag": "default",
         "weight": 0
       }
@@ -6245,9 +6073,13 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "SlowEffect"
+      "ChainFromTerrain"
     ],
     "repoe_weights": [
+      {
+        "tag": "quiver",
+        "weight": 1
+      },
       {
         "tag": "default",
         "weight": 0
@@ -6257,21 +6089,27 @@
     "implicit_tags": []
   },
   {
-    "id": "CorruptionWeaponSwapSpeed1",
+    "id": "CorruptionLightningPenetration1",
     "pool": "corrupted",
     "generation_type": "corrupted",
     "affix": "",
-    "text": "(20-30)% increased Weapon Swap Speed",
+    "text": "Damage Penetrates (10-15)% Lightning Resistance",
     "lines": [
-      "(20-30)% increased Weapon Swap Speed"
+      "Damage Penetrates (10-15)% Lightning Resistance"
     ],
     "level": 1,
-    "mod_group": "WeaponSwapSpeed",
+    "mod_group": "LightningResistancePenetration",
     "mod_tags": [
-      "attack",
-      "speed"
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning"
     ],
     "weights": [
+      {
+        "tag": "gloves",
+        "weight": 1
+      },
       {
         "tag": "default",
         "weight": 0
@@ -6280,9 +6118,13 @@
     "allowed_types": [],
     "domain": "item",
     "groups": [
-      "WeaponSwapSpeed"
+      "LightningResistancePenetration"
     ],
     "repoe_weights": [
+      {
+        "tag": "gloves",
+        "weight": 1
+      },
       {
         "tag": "default",
         "weight": 0
@@ -6290,8 +6132,166 @@
     ],
     "adds_tags": [],
     "implicit_tags": [
-      "attack",
-      "speed"
+      "elemental_damage",
+      "damage",
+      "elemental",
+      "lightning"
+    ]
+  },
+  {
+    "id": "CorruptionJewelStrength1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+(4-6) to Strength",
+    "lines": [
+      "+(4-6) to Strength"
+    ],
+    "level": 1,
+    "mod_group": "Strength",
+    "mod_tags": [
+      "attribute"
+    ],
+    "weights": [
+      {
+        "tag": "jewel",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "misc",
+    "groups": [
+      "Strength"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attribute"
+    ]
+  },
+  {
+    "id": "CorruptionArmourBreak1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "Break (10-15)% increased Armour",
+    "lines": [
+      "Break (10-15)% increased Armour"
+    ],
+    "level": 1,
+    "mod_group": "ArmourBreak",
+    "mod_tags": [],
+    "weights": [
+      {
+        "tag": "gloves",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ArmourBreak"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "gloves",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": []
+  },
+  {
+    "id": "CorruptionJewelDexterity1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "+(4-6) to Dexterity",
+    "lines": [
+      "+(4-6) to Dexterity"
+    ],
+    "level": 1,
+    "mod_group": "Dexterity",
+    "mod_tags": [
+      "attribute"
+    ],
+    "weights": [
+      {
+        "tag": "jewel",
+        "weight": 1
+      }
+    ],
+    "allowed_types": [],
+    "domain": "misc",
+    "groups": [
+      "Dexterity"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "default",
+        "weight": 1
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "attribute"
+    ]
+  },
+  {
+    "id": "CorruptionGoldFoundIncrease1",
+    "pool": "corrupted",
+    "generation_type": "corrupted",
+    "affix": "",
+    "text": "(5-10)% increased Quantity of Gold Dropped by Slain Enemies",
+    "lines": [
+      "(5-10)% increased Quantity of Gold Dropped by Slain Enemies"
+    ],
+    "level": 1,
+    "mod_group": "GoldFoundIncrease",
+    "mod_tags": [
+      "drop"
+    ],
+    "weights": [
+      {
+        "tag": "gloves",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "allowed_types": [],
+    "domain": "item",
+    "groups": [
+      "ItemFoundRarityIncrease"
+    ],
+    "repoe_weights": [
+      {
+        "tag": "gloves",
+        "weight": 1
+      },
+      {
+        "tag": "default",
+        "weight": 0
+      }
+    ],
+    "adds_tags": [],
+    "implicit_tags": [
+      "drop"
     ]
   }
 ]

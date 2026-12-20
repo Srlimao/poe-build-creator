@@ -26,12 +26,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "Immune to Freeze"
-      ],
       "duration": 3,
       "chargesUsed": 40,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "Immune to Freeze"
+      ]
     },
     "shield": null
   },
@@ -62,12 +62,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "+25% to Lightning Resistance"
-      ],
       "duration": 4,
       "chargesUsed": 20,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "+25% to Lightning Resistance"
+      ]
     },
     "shield": null
   },
@@ -98,12 +98,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "+18% to Chaos Resistance"
-      ],
       "duration": 4,
       "chargesUsed": 30,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "+18% to Chaos Resistance"
+      ]
     },
     "shield": null
   },
@@ -134,12 +134,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "15% increased Rarity of Items found"
-      ],
       "duration": 1,
       "chargesUsed": 80,
-      "chargesMax": 80
+      "chargesMax": 80,
+      "buff": [
+        "15% increased Rarity of Items found"
+      ]
     },
     "shield": null
   },
@@ -170,12 +170,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        ""
-      ],
       "duration": 3,
       "chargesUsed": 20,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "Immune to Curses"
+      ]
     },
     "shield": null
   },
@@ -206,12 +206,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "You are Immune to Bleeding"
-      ],
       "duration": 3,
       "chargesUsed": 30,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "You are Immune to Bleeding"
+      ]
     },
     "shield": null
   },
@@ -242,12 +242,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "Immune to Poison"
-      ],
       "duration": 3,
       "chargesUsed": 20,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "Immune to Poison"
+      ]
     },
     "shield": null
   },
@@ -278,12 +278,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "Immune to Ignite"
-      ],
       "duration": 3,
       "chargesUsed": 30,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "Immune to Ignite"
+      ]
     },
     "shield": null
   },
@@ -314,12 +314,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "Immune to Shock"
-      ],
       "duration": 3,
       "chargesUsed": 30,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "Immune to Shock"
+      ]
     },
     "shield": null
   },
@@ -350,12 +350,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "Cannot be Stunned"
-      ],
       "duration": 3,
       "chargesUsed": 20,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "Cannot be Stunned"
+      ]
     },
     "shield": null
   },
@@ -386,12 +386,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "Your speed is unaffected by Slows"
-      ],
       "duration": 3,
       "chargesUsed": 20,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "Your speed is unaffected by Slows"
+      ]
     },
     "shield": null
   },
@@ -422,12 +422,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "+25% to Fire Resistance"
-      ],
       "duration": 4,
       "chargesUsed": 20,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "+25% to Fire Resistance"
+      ]
     },
     "shield": null
   },
@@ -458,12 +458,12 @@
     "armour": null,
     "flask": null,
     "charm": {
-      "buff": [
-        "+25% to Cold Resistance"
-      ],
       "duration": 4,
       "chargesUsed": 20,
-      "chargesMax": 40
+      "chargesMax": 40,
+      "buff": [
+        "+25% to Cold Resistance"
+      ]
     },
     "shield": null
   },
@@ -489,8 +489,8 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesUsed": 10,
       "duration": 3,
+      "chargesUsed": 10,
       "life": 50,
       "chargesMax": 60
     },
@@ -521,8 +521,8 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesUsed": 10,
       "duration": 5,
+      "chargesUsed": 10,
       "life": 90,
       "chargesMax": 65
     },
@@ -553,8 +553,8 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesUsed": 10,
       "duration": 4,
+      "chargesUsed": 10,
       "life": 150,
       "chargesMax": 70
     },
@@ -585,8 +585,8 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesUsed": 10,
       "duration": 5,
+      "chargesUsed": 10,
       "life": 260,
       "chargesMax": 75
     },
@@ -617,8 +617,8 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesUsed": 10,
       "duration": 4,
+      "chargesUsed": 10,
       "life": 340,
       "chargesMax": 75
     },
@@ -649,8 +649,8 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesUsed": 10,
       "duration": 4,
+      "chargesUsed": 10,
       "life": 450,
       "chargesMax": 75
     },
@@ -681,8 +681,8 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesUsed": 10,
       "duration": 5,
+      "chargesUsed": 10,
       "life": 710,
       "chargesMax": 75
     },
@@ -713,8 +713,8 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesUsed": 10,
       "duration": 4,
+      "chargesUsed": 10,
       "life": 840,
       "chargesMax": 75
     },
@@ -745,8 +745,8 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesUsed": 10,
       "duration": 3,
+      "chargesUsed": 10,
       "life": 920,
       "chargesMax": 75
     },
@@ -775,10 +775,10 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesMax": 60,
       "duration": 2,
-      "chargesUsed": 10,
-      "mana": 50
+      "mana": 50,
+      "chargesMax": 60,
+      "chargesUsed": 10
     },
     "charm": null,
     "shield": null
@@ -807,10 +807,10 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesMax": 65,
       "duration": 3,
-      "chargesUsed": 10,
-      "mana": 70
+      "mana": 70,
+      "chargesMax": 65,
+      "chargesUsed": 10
     },
     "charm": null,
     "shield": null
@@ -839,10 +839,10 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesMax": 70,
       "duration": 2.5,
-      "chargesUsed": 10,
-      "mana": 90
+      "mana": 90,
+      "chargesMax": 70,
+      "chargesUsed": 10
     },
     "charm": null,
     "shield": null
@@ -871,10 +871,10 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesMax": 75,
       "duration": 2.5,
-      "chargesUsed": 10,
-      "mana": 110
+      "mana": 110,
+      "chargesMax": 75,
+      "chargesUsed": 10
     },
     "charm": null,
     "shield": null
@@ -903,10 +903,10 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesMax": 75,
       "duration": 3.5,
-      "chargesUsed": 10,
-      "mana": 165
+      "mana": 165,
+      "chargesMax": 75,
+      "chargesUsed": 10
     },
     "charm": null,
     "shield": null
@@ -935,10 +935,10 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesMax": 75,
       "duration": 2.5,
-      "chargesUsed": 10,
-      "mana": 165
+      "mana": 165,
+      "chargesMax": 75,
+      "chargesUsed": 10
     },
     "charm": null,
     "shield": null
@@ -967,10 +967,10 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesMax": 75,
       "duration": 2,
-      "chargesUsed": 10,
-      "mana": 185
+      "mana": 185,
+      "chargesMax": 75,
+      "chargesUsed": 10
     },
     "charm": null,
     "shield": null
@@ -999,10 +999,10 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesMax": 75,
       "duration": 3.5,
-      "chargesUsed": 10,
-      "mana": 285
+      "mana": 285,
+      "chargesMax": 75,
+      "chargesUsed": 10
     },
     "charm": null,
     "shield": null
@@ -1031,10 +1031,42 @@
     "weapon": null,
     "armour": null,
     "flask": {
-      "chargesMax": 75,
       "duration": 3,
-      "chargesUsed": 10,
-      "mana": 310
+      "mana": 310,
+      "chargesMax": 75,
+      "chargesUsed": 10
+    },
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Anemic Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskManaUnique1",
+    "slot": "flask",
+    "type": "Flask",
+    "sub_type": "Mana",
+    "item_class": "ManaFlask",
+    "drop_level": 60,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ],
+    "requirements": {
+      "level": 60
+    },
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": {
+      "duration": 3,
+      "mana": 333,
+      "chargesMax": 50,
+      "chargesUsed": 10
     },
     "charm": null,
     "shield": null

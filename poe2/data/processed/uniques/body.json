@@ -116,19 +116,21 @@
       "Pre 0.5.0",
       "Current"
     ],
-    "implicits": [],
+    "implicits": [
+      "Grants (10-15)% of this item's Armour to Allies in your Presence"
+    ],
     "explicits": [
       "{variant:1}(300-400)% increased Armour",
       "{variant:2}(400-500)% increased Armour",
       "{variant:3}(700-800)% increased Armour",
       "{variant:4}(500-600)% increased Armour",
       "{variant:1}+5% to all Maximum Elemental Resistances",
-      "{variant:2,3,4}-(5-1)% to all Maximum Elemental Resistances",
+      "{variant:2,3,4}-(10-5)% to all Maximum Elemental Resistances",
       "+(200-300) to Stun Threshold",
       "Take no Extra Damage from Critical Hits"
     ],
     "tags": [],
-    "raw_text": "The Brass Dome\nChampion Cuirass\nVariant: Pre 0.1.1\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\n{variant:1}(300-400)% increased Armour\n{variant:2}(400-500)% increased Armour\n{variant:3}(700-800)% increased Armour\n{variant:4}(500-600)% increased Armour\n{variant:1}+5% to all Maximum Elemental Resistances\n{variant:2,3,4}-(5-1)% to all Maximum Elemental Resistances\n+(200-300) to Stun Threshold\nTake no Extra Damage from Critical Hits",
+    "raw_text": "The Brass Dome\nChampion Cuirass\nVariant: Pre 0.1.1\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\nImplicits: 1\nGrants (10-15)% of this item's Armour to Allies in your Presence\n{variant:1}(300-400)% increased Armour\n{variant:2}(400-500)% increased Armour\n{variant:3}(700-800)% increased Armour\n{variant:4}(500-600)% increased Armour\n{variant:1}+5% to all Maximum Elemental Resistances\n{variant:2,3,4}-(10-5)% to all Maximum Elemental Resistances\n+(200-300) to Stun Threshold\nTake no Extra Damage from Critical Hits",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -147,13 +149,13 @@
     "implicits": [],
     "explicits": [
       "(120-160)% increased Armour",
-      "{variant:1}10% chance to inflict Bleeding on Hit",
-      "{variant:2}50% chance to inflict Bleeding on Hit",
+      "{variant:1}10% chance to inflict Bleeding",
+      "{variant:2}50% chance to inflict Bleeding",
       "50% reduced Slowing Potency of Debuffs on You",
       "(15-20) to (25-30) Physical Thorns damage"
     ],
     "tags": [],
-    "raw_text": "Edyrn's Tusks\nIron Cuirass\nVariant: Pre 0.1.1\nVariant: Current\n(120-160)% increased Armour\n{variant:1}10% chance to inflict Bleeding on Hit\n{variant:2}50% chance to inflict Bleeding on Hit\n50% reduced Slowing Potency of Debuffs on You\n(15-20) to (25-30) Physical Thorns damage",
+    "raw_text": "Edyrn's Tusks\nIron Cuirass\nVariant: Pre 0.1.1\nVariant: Current\n(120-160)% increased Armour\n{variant:1}10% chance to inflict Bleeding\n{variant:2}50% chance to inflict Bleeding\n50% reduced Slowing Potency of Debuffs on You\n(15-20) to (25-30) Physical Thorns damage",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -167,7 +169,7 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "+1% to all Maximum Elemental Resistances"
+      "Immune to Curses"
     ],
     "explicits": [
       "(150-200)% increased Armour",
@@ -178,7 +180,7 @@
       "Zealot's Oath"
     ],
     "tags": [],
-    "raw_text": "Geofri's Sanctuary\nRevered Vestments\nLeague: Runes of Aldur\nImplicits: 1\n+1% to all Maximum Elemental Resistances\n(150-200)% increased Armour\n+(10-20)% to all Elemental Resistances\nYour maximum Energy Shield is equal to (200-300)% of your Strength\nMaximum Energy Shield cannot be Converted\nRegenerate 2 Life per second for every 10 Intelligence\nZealot's Oath",
+    "raw_text": "Geofri's Sanctuary\nRevered Vestments\nLeague: Runes of Aldur\nImplicits: 1\nImmune to Curses\n(150-200)% increased Armour\n+(10-20)% to all Elemental Resistances\nYour maximum Energy Shield is equal to (200-300)% of your Strength\nMaximum Energy Shield cannot be Converted\nRegenerate 2 Life per second for every 10 Intelligence\nZealot's Oath",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -245,7 +247,7 @@
       "Current"
     ],
     "implicits": [
-      "(30-40)% increased Stun Threshold"
+      "Intimidate enemies when they Hit you"
     ],
     "explicits": [
       "{variant:1}+1000 to maximum Life",
@@ -253,7 +255,7 @@
       "You have no Spirit"
     ],
     "tags": [],
-    "raw_text": "Kaom's Heart\nConqueror Plate\nVariant: Pre 0.2.1\nVariant: Current\nImplicits: 1\n(30-40)% increased Stun Threshold\n{variant:1}+1000 to maximum Life\n{variant:2}+1500 to maximum Life\nYou have no Spirit",
+    "raw_text": "Kaom's Heart\nConqueror Plate\nVariant: Pre 0.2.1\nVariant: Current\nImplicits: 1\nIntimidate enemies when they Hit you\n{variant:1}+1000 to maximum Life\n{variant:2}+1500 to maximum Life\nYou have no Spirit",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -270,12 +272,12 @@
     "explicits": [
       "+(60-80) to maximum Life",
       "+(40-60) to maximum Mana",
-      "+(5-10)% to all Elemental Resistances",
+      "+(10-15)% to all Elemental Resistances",
       "25% reduced Endurance Charge Duration",
       "Recover 5% of maximum Life for each Endurance Charge consumed"
     ],
     "tags": [],
-    "raw_text": "Kingsguard\nFull Plate\n+(60-80) to maximum Life\n+(40-60) to maximum Mana\n+(5-10)% to all Elemental Resistances\n25% reduced Endurance Charge Duration\nRecover 5% of maximum Life for each Endurance Charge consumed"
+    "raw_text": "Kingsguard\nFull Plate\n+(60-80) to maximum Life\n+(40-60) to maximum Mana\n+(10-15)% to all Elemental Resistances\n25% reduced Endurance Charge Duration\nRecover 5% of maximum Life for each Endurance Charge consumed"
   },
   {
     "name": "Titanrot Cataphract",
@@ -364,7 +366,8 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "Grants Skill: Level (1-20) Mist Raven"
+      "Grants Skill: Level (1-20) Mist Raven",
+      "Ignore all Movement Penalties from Armour"
     ],
     "explicits": [
       "(210-240)% increased Evasion Rating",
@@ -375,7 +378,7 @@
       "Raven-Touched"
     ],
     "tags": [],
-    "raw_text": "The Auspex\nExquisite Vest\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Mist Raven\n(210-240)% increased Evasion Rating\n+(70-120) to maximum Life\n100% increased Attribute Requirements\nChance to Deflect is Lucky while on Low Life\nEnemies in your Presence gain 1 Gruelling Madness each second\nRaven-Touched",
+    "raw_text": "The Auspex\nExquisite Vest\nLeague: Runes of Aldur\nImplicits: 2\nGrants Skill: Level (1-20) Mist Raven\nIgnore all Movement Penalties from Armour\n(210-240)% increased Evasion Rating\n+(70-120) to maximum Life\n100% increased Attribute Requirements\nChance to Deflect is Lucky while on Low Life\nEnemies in your Presence gain 1 Gruelling Madness each second\nRaven-Touched",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -426,10 +429,10 @@
       "{variant:2}(3-5) Life Regeneration per second",
       "{variant:1}Gain 3 Rage when Hit by an Enemy",
       "{variant:2}Gain 5 Rage when Hit by an Enemy",
-      "Gain 10 Rage when Critically Hit by an Enemy"
+      "Gain 30 Rage when Critically Hit by an Enemy"
     ],
     "tags": [],
-    "raw_text": "Bristleboar\nLeather Vest\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(40-80)% increased Evasion Rating\n{variant:2}50% reduced Evasion Rating\n+(40-60) to maximum Life\n{variant:2}(3-5) Life Regeneration per second\n{variant:1}Gain 3 Rage when Hit by an Enemy\n{variant:2}Gain 5 Rage when Hit by an Enemy\nGain 10 Rage when Critically Hit by an Enemy",
+    "raw_text": "Bristleboar\nLeather Vest\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(40-80)% increased Evasion Rating\n{variant:2}50% reduced Evasion Rating\n+(40-60) to maximum Life\n{variant:2}(3-5) Life Regeneration per second\n{variant:1}Gain 3 Rage when Hit by an Enemy\n{variant:2}Gain 5 Rage when Hit by an Enemy\nGain 30 Rage when Critically Hit by an Enemy",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -447,13 +450,10 @@
       "(100-150)% increased Evasion Rating",
       "+(20-30)% to Cold Resistance",
       "Maximum 10 Fragile Regrowth",
-      "0.5% of maximum Life Regenerated per second per Fragile Regrowth",
-      "10% increased Mana Regeneration Rate per Fragile Regrowth",
-      "Lose all Fragile Regrowth when Hit",
       "Gain 1 Fragile Regrowth each second"
     ],
     "tags": [],
-    "raw_text": "Dustbloom\nStudded Vest\n(100-150)% increased Evasion Rating\n+(20-30)% to Cold Resistance\nMaximum 10 Fragile Regrowth\n0.5% of maximum Life Regenerated per second per Fragile Regrowth\n10% increased Mana Regeneration Rate per Fragile Regrowth\nLose all Fragile Regrowth when Hit\nGain 1 Fragile Regrowth each second",
+    "raw_text": "Dustbloom\nStudded Vest\n(100-150)% increased Evasion Rating\n+(20-30)% to Cold Resistance\nMaximum 10 Fragile Regrowth\nGain 1 Fragile Regrowth each second",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -468,20 +468,20 @@
     "variants": [],
     "implicits": [],
     "explicits": [
-      "+(50-70) to Evasion Rating",
+      "+(80-120) to Evasion Rating",
       "+(20-30) to Dexterity",
-      "10% increased Movement Speed when on Full Life",
+      "20% increased Movement Speed when on Full Life",
       "100% increased Evasion Rating when on Full Life"
     ],
     "tags": [],
-    "raw_text": "Foxshade\nQuilted Vest\n+(50-70) to Evasion Rating\n+(20-30) to Dexterity\n10% increased Movement Speed when on Full Life\n100% increased Evasion Rating when on Full Life",
+    "raw_text": "Foxshade\nQuilted Vest\n+(80-120) to Evasion Rating\n+(20-30) to Dexterity\n20% increased Movement Speed when on Full Life\n100% increased Evasion Rating when on Full Life",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
   },
   {
     "name": "Hyrri's Ire",
-    "base_type": "Armoured Vest",
+    "base_type": "Adorned Coat",
     "slot": "body",
     "league": "Dawn of the Hunt",
     "source": "",
@@ -492,7 +492,7 @@
       "Current"
     ],
     "implicits": [
-      "(30-40)% increased Elemental Ailment Threshold"
+      "You are Immune to Bleeding"
     ],
     "explicits": [
       "{variant:1}(100-130)% increased Evasion Rating",
@@ -507,7 +507,7 @@
       "Evasion Rating is doubled if you have not been Hit Recently"
     ],
     "tags": [],
-    "raw_text": "Hyrri's Ire\nArmoured Vest\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\nLeague: Dawn of the Hunt\nImplicits: 1\n(30-40)% increased Elemental Ailment Threshold\n{variant:1}(100-130)% increased Evasion Rating\n{variant:2}(200-250)% increased Evasion Rating\n{variant:3}(100-150)% increased Evasion Rating\n{variant:1}Adds (13-20) to (21-31) Cold damage to Attacks\n{variant:2}Gain (15-25)% of Damage as Extra Cold Damage\n{variant:3}Gain (10-20)% of Damage as Extra Cold Damage\n+(30-40) to Dexterity\n{variant:1}25% increased Chill Duration on Enemies\n{variant:2,3}25% increased Freeze Duration on Enemies\nEvasion Rating is doubled if you have not been Hit Recently",
+    "raw_text": "Hyrri's Ire\nAdorned Coat\nVariant: Pre 0.4.0\nVariant: Pre 0.5.0\nVariant: Current\nLeague: Dawn of the Hunt\nImplicits: 1\nYou are Immune to Bleeding\n{variant:1}(100-130)% increased Evasion Rating\n{variant:2}(200-250)% increased Evasion Rating\n{variant:3}(100-150)% increased Evasion Rating\n{variant:1}Adds (13-20) to (21-31) Cold damage to Attacks\n{variant:2}Gain (15-25)% of Damage as Extra Cold Damage\n{variant:3}Gain (10-20)% of Damage as Extra Cold Damage\n+(30-40) to Dexterity\n{variant:1}25% increased Chill Duration on Enemies\n{variant:2,3}25% increased Freeze Duration on Enemies\nEvasion Rating is doubled if you have not been Hit Recently",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -529,13 +529,13 @@
       "{variant:2,3}(60-80)% increased Evasion Rating",
       "{variant:1}+(30-50) to maximum Life",
       "{variant:2,3}+(60-80) to maximum Life",
-      "+(17-23)% to Chaos Resistance",
+      "+(17-31)% to Chaos Resistance",
       "{variant:3}Gain Deflection Rating equal to (40-60)% of Evasion Rating",
       "(10-20) Life Regeneration per second",
       "Cannot be Poisoned"
     ],
     "tags": [],
-    "raw_text": "Quatl's Molt\nSerpentscale Coat\nVariant: Pre 0.1.1\nVariant: Pre 0.3.0\nVariant: Current\n{variant:2,3}(60-80)% increased Evasion Rating\n{variant:1}+(30-50) to maximum Life\n{variant:2,3}+(60-80) to maximum Life\n+(17-23)% to Chaos Resistance\n{variant:3}Gain Deflection Rating equal to (40-60)% of Evasion Rating\n(10-20) Life Regeneration per second\nCannot be Poisoned",
+    "raw_text": "Quatl's Molt\nSerpentscale Coat\nVariant: Pre 0.1.1\nVariant: Pre 0.3.0\nVariant: Current\n{variant:2,3}(60-80)% increased Evasion Rating\n{variant:1}+(30-50) to maximum Life\n{variant:2,3}+(60-80) to maximum Life\n+(17-31)% to Chaos Resistance\n{variant:3}Gain Deflection Rating equal to (40-60)% of Evasion Rating\n(10-20) Life Regeneration per second\nCannot be Poisoned",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -601,7 +601,7 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "Grants Skill: Level (1-20) Blink"
+      "Grants Skill: Level (1-20) Sand Blink"
     ],
     "explicits": [
       "(50-100)% increased Evasion Rating",
@@ -612,7 +612,7 @@
       "(15-30)% increased Cooldown Recovery Rate"
     ],
     "tags": [],
-    "raw_text": "Sands of Silk\nShrouded Vest\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Level (1-20) Blink\n(50-100)% increased Evasion Rating\n+(50-80) to maximum Mana\n+(10-20) to Dexterity\n+(10-20) to Intelligence\n+(10-15)% to Fire Resistance\n(15-30)% increased Cooldown Recovery Rate",
+    "raw_text": "Sands of Silk\nShrouded Vest\nLeague: Dawn of the Hunt\nImplicits: 1\nGrants Skill: Level (1-20) Sand Blink\n(50-100)% increased Evasion Rating\n+(50-80) to maximum Mana\n+(10-20) to Dexterity\n+(10-20) to Intelligence\n+(10-15)% to Fire Resistance\n(15-30)% increased Cooldown Recovery Rate",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -625,17 +625,19 @@
     "source": "",
     "requires_level": 0,
     "variants": [],
-    "implicits": [],
+    "implicits": [
+      "(15-20)% increased Effect of your Mark Skills"
+    ],
     "explicits": [
       "(100-150)% increased Evasion Rating",
       "+(80-120) to maximum Life",
       "+(10-30) to Spirit",
-      "(40-60)% reduced Poison Duration on you",
       "(40-60)% reduced Duration of Bleeding on You",
+      "(40-60)% reduced Poison Duration on you",
       "You can have two Companions of different types"
     ],
     "tags": [],
-    "raw_text": "Yriel's Fostering\nStrider Vest\nLeague: Dawn of the Hunt\n(100-150)% increased Evasion Rating\n+(80-120) to maximum Life\n+(10-30) to Spirit\n(40-60)% reduced Poison Duration on you\n(40-60)% reduced Duration of Bleeding on You\nYou can have two Companions of different types",
+    "raw_text": "Yriel's Fostering\nStrider Vest\nLeague: Dawn of the Hunt\nImplicits: 1\n(15-20)% increased Effect of your Mark Skills\n(100-150)% increased Evasion Rating\n+(80-120) to maximum Life\n+(10-30) to Spirit\n(40-60)% reduced Duration of Bleeding on You\n(40-60)% reduced Poison Duration on you\nYou can have two Companions of different types",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -697,7 +699,9 @@
       "Pre 0.4.0",
       "Current"
     ],
-    "implicits": [],
+    "implicits": [
+      "Offering Skills have (20-30)% increased Buff effect"
+    ],
     "explicits": [
       "(50-100)% increased Energy Shield",
       "+(100-150) to maximum Mana",
@@ -707,7 +711,7 @@
       "{variant:2}50% of Damage is taken from Mana before Life"
     ],
     "tags": [],
-    "raw_text": "Cloak of Defiance\nHavoc Raiment\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\n(50-100)% increased Energy Shield\n+(100-150) to maximum Mana\n{variant:1}50% increased Mana Regeneration Rate\n{variant:2}(50-100)% increased Mana Regeneration Rate\n{variant:1}30% of Damage is taken from Mana before Life\n{variant:2}50% of Damage is taken from Mana before Life",
+    "raw_text": "Cloak of Defiance\nHavoc Raiment\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nOffering Skills have (20-30)% increased Buff effect\n(50-100)% increased Energy Shield\n+(100-150) to maximum Mana\n{variant:1}50% increased Mana Regeneration Rate\n{variant:2}(50-100)% increased Mana Regeneration Rate\n{variant:1}30% of Damage is taken from Mana before Life\n{variant:2}50% of Damage is taken from Mana before Life",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -876,7 +880,7 @@
       "Current"
     ],
     "implicits": [
-      "(40-50)% increased Mana Regeneration Rate"
+      "(25-35)% increased effect of Arcane Surge on you"
     ],
     "explicits": [
       "{variant:2}(150-200)% increased Energy Shield",
@@ -887,7 +891,7 @@
       "Current Energy Shield also grants Elemental Damage reduction"
     ],
     "tags": [],
-    "raw_text": "Silks of Veneration\nEnlightened Robe\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\n(40-50)% increased Mana Regeneration Rate\n{variant:2}(150-200)% increased Energy Shield\n+(30-50) to Spirit\n+(20-30) to Intelligence\n{variant:1}+(10-20)% to all Elemental Resistances\n(30-50)% increased Energy Shield Recharge Rate\nCurrent Energy Shield also grants Elemental Damage reduction",
+    "raw_text": "Silks of Veneration\nEnlightened Robe\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\n(25-35)% increased effect of Arcane Surge on you\n{variant:2}(150-200)% increased Energy Shield\n+(30-50) to Spirit\n+(20-30) to Intelligence\n{variant:1}+(10-20)% to all Elemental Resistances\n(30-50)% increased Energy Shield Recharge Rate\nCurrent Energy Shield also grants Elemental Damage reduction",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -945,7 +949,7 @@
   },
   {
     "name": "Vis Mortis",
-    "base_type": "Plated Raiment",
+    "base_type": "Scholar's Raiment",
     "slot": "body",
     "league": "Dawn of the Hunt",
     "source": "",
@@ -959,7 +963,7 @@
       "Minions have Unholy Might"
     ],
     "tags": [],
-    "raw_text": "Vis Mortis\nPlated Raiment\nLeague: Dawn of the Hunt\n(70-100)% increased Energy Shield\n+(70-100) to maximum Mana\nMinions have 50% reduced maximum Life\nMinions have Unholy Might",
+    "raw_text": "Vis Mortis\nScholar's Raiment\nLeague: Dawn of the Hunt\n(70-100)% increased Energy Shield\n+(70-100) to maximum Mana\nMinions have 50% reduced maximum Life\nMinions have Unholy Might",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1050,7 +1054,7 @@
       "Grants Skill: Level (1-20) Herald of Ash",
       "Grants Skill: Level (1-20) Herald of Ice",
       "Grants Skill: Level (1-20) Herald of Thunder",
-      "+(60-80) to maximum Life"
+      "Banner Skills have (12-20)% increased Aura Magnitudes"
     ],
     "explicits": [
       "+(30-40)% to all Elemental Resistances",
@@ -1058,7 +1062,7 @@
       "Enemies in your Presence have no Elemental Resistances"
     ],
     "tags": [],
-    "raw_text": "The Coming Calamity\nHeroic Armour\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 4\nGrants Skill: Level (1-20) Herald of Ash\nGrants Skill: Level (1-20) Herald of Ice\nGrants Skill: Level (1-20) Herald of Thunder\n+(60-80) to maximum Life\n+(30-40)% to all Elemental Resistances\n{variant:2}Herald Skills deal (50-100)% increased Damage\nEnemies in your Presence have no Elemental Resistances",
+    "raw_text": "The Coming Calamity\nHeroic Armour\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 4\nGrants Skill: Level (1-20) Herald of Ash\nGrants Skill: Level (1-20) Herald of Ice\nGrants Skill: Level (1-20) Herald of Thunder\nBanner Skills have (12-20)% increased Aura Magnitudes\n+(30-40)% to all Elemental Resistances\n{variant:2}Herald Skills deal (50-100)% increased Damage\nEnemies in your Presence have no Elemental Resistances",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1093,17 +1097,19 @@
     "source": "No longer obtainable",
     "requires_level": 0,
     "variants": [],
-    "implicits": [],
+    "implicits": [
+      "(15-20)% increased Cooldown Recovery Rate"
+    ],
     "explicits": [
-      "(100-200)% increased Armour and Evasion",
+      "(90-125)% increased Armour and Evasion",
       "+(20-30) to Strength",
       "+(20-30) to Dexterity",
       "(8-12) Life Regeneration per second",
-      "-20 to maximum Valour",
-      "Banners always have maximum Valour"
+      "UniqueMaximumValour1",
+      "UniqueValourAlwaysMaximum1"
     ],
     "tags": [],
-    "raw_text": "The Fallen Formation\nLamellar Mail\nSource: No longer obtainable\nLeague: Dawn of the Hunt\n(100-200)% increased Armour and Evasion\n+(20-30) to Strength\n+(20-30) to Dexterity\n(8-12) Life Regeneration per second\n-20 to maximum Valour\nBanners always have maximum Valour",
+    "raw_text": "The Fallen Formation\nLamellar Mail\nSource: No longer obtainable\nLeague: Dawn of the Hunt\nImplicits: 1\n(15-20)% increased Cooldown Recovery Rate\n(90-125)% increased Armour and Evasion\n+(20-30) to Strength\n+(20-30) to Dexterity\n(8-12) Life Regeneration per second\nUniqueMaximumValour1\nUniqueValourAlwaysMaximum1",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1122,13 +1128,13 @@
     "implicits": [],
     "explicits": [
       "(100-150)% increased Armour and Evasion",
-      "{variant:2}+(20-30) to Strength",
+      "{variant:2}+100 to Strength",
       "+(100-150) to Stun Threshold",
       "Iron Grip",
       "Iron Will"
     ],
     "tags": [],
-    "raw_text": "Irongrasp\nVagabond Armour\nVariant: Pre 0.1.1\nVariant: Current\n(100-150)% increased Armour and Evasion\n{variant:2}+(20-30) to Strength\n+(100-150) to Stun Threshold\nIron Grip\nIron Will",
+    "raw_text": "Irongrasp\nVagabond Armour\nVariant: Pre 0.1.1\nVariant: Current\n(100-150)% increased Armour and Evasion\n{variant:2}+100 to Strength\n+(100-150) to Stun Threshold\nIron Grip\nIron Will",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1228,13 +1234,13 @@
     "variants": [],
     "implicits": [],
     "explicits": [
-      "(200-300)% increased Armour and Evasion",
+      "(200-260)% increased Armour and Evasion",
       "+(10-20)% to all Elemental Resistances",
-      "-17% to Chaos Resistance",
+      "+17% to Chaos Resistance",
       "Charms use no Charges"
     ],
     "tags": [],
-    "raw_text": "Pragmatism\nExplorer Armour\nSource: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}\nRequires Level 52\n(200-300)% increased Armour and Evasion\n+(10-20)% to all Elemental Resistances\n-17% to Chaos Resistance\nCharms use no Charges",
+    "raw_text": "Pragmatism\nExplorer Armour\nSource: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}\nRequires Level 52\n(200-260)% increased Armour and Evasion\n+(10-20)% to all Elemental Resistances\n+17% to Chaos Resistance\nCharms use no Charges",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1306,11 +1312,11 @@
       "(50-100)% increased Armour and Energy Shield",
       "{variant:1}25% reduced maximum Life",
       "{variant:2}(10-15)% increased maximum Life",
-      "Life Leech can Overflow Maximum Life",
-      "(40-60)% reduced Duration of Bleeding on You"
+      "(40-60)% reduced Duration of Bleeding on You",
+      "Life Leech can Overflow maximum Life"
     ],
     "tags": [],
-    "raw_text": "Couture of Crimson\nGilded Vestments\nVariant: Pre 0.4.0\nVariant: Current\n(50-100)% increased Armour and Energy Shield\n{variant:1}25% reduced maximum Life\n{variant:2}(10-15)% increased maximum Life\nLife Leech can Overflow Maximum Life\n(40-60)% reduced Duration of Bleeding on You",
+    "raw_text": "Couture of Crimson\nGilded Vestments\nVariant: Pre 0.4.0\nVariant: Current\n(50-100)% increased Armour and Energy Shield\n{variant:1}25% reduced maximum Life\n{variant:2}(10-15)% increased maximum Life\n(40-60)% reduced Duration of Bleeding on You\nLife Leech can Overflow maximum Life",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1325,7 +1331,7 @@
     "variants": [],
     "implicits": [],
     "explicits": [
-      "(200-300)% increased Armour and Energy Shield",
+      "(100-200)% increased Armour and Energy Shield",
       "+(15-25) to Strength and Intelligence",
       "+(1-5)% to Maximum Chaos Resistance",
       "Convert 1% of maximum Life to twice as much Armour per 1% Chaos Resistance above 0%",
@@ -1333,7 +1339,7 @@
       "Damage over Time cannot bypass your Energy Shield"
     ],
     "tags": [],
-    "raw_text": "Decree of Loyalty\nAncient Mail\nLeague: Runes of Aldur\n(200-300)% increased Armour and Energy Shield\n+(15-25) to Strength and Intelligence\n+(1-5)% to Maximum Chaos Resistance\nConvert 1% of maximum Life to twice as much Armour per 1% Chaos Resistance above 0%\nDefend with (150-200)% of Armour while you have Energy Shield\nDamage over Time cannot bypass your Energy Shield",
+    "raw_text": "Decree of Loyalty\nAncient Mail\nLeague: Runes of Aldur\n(100-200)% increased Armour and Energy Shield\n+(15-25) to Strength and Intelligence\n+(1-5)% to Maximum Chaos Resistance\nConvert 1% of maximum Life to twice as much Armour per 1% Chaos Resistance above 0%\nDefend with (150-200)% of Armour while you have Energy Shield\nDamage over Time cannot bypass your Energy Shield",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1350,11 +1356,11 @@
     "explicits": [
       "(50-100)% increased Armour and Energy Shield",
       "+100 to Spirit",
-      "+(5-15)% to all Elemental Resistances",
+      "+(10-20)% to all Elemental Resistances",
       "Gain no inherent bonus from Intelligence"
     ],
     "tags": [],
-    "raw_text": "Enfolding Dawn\nPilgrim Vestments\n(50-100)% increased Armour and Energy Shield\n+100 to Spirit\n+(5-15)% to all Elemental Resistances\nGain no inherent bonus from Intelligence",
+    "raw_text": "Enfolding Dawn\nPilgrim Vestments\n(50-100)% increased Armour and Energy Shield\n+100 to Spirit\n+(10-20)% to all Elemental Resistances\nGain no inherent bonus from Intelligence",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1386,10 +1392,10 @@
       "{variant:3}Non-Unique Life Flasks apply their Effects constantly",
       "{variant:3}Recovery from Life Flasks cannot be Instant",
       "{variant:3}Recovery from your Life Flasks cannot be applied to anything other than you",
-      "{variant:3}(40-60)% less Life Flask Recovery"
+      "{variant:3}(60-70)% less Life Flask Recovery"
     ],
     "tags": [],
-    "raw_text": "Reverie\nShaman Mantle\nVariant: Pre 0.1.1\nVariant: 0.5.0\nVariant: Current\nImplicits: 1\n{variant:3}Grants Skill: Level (1-20) Rite of Restoration\n(100-150)% increased Armour and Energy Shield\n-10% to Fire Resistance\n{variant:1}+(13-17)% to Chaos Resistance\n{variant:2,3}+(17-23)% to Chaos Resistance\n{variant:1}(25-50)% increased Flask Charges gained\n{variant:2}(20-30)% increased Flask Charges gained\n{variant:1,2}50% less Flask Charges used\n{variant:3}Cannot use Life Flasks\n{variant:3}Non-Unique Life Flasks apply their Effects constantly\n{variant:3}Recovery from Life Flasks cannot be Instant\n{variant:3}Recovery from your Life Flasks cannot be applied to anything other than you\n{variant:3}(40-60)% less Life Flask Recovery",
+    "raw_text": "Reverie\nShaman Mantle\nVariant: Pre 0.1.1\nVariant: 0.5.0\nVariant: Current\nImplicits: 1\n{variant:3}Grants Skill: Level (1-20) Rite of Restoration\n(100-150)% increased Armour and Energy Shield\n-10% to Fire Resistance\n{variant:1}+(13-17)% to Chaos Resistance\n{variant:2,3}+(17-23)% to Chaos Resistance\n{variant:1}(25-50)% increased Flask Charges gained\n{variant:2}(20-30)% increased Flask Charges gained\n{variant:1,2}50% less Flask Charges used\n{variant:3}Cannot use Life Flasks\n{variant:3}Non-Unique Life Flasks apply their Effects constantly\n{variant:3}Recovery from Life Flasks cannot be Instant\n{variant:3}Recovery from your Life Flasks cannot be applied to anything other than you\n{variant:3}(60-70)% less Life Flask Recovery",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1406,11 +1412,11 @@
     "explicits": [
       "+(20-30) to Strength",
       "+(20-30) to Intelligence",
-      "+(30-40)% to Cold Resistance",
+      "+75% to Cold Resistance",
       "Gain Cold Thorns Damage equal to (10-18)% of your maximum Mana"
     ],
     "tags": [],
-    "raw_text": "Icetomb\nMail Vestments\n+(20-30) to Strength\n+(20-30) to Intelligence\n+(30-40)% to Cold Resistance\nGain Cold Thorns Damage equal to (10-18)% of your maximum Mana",
+    "raw_text": "Icetomb\nMail Vestments\n+(20-30) to Strength\n+(20-30) to Intelligence\n+75% to Cold Resistance\nGain Cold Thorns Damage equal to (10-18)% of your maximum Mana",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1428,12 +1434,12 @@
       "(100-150)% increased Armour and Energy Shield",
       "(50-100)% increased Energy Shield Recharge Rate",
       "(25-35) Life Regeneration per second",
+      "(30-50)% reduced Duration of Bleeding on You",
       "(30-50)% reduced Ignite Duration on you",
-      "Defend against Hits as though you had 1% more Armour per 1% current Energy Shield",
-      "(30-50)% reduced Duration of Bleeding on You"
+      "Defend against Hits as though you had 1% more Armour per 1% current Energy Shield"
     ],
     "tags": [],
-    "raw_text": "The Mutable Star\nCleric Vestments\nLeague: Dawn of the Hunt\n(100-150)% increased Armour and Energy Shield\n(50-100)% increased Energy Shield Recharge Rate\n(25-35) Life Regeneration per second\n(30-50)% reduced Ignite Duration on you\nDefend against Hits as though you had 1% more Armour per 1% current Energy Shield\n(30-50)% reduced Duration of Bleeding on You",
+    "raw_text": "The Mutable Star\nCleric Vestments\nLeague: Dawn of the Hunt\n(100-150)% increased Armour and Energy Shield\n(50-100)% increased Energy Shield Recharge Rate\n(25-35) Life Regeneration per second\n(30-50)% reduced Duration of Bleeding on You\n(30-50)% reduced Ignite Duration on you\nDefend against Hits as though you had 1% more Armour per 1% current Energy Shield",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1450,7 +1456,7 @@
       "Current"
     ],
     "implicits": [
-      "+(20-30) to Spirit"
+      "Temporary Minion Skills have +(1-2) to Limit of Minions summoned"
     ],
     "explicits": [
       "(80-120)% increased Armour and Energy Shield",
@@ -1462,7 +1468,7 @@
       "Damage taken Recouped as Life is also Recouped as Energy Shield"
     ],
     "tags": [],
-    "raw_text": "Sacrosanctum\nCorvus Mantle\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\n+(20-30) to Spirit\n(80-120)% increased Armour and Energy Shield\n+(20-30) to Strength\n+(20-30) to Intelligence\n+(17-23)% to Chaos Resistance\n{variant:1}(5-10)% of Damage taken Recouped as Life\n{variant:2}(10-20)% of Damage taken Recouped as Life\nDamage taken Recouped as Life is also Recouped as Energy Shield",
+    "raw_text": "Sacrosanctum\nCorvus Mantle\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nTemporary Minion Skills have +(1-2) to Limit of Minions summoned\n(80-120)% increased Armour and Energy Shield\n+(20-30) to Strength\n+(20-30) to Intelligence\n+(17-23)% to Chaos Resistance\n{variant:1}(5-10)% of Damage taken Recouped as Life\n{variant:2}(10-20)% of Damage taken Recouped as Life\nDamage taken Recouped as Life is also Recouped as Energy Shield",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1503,7 +1509,7 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "+1% to all Maximum Elemental Resistances"
+      "Immune to Curses"
     ],
     "explicits": [
       "(150-250)% increased Armour and Energy Shield",
@@ -1513,7 +1519,7 @@
       "Lose all Runic Bindings when you Shapeshift to gain that much Unbound Potential"
     ],
     "tags": [],
-    "raw_text": "The Unleashed\nRevered Vestments\nLeague: Runes of Aldur\nImplicits: 1\n+1% to all Maximum Elemental Resistances\n(150-250)% increased Armour and Energy Shield\n+(10-20) to Strength and Intelligence\n(15-25)% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half\nGain 1 Runic Binding on Hit with Spells, no more than once every 0.5 seconds\nLose all Runic Bindings when you Shapeshift to gain that much Unbound Potential",
+    "raw_text": "The Unleashed\nRevered Vestments\nLeague: Runes of Aldur\nImplicits: 1\nImmune to Curses\n(150-250)% increased Armour and Energy Shield\n+(10-20) to Strength and Intelligence\n(15-25)% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half\nGain 1 Runic Binding on Hit with Spells, no more than once every 0.5 seconds\nLose all Runic Bindings when you Shapeshift to gain that much Unbound Potential",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1579,13 +1585,13 @@
     "variants": [],
     "implicits": [],
     "explicits": [
-      "(30-50)% increased Evasion and Energy Shield",
+      "(100-150)% increased Evasion and Energy Shield",
       "+(10-20) to Dexterity",
-      "Bleeding you inflict is Aggravated",
-      "(40-60)% reduced Duration of Bleeding on You"
+      "(40-60)% reduced Duration of Bleeding on You",
+      "Bleeding you inflict is Aggravated"
     ],
     "tags": [],
-    "raw_text": "Apron of Emiran\nHermit Garb\n(30-50)% increased Evasion and Energy Shield\n+(10-20) to Dexterity\nBleeding you inflict is Aggravated\n(40-60)% reduced Duration of Bleeding on You",
+    "raw_text": "Apron of Emiran\nHermit Garb\n(100-150)% increased Evasion and Energy Shield\n+(10-20) to Dexterity\n(40-60)% reduced Duration of Bleeding on You\nBleeding you inflict is Aggravated",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1599,8 +1605,7 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "Grants Skill: Level (1-20) Withering Presence",
-      "5% increased Movement Speed"
+      "Grants Skill: Level (1-20) Withering Presence"
     ],
     "explicits": [
       "(150-200)% increased Evasion and Energy Shield",
@@ -1610,7 +1615,7 @@
       "Withered you inflict has infinite Duration"
     ],
     "tags": [],
-    "raw_text": "Cospri's Will\nAssassin Garb\nLeague: Rise of the Abyssal\nImplicits: 2\nGrants Skill: Level (1-20) Withering Presence\n5% increased Movement Speed\n(150-200)% increased Evasion and Energy Shield\n+(23-29)% to Chaos Resistance\nCurses you inflict have infinite Duration\nCurses you inflict can affect Hexproof Enemies\nWithered you inflict has infinite Duration",
+    "raw_text": "Cospri's Will\nAssassin Garb\nLeague: Rise of the Abyssal\nImplicits: 1\nGrants Skill: Level (1-20) Withering Presence\n(150-200)% increased Evasion and Energy Shield\n+(23-29)% to Chaos Resistance\nCurses you inflict have infinite Duration\nCurses you inflict can affect Hexproof Enemies\nWithered you inflict has infinite Duration",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1630,12 +1635,12 @@
     "explicits": [
       "{variant:1}(60-100)% increased Evasion and Energy Shield",
       "{variant:2}(150-200)% increased Evasion and Energy Shield",
-      "+(10-20)% to Lightning Resistance",
+      "+(20-30)% to Lightning Resistance",
       "20% less Damage taken if you have not been Hit Recently",
       "100% increased Evasion Rating if you have been Hit Recently"
     ],
     "tags": [],
-    "raw_text": "The Dancing Mirage\nWayfarer Jacket\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(60-100)% increased Evasion and Energy Shield\n{variant:2}(150-200)% increased Evasion and Energy Shield\n+(10-20)% to Lightning Resistance\n20% less Damage taken if you have not been Hit Recently\n100% increased Evasion Rating if you have been Hit Recently"
+    "raw_text": "The Dancing Mirage\nWayfarer Jacket\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}(60-100)% increased Evasion and Energy Shield\n{variant:2}(150-200)% increased Evasion and Energy Shield\n+(20-30)% to Lightning Resistance\n20% less Damage taken if you have not been Hit Recently\n100% increased Evasion Rating if you have been Hit Recently"
   },
   {
     "name": "Forgotten Warden",
@@ -1649,14 +1654,14 @@
       "Grants Skill: Level (1-20) Spirit Vessel"
     ],
     "explicits": [
-      "+(70-100) to Deflection Rating per 50 missing Energy Shield",
-      "(200-300)% increased Evasion and Energy Shield",
+      "(150-200)% increased Evasion and Energy Shield",
       "+(20-30) to Dexterity",
+      "+(70-100) to Deflection Rating per 50 missing Energy Shield",
       "Companions have (30-50)% increased maximum Life",
       "(10-15)% of Damage from Deflected Hits is taken from Damageable Companion's Life before you"
     ],
     "tags": [],
-    "raw_text": "Forgotten Warden\nPrimal Markings\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Spirit Vessel\n+(70-100) to Deflection Rating per 50 missing Energy Shield\n(200-300)% increased Evasion and Energy Shield\n+(20-30) to Dexterity\nCompanions have (30-50)% increased maximum Life\n(10-15)% of Damage from Deflected Hits is taken from Damageable Companion's Life before you",
+    "raw_text": "Forgotten Warden\nPrimal Markings\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Spirit Vessel\n(150-200)% increased Evasion and Energy Shield\n+(20-30) to Dexterity\n+(70-100) to Deflection Rating per 50 missing Energy Shield\nCompanions have (30-50)% increased maximum Life\n(10-15)% of Damage from Deflected Hits is taken from Damageable Companion's Life before you",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1674,14 +1679,14 @@
     ],
     "implicits": [],
     "explicits": [
-      "(100-150)% increased Evasion Rating",
+      "(100-150)% increased Evasion and Energy Shield",
       "+(10-20) to Dexterity",
       "{variant:2}+(10-20)% to Fire Resistance",
       "20% reduced Light Radius",
       "You have a Smoke Cloud around you while stationary"
     ],
     "tags": [],
-    "raw_text": "Gloomform\nWaxed Jacket\nVariant: Pre 0.1.1\nVariant: Current\n(100-150)% increased Evasion Rating\n+(10-20) to Dexterity\n{variant:2}+(10-20)% to Fire Resistance\n20% reduced Light Radius\nYou have a Smoke Cloud around you while stationary",
+    "raw_text": "Gloomform\nWaxed Jacket\nVariant: Pre 0.1.1\nVariant: Current\n(100-150)% increased Evasion and Energy Shield\n+(10-20) to Dexterity\n{variant:2}+(10-20)% to Fire Resistance\n20% reduced Light Radius\nYou have a Smoke Cloud around you while stationary",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1750,7 +1755,7 @@
     "variants": [],
     "implicits": [],
     "explicits": [
-      "(60-80)% increased Evasion and Energy Shield",
+      "(210-270)% increased Evasion and Energy Shield",
       "+(40-60) to maximum Mana",
       "50% increased Attribute Requirements",
       "(-30-30)% reduced Life Regeneration rate",
@@ -1758,7 +1763,7 @@
       "Soul Eater"
     ],
     "tags": [],
-    "raw_text": "Zerphi's Serape\nScalper's Jacket\nLeague: Dawn of the Hunt\n(60-80)% increased Evasion and Energy Shield\n+(40-60) to maximum Mana\n50% increased Attribute Requirements\n(-30-30)% reduced Life Regeneration rate\n(-30-30)% reduced Mana Regeneration Rate\nSoul Eater",
+    "raw_text": "Zerphi's Serape\nScalper's Jacket\nLeague: Dawn of the Hunt\n(210-270)% increased Evasion and Energy Shield\n+(40-60) to maximum Mana\n50% increased Attribute Requirements\n(-30-30)% reduced Life Regeneration rate\n(-30-30)% reduced Mana Regeneration Rate\nSoul Eater",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3
@@ -1813,6 +1818,9 @@
       "Sockets: S S S S",
       "{variant:28}(200-300)% increased Armour, Evasion and Energy Shield",
       "{variant:29}(300-400)% increased Armour, Evasion and Energy Shield",
+      "{variant:1}+10 to Spirit per Socket filled",
+      "{variant:2}+(6-10) to Spirit per Socket filled",
+      "{variant:3}+(10-14) to Spirit per Socket filled",
       "{variant:18}+(4-6) to all Attributes per Socket filled",
       "{variant:19}+(5-7) to all Attributes per Socket filled",
       "{variant:17}5% increased Attributes per Socket filled",
@@ -1835,14 +1843,11 @@
       "{variant:14}+10% to all Elemental Resistances per Socket filled",
       "{variant:15}+(5-7)% to all Elemental Resistances per Socket filled",
       "{variant:16}+(8-10)% to all Elemental Resistances per Socket filled",
-      "{variant:1}+10 to Spirit per Socket filled",
-      "{variant:2}+(6-10) to Spirit per Socket filled",
-      "{variant:3}+(10-14) to Spirit per Socket filled",
       "{variant:22}+(40-60) to Stun Threshold per Socket filled",
       "{variant:23}+(70-90) to Stun Threshold per Socket filled"
     ],
     "tags": [],
-    "raw_text": "Morior Invictus\nGrand Regalia\nHas Alt Variant: true\nHas Alt Variant Two: true\nHas Alt Variant Three: true\nSource: Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}\nSelected Variant: 29\nSelected Alt Variant: 3\nSelected Alt Variant Two: 6\nSelected Alt Variant Three: 9\nVariant: Spirit (Pre 0.2.0)\nVariant: Spirit (Pre 0.4.0)\nVariant: Spirit\nVariant: Life (Pre 0.2.0)\nVariant: Life (Pre 0.4.0)\nVariant: Life\nVariant: Mana (Pre 0.2.0)\nVariant: Mana (Pre 0.4.0)\nVariant: Mana\nVariant: Global Defences (Pre 0.2.0)\nVariant: Global Defences (Pre 0.4.0)\nVariant: Global Defences\nVariant: Item Rarity (Pre 0.2.0)\nVariant: All Resistances (Pre 0.2.0)\nVariant: All Resistances (Pre 0.4.0)\nVariant: All Resistances\nVariant: Attributes (Pre 0.2.0)\nVariant: Attributes (Pre 0.4.0)\nVariant: Attributes\nVariant: Chaos Resistance (Pre 0.4.0)\nVariant: Chaos Resistance\nVariant: Stun Threshold (Pre 0.4.0)\nVariant: Stun Threshold\nVariant: Life Regeneration (Pre 0.4.0)\nVariant: Life Regeneration\nVariant: Reduced Crit Damage (Pre 0.4.0)\nVariant: Reduced Crit Damage\nVariant: Pre 0.4.0\nVariant: Current\nSockets: S S S S\n{variant:28}(200-300)% increased Armour, Evasion and Energy Shield\n{variant:29}(300-400)% increased Armour, Evasion and Energy Shield\n{variant:18}+(4-6) to all Attributes per Socket filled\n{variant:19}+(5-7) to all Attributes per Socket filled\n{variant:17}5% increased Attributes per Socket filled\n{variant:20}+(7-10)% to Chaos Resistance per Socket filled\n{variant:21}+(10-13)% to Chaos Resistance per Socket filled\n{variant:24}(4-6) Life Regeneration per second per Socket filled\n{variant:25}(8-12) Life Regeneration per second per Socket filled\n{variant:5}+(25-40) to maximum Life per Socket filled\n{variant:6}+(45-60) to maximum Life per Socket filled\n{variant:8}+(20-30) to maximum Mana per Socket filled\n{variant:9}+(50-60) to maximum Mana per Socket filled\n{variant:26}Hits against you have (10-15)% reduced Critical Damage Bonus per Socket filled\n{variant:27}Hits against you have (15-20)% reduced Critical Damage Bonus per Socket filled\n{variant:10}10% increased Global Armour, Evasion and Energy Shield per Socket filled\n{variant:11}(6-10)% increased Global Armour, Evasion and Energy Shield per Socket filled\n{variant:12}(9-12)% increased Global Armour, Evasion and Energy Shield per Socket filled\n{variant:13}10% increased Rarity of Items found per Socket filled\n{variant:4}5% increased Maximum Life per Socket filled\n{variant:7}5% increased Maximum Mana per Socket filled\n{variant:14}+10% to all Elemental Resistances per Socket filled\n{variant:15}+(5-7)% to all Elemental Resistances per Socket filled\n{variant:16}+(8-10)% to all Elemental Resistances per Socket filled\n{variant:1}+10 to Spirit per Socket filled\n{variant:2}+(6-10) to Spirit per Socket filled\n{variant:3}+(10-14) to Spirit per Socket filled\n{variant:22}+(40-60) to Stun Threshold per Socket filled\n{variant:23}+(70-90) to Stun Threshold per Socket filled",
+    "raw_text": "Morior Invictus\nGrand Regalia\nHas Alt Variant: true\nHas Alt Variant Two: true\nHas Alt Variant Three: true\nSource: Drops from unique{Arbiter of Ash} in normal{The Burning Monolith}\nSelected Variant: 29\nSelected Alt Variant: 3\nSelected Alt Variant Two: 6\nSelected Alt Variant Three: 9\nVariant: Spirit (Pre 0.2.0)\nVariant: Spirit (Pre 0.4.0)\nVariant: Spirit\nVariant: Life (Pre 0.2.0)\nVariant: Life (Pre 0.4.0)\nVariant: Life\nVariant: Mana (Pre 0.2.0)\nVariant: Mana (Pre 0.4.0)\nVariant: Mana\nVariant: Global Defences (Pre 0.2.0)\nVariant: Global Defences (Pre 0.4.0)\nVariant: Global Defences\nVariant: Item Rarity (Pre 0.2.0)\nVariant: All Resistances (Pre 0.2.0)\nVariant: All Resistances (Pre 0.4.0)\nVariant: All Resistances\nVariant: Attributes (Pre 0.2.0)\nVariant: Attributes (Pre 0.4.0)\nVariant: Attributes\nVariant: Chaos Resistance (Pre 0.4.0)\nVariant: Chaos Resistance\nVariant: Stun Threshold (Pre 0.4.0)\nVariant: Stun Threshold\nVariant: Life Regeneration (Pre 0.4.0)\nVariant: Life Regeneration\nVariant: Reduced Crit Damage (Pre 0.4.0)\nVariant: Reduced Crit Damage\nVariant: Pre 0.4.0\nVariant: Current\nSockets: S S S S\n{variant:28}(200-300)% increased Armour, Evasion and Energy Shield\n{variant:29}(300-400)% increased Armour, Evasion and Energy Shield\n{variant:1}+10 to Spirit per Socket filled\n{variant:2}+(6-10) to Spirit per Socket filled\n{variant:3}+(10-14) to Spirit per Socket filled\n{variant:18}+(4-6) to all Attributes per Socket filled\n{variant:19}+(5-7) to all Attributes per Socket filled\n{variant:17}5% increased Attributes per Socket filled\n{variant:20}+(7-10)% to Chaos Resistance per Socket filled\n{variant:21}+(10-13)% to Chaos Resistance per Socket filled\n{variant:24}(4-6) Life Regeneration per second per Socket filled\n{variant:25}(8-12) Life Regeneration per second per Socket filled\n{variant:5}+(25-40) to maximum Life per Socket filled\n{variant:6}+(45-60) to maximum Life per Socket filled\n{variant:8}+(20-30) to maximum Mana per Socket filled\n{variant:9}+(50-60) to maximum Mana per Socket filled\n{variant:26}Hits against you have (10-15)% reduced Critical Damage Bonus per Socket filled\n{variant:27}Hits against you have (15-20)% reduced Critical Damage Bonus per Socket filled\n{variant:10}10% increased Global Armour, Evasion and Energy Shield per Socket filled\n{variant:11}(6-10)% increased Global Armour, Evasion and Energy Shield per Socket filled\n{variant:12}(9-12)% increased Global Armour, Evasion and Energy Shield per Socket filled\n{variant:13}10% increased Rarity of Items found per Socket filled\n{variant:4}5% increased Maximum Life per Socket filled\n{variant:7}5% increased Maximum Mana per Socket filled\n{variant:14}+10% to all Elemental Resistances per Socket filled\n{variant:15}+(5-7)% to all Elemental Resistances per Socket filled\n{variant:16}+(8-10)% to all Elemental Resistances per Socket filled\n{variant:22}+(40-60) to Stun Threshold per Socket filled\n{variant:23}+(70-90) to Stun Threshold per Socket filled",
     "item_class": "Body Armour",
     "inventory_width": 2,
     "inventory_height": 3

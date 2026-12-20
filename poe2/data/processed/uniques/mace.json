@@ -8,7 +8,8 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "Grants Skill: Level (1-20) Molten Shower"
+      "Grants Skill: Level (1-20) Molten Shower",
+      "(15-20)% chance to Sunder Fully Broken Armour on hit"
     ],
     "explicits": [
       "Hits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength",
@@ -18,7 +19,7 @@
       "5 to 10 Added Attack Fire Damage per 25 Strength"
     ],
     "tags": [],
-    "raw_text": "Brutus' Lead Sprinkler\nMorning Star\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Molten Shower\nHits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength\n(80-120)% increased Physical Damage\n(5-10)% increased Attack Speed\n+(15-25) to Strength\n5 to 10 Added Attack Fire Damage per 25 Strength",
+    "raw_text": "Brutus' Lead Sprinkler\nMorning Star\nLeague: Runes of Aldur\nImplicits: 2\nGrants Skill: Level (1-20) Molten Shower\n(15-20)% chance to Sunder Fully Broken Armour on hit\nHits with this Weapon have 5% chance to Trigger Molten Shower per 25 Strength\n(80-120)% increased Physical Damage\n(5-10)% increased Attack Speed\n+(15-25) to Strength\n5 to 10 Added Attack Fire Damage per 25 Strength",
     "item_class": "Mace",
     "inventory_width": 2,
     "inventory_height": 4
@@ -94,10 +95,10 @@
       "-(300-200) to Accuracy Rating",
       "35% reduced Attack Speed",
       "Causes (40-60)% increased Stun Buildup",
-      "Heavy Stuns Enemies that are on Full Life"
+      "Heavy Stuns targets with Opening Blows"
     ],
     "tags": [],
-    "raw_text": "Marohi Erqi\nTotemic Greatclub\nLeague: Rise of the Abyssal\nRequires Level 60\nImplicits: 1\nCrushes Enemies on Hit\n+150 Strength Requirement\n(600-700)% increased Physical Damage\n-(300-200) to Accuracy Rating\n35% reduced Attack Speed\nCauses (40-60)% increased Stun Buildup\nHeavy Stuns Enemies that are on Full Life",
+    "raw_text": "Marohi Erqi\nTotemic Greatclub\nLeague: Rise of the Abyssal\nRequires Level 60\nImplicits: 1\nCrushes Enemies on Hit\n+150 Strength Requirement\n(600-700)% increased Physical Damage\n-(300-200) to Accuracy Rating\n35% reduced Attack Speed\nCauses (40-60)% increased Stun Buildup\nHeavy Stuns targets with Opening Blows",
     "item_class": "Mace",
     "inventory_width": 2,
     "inventory_height": 4
@@ -139,16 +140,18 @@
     "source": "",
     "requires_level": 0,
     "variants": [],
-    "implicits": [],
+    "implicits": [
+      "Breaks (15-25) Armour on Hit"
+    ],
     "explicits": [
       "Adds (39-48) to (69-79) Physical Damage",
       "+(20-30)% to Critical Damage Bonus",
       "Adds (25-36) to (44-55) Chaos damage",
-      "Attacks consume an Endurance Charge to Critically Hit",
+      "Damaging Attacks which do not already consume Endurance Charges consume an Endurance Charges if able to Critically Hit",
       "Take 100 Chaos damage per second per Endurance Charge"
     ],
     "tags": [],
-    "raw_text": "Nebuloch\nBrigand Mace\nLeague: Dawn of the Hunt\nAdds (39-48) to (69-79) Physical Damage\n+(20-30)% to Critical Damage Bonus\nAdds (25-36) to (44-55) Chaos damage\nAttacks consume an Endurance Charge to Critically Hit\nTake 100 Chaos damage per second per Endurance Charge",
+    "raw_text": "Nebuloch\nBrigand Mace\nLeague: Dawn of the Hunt\nImplicits: 1\nBreaks (15-25) Armour on Hit\nAdds (39-48) to (69-79) Physical Damage\n+(20-30)% to Critical Damage Bonus\nAdds (25-36) to (44-55) Chaos damage\nDamaging Attacks which do not already consume Endurance Charges consume an Endurance Charges if able to Critically Hit\nTake 100 Chaos damage per second per Endurance Charge",
     "item_class": "Mace",
     "inventory_width": 2,
     "inventory_height": 4
@@ -242,9 +245,11 @@
       "Pre 0.4.0",
       "Current"
     ],
-    "implicits": [],
+    "implicits": [
+      "{variant:3}Marching Mace"
+    ],
     "explicits": [
-      "{variant:3}Marching Mace",
+      "(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock",
       "{variant:1}Adds (9-12) to (18-22) Cold Damage",
       "{variant:2}Adds (12-16) to (22-25) Cold Damage",
       "{variant:3}Adds (24-31) to (36-46) Cold Damage",
@@ -255,7 +260,7 @@
       "Energy Generation is doubled"
     ],
     "tags": [],
-    "raw_text": "Seeing Stars\n{variant:1,2}Plated Mace\n{variant:3}Marching Mace\nVariant: Pre 0.1.1\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}Adds (9-12) to (18-22) Cold Damage\n{variant:2}Adds (12-16) to (22-25) Cold Damage\n{variant:3}Adds (24-31) to (36-46) Cold Damage\n{variant:1}Adds 1 to (30-35) Lightning Damage\n{variant:2}Adds 1 to (40-45) Lightning Damage\n{variant:3}Adds (1-5) to (66-90) Lightning Damage\n(10-20)% increased Attack Speed\nEnergy Generation is doubled",
+    "raw_text": "Seeing Stars\n{variant:1,2}Plated Mace\n{variant:3}Marching Mace\nVariant: Pre 0.1.1\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\n(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock\n{variant:1}Adds (9-12) to (18-22) Cold Damage\n{variant:2}Adds (12-16) to (22-25) Cold Damage\n{variant:3}Adds (24-31) to (36-46) Cold Damage\n{variant:1}Adds 1 to (30-35) Lightning Damage\n{variant:2}Adds 1 to (40-45) Lightning Damage\n{variant:3}Adds (1-5) to (66-90) Lightning Damage\n(10-20)% increased Attack Speed\nEnergy Generation is doubled",
     "item_class": "Mace",
     "inventory_width": 2,
     "inventory_height": 4
@@ -272,7 +277,9 @@
       "Pre 0.2.0",
       "Current"
     ],
-    "implicits": [],
+    "implicits": [
+      "25% increased Melee Strike Range with this weapon"
+    ],
     "explicits": [
       "{variant:1}Adds (10-12) to (18-35) Physical Damage",
       "{variant:2,3}Adds (13-15) to (22-25) Physical Damage",
@@ -282,7 +289,7 @@
       "Increases and Reductions to Minion Attack Speed also affect you"
     ],
     "tags": [],
-    "raw_text": "Trenchtimbre\nSpiked Club\nVariant: Pre 0.1.1\nVariant: Pre 0.2.0\nVariant: Current\n{variant:1}Adds (10-12) to (18-35) Physical Damage\n{variant:2,3}Adds (13-15) to (22-25) Physical Damage\n(20-30)% increased Attack Speed\n{variant:2}+(1-3) to Level of all Minion Skills\n{variant:3}+(1-2) to Level of all Minion Skills\nIncreases and Reductions to Minion Attack Speed also affect you",
+    "raw_text": "Trenchtimbre\nSpiked Club\nVariant: Pre 0.1.1\nVariant: Pre 0.2.0\nVariant: Current\nImplicits: 1\n25% increased Melee Strike Range with this weapon\n{variant:1}Adds (10-12) to (18-35) Physical Damage\n{variant:2,3}Adds (13-15) to (22-25) Physical Damage\n(20-30)% increased Attack Speed\n{variant:2}+(1-3) to Level of all Minion Skills\n{variant:3}+(1-2) to Level of all Minion Skills\nIncreases and Reductions to Minion Attack Speed also affect you",
     "item_class": "Mace",
     "inventory_width": 2,
     "inventory_height": 4
@@ -306,11 +313,11 @@
       "{variant:2}Adds (4-6) to (8-10) Fire Damage",
       "{variant:2}+(10-20) to Strength",
       "{variant:2}+(20-30)% to Fire Resistance",
-      "Hits Break (30-50) Armour",
+      "Breaks (30-50) Armour on Hit",
       "Inflicts Elemental Exposure when this Weapon Fully Breaks Armour"
     ],
     "tags": [],
-    "raw_text": "Wylund's Stake\nSmithing Hammer\nSource: No longer obtainable\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}Adds (2-3) to (4-5) Physical Damage\n{variant:2}Adds (4-6) to (8-10) Physical Damage\n{variant:1}Adds (2-3) to (4-5) Fire Damage\n{variant:2}Adds (4-6) to (8-10) Fire Damage\n{variant:2}+(10-20) to Strength\n{variant:2}+(20-30)% to Fire Resistance\nHits Break (30-50) Armour\nInflicts Elemental Exposure when this Weapon Fully Breaks Armour",
+    "raw_text": "Wylund's Stake\nSmithing Hammer\nSource: No longer obtainable\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}Adds (2-3) to (4-5) Physical Damage\n{variant:2}Adds (4-6) to (8-10) Physical Damage\n{variant:1}Adds (2-3) to (4-5) Fire Damage\n{variant:2}Adds (4-6) to (8-10) Fire Damage\n{variant:2}+(10-20) to Strength\n{variant:2}+(20-30)% to Fire Resistance\nBreaks (30-50) Armour on Hit\nInflicts Elemental Exposure when this Weapon Fully Breaks Armour",
     "item_class": "Mace",
     "inventory_width": 2,
     "inventory_height": 4
@@ -383,12 +390,12 @@
     "explicits": [
       "Adds (25-35) to (40-50) Physical Damage",
       "Leeches 10% of Physical Damage as Life",
-      "(10-20)% chance to cause Bleeding on Hit",
+      "(10-20)% chance to inflict Bleeding on Hit",
       "All Attacks count as Empowered Attacks",
       "Cannot use Warcries"
     ],
     "tags": [],
-    "raw_text": "The Empty Roar\nCultist Greathammer\nLeague: Dawn of the Hunt\nImplicits: 1\nStrikes deal Splash Damage\nAdds (25-35) to (40-50) Physical Damage\nLeeches 10% of Physical Damage as Life\n(10-20)% chance to cause Bleeding on Hit\nAll Attacks count as Empowered Attacks\nCannot use Warcries",
+    "raw_text": "The Empty Roar\nCultist Greathammer\nLeague: Dawn of the Hunt\nImplicits: 1\nStrikes deal Splash Damage\nAdds (25-35) to (40-50) Physical Damage\nLeeches 10% of Physical Damage as Life\n(10-20)% chance to inflict Bleeding on Hit\nAll Attacks count as Empowered Attacks\nCannot use Warcries",
     "item_class": "Mace",
     "inventory_width": 2,
     "inventory_height": 4
@@ -534,14 +541,14 @@
     "variants": [],
     "implicits": [],
     "explicits": [
-      "(120-150)% increased Physical Damage",
+      "(140-180)% increased Physical Damage",
       "+(2-3) to Level of all Melee Skills",
       "+(20-30) to Intelligence",
       "Causes (150-200)% increased Stun Buildup",
       "All Damage from Hits with this Weapon Contributes to Chill Magnitude"
     ],
     "tags": [],
-    "raw_text": "Tidebreaker\nPointed Maul\nLeague: Dawn of the Hunt\n(120-150)% increased Physical Damage\n+(2-3) to Level of all Melee Skills\n+(20-30) to Intelligence\nCauses (150-200)% increased Stun Buildup\nAll Damage from Hits with this Weapon Contributes to Chill Magnitude",
+    "raw_text": "Tidebreaker\nPointed Maul\nLeague: Dawn of the Hunt\n(140-180)% increased Physical Damage\n+(2-3) to Level of all Melee Skills\n+(20-30) to Intelligence\nCauses (150-200)% increased Stun Buildup\nAll Damage from Hits with this Weapon Contributes to Chill Magnitude",
     "item_class": "Mace",
     "inventory_width": 2,
     "inventory_height": 4

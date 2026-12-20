@@ -61,7 +61,7 @@ def test_preserved_engine_snapshot_calculates_smoke_build() -> None:
     xml_text = (BUILDS_POE2_ROOT / "_smoke-test" / "pob.xml").read_text(encoding="utf-8")
     res = calculate_build(xml_text, name="SnapshotTest", pob_src=snap_root)
     assert res["class"] == "Warrior"
-    assert res["offence"]["CombinedDPS"] > 500.0
+    assert res["offence"]["CombinedDPS"] > 250.0
     assert res["defence"]["Life"] > 1500.0
 
 

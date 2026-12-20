@@ -38,13 +38,13 @@
       "(20-30)% increased Critical Hit Chance for Attacks"
     ],
     "explicits": [
-      "(10-15)% reduced Attack Speed",
       "Attacks Gain (10-20)% of Physical Damage as extra Chaos Damage",
+      "(10-15)% reduced Attack Speed",
       "Chaos Damage from Hits also Contributes to Freeze Buildup",
       "Chaos Damage from Hits also Contributes to Electrocute Buildup"
     ],
     "tags": [],
-    "raw_text": "Beyond Reach\nVisceral Quiver\nSource: Drops from unique{Xesht, We That Are One} in normal{Twisted Domain}\nImplicits: 1\n(20-30)% increased Critical Hit Chance for Attacks\n(10-15)% reduced Attack Speed\nAttacks Gain (10-20)% of Physical Damage as extra Chaos Damage\nChaos Damage from Hits also Contributes to Freeze Buildup\nChaos Damage from Hits also Contributes to Electrocute Buildup",
+    "raw_text": "Beyond Reach\nVisceral Quiver\nSource: Drops from unique{Xesht, We That Are One} in normal{Twisted Domain}\nImplicits: 1\n(20-30)% increased Critical Hit Chance for Attacks\nAttacks Gain (10-20)% of Physical Damage as extra Chaos Damage\n(10-15)% reduced Attack Speed\nChaos Damage from Hits also Contributes to Freeze Buildup\nChaos Damage from Hits also Contributes to Electrocute Buildup",
     "item_class": "Quiver",
     "inventory_width": 2,
     "inventory_height": 3
@@ -105,7 +105,7 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "100% chance to Pierce an Enemy"
+      "+100% Surpassing chance to Pierce a target"
     ],
     "explicits": [
       "+(60-90) to maximum Life",
@@ -116,7 +116,7 @@
       "Projectiles have (42-64)% increased Critical Hit chance for each time they have Pierced"
     ],
     "tags": [],
-    "raw_text": "Drillneck\nPenetrating Quiver\nSource: Drops from unique{Atziri's Vault} in normal{Vaal Temple}\nLeague: Fate of the Vaal\nImplicits: 1\n100% chance to Pierce an Enemy\n+(60-90) to maximum Life\n(8-12)% increased Attack Speed\nGain Deflection Rating equal to (24-32)% of Evasion Rating\nAttack Projectiles Return if they Pierced at least (2-4) times\nProjectiles deal (42-64)% increased Damage with Hits for each time they have Pierced\nProjectiles have (42-64)% increased Critical Hit chance for each time they have Pierced",
+    "raw_text": "Drillneck\nPenetrating Quiver\nSource: Drops from unique{Atziri's Vault} in normal{Vaal Temple}\nLeague: Fate of the Vaal\nImplicits: 1\n+100% Surpassing chance to Pierce a target\n+(60-90) to maximum Life\n(8-12)% increased Attack Speed\nGain Deflection Rating equal to (24-32)% of Evasion Rating\nAttack Projectiles Return if they Pierced at least (2-4) times\nProjectiles deal (42-64)% increased Damage with Hits for each time they have Pierced\nProjectiles have (42-64)% increased Critical Hit chance for each time they have Pierced",
     "item_class": "Quiver",
     "inventory_width": 2,
     "inventory_height": 3
@@ -138,12 +138,12 @@
     "explicits": [
       "(5-10)% increased Attack Speed",
       "Gain 5 Life per Enemy Hit with Attacks",
-      "(15-25)% chance to Pierce an Enemy",
+      "+(15-25)% Surpassing chance to Pierce a target",
       "{variant:1}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to 5% of Flask's Life Recovery amount",
       "{variant:2}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to (5-10)% of Flask's Life Recovery amount"
     ],
     "tags": [],
-    "raw_text": "The Lethal Draw\nSacral Quiver\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGain (2-3) Life per Enemy Hit with Attacks\n(5-10)% increased Attack Speed\nGain 5 Life per Enemy Hit with Attacks\n(15-25)% chance to Pierce an Enemy\n{variant:1}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to 5% of Flask's Life Recovery amount\n{variant:2}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to (5-10)% of Flask's Life Recovery amount",
+    "raw_text": "The Lethal Draw\nSacral Quiver\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGain (2-3) Life per Enemy Hit with Attacks\n(5-10)% increased Attack Speed\nGain 5 Life per Enemy Hit with Attacks\n+(15-25)% Surpassing chance to Pierce a target\n{variant:1}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to 5% of Flask's Life Recovery amount\n{variant:2}Bow Attacks consume 10% of your maximum Life Flask Charges if possible to deal added Physical damage equal to (5-10)% of Flask's Life Recovery amount",
     "item_class": "Quiver",
     "inventory_width": 2,
     "inventory_height": 3
@@ -158,7 +158,7 @@
     "variants": [],
     "implicits": [
       "Grants Skill: Level (1-20) Bursting Fen Toad",
-      "(20-30)% chance to Poison on Hit with Attacks"
+      "(15-25)% increased Magnitude of Poison you inflict"
     ],
     "explicits": [
       "Adds (6-10) to (13-17) Physical Damage to Attacks",
@@ -168,7 +168,7 @@
       "Blind Targets when you Poison them"
     ],
     "tags": [],
-    "raw_text": "Murkshaft\nToxic Quiver\nLeague: Dawn of the Hunt\nImplicits: 2\nGrants Skill: Level (1-20) Bursting Fen Toad\n(20-30)% chance to Poison on Hit with Attacks\nAdds (6-10) to (13-17) Physical Damage to Attacks\nGain (10-15) Mana per enemy killed\n(10-20)% increased Poison Duration\n(20-30)% chance to Poison on Hit with Attacks\nBlind Targets when you Poison them",
+    "raw_text": "Murkshaft\nToxic Quiver\nLeague: Dawn of the Hunt\nImplicits: 2\nGrants Skill: Level (1-20) Bursting Fen Toad\n(15-25)% increased Magnitude of Poison you inflict\nAdds (6-10) to (13-17) Physical Damage to Attacks\nGain (10-15) Mana per enemy killed\n(10-20)% increased Poison Duration\n(20-30)% chance to Poison on Hit with Attacks\nBlind Targets when you Poison them",
     "item_class": "Quiver",
     "inventory_width": 2,
     "inventory_height": 3

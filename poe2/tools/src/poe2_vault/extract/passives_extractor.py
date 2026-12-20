@@ -95,6 +95,14 @@ def extract_passives(
                 neighbors[u].add(v)
                 neighbors.setdefault(v, set()).add(u)
 
+    ggg_recipes: dict[str, list[Any]] = {}
+    ggg_data_path = raw_ggg / "data.json"
+    if ggg_data_path.is_file():
+        ggg_nodes = (json.loads(ggg_data_path.read_text(encoding="utf-8")).get("nodes") or {})
+        for g_nid, g_node in ggg_nodes.items():
+            if isinstance(g_node, dict) and g_node.get("recipe"):
+                ggg_recipes[str(g_nid)] = g_node["recipe"]
+
     keystones: list[dict[str, Any]] = []
     notables: list[dict[str, Any]] = []
     anoints: list[dict[str, Any]] = []
@@ -115,7 +123,7 @@ def extract_passives(
             "classes_start": classes_start,
             "stats": n.get("stats") or [],
             "reminder": n.get("reminderText") or [],
-            "recipe": n.get("recipe") or [],
+            "recipe": n.get("recipe") or ggg_recipes.get(uid) or [],
             "is_proxy": bool(n.get("isProxy", False)),
             "neighbors": adj_list,
         }

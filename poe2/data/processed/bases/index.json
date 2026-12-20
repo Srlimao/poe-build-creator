@@ -303,6 +303,18 @@
     ]
   },
   {
+    "name": "Scarlet Pendant",
+    "base_id": "Metadata/Items/Amulets/FourAmuletUnique2",
+    "slot": "amulet",
+    "type": "Amulet",
+    "item_class": "Amulet",
+    "drop_level": 60,
+    "tags": [
+      "amulet",
+      "default"
+    ]
+  },
+  {
     "name": "Dull Hatchet",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandAxes/FourOneHandAxe1",
     "slot": "axe",
@@ -328,6 +340,7 @@
     "tags": [
       "axe",
       "default",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "weapon"
@@ -345,6 +358,7 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ]
   },
@@ -360,6 +374,7 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ]
   },
@@ -375,6 +390,7 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "thebeast_basetype",
       "weapon"
     ]
   },
@@ -500,6 +516,7 @@
     "tags": [
       "axe",
       "default",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "weapon"
@@ -531,6 +548,7 @@
     "tags": [
       "axe",
       "default",
+      "karui_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -546,6 +564,7 @@
     "tags": [
       "axe",
       "default",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -561,6 +580,7 @@
     "tags": [
       "axe",
       "default",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -576,6 +596,7 @@
     "tags": [
       "axe",
       "default",
+      "thebeast_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -703,6 +724,7 @@
     "tags": [
       "axe",
       "default",
+      "karui_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -995,6 +1017,20 @@
     ]
   },
   {
+    "name": "Loaded Belt",
+    "base_id": "Metadata/Items/Belts/FourBeltUnique1",
+    "slot": "belt",
+    "type": "Belt",
+    "item_class": "Belt",
+    "drop_level": 60,
+    "tags": [
+      "belt",
+      "default",
+      "genesis_tree_caster",
+      "genesis_tree_minion"
+    ]
+  },
+  {
     "name": "Golden Mantle",
     "base_id": "Metadata/Items/Armours/BodyArmours/BodyDemigods1",
     "slot": "body",
@@ -1008,6 +1044,19 @@
       "demigods",
       "not_for_sale",
       "str_dex_int_armour"
+    ]
+  },
+  {
+    "name": "Golden Plate",
+    "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDemigod",
+    "slot": "body",
+    "type": "Body Armour",
+    "item_class": "Body Armour",
+    "drop_level": 1,
+    "tags": [
+      "armour",
+      "body_armour",
+      "default"
     ]
   },
   {
@@ -1114,7 +1163,8 @@
       "armour",
       "body_armour",
       "default",
-      "dex_armour"
+      "dex_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -1158,7 +1208,8 @@
       "armour",
       "body_armour",
       "default",
-      "dex_armour"
+      "dex_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -1187,7 +1238,8 @@
       "armour",
       "body_armour",
       "default",
-      "dex_armour"
+      "dex_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -1221,7 +1273,7 @@
     ]
   },
   {
-    "name": "Mail Coat",
+    "name": "Belted Coat",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDex14",
     "slot": "body",
     "type": "Body Armour",
@@ -1235,7 +1287,7 @@
     ]
   },
   {
-    "name": "Runeforged Mail Coat",
+    "name": "Runeforged Belted Coat",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDex14Verisium",
     "slot": "body",
     "type": "Body Armour",
@@ -1250,7 +1302,7 @@
     ]
   },
   {
-    "name": "Armoured Vest",
+    "name": "Adorned Coat",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDex15",
     "slot": "body",
     "type": "Body Armour",
@@ -1264,7 +1316,7 @@
     ]
   },
   {
-    "name": "Runeforged Armoured Vest",
+    "name": "Runeforged Adorned Coat",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDex15Verisium",
     "slot": "body",
     "type": "Body Armour",
@@ -1279,7 +1331,7 @@
     ]
   },
   {
-    "name": "Runemastered Armoured Vest",
+    "name": "Runemastered Adorned Coat",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDex15VerisiumUnique1",
     "slot": "body",
     "type": "Body Armour",
@@ -1927,7 +1979,8 @@
       "armour",
       "body_armour",
       "default",
-      "dex_int_armour"
+      "dex_int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -1946,7 +1999,7 @@
     ]
   },
   {
-    "name": "Torment Jacket",
+    "name": "Reckoner Jacket",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt11",
     "slot": "body",
     "type": "Body Armour",
@@ -1956,11 +2009,12 @@
       "armour",
       "body_armour",
       "default",
-      "dex_int_armour"
+      "dex_int_armour",
+      "thebeast_basetype"
     ]
   },
   {
-    "name": "Runeforged Torment Jacket",
+    "name": "Runeforged Reckoner Jacket",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt11Verisium",
     "slot": "body",
     "type": "Body Armour",
@@ -1975,7 +2029,22 @@
     ]
   },
   {
-    "name": "Devout Garb",
+    "name": "Runemastered Torment Jacket",
+    "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt11VerisiumUnique1",
+    "slot": "body",
+    "type": "Body Armour",
+    "item_class": "Body Armour",
+    "drop_level": 65,
+    "tags": [
+      "armour",
+      "body_armour",
+      "default",
+      "dex_int_armour",
+      "runeforged"
+    ]
+  },
+  {
+    "name": "Umbral Garb",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt12",
     "slot": "body",
     "type": "Body Armour",
@@ -1989,7 +2058,7 @@
     ]
   },
   {
-    "name": "Runeforged Devout Garb",
+    "name": "Runeforged Umbral Garb",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyDexInt12Verisium",
     "slot": "body",
     "type": "Body Armour",
@@ -2634,7 +2703,8 @@
       "armour",
       "body_armour",
       "default",
-      "dex_int_armour"
+      "dex_int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -2784,7 +2854,8 @@
       "armour",
       "body_armour",
       "default",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -2803,7 +2874,7 @@
     ]
   },
   {
-    "name": "Plated Raiment",
+    "name": "Scholar's Raiment",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyInt12",
     "slot": "body",
     "type": "Body Armour",
@@ -2813,11 +2884,12 @@
       "armour",
       "body_armour",
       "default",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ]
   },
   {
-    "name": "Runeforged Plated Raiment",
+    "name": "Runeforged Scholar's Raiment",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyInt12Verisium",
     "slot": "body",
     "type": "Body Armour",
@@ -2832,7 +2904,7 @@
     ]
   },
   {
-    "name": "Runemastered Plated Raiment",
+    "name": "Runemastered Scholar's Raiment",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyInt12VerisiumUnique1",
     "slot": "body",
     "type": "Body Armour",
@@ -2857,7 +2929,8 @@
       "armour",
       "body_armour",
       "default",
-      "int_armour"
+      "int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -2891,7 +2964,7 @@
     ]
   },
   {
-    "name": "Enlightened Robe",
+    "name": "Arcane Raiment",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyInt14",
     "slot": "body",
     "type": "Body Armour",
@@ -2905,7 +2978,7 @@
     ]
   },
   {
-    "name": "Runeforged Enlightened Robe",
+    "name": "Runeforged Arcane Raiment",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyInt14Verisium",
     "slot": "body",
     "type": "Body Armour",
@@ -2920,7 +2993,7 @@
     ]
   },
   {
-    "name": "Runemastered Enlightened Robe",
+    "name": "Runemastered Arcane Raiment",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyInt14VerisiumUnique1",
     "slot": "body",
     "type": "Body Armour",
@@ -2935,7 +3008,7 @@
     ]
   },
   {
-    "name": "Arcane Raiment",
+    "name": "Enlightened Robe",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyInt15",
     "slot": "body",
     "type": "Body Armour",
@@ -2949,7 +3022,7 @@
     ]
   },
   {
-    "name": "Runeforged Arcane Raiment",
+    "name": "Runeforged Enlightened Robe",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyInt15Verisium",
     "slot": "body",
     "type": "Body Armour",
@@ -3675,6 +3748,7 @@
       "armour",
       "body_armour",
       "default",
+      "oriath_basetype",
       "str_armour"
     ]
   },
@@ -3704,6 +3778,7 @@
       "armour",
       "body_armour",
       "default",
+      "oriath_basetype",
       "str_armour"
     ]
   },
@@ -3733,7 +3808,8 @@
       "armour",
       "body_armour",
       "default",
-      "str_armour"
+      "str_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -4443,6 +4519,7 @@
       "armour",
       "body_armour",
       "default",
+      "oriath_basetype",
       "str_dex_armour"
     ]
   },
@@ -4472,7 +4549,8 @@
       "armour",
       "body_armour",
       "default",
-      "str_dex_armour"
+      "str_dex_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -4593,7 +4671,7 @@
     ]
   },
   {
-    "name": "Slayer Armour",
+    "name": "Overclad Armour",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex13",
     "slot": "body",
     "type": "Body Armour",
@@ -4607,7 +4685,7 @@
     ]
   },
   {
-    "name": "Runeforged Slayer Armour",
+    "name": "Runeforged Overclad Armour",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyStrDex13Verisium",
     "slot": "body",
     "type": "Body Armour",
@@ -5298,6 +5376,7 @@
       "armour",
       "body_armour",
       "default",
+      "oriath_basetype",
       "str_dex_armour"
     ]
   },
@@ -5673,6 +5752,20 @@
     ]
   },
   {
+    "name": "Maji Platemail",
+    "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyStrDexUnique1",
+    "slot": "body",
+    "type": "Body Armour",
+    "item_class": "Body Armour",
+    "drop_level": 65,
+    "tags": [
+      "armour",
+      "body_armour",
+      "default",
+      "str_dex_armour"
+    ]
+  },
+  {
     "name": "Pilgrim Vestments",
     "base_id": "Metadata/Items/Armours/BodyArmours/FourBodyStrInt1",
     "slot": "body",
@@ -5698,6 +5791,7 @@
       "armour",
       "body_armour",
       "default",
+      "oriath_basetype",
       "str_int_armour"
     ]
   },
@@ -5727,7 +5821,8 @@
       "armour",
       "body_armour",
       "default",
-      "str_int_armour"
+      "str_int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -6466,6 +6561,7 @@
       "armour",
       "body_armour",
       "default",
+      "oriath_basetype",
       "str_int_armour"
     ]
   },
@@ -6570,6 +6666,19 @@
       "default",
       "demigods",
       "not_for_sale"
+    ]
+  },
+  {
+    "name": "Golden Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDemigod",
+    "slot": "boots",
+    "type": "Boots",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "tags": [
+      "armour",
+      "boots",
+      "default"
     ]
   },
   {
@@ -6770,7 +6879,7 @@
     ]
   },
   {
-    "name": "Steeltoe Boots",
+    "name": "Studded Boots",
     "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4",
     "slot": "boots",
     "type": "Boots",
@@ -6843,7 +6952,7 @@
     ]
   },
   {
-    "name": "Runeforged Steeltoe Boots",
+    "name": "Runeforged Studded Boots",
     "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4Verisium",
     "slot": "boots",
     "type": "Boots",
@@ -6859,7 +6968,7 @@
     ]
   },
   {
-    "name": "Runemastered Steeltoe Boots",
+    "name": "Runemastered Studded Boots",
     "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4VerisiumUnique1",
     "slot": "boots",
     "type": "Boots",
@@ -7052,7 +7161,8 @@
       "armour",
       "boots",
       "default",
-      "dex_armour"
+      "dex_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -7081,7 +7191,8 @@
       "armour",
       "boots",
       "default",
-      "dex_armour"
+      "dex_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -7441,7 +7552,8 @@
       "armour",
       "boots",
       "default",
-      "dex_int_armour"
+      "dex_int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -7485,7 +7597,8 @@
       "armour",
       "boots",
       "default",
-      "dex_int_armour"
+      "dex_int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -7501,6 +7614,20 @@
       "default",
       "dex_int_armour",
       "runeforged"
+    ]
+  },
+  {
+    "name": "Featherweight Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
     ]
   },
   {
@@ -7984,7 +8111,8 @@
       "armour",
       "boots",
       "default",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -8013,7 +8141,8 @@
       "armour",
       "boots",
       "default",
-      "int_armour"
+      "int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -8512,6 +8641,7 @@
       "armour",
       "boots",
       "default",
+      "oriath_basetype",
       "str_armour"
     ]
   },
@@ -8541,7 +8671,8 @@
       "armour",
       "boots",
       "default",
-      "str_armour"
+      "str_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -8933,6 +9064,7 @@
       "armour",
       "boots",
       "default",
+      "oriath_basetype",
       "str_dex_armour"
     ]
   },
@@ -8962,7 +9094,8 @@
       "armour",
       "boots",
       "default",
-      "str_dex_armour"
+      "str_dex_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -9350,6 +9483,7 @@
       "armour",
       "boots",
       "default",
+      "oriath_basetype",
       "str_int_armour"
     ]
   },
@@ -9379,7 +9513,8 @@
       "armour",
       "boots",
       "default",
-      "str_int_armour"
+      "str_int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -9461,15 +9596,16 @@
     ]
   },
   {
-    "name": "Greatbow",
-    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+    "name": "Chieftain Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10Endgame",
     "slot": "bow",
     "type": "Bow",
     "item_class": "Bow",
-    "drop_level": 54,
+    "drop_level": 76,
     "tags": [
       "bow",
       "default",
+      "karui_basetype",
       "ranged",
       "two_hand_weapon",
       "twohand",
@@ -9478,6 +9614,23 @@
   },
   {
     "name": "Double Limb Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
+    "slot": "bow",
+    "type": "Bow",
+    "item_class": "Bow",
+    "drop_level": 54,
+    "tags": [
+      "bow",
+      "default",
+      "oriath_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Greatbow",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
     "slot": "bow",
     "type": "Bow",
@@ -9486,6 +9639,24 @@
     "tags": [
       "bow",
       "default",
+      "oriath_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Warbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "item_class": "Bow",
+    "drop_level": 75,
+    "tags": [
+      "bow",
+      "default",
+      "oriath_basetype",
       "ranged",
       "two_hand_weapon",
       "twohand",
@@ -9935,6 +10106,7 @@
       "default",
       "ezomyte_basetype",
       "ranged",
+      "runeforged",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -10216,6 +10388,28 @@
     ]
   },
   {
+    "name": "Prospero's Coin",
+    "base_id": "Metadata/Items/AssassinCoins/AssassinCoin1",
+    "slot": "coin",
+    "type": "Prospero's Coin",
+    "item_class": "AssassinCoin",
+    "drop_level": 1,
+    "tags": [
+      "default"
+    ]
+  },
+  {
+    "name": "Prospero's Coin",
+    "base_id": "Metadata/Items/AssassinCoins/AssassinCoin2",
+    "slot": "coin",
+    "type": "Prospero's Coin",
+    "item_class": "AssassinCoin",
+    "drop_level": 1,
+    "tags": [
+      "default"
+    ]
+  },
+  {
     "name": "Makeshift Crossbow",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow1",
     "slot": "crossbow",
@@ -10276,6 +10470,7 @@
     "tags": [
       "crossbow",
       "default",
+      "oriath_basetype",
       "ranged",
       "two_hand_weapon",
       "twohand",
@@ -10292,6 +10487,7 @@
     "tags": [
       "crossbow",
       "default",
+      "oriath_basetype",
       "ranged",
       "two_hand_weapon",
       "twohand",
@@ -10309,6 +10505,24 @@
       "crossbow",
       "default",
       "ranged",
+      "thebeast_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Extravagant Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow13Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "item_class": "Crossbow",
+    "drop_level": 79,
+    "tags": [
+      "crossbow",
+      "default",
+      "ranged",
+      "thebeast_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -10545,6 +10759,23 @@
     ]
   },
   {
+    "name": "Intricate Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow6Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "item_class": "Crossbow",
+    "drop_level": 73,
+    "tags": [
+      "crossbow",
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
     "name": "Bombard Crossbow",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow7",
     "slot": "crossbow",
@@ -10653,6 +10884,40 @@
       "crossbow",
       "default",
       "karui_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Infernal Crossbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbow9Endgame",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "item_class": "Crossbow",
+    "drop_level": 77,
+    "tags": [
+      "crossbow",
+      "default",
+      "karui_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Conscripted Instrument",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Crossbows/FourCrossbowUnique1",
+    "slot": "crossbow",
+    "type": "Crossbow",
+    "item_class": "Crossbow",
+    "drop_level": 65,
+    "tags": [
+      "crossbow",
+      "default",
+      "maraketh_basetype",
       "ranged",
       "two_hand_weapon",
       "twohand",
@@ -10818,7 +11083,7 @@
     ]
   },
   {
-    "name": "Kris Knife",
+    "name": "Phantom Kris",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10",
     "slot": "dagger",
     "type": "Dagger",
@@ -10827,6 +11092,23 @@
     "tags": [
       "dagger",
       "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Spectral Kris",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger10Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 76,
+    "tags": [
+      "dagger",
+      "default",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "weapon"
@@ -10844,11 +11126,12 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ]
   },
   {
-    "name": "Arcane Dirk",
+    "name": "Charged Dirk",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12",
     "slot": "dagger",
     "type": "Dagger",
@@ -10859,6 +11142,23 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Storm Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger12Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 77,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "oriath_basetype",
       "weapon"
     ]
   },
@@ -10874,6 +11174,7 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "thebeast_basetype",
       "weapon"
     ]
   },
@@ -10894,12 +11195,44 @@
     ]
   },
   {
+    "name": "Hexed Blade",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger2Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 67,
+    "tags": [
+      "dagger",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ]
+  },
+  {
     "name": "Simple Dagger",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3",
     "slot": "dagger",
     "type": "Dagger",
     "item_class": "Dagger",
     "drop_level": 10,
+    "tags": [
+      "dagger",
+      "default",
+      "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Honed Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger3Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 72,
     "tags": [
       "dagger",
       "default",
@@ -10942,12 +11275,44 @@
     ]
   },
   {
+    "name": "Crescent Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger5Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 79,
+    "tags": [
+      "dagger",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ]
+  },
+  {
     "name": "Engraved Knife",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6",
     "slot": "dagger",
     "type": "Dagger",
     "item_class": "Dagger",
     "drop_level": 27,
+    "tags": [
+      "dagger",
+      "default",
+      "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Ornate Knife",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger6Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 77,
     "tags": [
       "dagger",
       "default",
@@ -10974,6 +11339,22 @@
     ]
   },
   {
+    "name": "Midnight Dirk",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger7Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 74,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ]
+  },
+  {
     "name": "Bloodletting Dagger",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8",
     "slot": "dagger",
@@ -10990,12 +11371,60 @@
     ]
   },
   {
+    "name": "Ritual Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger8Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 78,
+    "tags": [
+      "dagger",
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "vaal_basetype",
+      "weapon"
+    ]
+  },
+  {
     "name": "Mail Breaker",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9",
     "slot": "dagger",
     "type": "Dagger",
     "item_class": "Dagger",
     "drop_level": 45,
+    "tags": [
+      "dagger",
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Plate Piercer",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDagger9Endgame",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 75,
+    "tags": [
+      "dagger",
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Winged Dagger",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Daggers/FourDaggerUnique1",
+    "slot": "dagger",
+    "type": "Dagger",
+    "item_class": "Dagger",
+    "drop_level": 61,
     "tags": [
       "dagger",
       "default",
@@ -11044,6 +11473,7 @@
     "tags": [
       "default",
       "flail",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "weapon"
@@ -11061,6 +11491,7 @@
       "flail",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ]
   },
@@ -11076,6 +11507,7 @@
       "flail",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ]
   },
@@ -11091,6 +11523,7 @@
       "flail",
       "one_hand_weapon",
       "onehand",
+      "thebeast_basetype",
       "weapon"
     ]
   },
@@ -11216,6 +11649,7 @@
     "tags": [
       "default",
       "flail",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "weapon"
@@ -11625,6 +12059,19 @@
     ]
   },
   {
+    "name": "Anemic Flask",
+    "base_id": "Metadata/Items/Flasks/FourFlaskManaUnique1",
+    "slot": "flask",
+    "type": "Flask",
+    "item_class": "ManaFlask",
+    "drop_level": 60,
+    "tags": [
+      "default",
+      "flask",
+      "mana_flask"
+    ]
+  },
+  {
     "name": "Twig Focus",
     "base_id": "Metadata/Items/Armours/Focii/FourFocus1",
     "slot": "focus",
@@ -11702,7 +12149,7 @@
     ]
   },
   {
-    "name": "Elegant Focus",
+    "name": "Attuned Focus",
     "base_id": "Metadata/Items/Armours/Focii/FourFocus11",
     "slot": "focus",
     "type": "Focus",
@@ -11712,7 +12159,8 @@
       "armour",
       "default",
       "focus",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -11731,7 +12179,7 @@
     ]
   },
   {
-    "name": "Attuned Focus",
+    "name": "Radiant Focus",
     "base_id": "Metadata/Items/Armours/Focii/FourFocus12",
     "slot": "focus",
     "type": "Focus",
@@ -11741,7 +12189,8 @@
       "armour",
       "default",
       "focus",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -11760,7 +12209,7 @@
     ]
   },
   {
-    "name": "Magus Focus",
+    "name": "Oracular Focus",
     "base_id": "Metadata/Items/Armours/Focii/FourFocus13",
     "slot": "focus",
     "type": "Focus",
@@ -11770,7 +12219,8 @@
       "armour",
       "default",
       "focus",
-      "int_armour"
+      "int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -12397,6 +12847,19 @@
     ]
   },
   {
+    "name": "Golden Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDemigod",
+    "slot": "gloves",
+    "type": "Gloves",
+    "item_class": "Gloves",
+    "drop_level": 1,
+    "tags": [
+      "armour",
+      "default",
+      "gloves"
+    ]
+  },
+  {
     "name": "Suede Bracers",
     "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDex1",
     "slot": "gloves",
@@ -12877,7 +13340,8 @@
       "armour",
       "default",
       "dex_armour",
-      "gloves"
+      "gloves",
+      "oriath_basetype"
     ]
   },
   {
@@ -12906,7 +13370,8 @@
       "armour",
       "default",
       "dex_armour",
-      "gloves"
+      "gloves",
+      "thebeast_basetype"
     ]
   },
   {
@@ -13205,6 +13670,7 @@
       "default",
       "dex_int_armour",
       "gloves",
+      "runeforged",
       "vaal_basetype"
     ]
   },
@@ -13271,6 +13737,22 @@
     ]
   },
   {
+    "name": "Runemastered Buckled Wraps",
+    "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt4VerisiumUnique1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "item_class": "Gloves",
+    "drop_level": 65,
+    "tags": [
+      "armour",
+      "default",
+      "dex_int_armour",
+      "gloves",
+      "karui_basetype",
+      "runeforged"
+    ]
+  },
+  {
     "name": "Furtive Wraps",
     "base_id": "Metadata/Items/Armours/Gloves/FourGlovesDexInt5",
     "slot": "gloves",
@@ -13281,7 +13763,8 @@
       "armour",
       "default",
       "dex_int_armour",
-      "gloves"
+      "gloves",
+      "oriath_basetype"
     ]
   },
   {
@@ -13325,7 +13808,8 @@
       "armour",
       "default",
       "dex_int_armour",
-      "gloves"
+      "gloves",
+      "thebeast_basetype"
     ]
   },
   {
@@ -13884,7 +14368,8 @@
       "armour",
       "default",
       "gloves",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -13928,7 +14413,8 @@
       "armour",
       "default",
       "gloves",
-      "int_armour"
+      "int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -14427,6 +14913,7 @@
       "armour",
       "default",
       "gloves",
+      "oriath_basetype",
       "str_armour"
     ]
   },
@@ -14461,7 +14948,7 @@
     ]
   },
   {
-    "name": "Grand Mitts",
+    "name": "Destroyer Mitts",
     "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr8",
     "slot": "gloves",
     "type": "Gloves",
@@ -14471,11 +14958,12 @@
       "armour",
       "default",
       "gloves",
-      "str_armour"
+      "str_armour",
+      "thebeast_basetype"
     ]
   },
   {
-    "name": "Runeforged Grand Mitts",
+    "name": "Runeforged Destroyer Mitts",
     "base_id": "Metadata/Items/Armours/Gloves/FourGlovesStr8Verisium",
     "slot": "gloves",
     "type": "Gloves",
@@ -14863,6 +15351,7 @@
       "armour",
       "default",
       "gloves",
+      "oriath_basetype",
       "str_dex_armour"
     ]
   },
@@ -14907,7 +15396,8 @@
       "armour",
       "default",
       "gloves",
-      "str_dex_armour"
+      "str_dex_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -15357,6 +15847,7 @@
       "armour",
       "default",
       "gloves",
+      "oriath_basetype",
       "str_int_armour"
     ]
   },
@@ -15386,7 +15877,8 @@
       "armour",
       "default",
       "gloves",
-      "str_int_armour"
+      "str_int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -15420,6 +15912,34 @@
     ]
   },
   {
+    "name": "Golden Bracers",
+    "base_id": "Metadata/Items/Armours/Gloves/GlovesDemigods1",
+    "slot": "gloves",
+    "type": "Gloves",
+    "item_class": "Gloves",
+    "drop_level": 12,
+    "tags": [
+      "armour",
+      "default",
+      "demigods",
+      "gloves",
+      "not_for_sale"
+    ]
+  },
+  {
+    "name": "Golden Visage",
+    "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDemigod",
+    "slot": "helmet",
+    "type": "Helmet",
+    "item_class": "Helmet",
+    "drop_level": 1,
+    "tags": [
+      "armour",
+      "default",
+      "helmet"
+    ]
+  },
+  {
     "name": "Shabby Hood",
     "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex1",
     "slot": "helmet",
@@ -15445,7 +15965,8 @@
       "armour",
       "default",
       "dex_armour",
-      "helmet"
+      "helmet",
+      "thebeast_basetype"
     ]
   },
   {
@@ -15479,7 +16000,7 @@
     ]
   },
   {
-    "name": "Armoured Cap",
+    "name": "Plumed Cap",
     "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex11",
     "slot": "helmet",
     "type": "Helmet",
@@ -15489,11 +16010,12 @@
       "armour",
       "default",
       "dex_armour",
-      "helmet"
+      "helmet",
+      "thebeast_basetype"
     ]
   },
   {
-    "name": "Runeforged Armoured Cap",
+    "name": "Runeforged Plumed Cap",
     "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex11Verisium",
     "slot": "helmet",
     "type": "Helmet",
@@ -15508,7 +16030,7 @@
     ]
   },
   {
-    "name": "Runemastered Armoured Cap",
+    "name": "Runemastered Plumed Cap",
     "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex11VerisiumUnique1",
     "slot": "helmet",
     "type": "Helmet",
@@ -15704,7 +16226,7 @@
     ]
   },
   {
-    "name": "Runeforged Lace Hood",
+    "name": "Runemastered Lace Hood",
     "base_id": "Metadata/Items/Armours/Helmets/FourHelmetDex3VerisiumUnique1",
     "slot": "helmet",
     "type": "Helmet",
@@ -16096,7 +16618,8 @@
       "armour",
       "default",
       "dex_armour",
-      "helmet"
+      "helmet",
+      "thebeast_basetype"
     ]
   },
   {
@@ -16640,7 +17163,8 @@
       "armour",
       "default",
       "dex_int_armour",
-      "helmet"
+      "helmet",
+      "oriath_basetype"
     ]
   },
   {
@@ -16669,7 +17193,8 @@
       "armour",
       "default",
       "dex_int_armour",
-      "helmet"
+      "helmet",
+      "thebeast_basetype"
     ]
   },
   {
@@ -16728,7 +17253,8 @@
       "armour",
       "default",
       "helmet",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -16772,7 +17298,8 @@
       "armour",
       "default",
       "helmet",
-      "int_armour"
+      "int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -17395,7 +17922,8 @@
       "armour",
       "default",
       "helmet",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ]
   },
   {
@@ -17439,6 +17967,7 @@
       "armour",
       "default",
       "helmet",
+      "oriath_basetype",
       "str_armour"
     ]
   },
@@ -17468,7 +17997,8 @@
       "armour",
       "default",
       "helmet",
-      "str_armour"
+      "str_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -18060,6 +18590,7 @@
       "armour",
       "default",
       "helmet",
+      "oriath_basetype",
       "str_armour"
     ]
   },
@@ -18573,6 +19104,7 @@
       "armour",
       "default",
       "helmet",
+      "oriath_basetype",
       "str_dex_armour"
     ]
   },
@@ -18617,7 +19149,8 @@
       "armour",
       "default",
       "helmet",
-      "str_dex_armour"
+      "str_dex_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -19251,6 +19784,7 @@
       "armour",
       "default",
       "helmet",
+      "oriath_basetype",
       "str_int_armour"
     ]
   },
@@ -19280,7 +19814,8 @@
       "armour",
       "default",
       "helmet",
-      "str_int_armour"
+      "str_int_armour",
+      "thebeast_basetype"
     ]
   },
   {
@@ -19682,6 +20217,7 @@
       "mace",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ]
   },
@@ -19697,6 +20233,7 @@
       "mace",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ]
   },
@@ -19712,6 +20249,7 @@
       "mace",
       "one_hand_weapon",
       "onehand",
+      "thebeast_basetype",
       "weapon"
     ]
   },
@@ -20373,6 +20911,7 @@
     "tags": [
       "default",
       "mace",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -20388,6 +20927,7 @@
     "tags": [
       "default",
       "mace",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -20403,6 +20943,7 @@
     "tags": [
       "default",
       "mace",
+      "thebeast_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -21584,7 +22125,7 @@
     ]
   },
   {
-    "name": "Pious Sceptre",
+    "name": "Chronal Sceptre",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptre12",
     "slot": "sceptre",
     "type": "Sceptre",
@@ -21724,6 +22265,7 @@
     "item_class": "Sceptre",
     "drop_level": 36,
     "tags": [
+      "cold_implicit_skill",
       "default",
       "onehand",
       "sceptre"
@@ -21740,6 +22282,32 @@
       "default",
       "onehand",
       "sceptre"
+    ]
+  },
+  {
+    "name": "Shrine Sceptre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Sceptres/FourSceptreUnique1",
+    "slot": "sceptre",
+    "type": "Sceptre",
+    "item_class": "Sceptre",
+    "drop_level": 26,
+    "tags": [
+      "default",
+      "onehand",
+      "sceptre"
+    ]
+  },
+  {
+    "name": "Golden Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDemigod",
+    "slot": "shield",
+    "type": "Shield",
+    "item_class": "TowerShield",
+    "drop_level": 1,
+    "tags": [
+      "armour",
+      "default",
+      "shield"
     ]
   },
   {
@@ -21807,6 +22375,7 @@
       "default",
       "dex_armour",
       "dex_shield",
+      "oriath_basetype",
       "shield"
     ]
   },
@@ -21857,6 +22426,7 @@
       "default",
       "dex_armour",
       "dex_shield",
+      "oriath_basetype",
       "shield"
     ]
   },
@@ -21907,7 +22477,8 @@
       "default",
       "dex_armour",
       "dex_shield",
-      "shield"
+      "shield",
+      "thebeast_basetype"
     ]
   },
   {
@@ -22706,6 +23277,7 @@
     "tags": [
       "armour",
       "default",
+      "oriath_basetype",
       "shield",
       "str_armour",
       "str_shield"
@@ -22737,6 +23309,7 @@
     "tags": [
       "armour",
       "default",
+      "oriath_basetype",
       "shield",
       "str_armour",
       "str_shield"
@@ -22770,7 +23343,8 @@
       "default",
       "shield",
       "str_armour",
-      "str_shield"
+      "str_shield",
+      "thebeast_basetype"
     ]
   },
   {
@@ -23533,7 +24107,8 @@
       "ezomyte_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23546,10 +24121,11 @@
     "tags": [
       "armour",
       "default",
-      "karui_basetype",
+      "oriath_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23565,7 +24141,8 @@
       "karui_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23582,7 +24159,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23599,7 +24177,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23614,7 +24193,9 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe",
+      "thebeast_basetype"
     ]
   },
   {
@@ -23630,7 +24211,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23645,7 +24227,8 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23662,7 +24245,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23679,7 +24263,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23695,7 +24280,8 @@
       "ezomyte_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23710,7 +24296,8 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23725,7 +24312,8 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23741,7 +24329,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23758,7 +24347,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23774,7 +24364,8 @@
       "maraketh_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23789,7 +24380,8 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23806,7 +24398,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23822,7 +24415,8 @@
       "maraketh_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23837,7 +24431,8 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23853,7 +24448,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23868,7 +24464,8 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23884,7 +24481,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23901,7 +24499,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23918,7 +24517,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23934,6 +24534,7 @@
       "shield",
       "str_dex_armour",
       "str_dex_shield",
+      "targe",
       "vaal_basetype"
     ]
   },
@@ -23949,7 +24550,8 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23965,7 +24567,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -23982,6 +24585,7 @@
       "shield",
       "str_dex_armour",
       "str_dex_shield",
+      "targe",
       "vaal_basetype"
     ]
   },
@@ -23998,6 +24602,7 @@
       "shield",
       "str_dex_armour",
       "str_dex_shield",
+      "targe",
       "vaal_basetype"
     ]
   },
@@ -24013,7 +24618,8 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24029,7 +24635,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24044,7 +24651,8 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24060,7 +24668,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24077,6 +24686,7 @@
       "shield",
       "str_dex_armour",
       "str_dex_shield",
+      "targe",
       "vaal_basetype"
     ]
   },
@@ -24090,9 +24700,11 @@
     "tags": [
       "armour",
       "default",
+      "karui_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24108,7 +24720,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24121,9 +24734,11 @@
     "tags": [
       "armour",
       "default",
+      "karui_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24139,7 +24754,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24152,10 +24768,11 @@
     "tags": [
       "armour",
       "default",
-      "karui_basetype",
+      "oriath_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24172,7 +24789,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24188,7 +24806,8 @@
       "karui_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24205,7 +24824,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24222,7 +24842,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24234,13 +24855,13 @@
     "drop_level": 65,
     "tags": [
       "armour",
-      "buckler",
       "default",
       "karui_basetype",
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24257,7 +24878,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ]
   },
   {
@@ -24269,6 +24891,7 @@
     "drop_level": 1,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "shield",
@@ -24285,7 +24908,9 @@
     "drop_level": 57,
     "tags": [
       "armour",
+      "crest",
       "default",
+      "oriath_basetype",
       "shield",
       "str_int_armour",
       "str_int_shield"
@@ -24300,6 +24925,7 @@
     "drop_level": 57,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24316,10 +24942,12 @@
     "drop_level": 61,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
-      "str_int_shield"
+      "str_int_shield",
+      "thebeast_basetype"
     ]
   },
   {
@@ -24331,6 +24959,7 @@
     "drop_level": 61,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24347,6 +24976,7 @@
     "drop_level": 45,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24362,6 +24992,7 @@
     "drop_level": 1,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "runeforged",
@@ -24379,6 +25010,7 @@
     "drop_level": 40,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "runeforged",
@@ -24396,6 +25028,7 @@
     "drop_level": 7,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "shield",
@@ -24412,6 +25045,7 @@
     "drop_level": 48,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24427,6 +25061,7 @@
     "drop_level": 65,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24442,6 +25077,7 @@
     "drop_level": 65,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24458,6 +25094,7 @@
     "drop_level": 65,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24474,6 +25111,7 @@
     "drop_level": 7,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "runeforged",
@@ -24491,6 +25129,7 @@
     "drop_level": 40,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "runeforged",
@@ -24508,6 +25147,7 @@
     "drop_level": 16,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "shield",
@@ -24524,6 +25164,7 @@
     "drop_level": 51,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24539,6 +25180,7 @@
     "drop_level": 16,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "runeforged",
@@ -24556,6 +25198,7 @@
     "drop_level": 38,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "runeforged",
@@ -24573,6 +25216,7 @@
     "drop_level": 28,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "shield",
@@ -24589,6 +25233,7 @@
     "drop_level": 54,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24604,6 +25249,7 @@
     "drop_level": 54,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24620,6 +25266,7 @@
     "drop_level": 70,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24635,6 +25282,7 @@
     "drop_level": 70,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24651,6 +25299,7 @@
     "drop_level": 28,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "runeforged",
@@ -24668,6 +25317,7 @@
     "drop_level": 38,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "runeforged",
@@ -24685,6 +25335,7 @@
     "drop_level": 33,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24701,6 +25352,7 @@
     "drop_level": 59,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24716,6 +25368,7 @@
     "drop_level": 59,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24732,6 +25385,7 @@
     "drop_level": 33,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24749,6 +25403,7 @@
     "drop_level": 36,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24765,6 +25420,7 @@
     "drop_level": 62,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24780,6 +25436,7 @@
     "drop_level": 62,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24796,6 +25453,7 @@
     "drop_level": 75,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -24811,6 +25469,7 @@
     "drop_level": 75,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24827,6 +25486,7 @@
     "drop_level": 36,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24844,6 +25504,7 @@
     "drop_level": 48,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -24861,6 +25522,7 @@
     "drop_level": 45,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "shield",
@@ -24877,6 +25539,7 @@
     "drop_level": 80,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "shield",
@@ -24893,6 +25556,7 @@
     "drop_level": 80,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "runeforged",
@@ -24910,6 +25574,7 @@
     "drop_level": 45,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "runeforged",
@@ -24927,6 +25592,7 @@
     "drop_level": 50,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "shield",
@@ -24943,6 +25609,7 @@
     "drop_level": 50,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "runeforged",
@@ -24960,7 +25627,9 @@
     "drop_level": 54,
     "tags": [
       "armour",
+      "crest",
       "default",
+      "oriath_basetype",
       "shield",
       "str_int_armour",
       "str_int_shield"
@@ -24975,6 +25644,7 @@
     "drop_level": 54,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -25077,7 +25747,7 @@
     ]
   },
   {
-    "name": "Sword Spear",
+    "name": "Bladed Spear",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear11",
     "slot": "spear",
     "type": "Spear",
@@ -25087,6 +25757,7 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "spear",
       "weapon"
     ]
@@ -25102,6 +25773,23 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
+      "spear",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Temple Spear",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSpears/FourSpear12Endgame",
+    "slot": "spear",
+    "type": "Spear",
+    "item_class": "Spear",
+    "drop_level": 76,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "oriath_basetype",
       "spear",
       "weapon"
     ]
@@ -25118,6 +25806,7 @@
       "one_hand_weapon",
       "onehand",
       "spear",
+      "thebeast_basetype",
       "weapon"
     ]
   },
@@ -25161,6 +25850,7 @@
     "drop_level": 67,
     "tags": [
       "default",
+      "ezomyte_basetype",
       "one_hand_weapon",
       "onehand",
       "spear",
@@ -25207,6 +25897,7 @@
     "drop_level": 77,
     "tags": [
       "default",
+      "ezomyte_basetype",
       "one_hand_weapon",
       "onehand",
       "spear",
@@ -25285,6 +25976,7 @@
     "drop_level": 78,
     "tags": [
       "default",
+      "maraketh_basetype",
       "one_hand_weapon",
       "onehand",
       "spear",
@@ -25331,6 +26023,7 @@
     "drop_level": 72,
     "tags": [
       "default",
+      "maraketh_basetype",
       "one_hand_weapon",
       "onehand",
       "spear",
@@ -25380,6 +26073,7 @@
       "one_hand_weapon",
       "onehand",
       "spear",
+      "vaal_basetype",
       "weapon"
     ]
   },
@@ -25426,6 +26120,7 @@
       "one_hand_weapon",
       "onehand",
       "spear",
+      "vaal_basetype",
       "weapon"
     ]
   },
@@ -25654,6 +26349,23 @@
     "drop_level": 54,
     "tags": [
       "default",
+      "oriath_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Pious Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "item_class": "Warstaff",
+    "drop_level": 76,
+    "tags": [
+      "default",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "warstaff",
@@ -25669,6 +26381,7 @@
     "drop_level": 58,
     "tags": [
       "default",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "warstaff",
@@ -25676,7 +26389,7 @@
     ]
   },
   {
-    "name": "Wyrm Quarterstaff",
+    "name": "Aeonic Quarterstaff",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13",
     "slot": "staff",
     "type": "Staff",
@@ -25684,6 +26397,7 @@
     "drop_level": 61,
     "tags": [
       "default",
+      "thebeast_basetype",
       "two_hand_weapon",
       "twohand",
       "warstaff",
@@ -26321,7 +27035,7 @@
     ]
   },
   {
-    "name": "Spriggan Staff",
+    "name": "Druidic Staff",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff4",
     "slot": "staff",
     "type": "Staff",
@@ -26329,6 +27043,11 @@
     "drop_level": 11,
     "tags": [
       "default",
+      "no_chaos_spell_mods",
+      "no_cold_spell_mods",
+      "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "physical_implicit_skill",
       "staff",
       "twohand"
     ]
@@ -26458,6 +27177,19 @@
     ]
   },
   {
+    "name": "Rotwood Oar",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique5",
+    "slot": "staff",
+    "type": "Staff",
+    "item_class": "Staff",
+    "drop_level": 65,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ]
+  },
+  {
     "name": "Shortsword",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1",
     "slot": "sword",
@@ -26482,6 +27214,7 @@
     "drop_level": 48,
     "tags": [
       "default",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "sword",
@@ -26489,7 +27222,23 @@
     ]
   },
   {
-    "name": "Messer",
+    "name": "Kalguuran Shortsword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword10Endgame",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 73,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Kopis",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword11",
     "slot": "sword",
     "type": "One Hand Sword",
@@ -26497,6 +27246,7 @@
     "drop_level": 51,
     "tags": [
       "default",
+      "karui_basetype",
       "one_hand_weapon",
       "onehand",
       "sword",
@@ -26514,17 +27264,95 @@
       "default",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
+      "sword",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Imperial Sword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword12Endgame",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 78,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Falchion",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 57,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "oriath_basetype",
+      "sword",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Gothic Sword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 61,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Vampiric Sword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword14Endgame",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 76,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
       "sword",
       "weapon"
     ]
   },
   {
     "name": "Dark Blade",
-    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword13",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword15",
     "slot": "sword",
     "type": "One Hand Sword",
     "item_class": "One Hand Sword",
-    "drop_level": 57,
+    "drop_level": 63,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "thebeast_basetype",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Temporal Blade",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword1Unique",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 76,
     "tags": [
       "default",
       "one_hand_weapon",
@@ -26550,7 +27378,7 @@
     ]
   },
   {
-    "name": "Vampiric Blade",
+    "name": "Sanctuary Sword",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3",
     "slot": "sword",
     "type": "One Hand Sword",
@@ -26559,6 +27387,21 @@
     "tags": [
       "default",
       "ezomyte_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Mortuary Sword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword3Endgame",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 67,
+    "tags": [
+      "default",
       "one_hand_weapon",
       "onehand",
       "sword",
@@ -26582,6 +27425,21 @@
     ]
   },
   {
+    "name": "Sabre",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword4Endgame",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 71,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ]
+  },
+  {
     "name": "Charred Shortsword",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5",
     "slot": "sword",
@@ -26591,6 +27449,21 @@
     "tags": [
       "default",
       "maraketh_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Molten Shortsword",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword5Endgame",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 79,
+    "tags": [
+      "default",
       "one_hand_weapon",
       "onehand",
       "sword",
@@ -26614,7 +27487,7 @@
     ]
   },
   {
-    "name": "Falchion",
+    "name": "Slaughter Blade",
     "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7",
     "slot": "sword",
     "type": "One Hand Sword",
@@ -26626,6 +27499,21 @@
       "onehand",
       "sword",
       "vaal_basetype",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Machete",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword7Endgame",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 75,
+    "tags": [
+      "default",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
       "weapon"
     ]
   },
@@ -26652,6 +27540,22 @@
     "type": "One Hand Sword",
     "item_class": "One Hand Sword",
     "drop_level": 45,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "one_hand_weapon",
+      "onehand",
+      "sword",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Messer",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/OneHandSwords/FourOneHandSword9Endgame",
+    "slot": "sword",
+    "type": "One Hand Sword",
+    "item_class": "One Hand Sword",
+    "drop_level": 77,
     "tags": [
       "default",
       "one_hand_weapon",
@@ -26709,7 +27613,7 @@
     ]
   },
   {
-    "name": "Ancient Greatblade",
+    "name": "Chieftain Sword",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26717,6 +27621,7 @@
     "drop_level": 47,
     "tags": [
       "default",
+      "karui_basetype",
       "sword",
       "two_hand_weapon",
       "twohand",
@@ -26724,7 +27629,23 @@
     ]
   },
   {
-    "name": "Flanged Greatblade",
+    "name": "Ancestral Sword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword10Endgame",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 76,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Claymore",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword11",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26732,6 +27653,7 @@
     "drop_level": 51,
     "tags": [
       "default",
+      "karui_basetype",
       "sword",
       "two_hand_weapon",
       "twohand",
@@ -26739,7 +27661,7 @@
     ]
   },
   {
-    "name": "Regalia Longsword",
+    "name": "Twilight Longsword",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26747,6 +27669,7 @@
     "drop_level": 54,
     "tags": [
       "default",
+      "oriath_basetype",
       "sword",
       "two_hand_weapon",
       "twohand",
@@ -26754,7 +27677,23 @@
     ]
   },
   {
-    "name": "Ultra Greatsword",
+    "name": "Ornate Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword12Endgame",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 74,
+    "tags": [
+      "default",
+      "oriath_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Montante",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword13",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26769,7 +27708,102 @@
     ]
   },
   {
-    "name": "Iron Greatsword",
+    "name": "Regalia Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 58,
+    "tags": [
+      "default",
+      "oriath_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Holy Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword14Endgame",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 75,
+    "tags": [
+      "default",
+      "oriath_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Dread Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 61,
+    "tags": [
+      "default",
+      "sword",
+      "thebeast_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Tyrant Blade",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword15Endgame",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 78,
+    "tags": [
+      "default",
+      "sword",
+      "thebeast_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Greatsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword16",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 73,
+    "tags": [
+      "default",
+      "sword",
+      "thebeast_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Montante",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword17",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 56,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Bastard Sword",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword2",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26785,7 +27819,7 @@
     ]
   },
   {
-    "name": "Blessed Claymore",
+    "name": "Vampiric Longsword",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26801,7 +27835,22 @@
     ]
   },
   {
-    "name": "Broad Greatsword",
+    "name": "Hungering Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword3Endgame",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 67,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Rippled Longsword",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26817,7 +27866,22 @@
     ]
   },
   {
-    "name": "Rippled Greatsword",
+    "name": "Flamberge",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword4Endgame",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 71,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Ritual Sword",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26833,7 +27897,22 @@
     ]
   },
   {
-    "name": "Arced Longsword",
+    "name": "Khanda",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword5Endgame",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 77,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Arced Blade",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26849,7 +27928,22 @@
     ]
   },
   {
-    "name": "Stone Greatsword",
+    "name": "Lithe Blade",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword6Endgame",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 72,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Flourished Longsword",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26865,7 +27959,22 @@
     ]
   },
   {
-    "name": "Obsidian Greatsword",
+    "name": "Balanced Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword7Endgame",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 79,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Saw Blade",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword8",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26881,7 +27990,7 @@
     ]
   },
   {
-    "name": "Keen Greatsword",
+    "name": "Arming Longsword",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSword9",
     "slot": "sword",
     "type": "Two Hand Sword",
@@ -26889,6 +27998,154 @@
     "drop_level": 45,
     "tags": [
       "default",
+      "karui_basetype",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Covetous Blade",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique1",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 65,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Cursed Blade",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique2",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 65,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Primordial Blade",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordUnique3",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 90,
+    "tags": [
+      "default",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Runeforged Bastard Sword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium2",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 46,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Runemastered Vampiric Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium3a",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 65,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Runemastered Vampiric Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium3b",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 65,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Runemastered Vampiric Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium3c",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 65,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Runemastered Vampiric Longsword",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium3d",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 65,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "runeforged",
+      "sword",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Runeforged Arced Blade",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/TwoHandSwords/FourTwoHandSwordVerisium6",
+    "slot": "sword",
+    "type": "Two Hand Sword",
+    "item_class": "Two Hand Sword",
+    "drop_level": 48,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "runeforged",
       "sword",
       "two_hand_weapon",
       "twohand",
@@ -27001,6 +28258,7 @@
     "drop_level": 54,
     "tags": [
       "default",
+      "oriath_basetype",
       "talisman",
       "two_hand_weapon",
       "twohand",
@@ -27016,6 +28274,7 @@
     "drop_level": 58,
     "tags": [
       "default",
+      "oriath_basetype",
       "talisman",
       "two_hand_weapon",
       "twohand",
@@ -27032,6 +28291,7 @@
     "tags": [
       "default",
       "talisman",
+      "thebeast_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -27444,172 +28704,377 @@
     ]
   },
   {
-    "name": "Clay Trap",
+    "name": "Basket Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 1,
     "tags": [
       "default",
+      "ezomyte_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
     "name": "Lead Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap10",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 48,
     "tags": [
       "default",
+      "karui_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Heavy Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap10Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "item_class": "TrapTool",
+    "drop_level": 77,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
     "name": "Medallion Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap11",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 54,
     "tags": [
       "default",
+      "oriath_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
-    "name": "Intricate Trap",
+    "name": "Clockwork Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 57,
     "tags": [
       "default",
+      "oriath_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Mechanised Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "item_class": "TrapTool",
+    "drop_level": 79,
+    "tags": [
+      "default",
+      "oriath_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
     "name": "Refined Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 61,
     "tags": [
       "default",
+      "ranged",
+      "thebeast_basetype",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
-    "name": "Clamping Trap",
+    "name": "Masterwork Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "item_class": "TrapTool",
+    "drop_level": 78,
+    "tags": [
+      "default",
+      "ranged",
+      "thebeast_basetype",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Clay Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 5,
     "tags": [
       "default",
+      "ezomyte_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
-    "name": "Shrapnel Trap",
+    "name": "Clamping Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 11,
     "tags": [
       "default",
+      "ezomyte_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Jaw Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "item_class": "TrapTool",
+    "drop_level": 67,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
     "name": "Urn Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 16,
     "tags": [
       "default",
+      "maraketh_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
-    "name": "Incense Trap",
+    "name": "Amphora Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "item_class": "TrapTool",
+    "drop_level": 72,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Brazier Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap5",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 21,
     "tags": [
       "default",
+      "maraketh_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Arsonist's Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap5Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "item_class": "TrapTool",
+    "drop_level": 75,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
     "name": "Bladed Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 26,
     "tags": [
       "default",
+      "maraketh_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
-    "name": "Dart Trap",
-    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+    "name": "Lethal Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
-    "drop_level": 33,
+    "drop_level": 74,
     "tags": [
       "default",
+      "maraketh_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
     "name": "Spike Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
+    "slot": "traptool",
+    "type": "Trap",
+    "item_class": "TrapTool",
+    "drop_level": 33,
+    "tags": [
+      "default",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Conduit Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap8",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 38,
     "tags": [
       "default",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
     ]
   },
   {
-    "name": "Coiled Trap",
+    "name": "Voltaic Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap8Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "item_class": "TrapTool",
+    "drop_level": 78,
+    "tags": [
+      "default",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Snare Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "item_class": "TrapTool",
     "drop_level": 45,
     "tags": [
       "default",
+      "karui_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ]
+  },
+  {
+    "name": "Hook Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "item_class": "TrapTool",
+    "drop_level": 76,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ]
   },
   {
@@ -27810,6 +29275,24 @@
       "default",
       "no_chaos_spell_mods",
       "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "no_physical_spell_mods",
+      "onehand",
+      "wand"
+    ]
+  },
+  {
+    "name": "Searing Wand",
+    "base_id": "Metadata/Items/Weapons/OneHandWeapons/Wands/FourWand9b",
+    "slot": "wand",
+    "type": "Wand",
+    "item_class": "Wand",
+    "drop_level": 45,
+    "tags": [
+      "default",
+      "fire_implicit_skill",
+      "no_chaos_spell_mods",
+      "no_cold_spell_mods",
       "no_lightning_spell_mods",
       "no_physical_spell_mods",
       "onehand",

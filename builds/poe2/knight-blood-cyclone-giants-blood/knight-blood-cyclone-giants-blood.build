@@ -1,0 +1,1301 @@
+{
+  "name": "Knight Blood Cyclone - Mapping Lazhwar Block (Lv 72-100)",
+  "author": "PoeBuildCreator",
+  "description": "PoE2 1.0 Post-Campaign Mapping & Pinnacle build with a single unified Lv 72-100 endgame tree (synced to live Lv 72 WillSwords): Single 2H Sword (no Giant's Blood or Shield, since Cyclone has RequiresBothHands) + Stone of Lazhwar Block (Greater Mind Rune Mana Leech) + Couture of Crimson and Atziri's Acuity (Vaal Pact Overflow Leech + 0-Spirit Herald of the Royal Queen). Herald of the Royal Queen + Herald of Blood stack for 35% Blood-Loss double-pops chained by Atziri's Acuity, linked with AoE/utility/aura supports (Magnified Area II, Mana Leech, Clarity II, Precision II, Pin, Maim) for 80/100 Spirit total. Cyclone runs Burgeon II + Pure Brutality + Momentum + Close Combat II (+ Open Wound II on 5L); War Banner runs Refraction II; Rending Dash carries Culling Strike II; Summon Squire runs a shared 4L bar (Haemorrhage + Impale + Intimidate + Loyalty/Bloodhound's Mark) on a 2H Sword.",
+  "ascendancy": "Duelist2",
+  "passives": [
+    {
+      "id": "attack_speed2_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes107",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "vampire19",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength81",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist41",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Small6",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength38",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "armour47",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "marauder_brute_notable2",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "passive_keystone_crimson_dance_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed32",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed15",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist52",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "armour46",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity70",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Small3",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist39",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength27",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength87",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "armour49",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist97",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed18",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "block7_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity68",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity64",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed47",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attack23_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed16",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed23",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity13",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes85",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attack30",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist111",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "jewel_slot1995",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attack26",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength86",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech4",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity66",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "armour14",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed38",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes17_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength36",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength32",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "armour48",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech3",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed36",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist93",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist74",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength76",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "vampire6",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "armour35",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes100_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion3",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes101",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "vampire13",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength79",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech13",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion4",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Notable6",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist76",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech11",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes18",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attack29",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength39_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity65_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech5_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "shield5",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength31",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech14",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "area_attacks28",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes30_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength40_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes103",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity30_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength50",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength71",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Notable1",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity79",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attack_speed1",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes64",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "armour_and_evasion13",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength24_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength82",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed6",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed11__",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed21_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "area_attacks22",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "vampire18_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes42",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist77",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist98",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity69",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist105",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "projectiles18",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed34",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes6",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength37",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "block15",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength85",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "banners3",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "banners14",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "banners11",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "banners10",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "jewel_slot1984",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength70",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "glory13",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "glory11",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "glory12",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "glory16",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes59_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength75",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes82",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength73",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes58",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "shield21",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "shield22",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "shield25",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "jewel_slot1980",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength84",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist85",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist79",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist99",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist92",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist47",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Small2",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Notable10_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Small1_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "AscendancyDuelist2Notable9",
+      "level_interval": [
+        72,
+        100
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "Metadata/Items/Gem/SkillGemCyclone",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<yellow>{Weapon Set 1 Main Clear and Bleed Spinner} - Single 2H Sword (NO Giant's Blood or Shield, since Cyclone has RequiresBothHands) + Stone of Lazhwar Block + Couture of Crimson and Atziri's Acuity (Vaal Pact instant overflow leech). On a 4L run Burgeon II + Pure Brutality + Momentum + Close Combat II; add Open Wound II as your 5th link. Gem Enthusiast stat-stick on unused Sword Slash sockets: since Heralds moved to Blue/Green utility supports, put Red fillers (Brutality I, Heft, Stun I, Prolonged Duration I) plus 1-2 Blue fillers across Set 1 and Set 2 Sword Slash to keep 10+ Red, 10+ Green, and 10+ Blue active. Spin across Set 2 Hiltless Blade Plunge or Vaal Standard Blood Ground for Blood-Enhanced waves.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemBurgeonTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityThree",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMomentum",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemCloseCombatTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemOpenWoundTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemUniqueAtziriHerald",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<silver>{0 Spirit Herald Granted by Atziri's Acuity} - Stacks with Herald of Blood for 35% Blood-Loss double-pops chained by Atziri's Acuity, and destroys Normal and Magic corpses. Because the 20% Blood-Loss blast is unscalable Physical Attack damage (0 scalable flat base, cannot inflict Bleed), AoE + Mana Leech + Persistent Buffs (Clarity II 10 Spirit, Precision II 10 Spirit) beat damage supports. Chase Lineage upgrades: Her Declaration or Arbiter's Reach.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemSoulThief",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemClarityTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPrecisionTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemHeraldOfBlood",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<silver>{30 Spirit Persistent Buff} - Double-pops alongside Herald of the Royal Queen (plus +21% Bleed Magnitude buff at Lv 15). Its 15% Blood-Loss blast is unscalable and cannot inflict Bleed, so use utility supports instead of Pure Brutality/Heft/Open Wound II. Alternative 3rd links: Breaking Pin (Armour Break on Pinned targets) or Sitting Duck (increased Phys dmg taken while Pinned - multiplies unscalable explosions!). Do NOT socket Cannibalism II or Vitality II while wearing Atziri's Acuity because Vaal Pact blocks non-leech Life recovery.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPin",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMaim",
+          "level_interval": [
+            72,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemCulturalBannerVaal",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<silver>{0 Spirit Meta Banner from Knight Bannerlord} - Placed Banners periodically spawn Blood Ground fields for Blood-Enhanced Cyclone, Corrupted Blood Fever, and Rivers of Blood explosions.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemSwiftAfflictionTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemBrutalityThree",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemIngenuityTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemWarBanner",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<silver>{30 Spirit Persistent Banner} - Drop at 100 Glory on bosses for Attack damage, Attack speed, Accuracy, Vaal Standard Blood Ground, Thrill of the Fight, and Refraction II (+30% Armour applies to Elemental damage + Deflection inside the Banner).",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemRefractionTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemBladePlunge",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<yellow>{Weapon Set 2 Hiltless Blood Ground Opener} - Bind Blade Plunge to Weapon Set 2 with Hiltless (normal req: 33 STR / 24 DEX) for instant Blood-Soaked Blood Ground, then auto-swap back to Set 1 2H Sword. Optional 4L-5L additions: Pure Brutality and Swift Affliction II.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMagnifiedEffectTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemPersistenceTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemRendingDash",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<yellow>{Weapon Set 1 Mobility, Blood Reave and Execute Button} - Dash to refresh Blood-Soaked on Weapon Set 1 and cull Rare targets below 10% Life or Unique bosses below 5% Life via Culling Strike II. Optional 4L-5L additions: Sharpened Blades and Execute II.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gems/SupportGemBloodReave",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMartialTempoTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemCullingStrikeTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemHaemorrhage",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<orange>{Socket into Summon Squire (Shared 4-5 White Socket Bar)!} - Summon Squire is a Meta gem (not listed directly in .build) with a shared 4-5 white socket bar. Recommended party bar: Haemorrhage + Impale + Intimidate + Loyalty (skip Romira's Requital while wearing Atziri's Acuity because Vaal Pact blocks Life Recoup; Meat Shield II is an optional survival swap). Solo only: swap Loyalty to Bloodhound's Mark. NEVER equip a Shield or dual shortswords on Squire (AI locks up in parry/block loops) - keep a 2H Sword. Aura-Bot Squire uniques: Blood Price or Leer Cast helm; Perfidy or The Coming Calamity body armour.",
+      "support_skills": [
+        {
+          "id": "Metadata/Items/Gem/SupportGemImpale",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gem/SupportGemLoyalty",
+          "level_interval": [
+            72,
+            100
+          ]
+        },
+        {
+          "id": "Metadata/Items/Gems/SupportGemMeatShieldTwo",
+          "level_interval": [
+            72,
+            100
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Metadata/Items/Gems/SkillGemIntimidate",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<orange>{Socket into Summon Squire (Shared Bar)!} - Squire Intimidates enemies (10% inc damage taken). Shares Squire's 4-5 socket bar with Haemorrhage, Impale, and Loyalty. Can be dropped once Squire wears Perfidy body armour or you socket Her Declaration on a Herald.",
+      "support_skills": []
+    },
+    {
+      "id": "Metadata/Items/Gem/SkillGemBloodhoundsMark",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<orange>{Socket into Summon Squire (SOLO ONLY)!} - Enemies can only hold 1 Mark total across the party. Drop Bloodhound's Mark when playing in a party with a Lightning Arrow friend so you do not overwrite their Mark. Use solo only for Heavy Stun + Blood Explosions on Rares/Bosses.",
+      "support_skills": []
+    }
+  ],
+  "inventory_slots": [
+    {
+      "inventory_id": "Weapon1",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<yellow>{Single 2H Sword in Main Hand (Regalia Longsword / Montante L56 / Flamberge L71 / Greatsword L73)}\n\n<grey>{NO Giant's Blood or Shield (Cyclone has RequiresBothHands)\n-------------------\n1. Normal STR/DEX requirements only (no 3x Giant's Blood penalty)\n2. Mods: T1 % Phys + Flat Phys + Attack Speed + (+3-5 Melee Skills)\n3. Runes: Greater Iron Rune + Greater Mind Rune (7% Phys Mana Leech to sustain Stone of Lazhwar's 10% Mana loss on Block; swap to 2x Greater Iron once Ring2 covers Mana Leech)}"
+    },
+    {
+      "inventory_id": "Weapon2",
+      "level_interval": [
+        72,
+        100
+      ],
+      "unique_name": "Hiltless",
+      "additional_text": "<orange>{Hiltless / Runeforged Hiltless (Weapon Set 2 - Bind Blade Plunge Here!)}\n\n<grey>{Normal Req: only 33 STR / 24 DEX!\n-------------------\nTap Blade Plunge to auto-swap to Hiltless, consume Blood-Soaked, drop Blood Ground, and swap back to Set 1 2H Sword.}"
+    },
+    {
+      "inventory_id": "Helm1",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<green>{STR or STR/DEX Helmet (Warmonger Greathelm / Champion Helm L75 / Gladiatorial Helm L80)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. Maximum Life (150+)\n2. High Armour (to scale Armour applies to Elemental Damage)\n3. Fire/Cold/Lightning + Chaos Resistances\n4. +X% of Armour also applies to Elemental Damage (if available) / Strength}"
+    },
+    {
+      "inventory_id": "BodyArmour1",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<orange>{Couture of Crimson (Gilded Vestments - Overflow Leech Core)}\n\n<grey>{Core Survival Engine (with Atziri's Acuity)\n-------------------\n1. 10-15% increased maximum Life + 40-60% reduced Bleeding duration on you\n2. Life Leech can Overflow maximum Life (pairs with Vaal Pact Overleech for ~2x effective HP)\n3. No Body Armour Spirit required: Herald of Blood (30) + War Banner (30) + Clarity II (10) + Precision II (10) = 80/100 Spirit\nRunes: Greater Glacial Rune + Greater Storm Rune (cap Ele Resists)}",
+      "unique_name": "Couture of Crimson"
+    },
+    {
+      "inventory_id": "Gloves1",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<orange>{Atziri's Acuity (Moulded Mitts - 1.0 Rework)}\n\n<grey>{Core Leech and Herald Enabler\n-------------------\n1. 150-200% increased Armour + 100-150 maximum Life\n2. Leech 10% of Physical Attack Damage as Life + Vaal Pact (Overleech; blocks non-leech Life recovery)\n3. 10% of Physical damage dealt by Hits causes Blood Loss\n4. Grants 0-Spirit Herald of the Royal Queen (Blood-Loss corpse explosions)\nRunes: Greater Storm Rune}",
+      "unique_name": "Atziri's Acuity"
+    },
+    {
+      "inventory_id": "Boots1",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<green>{High-Armour Boots (Bulwark Greaves / Fortress Sabatons L75 / Blacksteel Sabatons L80)}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. 30-35% Movement Speed (DO NOT equip Legionstride boots - loses Life, Armour, and MS!)\n2. Maximum Life (120-160) + High Armour\n3. Elemental/Chaos Resistances + Reduced Freeze Duration\nChase Rune (Late Endgame): Legacy of Legionstride (+10% flat Block inside rare boots, 1-3 div)}"
+    },
+    {
+      "inventory_id": "Amulet1",
+      "level_interval": [
+        72,
+        100
+      ],
+      "unique_name": "Stone of Lazhwar",
+      "additional_text": "<orange>{Stone of Lazhwar (Lapis Amulet - 1.0.0 Rework)}\n\n<grey>{Core Shieldless Block Enabler (Budget: ~1 Regal)\n-------------------\n1. +5% chance to Block per 10% of maximum Mana (hits 50% Block cap at full Mana)\n2. 20-30% increased Mana Cost Efficiency (huge for Cyclone)\n3. Lose 10% of maximum Mana when you Block (sustain via Greater Mind Rune / Ring Mana Leech)\n4. No Spirit or Resists on Amulet - cover Spirit on Body Armour + Resists via Runes/Inspiring Leader\nAnoint: Barbed Head (12% faster Bleed), Inspiring Leader, or Tempered Defences}"
+    },
+    {
+      "inventory_id": "Ring1",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<silver>{Amethyst Ring / Prismatic Ring / Ruby Ring}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. Maximum Life (100+) + Chaos & Elemental Resistances\n2. Adds Physical Damage to Attacks + Accuracy\n3. Strength / Dexterity as needed}"
+    },
+    {
+      "inventory_id": "Ring2",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<silver>{Amethyst Ring / Topaz Ring / Resistance Ring}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. Leech Physical Attack Damage as Mana (frees Weapon1 for 2x Greater Iron Rune)\n2. Maximum Life (100+) + Adds Physical Damage to Attacks\n3. Chaos & Elemental Resistances}"
+    },
+    {
+      "inventory_id": "Belt1",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<silver>{Wide Belt / Fine Belt / Utility Belt}\n\n<grey>{Stat Priority (ilvl 82)\n-------------------\n1. 2-3 Charm Slots (up to 6 total w/ campaign/endgame)\n2. Maximum Life (140+) + Armour\n3. Elemental & Chaos Resistances + Flask Charges/Recovery}"
+    },
+    {
+      "inventory_id": "Flask1",
+      "level_interval": [
+        72,
+        100
+      ],
+      "additional_text": "<silver>{Mana Flask and Charms (Vaal Pact Setup)}\n\n<grey>{Recovery Priority\n-------------------\n1. Life Flasks do NOT recover Life under Vaal Pact - rely on Cyclone and Herald Leech to overflow HP\n2. Gargantuan/Ultimate Mana Flask: covers Stone of Lazhwar 10% Mana-on-Block bursts\n3. Charms: Amethyst (Chaos), Staunching (Bleed), Antidote/Thawing/Stone (Poison/Freeze/Stun)}"
+    }
+  ]
+}

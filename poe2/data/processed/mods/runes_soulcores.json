@@ -129,12 +129,23 @@
     "is_socket_bound": false
   },
   {
+    "item_name": "Ancient Rune of Blades",
+    "slot": "sword",
+    "augment_type": "Rune",
+    "text": "20% reduced Movement Speed Penalty while Readied",
+    "lines": [
+      "20% reduced Movement Speed Penalty while Readied"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
     "item_name": "Ancient Rune of Control",
     "slot": "quarterstaff",
     "augment_type": "Rune",
-    "text": "50% increased Immobilisation buildup",
+    "text": "50% increased Immobilisation Buildup",
     "lines": [
-      "50% increased Immobilisation buildup"
+      "50% increased Immobilisation Buildup"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -184,6 +195,39 @@
     "is_socket_bound": false
   },
   {
+    "item_name": "Ancient Rune of Dueling",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "30% increased Parried Debuff Magnitude",
+    "lines": [
+      "30% increased Parried Debuff Magnitude"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Ancient Rune of Extraction",
+    "slot": "dagger",
+    "augment_type": "Rune",
+    "text": "30% Surpassing chance to extract an additional Impale",
+    "lines": [
+      "30% Surpassing chance to extract an additional Impale"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Ancient Rune of Mechanism",
+    "slot": "trap",
+    "augment_type": "Rune",
+    "text": "Traps have 15% Surpassing Chance to Rearm",
+    "lines": [
+      "Traps have 15% Surpassing Chance to Rearm"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
     "item_name": "Ancient Rune of Prowess",
     "slot": "spear",
     "augment_type": "Rune",
@@ -196,7 +240,40 @@
   },
   {
     "item_name": "Ancient Rune of Retaliation",
-    "slot": "shield",
+    "slot": "buckler",
+    "augment_type": "Rune",
+    "text": "8% increased Attack Speed if you have Blocked Recently",
+    "lines": [
+      "8% increased Attack Speed if you have Blocked Recently"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Ancient Rune of Retaliation",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "8% increased Attack Speed if you have Blocked Recently",
+    "lines": [
+      "8% increased Attack Speed if you have Blocked Recently"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Ancient Rune of Retaliation",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "8% increased Attack Speed if you have Blocked Recently",
+    "lines": [
+      "8% increased Attack Speed if you have Blocked Recently"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Ancient Rune of Retaliation",
+    "slot": "tower shield",
     "augment_type": "Rune",
     "text": "8% increased Attack Speed if you have Blocked Recently",
     "lines": [
@@ -220,9 +297,9 @@
     "item_name": "Ancient Rune of Splinters",
     "slot": "bow",
     "augment_type": "Rune",
-    "text": "+50% Surpassing chance to fire an additional Arrow",
+    "text": "Bow Attacks have +50% Surpassing chance to fire an additional Projectile",
     "lines": [
-      "+50% Surpassing chance to fire an additional Arrow"
+      "Bow Attacks have +50% Surpassing chance to fire an additional Projectile"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -253,9 +330,9 @@
     "item_name": "Ancient Rune of the Titan",
     "slot": "two hand mace",
     "augment_type": "Rune",
-    "text": "10% chance for Slam Skills you use yourself to cause an additional Aftershock",
+    "text": "10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
     "lines": [
-      "10% chance for Slam Skills you use yourself to cause an additional Aftershock"
+      "10% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -269,7 +346,7 @@
       "Can have 1 additional Crafted Modifier"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Astrid's Creativity",
@@ -280,7 +357,7 @@
       "Can have 1 additional Crafted Modifier"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Astrid's Creativity",
@@ -291,7 +368,7 @@
       "Can have 1 additional Crafted Modifier"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Atmohua's Soul Core of Retreat",
@@ -433,9 +510,9 @@
     "item_name": "Body Rune",
     "slot": "armour",
     "augment_type": "Rune",
-    "text": "+45 to maximum Life",
+    "text": "+60 to maximum Life",
     "lines": [
-      "+45 to maximum Life"
+      "+60 to maximum Life"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -444,9 +521,9 @@
     "item_name": "Body Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "+40 to maximum Energy Shield",
+    "text": "+45 to maximum Energy Shield",
     "lines": [
-      "+40 to maximum Energy Shield"
+      "+45 to maximum Energy Shield"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -455,9 +532,9 @@
     "item_name": "Body Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "+40 to maximum Energy Shield",
+    "text": "+45 to maximum Energy Shield",
     "lines": [
-      "+40 to maximum Energy Shield"
+      "+45 to maximum Energy Shield"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -466,9 +543,9 @@
     "item_name": "Body Rune",
     "slot": "weapon",
     "augment_type": "Rune",
-    "text": "Leeches 4% of Physical Damage as Life",
+    "text": "Leeches 6% of Physical Damage as Life",
     "lines": [
-      "Leeches 4% of Physical Damage as Life"
+      "Leeches 6% of Physical Damage as Life"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -588,9 +665,9 @@
     "item_name": "Carved Mischief",
     "slot": "gloves",
     "augment_type": "Idol",
-    "text": "+5% to maximum Block chance if you've Blocked with a raised Shield Recently",
+    "text": "+5% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
     "lines": [
-      "+5% to maximum Block chance if you've Blocked with a raised Shield Recently"
+      "+5% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -610,9 +687,9 @@
     "item_name": "Carved Tenacity",
     "slot": "boots",
     "augment_type": "Idol",
-    "text": "Your speed is Unaffected by Slows while Sprinting",
+    "text": "Your speed is unaffected by Slows while Sprinting",
     "lines": [
-      "Your speed is Unaffected by Slows while Sprinting"
+      "Your speed is unaffected by Slows while Sprinting"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -786,9 +863,9 @@
     "item_name": "Desert Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 8% of Damage as Extra Fire Damage",
+    "text": "Gain 14% of Damage as Extra Fire Damage",
     "lines": [
-      "Gain 8% of Damage as Extra Fire Damage"
+      "Gain 14% of Damage as Extra Fire Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -797,9 +874,9 @@
     "item_name": "Desert Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 8% of Damage as Extra Fire Damage",
+    "text": "Gain 14% of Damage as Extra Fire Damage",
     "lines": [
-      "Gain 8% of Damage as Extra Fire Damage"
+      "Gain 14% of Damage as Extra Fire Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1063,9 +1140,9 @@
     "item_name": "Fox Idol",
     "slot": "body armour",
     "augment_type": "Idol",
-    "text": "Idols socketed in this item gain the benefits of their Bonded modifiers",
+    "text": "Other Idols socketed in this item gain the benefits of their Bonded modifiers",
     "lines": [
-      "Idols socketed in this item gain the benefits of their Bonded modifiers"
+      "Other Idols socketed in this item gain the benefits of their Bonded modifiers"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1096,9 +1173,9 @@
     "item_name": "Glacial Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 8% of Damage as Extra Cold Damage",
+    "text": "Gain 14% of Damage as Extra Cold Damage",
     "lines": [
-      "Gain 8% of Damage as Extra Cold Damage"
+      "Gain 14% of Damage as Extra Cold Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1107,9 +1184,9 @@
     "item_name": "Glacial Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 8% of Damage as Extra Cold Damage",
+    "text": "Gain 14% of Damage as Extra Cold Damage",
     "lines": [
-      "Gain 8% of Damage as Extra Cold Damage"
+      "Gain 14% of Damage as Extra Cold Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1180,9 +1257,9 @@
     "item_name": "Greater Body Rune",
     "slot": "armour",
     "augment_type": "Rune",
-    "text": "+60 to maximum Life",
+    "text": "+75 to maximum Life",
     "lines": [
-      "+60 to maximum Life"
+      "+75 to maximum Life"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1191,9 +1268,9 @@
     "item_name": "Greater Body Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "+50 to maximum Energy Shield",
+    "text": "+60 to maximum Energy Shield",
     "lines": [
-      "+50 to maximum Energy Shield"
+      "+60 to maximum Energy Shield"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1202,9 +1279,9 @@
     "item_name": "Greater Body Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "+50 to maximum Energy Shield",
+    "text": "+60 to maximum Energy Shield",
     "lines": [
-      "+50 to maximum Energy Shield"
+      "+60 to maximum Energy Shield"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1213,9 +1290,9 @@
     "item_name": "Greater Body Rune",
     "slot": "weapon",
     "augment_type": "Rune",
-    "text": "Leeches 5% of Physical Damage as Life",
+    "text": "Leeches 7% of Physical Damage as Life",
     "lines": [
-      "Leeches 5% of Physical Damage as Life"
+      "Leeches 7% of Physical Damage as Life"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1246,9 +1323,9 @@
     "item_name": "Greater Desert Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 10% of Damage as Extra Fire Damage",
+    "text": "Gain 16% of Damage as Extra Fire Damage",
     "lines": [
-      "Gain 10% of Damage as Extra Fire Damage"
+      "Gain 16% of Damage as Extra Fire Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1257,9 +1334,9 @@
     "item_name": "Greater Desert Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 10% of Damage as Extra Fire Damage",
+    "text": "Gain 16% of Damage as Extra Fire Damage",
     "lines": [
-      "Gain 10% of Damage as Extra Fire Damage"
+      "Gain 16% of Damage as Extra Fire Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1290,9 +1367,9 @@
     "item_name": "Greater Glacial Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 10% of Damage as Extra Cold Damage",
+    "text": "Gain 16% of Damage as Extra Cold Damage",
     "lines": [
-      "Gain 10% of Damage as Extra Cold Damage"
+      "Gain 16% of Damage as Extra Cold Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1301,9 +1378,9 @@
     "item_name": "Greater Glacial Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 10% of Damage as Extra Cold Damage",
+    "text": "Gain 16% of Damage as Extra Cold Damage",
     "lines": [
-      "Gain 10% of Damage as Extra Cold Damage"
+      "Gain 16% of Damage as Extra Cold Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1378,9 +1455,9 @@
     "item_name": "Greater Iron Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "30% increased Spell Damage",
+    "text": "50% increased Spell Damage",
     "lines": [
-      "30% increased Spell Damage"
+      "50% increased Spell Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1389,9 +1466,9 @@
     "item_name": "Greater Iron Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "30% increased Spell Damage",
+    "text": "50% increased Spell Damage",
     "lines": [
-      "30% increased Spell Damage"
+      "50% increased Spell Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1444,9 +1521,9 @@
     "item_name": "Greater Mind Rune",
     "slot": "weapon",
     "augment_type": "Rune",
-    "text": "Leeches 4% of Physical Damage as Mana",
+    "text": "Leeches 7% of Physical Damage as Mana",
     "lines": [
-      "Leeches 4% of Physical Damage as Mana"
+      "Leeches 7% of Physical Damage as Mana"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1634,9 +1711,9 @@
     "item_name": "Greater Rune of Leadership",
     "slot": "weapon",
     "augment_type": "Rune",
-    "text": "Minions gain 10% of their Physical Damage as Extra Lightning Damage",
+    "text": "Minions Gain 10% of their Physical Damage as Extra Lightning Damage",
     "lines": [
-      "Minions gain 10% of their Physical Damage as Extra Lightning Damage"
+      "Minions Gain 10% of their Physical Damage as Extra Lightning Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1689,9 +1766,9 @@
     "item_name": "Greater Stone Rune",
     "slot": "armour",
     "augment_type": "Rune",
-    "text": "+100 to Stun Threshold",
+    "text": "+110 to Stun and Ailment Threshold",
     "lines": [
-      "+100 to Stun Threshold"
+      "+110 to Stun and Ailment Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1700,9 +1777,9 @@
     "item_name": "Greater Stone Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain additional Stun Threshold equal to 14% of maximum Energy Shield",
+    "text": "Add 14% of maximum Energy Shield to your Stun Threshold",
     "lines": [
-      "Gain additional Stun Threshold equal to 14% of maximum Energy Shield"
+      "Add 14% of maximum Energy Shield to your Stun Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1711,9 +1788,9 @@
     "item_name": "Greater Stone Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain additional Stun Threshold equal to 14% of maximum Energy Shield",
+    "text": "Add 14% of maximum Energy Shield to your Stun Threshold",
     "lines": [
-      "Gain additional Stun Threshold equal to 14% of maximum Energy Shield"
+      "Add 14% of maximum Energy Shield to your Stun Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1744,9 +1821,9 @@
     "item_name": "Greater Storm Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 10% of Damage as Extra Lightning Damage",
+    "text": "Gain 16% of Damage as Extra Lightning Damage",
     "lines": [
-      "Gain 10% of Damage as Extra Lightning Damage"
+      "Gain 16% of Damage as Extra Lightning Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -1755,9 +1832,9 @@
     "item_name": "Greater Storm Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 10% of Damage as Extra Lightning Damage",
+    "text": "Gain 16% of Damage as Extra Lightning Damage",
     "lines": [
-      "Gain 10% of Damage as Extra Lightning Damage"
+      "Gain 16% of Damage as Extra Lightning Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -2073,6 +2150,17 @@
   },
   {
     "item_name": "Idol of Greust",
+    "slot": "crest shield",
+    "augment_type": "Idol",
+    "text": "+25% of Armour also applies to Elemental Damage",
+    "lines": [
+      "+25% of Armour also applies to Elemental Damage"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of Greust",
     "slot": "sceptre",
     "augment_type": "Idol",
     "text": "Companions deal 10% more Damage for each different type of dead Companion you have",
@@ -2084,7 +2172,18 @@
   },
   {
     "item_name": "Idol of Greust",
-    "slot": "shield",
+    "slot": "targe",
+    "augment_type": "Idol",
+    "text": "Gain Deflection Rating equal to 20% of Evasion Rating",
+    "lines": [
+      "Gain Deflection Rating equal to 20% of Evasion Rating"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of Greust",
+    "slot": "tower shield",
     "augment_type": "Idol",
     "text": "+25% of Armour also applies to Elemental Damage",
     "lines": [
@@ -2152,9 +2251,9 @@
     "item_name": "Idol of Maxarius",
     "slot": "sceptre",
     "augment_type": "Idol",
-    "text": "Flasks gain 0.2 charges per Second",
+    "text": "Flasks gain 0.3 charges per Second",
     "lines": [
-      "Flasks gain 0.2 charges per Second"
+      "Flasks gain 0.3 charges per Second"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -2207,8 +2306,21 @@
     "item_name": "Idol of Silk",
     "slot": "buckler",
     "augment_type": "Idol",
-    "text": "",
-    "lines": [],
+    "text": "15% increased Block chance while your Companion is in your Presence",
+    "lines": [
+      "15% increased Block chance while your Companion is in your Presence"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of Silk",
+    "slot": "crest shield",
+    "augment_type": "Idol",
+    "text": "15% increased Block chance while your Companion is in your Presence",
+    "lines": [
+      "15% increased Block chance while your Companion is in your Presence"
+    ],
     "rank": null,
     "is_socket_bound": false
   },
@@ -2225,7 +2337,18 @@
   },
   {
     "item_name": "Idol of Silk",
-    "slot": "shield",
+    "slot": "targe",
+    "augment_type": "Idol",
+    "text": "15% increased Block chance while your Companion is in your Presence",
+    "lines": [
+      "15% increased Block chance while your Companion is in your Presence"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of Silk",
+    "slot": "tower shield",
     "augment_type": "Idol",
     "text": "15% increased Block chance while your Companion is in your Presence",
     "lines": [
@@ -2271,9 +2394,9 @@
     "item_name": "Idol of Thruldana",
     "slot": "weapon",
     "augment_type": "Idol",
-    "text": "25% reduced Poison Duration | Targets can be affected by +1 of your Poisons at the same time",
+    "text": "Poisons you inflict deal Damage 10% slower | Targets can be affected by +1 of your Poisons at the same time",
     "lines": [
-      "25% reduced Poison Duration",
+      "Poisons you inflict deal Damage 10% slower",
       "Targets can be affected by +1 of your Poisons at the same time"
     ],
     "rank": null,
@@ -2283,9 +2406,9 @@
     "item_name": "Idol of Yeena",
     "slot": "boots",
     "augment_type": "Idol",
-    "text": "30% increased Skill Effect Duration with Plant Skills",
+    "text": "30% increased Skill Effect Duration for Plant Skills",
     "lines": [
-      "30% increased Skill Effect Duration with Plant Skills"
+      "30% increased Skill Effect Duration for Plant Skills"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -2303,18 +2426,6 @@
   },
   {
     "item_name": "Idol of the Martyr",
-    "slot": "martial weapon wand or staff",
-    "augment_type": "Idol",
-    "text": "25% reduced Spirit | Meta Skills gain 40% increased Energy",
-    "lines": [
-      "25% reduced Spirit",
-      "Meta Skills gain 40% increased Energy"
-    ],
-    "rank": null,
-    "is_socket_bound": false
-  },
-  {
-    "item_name": "Idol of the Martyr",
     "slot": "sceptre",
     "augment_type": "Idol",
     "text": "40% reduced Presence Area of Effect | Aura Skills have 25% increased Magnitudes",
@@ -2326,13 +2437,37 @@
     "is_socket_bound": false
   },
   {
-    "item_name": "Idol of the Pharisee",
-    "slot": "martial weapon wand or staff",
+    "item_name": "Idol of the Martyr",
+    "slot": "staff",
     "augment_type": "Idol",
-    "text": "30% reduced maximum Mana | Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana",
+    "text": "25% reduced Spirit | Meta Skills gain 40% increased Energy",
     "lines": [
-      "30% reduced maximum Mana",
-      "Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana"
+      "25% reduced Spirit",
+      "Meta Skills gain 40% increased Energy"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of the Martyr",
+    "slot": "wand",
+    "augment_type": "Idol",
+    "text": "25% reduced Spirit | Meta Skills gain 40% increased Energy",
+    "lines": [
+      "25% reduced Spirit",
+      "Meta Skills gain 40% increased Energy"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of the Martyr",
+    "slot": "weapon",
+    "augment_type": "Idol",
+    "text": "25% reduced Spirit | Meta Skills gain 40% increased Energy",
+    "lines": [
+      "25% reduced Spirit",
+      "Meta Skills gain 40% increased Energy"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -2350,13 +2485,37 @@
     "is_socket_bound": false
   },
   {
-    "item_name": "Idol of the Sycophant",
-    "slot": "martial weapon wand or staff",
+    "item_name": "Idol of the Pharisee",
+    "slot": "staff",
     "augment_type": "Idol",
-    "text": "-20% to all Elemental Resistances | Gain 20% of Damage as Extra Damage of a random Element",
+    "text": "Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana | 30% reduced maximum Mana",
     "lines": [
-      "-20% to all Elemental Resistances",
-      "Gain 20% of Damage as Extra Damage of a random Element"
+      "Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana",
+      "30% reduced maximum Mana"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of the Pharisee",
+    "slot": "wand",
+    "augment_type": "Idol",
+    "text": "Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana | 30% reduced maximum Mana",
+    "lines": [
+      "Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana",
+      "30% reduced maximum Mana"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of the Pharisee",
+    "slot": "weapon",
+    "augment_type": "Idol",
+    "text": "Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana | 30% reduced maximum Mana",
+    "lines": [
+      "Gain 2% of Damage as Extra Physical Damage per ten percent missing Mana",
+      "30% reduced maximum Mana"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -2369,6 +2528,42 @@
     "lines": [
       "Companions in your Presence have -20% to all Elemental Resistances",
       "Companions in your Presence Gain 20% of Damage as Extra Damage of a random Element"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of the Sycophant",
+    "slot": "staff",
+    "augment_type": "Idol",
+    "text": "Gain 20% of Damage as Extra Damage of a random Element | -20% to all Elemental Resistances",
+    "lines": [
+      "Gain 20% of Damage as Extra Damage of a random Element",
+      "-20% to all Elemental Resistances"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of the Sycophant",
+    "slot": "wand",
+    "augment_type": "Idol",
+    "text": "Gain 20% of Damage as Extra Damage of a random Element | -20% to all Elemental Resistances",
+    "lines": [
+      "Gain 20% of Damage as Extra Damage of a random Element",
+      "-20% to all Elemental Resistances"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Idol of the Sycophant",
+    "slot": "weapon",
+    "augment_type": "Idol",
+    "text": "Gain 20% of Damage as Extra Damage of a random Element | -20% to all Elemental Resistances",
+    "lines": [
+      "Gain 20% of Damage as Extra Damage of a random Element",
+      "-20% to all Elemental Resistances"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -2454,9 +2649,9 @@
     "item_name": "Iron Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "25% increased Spell Damage",
+    "text": "40% increased Spell Damage",
     "lines": [
-      "25% increased Spell Damage"
+      "40% increased Spell Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -2465,9 +2660,9 @@
     "item_name": "Iron Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "25% increased Spell Damage",
+    "text": "40% increased Spell Damage",
     "lines": [
-      "25% increased Spell Damage"
+      "40% increased Spell Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -2871,17 +3066,6 @@
     "is_socket_bound": false
   },
   {
-    "item_name": "Legacy of A Worthy Foe",
-    "slot": "shield",
-    "augment_type": "Rune",
-    "text": "Off-hand Hits inflict Runefather's Challenge",
-    "lines": [
-      "Off-hand Hits inflict Runefather's Challenge"
-    ],
-    "rank": null,
-    "is_socket_bound": false
-  },
-  {
     "item_name": "Legacy of Adonia's Ego",
     "slot": "wand",
     "augment_type": "Rune",
@@ -2890,18 +3074,95 @@
       "+1 to Maximum Power Charges"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Aegis Aurora",
+    "slot": "buckler",
+    "augment_type": "Rune",
+    "text": "+5% Chance to Block",
+    "lines": [
+      "+5% Chance to Block"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Aegis Aurora",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "+5% Chance to Block",
+    "lines": [
+      "+5% Chance to Block"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Aegis Aurora",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "+5% Chance to Block",
+    "lines": [
+      "+5% Chance to Block"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Aegis Aurora",
+    "slot": "tower shield",
+    "augment_type": "Rune",
+    "text": "+5% Chance to Block",
+    "lines": [
+      "+5% Chance to Block"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Alkem Eira",
-    "slot": "shield",
+    "slot": "buckler",
     "augment_type": "Rune",
     "text": "30% of damage Blocked is Recouped as Mana",
     "lines": [
       "30% of damage Blocked is Recouped as Mana"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Alkem Eira",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "30% of damage Blocked is Recouped as Mana",
+    "lines": [
+      "30% of damage Blocked is Recouped as Mana"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Alkem Eira",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "30% of damage Blocked is Recouped as Mana",
+    "lines": [
+      "30% of damage Blocked is Recouped as Mana"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Alkem Eira",
+    "slot": "tower shield",
+    "augment_type": "Rune",
+    "text": "30% of damage Blocked is Recouped as Mana",
+    "lines": [
+      "30% of damage Blocked is Recouped as Mana"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Amor Mandragora",
@@ -2912,7 +3173,7 @@
       "Gain 1 Druidic Prowess for every 20 total Rage spent"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Ashrend",
@@ -2924,7 +3185,7 @@
       "-10 Physical Damage taken from Attack Hits"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Blackbraid",
@@ -2935,7 +3196,18 @@
       "+50% of Armour also applies to Elemental Damage"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Bluetongue",
+    "slot": "one hand sword",
+    "augment_type": "Rune",
+    "text": "75% increased Damage while on Low Mana",
+    "lines": [
+      "75% increased Damage while on Low Mana"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Brain Rattler",
@@ -2946,7 +3218,7 @@
       "All damage with this Weapon causes Electrocution buildup"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Bramblejack",
@@ -2957,7 +3229,7 @@
       "250% of Melee Physical Damage taken reflected to Attacker"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Briarpatch",
@@ -2968,7 +3240,7 @@
       "+15% to Thorns Critical Hit Chance"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Briskwrap",
@@ -2979,19 +3251,19 @@
       "Gain Deflection Rating equal to 30% of Evasion Rating"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Bristleboar",
     "slot": "body armour",
     "augment_type": "Rune",
-    "text": "Gain 5 Rage when Hit by an Enemy | Gain 10 Rage when Critically Hit by an Enemy",
+    "text": "Every Rage also grants 1 Life Regeneration per second | Gain 5 Rage when Hit by an Enemy",
     "lines": [
-      "Gain 5 Rage when Hit by an Enemy",
-      "Gain 10 Rage when Critically Hit by an Enemy"
+      "Every Rage also grants 1 Life Regeneration per second",
+      "Gain 5 Rage when Hit by an Enemy"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Brynhand's Mark",
@@ -3002,7 +3274,7 @@
       "Causes Double Stun Buildup"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Bushwhack",
@@ -3013,7 +3285,7 @@
       "Physical Damage is Pinning"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Candlemaker",
@@ -3025,18 +3297,51 @@
       "Flammability Magnitude is doubled"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Chernobog's Pillar",
-    "slot": "shield",
+    "slot": "buckler",
     "augment_type": "Rune",
     "text": "Gain 1% of damage as Fire damage per 2% Chance to Block",
     "lines": [
       "Gain 1% of damage as Fire damage per 2% Chance to Block"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Chernobog's Pillar",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "Gain 1% of damage as Fire damage per 2% Chance to Block",
+    "lines": [
+      "Gain 1% of damage as Fire damage per 2% Chance to Block"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Chernobog's Pillar",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "Gain 1% of damage as Fire damage per 2% Chance to Block",
+    "lines": [
+      "Gain 1% of damage as Fire damage per 2% Chance to Block"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Chernobog's Pillar",
+    "slot": "tower shield",
+    "augment_type": "Rune",
+    "text": "Gain 1% of damage as Fire damage per 2% Chance to Block",
+    "lines": [
+      "Gain 1% of damage as Fire damage per 2% Chance to Block"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Crown of Thorns",
@@ -3047,7 +3352,7 @@
       "Pain Attunement"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Cursecarver",
@@ -3058,7 +3363,7 @@
       "+3 to Level of all Curse Skills"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Deathblow",
@@ -3069,7 +3374,7 @@
       "Culling Strike"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Deidbell",
@@ -3080,18 +3385,51 @@
       "Warcries Explode Corpses dealing 10% of their Life as Physical Damage"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Dionadair",
-    "slot": "shield",
+    "slot": "buckler",
     "augment_type": "Rune",
-    "text": "Double Stun Threshold while Shield is Raised",
+    "text": "Stun Threshold is Doubled while Blocking",
     "lines": [
-      "Double Stun Threshold while Shield is Raised"
+      "Stun Threshold is Doubled while Blocking"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Dionadair",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "Stun Threshold is Doubled while Blocking",
+    "lines": [
+      "Stun Threshold is Doubled while Blocking"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Dionadair",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "Stun Threshold is Doubled while Blocking",
+    "lines": [
+      "Stun Threshold is Doubled while Blocking"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Dionadair",
+    "slot": "tower shield",
+    "augment_type": "Rune",
+    "text": "Stun Threshold is Doubled while Blocking",
+    "lines": [
+      "Stun Threshold is Doubled while Blocking"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Duality",
@@ -3102,7 +3440,7 @@
       "Gain 250 Guard for 0.5 seconds per Combo expended when using Skills"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Dunkelhalt",
@@ -3113,7 +3451,7 @@
       "50% increased Parried Debuff Magnitude"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Dusk Vigil",
@@ -3124,31 +3462,29 @@
       "Gain 30% of Physical Damage as Extra Fire Damage"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Edyrn's Tusks",
     "slot": "body armour",
     "augment_type": "Rune",
-    "text": "50% chance to inflict Bleeding on Hit | 50% reduced Slowing Potency of Debuffs on You",
+    "text": "120 to 160 Physical Thorns damage",
     "lines": [
-      "50% chance to inflict Bleeding on Hit",
-      "50% reduced Slowing Potency of Debuffs on You"
+      "120 to 160 Physical Thorns damage"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Elevore",
     "slot": "helmet",
     "augment_type": "Rune",
-    "text": "Charms gain 1 charge per Second | +1 Charm Slot",
+    "text": "Use a Random Charm when you Deflect a Hit",
     "lines": [
-      "Charms gain 1 charge per Second",
-      "+1 Charm Slot"
+      "Use a Random Charm when you Deflect a Hit"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Erian's Cobble",
@@ -3166,7 +3502,62 @@
       "3 Life Regeneration per second"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Ervig's Cane",
+    "slot": "staff",
+    "augment_type": "Rune",
+    "text": "Enemies you Heavy Stun are permanently Crushed",
+    "lines": [
+      "Enemies you Heavy Stun are permanently Crushed"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Eyes of the Runefather",
+    "slot": "buckler",
+    "augment_type": "Rune",
+    "text": "Off-hand Hits inflict Runefather's Challenge",
+    "lines": [
+      "Off-hand Hits inflict Runefather's Challenge"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Eyes of the Runefather",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "Off-hand Hits inflict Runefather's Challenge",
+    "lines": [
+      "Off-hand Hits inflict Runefather's Challenge"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Eyes of the Runefather",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "Off-hand Hits inflict Runefather's Challenge",
+    "lines": [
+      "Off-hand Hits inflict Runefather's Challenge"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Eyes of the Runefather",
+    "slot": "tower shield",
+    "augment_type": "Rune",
+    "text": "Off-hand Hits inflict Runefather's Challenge",
+    "lines": [
+      "Off-hand Hits inflict Runefather's Challenge"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Ezomyte Peak",
@@ -3178,7 +3569,7 @@
       "Unwavering Stance"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Facebreaker",
@@ -3189,7 +3580,7 @@
       "+1 to Armour per Strength"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Foxshade",
@@ -3201,7 +3592,29 @@
       "100% increased Evasion Rating when on Full Life"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Gatecrasher",
+    "slot": "crossbow",
+    "augment_type": "Rune",
+    "text": "Physical Damage from Hits also Contributes to Shock Chance",
+    "lines": [
+      "Physical Damage from Hits also Contributes to Shock Chance"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Greentusk",
+    "slot": "one hand sword",
+    "augment_type": "Rune",
+    "text": "Parried Debuff lasts for an additional +1 second",
+    "lines": [
+      "Parried Debuff lasts for an additional +1 second"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Greymake",
@@ -3212,22 +3625,22 @@
       "+50 to all Attributes"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Hoghunt",
     "slot": "two hand mace",
     "augment_type": "Rune",
-    "text": "+5% to Critical Hit Chance | Maim on Critical Hit",
+    "text": "+3% to Critical Hit Chance | Maim on Critical Hit",
     "lines": [
-      "+5% to Critical Hit Chance",
+      "+3% to Critical Hit Chance",
       "Maim on Critical Hit"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
-    "item_name": "Legacy of Horns of Bynden",
+    "item_name": "Legacy of Horns of Brynden",
     "slot": "helmet",
     "augment_type": "Rune",
     "text": "Gain 1 Rage on Melee Hit | Every Rage also grants 1% increased Armour",
@@ -3236,18 +3649,18 @@
       "Every Rage also grants 1% increased Armour"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Hrimnor's Hymn",
     "slot": "two hand mace",
     "augment_type": "Rune",
-    "text": "25% chance for Slam Skills you use yourself to cause an additional Aftershock",
+    "text": "40% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
     "lines": [
-      "25% chance for Slam Skills you use yourself to cause an additional Aftershock"
+      "40% Surpassing chance for Slam Skills you use yourself to cause an Aftershock"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Ironbound",
@@ -3258,20 +3671,18 @@
       "Hits with this weapon have 1 to 3 Added Physical Damage per 1% Block Chance"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Keeper of the Arc",
     "slot": "helmet",
     "augment_type": "Rune",
-    "text": "Alternating every 5 seconds: | Take 20% less Damage from Hits | Take 20% less Damage over time",
+    "text": "Runic Influx",
     "lines": [
-      "Alternating every 5 seconds:",
-      "Take 20% less Damage from Hits",
-      "Take 20% less Damage over time"
+      "Runic Influx"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Kingsguard",
@@ -3282,7 +3693,7 @@
       "Recover 5% of maximum Life for each Endurance Charge consumed"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Legionstride",
@@ -3293,18 +3704,18 @@
       "+10% to Block chance"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Lifesprig",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "+2 to Level of all Spell Skills",
+    "text": "After spending 200 mana your next Plant skill will be Overgrown",
     "lines": [
-      "+2 to Level of all Spell Skills"
+      "After spending 200 mana your next Plant skill will be Overgrown"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Mjolner",
@@ -3316,7 +3727,7 @@
       "+3 to Level of all Lightning Skills"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Northpaw",
@@ -3327,18 +3738,51 @@
       "Base Critical Hit Chance for Attacks with Weapons is 7%"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Oaksworn",
-    "slot": "shield",
+    "slot": "buckler",
     "augment_type": "Rune",
     "text": "50% increased Life Regeneration rate",
     "lines": [
       "50% increased Life Regeneration rate"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Oaksworn",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "50% increased Life Regeneration rate",
+    "lines": [
+      "50% increased Life Regeneration rate"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Oaksworn",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "50% increased Life Regeneration rate",
+    "lines": [
+      "50% increased Life Regeneration rate"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Oaksworn",
+    "slot": "tower shield",
+    "augment_type": "Rune",
+    "text": "50% increased Life Regeneration rate",
+    "lines": [
+      "50% increased Life Regeneration rate"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Obern's Bastion",
@@ -3349,7 +3793,7 @@
       "200% increased Stun Recovery"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Olrovasara",
@@ -3361,7 +3805,7 @@
       "the enemy's Power for 20 seconds, up to a total of 120"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Quill Rain",
@@ -3373,7 +3817,18 @@
       "20% less Attack Damage"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Redbeak",
+    "slot": "one hand sword",
+    "augment_type": "Rune",
+    "text": "75% increased Damage while on Low Life",
+    "lines": [
+      "75% increased Damage while on Low Life"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Rondel de Ezo",
@@ -3384,18 +3839,18 @@
       "Curse Enemies with Enfeeble on Block"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Runeseeker's Call",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "75% increased effect of Socketed Runes",
+    "text": "65% increased effect of Socketed Runes",
     "lines": [
-      "75% increased effect of Socketed Runes"
+      "65% increased effect of Socketed Runes"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Serle's Grit",
@@ -3406,7 +3861,29 @@
       "Maximum Quality is 40%"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Seske's Spoon",
+    "slot": "dagger",
+    "augment_type": "Rune",
+    "text": "Hits Daze enemies that are on full life",
+    "lines": [
+      "Hits Daze enemies that are on full life"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Shiversting",
+    "slot": "two hand sword",
+    "augment_type": "Rune",
+    "text": "Cannot be Frozen",
+    "lines": [
+      "Cannot be Frozen"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Spiteful Floret",
@@ -3417,7 +3894,7 @@
       "Every 5 Rage also grants 5% of Damage taken Recouped as Life"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Starkonja's Head",
@@ -3429,11 +3906,11 @@
       "5% of Damage from Hits is taken from your Damageable Companion's Life before you"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Svalinn",
-    "slot": "shield",
+    "slot": "buckler",
     "augment_type": "Rune",
     "text": "Chance to Block Damage is Lucky | You take 20% of damage from Blocked Hits",
     "lines": [
@@ -3441,19 +3918,66 @@
       "You take 20% of damage from Blocked Hits"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Svalinn",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "Chance to Block Damage is Lucky | You take 20% of damage from Blocked Hits",
+    "lines": [
+      "Chance to Block Damage is Lucky",
+      "You take 20% of damage from Blocked Hits"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Svalinn",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "Chance to Block Damage is Lucky | You take 20% of damage from Blocked Hits",
+    "lines": [
+      "Chance to Block Damage is Lucky",
+      "You take 20% of damage from Blocked Hits"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Svalinn",
+    "slot": "tower shield",
+    "augment_type": "Rune",
+    "text": "Chance to Block Damage is Lucky | You take 20% of damage from Blocked Hits",
+    "lines": [
+      "Chance to Block Damage is Lucky",
+      "You take 20% of damage from Blocked Hits"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of The Blood Thorn",
     "slot": "quarterstaff",
     "augment_type": "Rune",
-    "text": "Adds 4 to 8 Physical Damage | Causes Bleeding on Hit",
+    "text": "Adds 10 to 17 Physical Damage",
     "lines": [
-      "Adds 4 to 8 Physical Damage",
-      "Causes Bleeding on Hit"
+      "Adds 10 to 17 Physical Damage"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of The Fallen Formation",
+    "slot": "body armour",
+    "augment_type": "Rune",
+    "text": "Allies in your Presence Regenerate Life equal to 2% of your maximum Life per second | Allies in your Presence Regenerate Mana equal to 2% of your maximum Mana per second",
+    "lines": [
+      "Allies in your Presence Regenerate Life equal to 2% of your maximum Life per second",
+      "Allies in your Presence Regenerate Mana equal to 2% of your maximum Mana per second"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of The Knight-errant",
@@ -3464,7 +3988,7 @@
       "Iron Reflexes"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of The Sentry",
@@ -3476,29 +4000,29 @@
       "100% increased Flammability Magnitude"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of The Smiling Knight",
     "slot": "helmet",
     "augment_type": "Rune",
-    "text": "Aggravate Bleeding on targets you Critically Hit with Attacks",
+    "text": "50% chance to Aggravate Bleeding on targets you Critically Hit with Attacks",
     "lines": [
-      "Aggravate Bleeding on targets you Critically Hit with Attacks"
+      "50% chance to Aggravate Bleeding on targets you Critically Hit with Attacks"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of The Unleashed",
     "slot": "body armour",
     "augment_type": "Rune",
-    "text": "25% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
+    "text": "20% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half",
     "lines": [
-      "25% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half"
+      "20% of Damage taken from Hits bypasses Energy Shield if Energy Shield is below half"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of The Vile Knight",
@@ -3509,7 +4033,7 @@
       "Deal 4% increased Damage with Hits to Rare or Unique Enemies for each second they've ever been in your Presence, up to a maximum of 200%"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Trampletoe",
@@ -3520,7 +4044,7 @@
       "Deal 10% of Overkill damage to enemies within 2 metres of the enemy killed"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Trenchtimbre",
@@ -3531,7 +4055,7 @@
       "Increases and Reductions to Minion Attack Speed also affect you"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Twisted Empyrean",
@@ -3542,7 +4066,7 @@
       "Attacks with this Weapon have Added Cold Damage equal to 6% to 10% of maximum Mana"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Tyranny's Grip",
@@ -3553,18 +4077,18 @@
       "Strikes deal Splash Damage"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Wanderlust",
     "slot": "boots",
     "augment_type": "Rune",
-    "text": "Your speed is unaffected by Slows",
+    "text": "66% reduced Slowing Potency of Debuffs on You",
     "lines": [
-      "Your speed is unaffected by Slows"
+      "66% reduced Slowing Potency of Debuffs on You"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Wings of Caelyn",
@@ -3576,18 +4100,62 @@
       "Every Rage also grants 1% increased Stun Threshold"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Winter's Bite",
+    "slot": "dagger",
+    "augment_type": "Rune",
+    "text": "Treat Cold Damage as though it was Physical for determining Impale Magnitude",
+    "lines": [
+      "Treat Cold Damage as though it was Physical for determining Impale Magnitude"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Legacy of Wulfsbane",
-    "slot": "shield",
+    "slot": "buckler",
     "augment_type": "Rune",
     "text": "Intimidate Enemies on Block for 8 seconds",
     "lines": [
       "Intimidate Enemies on Block for 8 seconds"
     ],
     "rank": null,
-    "is_socket_bound": false
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Wulfsbane",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "Intimidate Enemies on Block for 8 seconds",
+    "lines": [
+      "Intimidate Enemies on Block for 8 seconds"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Wulfsbane",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "Intimidate Enemies on Block for 8 seconds",
+    "lines": [
+      "Intimidate Enemies on Block for 8 seconds"
+    ],
+    "rank": null,
+    "is_socket_bound": true
+  },
+  {
+    "item_name": "Legacy of Wulfsbane",
+    "slot": "tower shield",
+    "augment_type": "Rune",
+    "text": "Intimidate Enemies on Block for 8 seconds",
+    "lines": [
+      "Intimidate Enemies on Block for 8 seconds"
+    ],
+    "rank": null,
+    "is_socket_bound": true
   },
   {
     "item_name": "Lesser Adept Rune",
@@ -3677,9 +4245,9 @@
     "item_name": "Lesser Body Rune",
     "slot": "weapon",
     "augment_type": "Rune",
-    "text": "Leeches 3% of Physical Damage as Life",
+    "text": "Leeches 5% of Physical Damage as Life",
     "lines": [
-      "Leeches 3% of Physical Damage as Life"
+      "Leeches 5% of Physical Damage as Life"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -3710,9 +4278,9 @@
     "item_name": "Lesser Desert Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 6% of Damage as Extra Fire Damage",
+    "text": "Gain 12% of Damage as Extra Fire Damage",
     "lines": [
-      "Gain 6% of Damage as Extra Fire Damage"
+      "Gain 12% of Damage as Extra Fire Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -3721,9 +4289,9 @@
     "item_name": "Lesser Desert Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 6% of Damage as Extra Fire Damage",
+    "text": "Gain 12% of Damage as Extra Fire Damage",
     "lines": [
-      "Gain 6% of Damage as Extra Fire Damage"
+      "Gain 12% of Damage as Extra Fire Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -3754,9 +4322,9 @@
     "item_name": "Lesser Glacial Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 6% of Damage as Extra Cold Damage",
+    "text": "Gain 12% of Damage as Extra Cold Damage",
     "lines": [
-      "Gain 6% of Damage as Extra Cold Damage"
+      "Gain 12% of Damage as Extra Cold Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -3765,9 +4333,9 @@
     "item_name": "Lesser Glacial Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 6% of Damage as Extra Cold Damage",
+    "text": "Gain 12% of Damage as Extra Cold Damage",
     "lines": [
-      "Gain 6% of Damage as Extra Cold Damage"
+      "Gain 12% of Damage as Extra Cold Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -3842,9 +4410,9 @@
     "item_name": "Lesser Iron Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "20% increased Spell Damage",
+    "text": "25% increased Spell Damage",
     "lines": [
-      "20% increased Spell Damage"
+      "25% increased Spell Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -3853,9 +4421,9 @@
     "item_name": "Lesser Iron Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "20% increased Spell Damage",
+    "text": "25% increased Spell Damage",
     "lines": [
-      "20% increased Spell Damage"
+      "25% increased Spell Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -3908,9 +4476,9 @@
     "item_name": "Lesser Mind Rune",
     "slot": "weapon",
     "augment_type": "Rune",
-    "text": "Leeches 2% of Physical Damage as Mana",
+    "text": "Leeches 5% of Physical Damage as Mana",
     "lines": [
-      "Leeches 2% of Physical Damage as Mana"
+      "Leeches 5% of Physical Damage as Mana"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4065,9 +4633,9 @@
     "item_name": "Lesser Stone Rune",
     "slot": "armour",
     "augment_type": "Rune",
-    "text": "+50 to Stun Threshold",
+    "text": "+50 to Stun and Ailment Threshold",
     "lines": [
-      "+50 to Stun Threshold"
+      "+50 to Stun and Ailment Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4076,9 +4644,9 @@
     "item_name": "Lesser Stone Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain additional Stun Threshold equal to 10% of maximum Energy Shield",
+    "text": "Add 10% of maximum Energy Shield to your Stun Threshold",
     "lines": [
-      "Gain additional Stun Threshold equal to 10% of maximum Energy Shield"
+      "Add 10% of maximum Energy Shield to your Stun Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4087,9 +4655,9 @@
     "item_name": "Lesser Stone Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain additional Stun Threshold equal to 10% of maximum Energy Shield",
+    "text": "Add 10% of maximum Energy Shield to your Stun Threshold",
     "lines": [
-      "Gain additional Stun Threshold equal to 10% of maximum Energy Shield"
+      "Add 10% of maximum Energy Shield to your Stun Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4120,9 +4688,9 @@
     "item_name": "Lesser Storm Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 6% of Damage as Extra Lightning Damage",
+    "text": "Gain 12% of Damage as Extra Lightning Damage",
     "lines": [
-      "Gain 6% of Damage as Extra Lightning Damage"
+      "Gain 12% of Damage as Extra Lightning Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4131,9 +4699,9 @@
     "item_name": "Lesser Storm Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 6% of Damage as Extra Lightning Damage",
+    "text": "Gain 12% of Damage as Extra Lightning Damage",
     "lines": [
-      "Gain 6% of Damage as Extra Lightning Damage"
+      "Gain 12% of Damage as Extra Lightning Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4307,9 +4875,9 @@
     "item_name": "Mind Rune",
     "slot": "weapon",
     "augment_type": "Rune",
-    "text": "Leeches 3% of Physical Damage as Mana",
+    "text": "Leeches 6% of Physical Damage as Mana",
     "lines": [
-      "Leeches 3% of Physical Damage as Mana"
+      "Leeches 6% of Physical Damage as Mana"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4382,6 +4950,17 @@
   },
   {
     "item_name": "Ox Idol",
+    "slot": "crest shield",
+    "augment_type": "Idol",
+    "text": "15% increased Block chance",
+    "lines": [
+      "15% increased Block chance"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Ox Idol",
     "slot": "sceptre",
     "augment_type": "Idol",
     "text": "Allies in your Presence have +12% to all Elemental Resistances",
@@ -4393,7 +4972,18 @@
   },
   {
     "item_name": "Ox Idol",
-    "slot": "shield",
+    "slot": "targe",
+    "augment_type": "Idol",
+    "text": "15% increased Block chance",
+    "lines": [
+      "15% increased Block chance"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Ox Idol",
+    "slot": "tower shield",
     "augment_type": "Idol",
     "text": "15% increased Block chance",
     "lines": [
@@ -4501,9 +5091,9 @@
     "item_name": "Perfect Body Rune",
     "slot": "armour",
     "augment_type": "Rune",
-    "text": "+75 to maximum Life",
+    "text": "+90 to maximum Life",
     "lines": [
-      "+75 to maximum Life"
+      "+90 to maximum Life"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4512,9 +5102,9 @@
     "item_name": "Perfect Body Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "+60 to maximum Energy Shield",
+    "text": "+75 to maximum Energy Shield",
     "lines": [
-      "+60 to maximum Energy Shield"
+      "+75 to maximum Energy Shield"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4523,9 +5113,9 @@
     "item_name": "Perfect Body Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "+60 to maximum Energy Shield",
+    "text": "+75 to maximum Energy Shield",
     "lines": [
-      "+60 to maximum Energy Shield"
+      "+75 to maximum Energy Shield"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4534,9 +5124,9 @@
     "item_name": "Perfect Body Rune",
     "slot": "weapon",
     "augment_type": "Rune",
-    "text": "Leeches 6% of Physical Damage as Life",
+    "text": "Leeches 8% of Physical Damage as Life",
     "lines": [
-      "Leeches 6% of Physical Damage as Life"
+      "Leeches 8% of Physical Damage as Life"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4567,9 +5157,9 @@
     "item_name": "Perfect Desert Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 12% of Damage as Extra Fire Damage",
+    "text": "Gain 18% of Damage as Extra Fire Damage",
     "lines": [
-      "Gain 12% of Damage as Extra Fire Damage"
+      "Gain 18% of Damage as Extra Fire Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4578,9 +5168,9 @@
     "item_name": "Perfect Desert Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 12% of Damage as Extra Fire Damage",
+    "text": "Gain 18% of Damage as Extra Fire Damage",
     "lines": [
-      "Gain 12% of Damage as Extra Fire Damage"
+      "Gain 18% of Damage as Extra Fire Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4611,9 +5201,9 @@
     "item_name": "Perfect Glacial Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 12% of Damage as Extra Cold Damage",
+    "text": "Gain 18% of Damage as Extra Cold Damage",
     "lines": [
-      "Gain 12% of Damage as Extra Cold Damage"
+      "Gain 18% of Damage as Extra Cold Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4622,9 +5212,9 @@
     "item_name": "Perfect Glacial Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 12% of Damage as Extra Cold Damage",
+    "text": "Gain 18% of Damage as Extra Cold Damage",
     "lines": [
-      "Gain 12% of Damage as Extra Cold Damage"
+      "Gain 18% of Damage as Extra Cold Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4699,9 +5289,9 @@
     "item_name": "Perfect Iron Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "35% increased Spell Damage",
+    "text": "60% increased Spell Damage",
     "lines": [
-      "35% increased Spell Damage"
+      "60% increased Spell Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4710,9 +5300,9 @@
     "item_name": "Perfect Iron Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "35% increased Spell Damage",
+    "text": "60% increased Spell Damage",
     "lines": [
-      "35% increased Spell Damage"
+      "60% increased Spell Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4765,9 +5355,9 @@
     "item_name": "Perfect Mind Rune",
     "slot": "weapon",
     "augment_type": "Rune",
-    "text": "Leeches 5% of Physical Damage as Mana",
+    "text": "Leeches 8% of Physical Damage as Mana",
     "lines": [
-      "Leeches 5% of Physical Damage as Mana"
+      "Leeches 8% of Physical Damage as Mana"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4922,9 +5512,9 @@
     "item_name": "Perfect Stone Rune",
     "slot": "armour",
     "augment_type": "Rune",
-    "text": "+125 to Stun Threshold",
+    "text": "+140 to Stun and Ailment Threshold",
     "lines": [
-      "+125 to Stun Threshold"
+      "+140 to Stun and Ailment Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4933,9 +5523,9 @@
     "item_name": "Perfect Stone Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain additional Stun Threshold equal to 16% of maximum Energy Shield",
+    "text": "Add 16% of maximum Energy Shield to your Stun Threshold",
     "lines": [
-      "Gain additional Stun Threshold equal to 16% of maximum Energy Shield"
+      "Add 16% of maximum Energy Shield to your Stun Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4944,9 +5534,9 @@
     "item_name": "Perfect Stone Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain additional Stun Threshold equal to 16% of maximum Energy Shield",
+    "text": "Add 16% of maximum Energy Shield to your Stun Threshold",
     "lines": [
-      "Gain additional Stun Threshold equal to 16% of maximum Energy Shield"
+      "Add 16% of maximum Energy Shield to your Stun Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4977,9 +5567,9 @@
     "item_name": "Perfect Storm Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 12% of Damage as Extra Lightning Damage",
+    "text": "Gain 18% of Damage as Extra Lightning Damage",
     "lines": [
-      "Gain 12% of Damage as Extra Lightning Damage"
+      "Gain 18% of Damage as Extra Lightning Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -4988,9 +5578,9 @@
     "item_name": "Perfect Storm Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 12% of Damage as Extra Lightning Damage",
+    "text": "Gain 18% of Damage as Extra Lightning Damage",
     "lines": [
-      "Gain 12% of Damage as Extra Lightning Damage"
+      "Gain 18% of Damage as Extra Lightning Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -5110,9 +5700,9 @@
     "item_name": "Quipolatl's Thesis",
     "slot": "gloves",
     "augment_type": "SoulCore",
-    "text": "Your Energy Shield Recharge starts when your Minions are Reformed",
+    "text": "Your Energy Shield Recharge starts when your Minions are Revived by the timer",
     "lines": [
-      "Your Energy Shield Recharge starts when your Minions are Reformed"
+      "Your Energy Shield Recharge starts when your Minions are Revived by the timer"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -5353,39 +5943,6 @@
     "is_socket_bound": false
   },
   {
-    "item_name": "Rune of Acrobatics",
-    "slot": "boots",
-    "augment_type": "Rune",
-    "text": "+0.3 metres to Dodge Roll distance",
-    "lines": [
-      "+0.3 metres to Dodge Roll distance"
-    ],
-    "rank": null,
-    "is_socket_bound": false
-  },
-  {
-    "item_name": "Rune of Acrobatics",
-    "slot": "caster",
-    "augment_type": "Rune",
-    "text": "Flasks gain 0.2 charges per Second",
-    "lines": [
-      "Flasks gain 0.2 charges per Second"
-    ],
-    "rank": null,
-    "is_socket_bound": false
-  },
-  {
-    "item_name": "Rune of Acrobatics",
-    "slot": "weapon",
-    "augment_type": "Rune",
-    "text": "Flasks gain 0.2 charges per Second",
-    "lines": [
-      "Flasks gain 0.2 charges per Second"
-    ],
-    "rank": null,
-    "is_socket_bound": false
-  },
-  {
     "item_name": "Rune of Confrontation",
     "slot": "quarterstaff",
     "augment_type": "Rune",
@@ -5474,6 +6031,39 @@
       "+30 to Armour",
       "+30 to Evasion Rating",
       "+10 to maximum Energy Shield"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Rune of Liberation",
+    "slot": "boots",
+    "augment_type": "Rune",
+    "text": "+0.3 metres to Dodge Roll distance",
+    "lines": [
+      "+0.3 metres to Dodge Roll distance"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Rune of Liberation",
+    "slot": "caster",
+    "augment_type": "Rune",
+    "text": "+1 Charm Slot",
+    "lines": [
+      "+1 Charm Slot"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Rune of Liberation",
+    "slot": "weapon",
+    "augment_type": "Rune",
+    "text": "+1 Charm Slot",
+    "lines": [
+      "+1 Charm Slot"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -5595,7 +6185,29 @@
   },
   {
     "item_name": "Rune of Vitality",
-    "slot": "shield",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "Recover 15 Life when you Block",
+    "lines": [
+      "Recover 15 Life when you Block"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Rune of Vitality",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "Recover 15 Life when you Block",
+    "lines": [
+      "Recover 15 Life when you Block"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Rune of Vitality",
+    "slot": "tower shield",
     "augment_type": "Rune",
     "text": "Recover 15 Life when you Block",
     "lines": [
@@ -5687,9 +6299,9 @@
     "item_name": "Saqawal's Rune of the Sky",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 5% of Damage as Extra Damage of all Elements",
+    "text": "Gain 7% of Damage as Extra Damage of all Elements",
     "lines": [
-      "Gain 5% of Damage as Extra Damage of all Elements"
+      "Gain 7% of Damage as Extra Damage of all Elements"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -5698,9 +6310,9 @@
     "item_name": "Saqawal's Rune of the Sky",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 5% of Damage as Extra Damage of all Elements",
+    "text": "Gain 7% of Damage as Extra Damage of all Elements",
     "lines": [
-      "Gain 5% of Damage as Extra Damage of all Elements"
+      "Gain 7% of Damage as Extra Damage of all Elements"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -5885,9 +6497,9 @@
     "item_name": "Soul Core of Opiloti",
     "slot": "helmet",
     "augment_type": "SoulCore",
-    "text": "25% increased Pin duration",
+    "text": "25% increased Pin Duration",
     "lines": [
-      "25% increased Pin duration"
+      "25% increased Pin Duration"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -5993,7 +6605,29 @@
   },
   {
     "item_name": "Soul Core of Ticaba",
-    "slot": "shield",
+    "slot": "crest shield",
+    "augment_type": "SoulCore",
+    "text": "Hits against you have 50% reduced Critical Damage Bonus",
+    "lines": [
+      "Hits against you have 50% reduced Critical Damage Bonus"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Soul Core of Ticaba",
+    "slot": "targe",
+    "augment_type": "SoulCore",
+    "text": "Hits against you have 50% reduced Critical Damage Bonus",
+    "lines": [
+      "Hits against you have 50% reduced Critical Damage Bonus"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Soul Core of Ticaba",
+    "slot": "tower shield",
     "augment_type": "SoulCore",
     "text": "Hits against you have 50% reduced Critical Damage Bonus",
     "lines": [
@@ -6061,9 +6695,9 @@
     "item_name": "Soul Core of Vizoma",
     "slot": "staff",
     "augment_type": "SoulCore",
-    "text": "30% increased Critical Hit Chance for Spells",
+    "text": "20% increased Critical Hit Chance for Spells",
     "lines": [
-      "30% increased Critical Hit Chance for Spells"
+      "20% increased Critical Hit Chance for Spells"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -6072,9 +6706,9 @@
     "item_name": "Soul Core of Vizoma",
     "slot": "wand",
     "augment_type": "SoulCore",
-    "text": "30% increased Critical Hit Chance for Spells",
+    "text": "20% increased Critical Hit Chance for Spells",
     "lines": [
-      "30% increased Critical Hit Chance for Spells"
+      "20% increased Critical Hit Chance for Spells"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -6204,9 +6838,9 @@
     "item_name": "Stone Rune",
     "slot": "armour",
     "augment_type": "Rune",
-    "text": "+75 to Stun Threshold",
+    "text": "+80 to Stun and Ailment Threshold",
     "lines": [
-      "+75 to Stun Threshold"
+      "+80 to Stun and Ailment Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -6215,9 +6849,9 @@
     "item_name": "Stone Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+    "text": "Add 12% of maximum Energy Shield to your Stun Threshold",
     "lines": [
-      "Gain additional Stun Threshold equal to 12% of maximum Energy Shield"
+      "Add 12% of maximum Energy Shield to your Stun Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -6226,9 +6860,9 @@
     "item_name": "Stone Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain additional Stun Threshold equal to 12% of maximum Energy Shield",
+    "text": "Add 12% of maximum Energy Shield to your Stun Threshold",
     "lines": [
-      "Gain additional Stun Threshold equal to 12% of maximum Energy Shield"
+      "Add 12% of maximum Energy Shield to your Stun Threshold"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -6259,9 +6893,9 @@
     "item_name": "Storm Rune",
     "slot": "staff",
     "augment_type": "Rune",
-    "text": "Gain 8% of Damage as Extra Lightning Damage",
+    "text": "Gain 14% of Damage as Extra Lightning Damage",
     "lines": [
-      "Gain 8% of Damage as Extra Lightning Damage"
+      "Gain 14% of Damage as Extra Lightning Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -6270,9 +6904,9 @@
     "item_name": "Storm Rune",
     "slot": "wand",
     "augment_type": "Rune",
-    "text": "Gain 8% of Damage as Extra Lightning Damage",
+    "text": "Gain 14% of Damage as Extra Lightning Damage",
     "lines": [
-      "Gain 8% of Damage as Extra Lightning Damage"
+      "Gain 14% of Damage as Extra Lightning Damage"
     ],
     "rank": null,
     "is_socket_bound": false
@@ -6678,9 +7312,9 @@
     "item_name": "Warding Rune of Equinox",
     "slot": "caster",
     "augment_type": "Rune",
-    "text": "40% less Mana Regeneration Rate | Mana Recovery from Regeneration is also applied to Runic Ward",
+    "text": "60% less Mana Regeneration Rate | Mana Recovery from Regeneration is also applied to Runic Ward",
     "lines": [
-      "40% less Mana Regeneration Rate",
+      "60% less Mana Regeneration Rate",
       "Mana Recovery from Regeneration is also applied to Runic Ward"
     ],
     "rank": null,
@@ -6789,7 +7423,29 @@
   },
   {
     "item_name": "Warding Rune of Stability",
-    "slot": "shield",
+    "slot": "crest shield",
+    "augment_type": "Rune",
+    "text": "+4 to Stun Threshold per 10 maximum Runic Ward",
+    "lines": [
+      "+4 to Stun Threshold per 10 maximum Runic Ward"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Warding Rune of Stability",
+    "slot": "targe",
+    "augment_type": "Rune",
+    "text": "+4 to Stun Threshold per 10 maximum Runic Ward",
+    "lines": [
+      "+4 to Stun Threshold per 10 maximum Runic Ward"
+    ],
+    "rank": null,
+    "is_socket_bound": false
+  },
+  {
+    "item_name": "Warding Rune of Stability",
+    "slot": "tower shield",
     "augment_type": "Rune",
     "text": "+4 to Stun Threshold per 10 maximum Runic Ward",
     "lines": [

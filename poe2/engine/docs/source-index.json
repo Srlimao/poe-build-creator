@@ -159,7 +159,7 @@
     ]
   },
   "Modules/CalcSetup.lua": {
-    "line_count": 2684,
+    "line_count": 2767,
     "functions": [
       {
         "name": "addGrantedPassiveNode",
@@ -264,64 +264,64 @@
         "line": 675
       },
       {
-        "name": "getCharacterMeleeSkillClass",
-        "local": true,
-        "params": "item",
-        "line": 708
-      },
-      {
         "name": "itemHasResistModifier",
         "local": true,
         "params": "item, resist",
-        "line": 721
+        "line": 710
       },
       {
         "name": "modDBHasThornsDamage",
         "local": true,
         "params": "modDB",
-        "line": 737
+        "line": 726
       },
       {
         "name": "defaultRadiusJewelFunc",
         "local": true,
         "params": "node, out, data",
-        "line": 751
+        "line": 740
       },
       {
         "name": "replaceWeaponSetActiveSkills",
         "local": true,
         "params": "targetEnv, sourceEnv, sourceSet",
-        "line": 760
+        "line": 749
       },
       {
         "name": "socketGroupHasGem",
         "local": true,
         "params": "socketGroup, gemInstance",
-        "line": 789
+        "line": 778
       },
       {
         "name": "migrateLegacySlotSupports",
         "local": true,
         "params": "socketGroup, legacyGroups, migratedGroups",
-        "line": 800
+        "line": 789
       },
       {
         "name": "getGrantedSkillGroupKey",
         "local": true,
         "params": "source, slot, skillId",
-        "line": 814
+        "line": 803
+      },
+      {
+        "name": "isGrantedSkillGroupCustomized",
+        "local": true,
+        "params": "build, group",
+        "line": 808
       },
       {
         "name": "cacheGrantedSkillGroupState",
         "local": true,
         "params": "build, group",
-        "line": 819
+        "line": 816
       },
       {
         "name": "calcs.initEnv",
         "local": false,
         "params": "build, mode, override, specEnv",
-        "line": 857
+        "line": 849
       }
     ],
     "sections": [
@@ -375,43 +375,43 @@
       },
       {
         "title": "Default function just tallies all stats in radius",
-        "line": 752
+        "line": 741
       },
       {
         "title": "Create player/enemy actors",
-        "line": 893
+        "line": 885
       },
       {
         "title": "Set up requirements tracking",
-        "line": 909
+        "line": 901
       },
       {
         "title": "Set buff mode",
-        "line": 944
+        "line": 936
       },
       {
         "title": "Initialise modifier database with base values",
-        "line": 971
+        "line": 963
       },
       {
         "title": "Initialise enemy modifier database",
-        "line": 1043
+        "line": 1036
       },
       {
         "title": "Add mods from the config tab",
-        "line": 1048
+        "line": 1041
       },
       {
         "title": "Add mods from the party tab",
-        "line": 1052
+        "line": 1045
       },
       {
         "title": "Build list of passive nodes",
-        "line": 1099
+        "line": 1092
       },
       {
         "title": "Find skills granted by this item",
-        "line": 1280
+        "line": 1276
       },
       {
         "title": "Add nearby unallocated nodes to the extra node list",
@@ -479,112 +479,112 @@
       },
       {
         "title": "Process extra skills granted by items or tree nodes",
-        "line": 1923
+        "line": 1932
       },
       {
         "title": "Check if a matching group already exists",
-        "line": 1945
+        "line": 1954
       },
       {
         "title": "Create a new group for this skill",
-        "line": 1996
+        "line": 2018
       },
       {
         "title": "Update the group",
-        "line": 2002
+        "line": 2024
       },
       {
         "title": "Check if a matching group already exists",
-        "line": 2043
+        "line": 2067
       },
       {
         "title": "Create a new group for this skill",
-        "line": 2052
+        "line": 2076
       },
       {
         "title": "Hack to remove duplicates",
-        "line": 2056
+        "line": 2080
       },
       {
         "title": "Update the group",
-        "line": 2061
+        "line": 2085
       },
       {
         "title": "Remove any socket groups that no longer have a matching item",
-        "line": 2143
+        "line": 2167
       },
       {
         "title": "Get the weapon data tables for the equipped weapons",
-        "line": 2183
+        "line": 2207
       },
       {
         "title": "Hollow Palm Technique",
-        "line": 2188
+        "line": 2212
       },
       {
         "title": "Process supports and put them into the correct buckets",
-        "line": 2219
+        "line": 2243
       },
       {
         "title": "Process support gems adding them to applicable support lists",
-        "line": 2229
+        "line": 2259
       },
       {
         "title": "Add extra supports from the item this group is socketed in",
-        "line": 2266
+        "line": 2296
       },
       {
         "title": "Add support gems from this group",
-        "line": 2292
-      },
-      {
-        "title": "Process active skills adding the applicable supports",
-        "line": 2311
-      },
-      {
-        "title": "Create active skills",
         "line": 2327
       },
       {
+        "title": "Process active skills adding the applicable supports",
+        "line": 2346
+      },
+      {
+        "title": "Create active skills",
+        "line": 2362
+      },
+      {
         "title": "Process calculated active skill lists",
-        "line": 2438
+        "line": 2521
       },
       {
         "title": "Select the main skill from this socket group",
-        "line": 2455
-      },
-      {
-        "title": "UPDATE THIS TO ADD DEFAULT SKILLS FOR EACH WEAPON",
-        "line": 2513
-      },
-      {
-        "title": "Add a default main skill if none are specified",
-        "line": 2515
-      },
-      {
-        "title": "Build skill modifier lists",
         "line": 2538
       },
       {
+        "title": "UPDATE THIS TO ADD DEFAULT SKILLS FOR EACH WEAPON",
+        "line": 2596
+      },
+      {
+        "title": "Add a default main skill if none are specified",
+        "line": 2598
+      },
+      {
+        "title": "Build skill modifier lists",
+        "line": 2621
+      },
+      {
         "title": "Calculate skill gem and support gem counts",
-        "line": 2622
+        "line": 2706
       },
       {
         "title": "Warn if socketed gems over socket limit",
-        "line": 2643
+        "line": 2727
       },
       {
         "title": "Merge Requirements Tables",
-        "line": 2662
+        "line": 2746
       },
       {
         "title": "Crystallised Immunity notable support",
-        "line": 2665
+        "line": 2749
       }
     ]
   },
   "Modules/CalcPerform.lua": {
-    "line_count": 3788,
+    "line_count": 3968,
     "functions": [
       {
         "name": "getCachedOutputValue",
@@ -629,148 +629,178 @@
         "line": 121
       },
       {
+        "name": "statSetHasDecayStat",
+        "local": true,
+        "params": "statSet",
+        "line": 216
+      },
+      {
+        "name": "isDecayStat",
+        "local": true,
+        "params": "stat",
+        "line": 217
+      },
+      {
+        "name": "getDecaySkillData",
+        "local": true,
+        "params": "env, activeSkill",
+        "line": 239
+      },
+      {
+        "name": "doDecay",
+        "local": true,
+        "params": "env",
+        "line": 271
+      },
+      {
         "name": "mergeKeystones",
         "local": true,
         "params": "env",
-        "line": 214
+        "line": 347
       },
       {
         "name": "addWeaponBaseStats",
         "local": true,
         "params": "actor",
-        "line": 228
+        "line": 361
       },
       {
         "name": "hasActiveSkillExposureSource",
         "local": true,
         "params": "activeSkill, modName",
-        "line": 249
+        "line": 382
       },
       {
         "name": "hasExposureSource",
         "local": true,
         "params": "modDB, env, element",
-        "line": 255
+        "line": 388
       },
       {
         "name": "calcBuffRadius",
         "local": true,
         "params": "actor, key",
-        "line": 270
+        "line": 403
       },
       {
         "name": "calculateAttributes",
         "local": true,
         "params": "modDB, output, breakdown, condList",
-        "line": 300
+        "line": 433
       },
       {
         "name": "doActorAttribsConditions",
         "local": true,
         "params": "env, actor",
-        "line": 331
+        "line": 464
       },
       {
         "name": "determineCursePriority",
         "local": true,
         "params": "curseName, activeSkill",
-        "line": 598
+        "line": 731
       },
       {
         "name": "applyEnemyModifiers",
         "local": true,
         "params": "actor, clearCache",
-        "line": 632
+        "line": 765
       },
       {
         "name": "doActorMisc",
         "local": true,
         "params": "env, actor",
-        "line": 651
+        "line": 784
       },
       {
         "name": "doActorCharges",
         "local": true,
         "params": "env, actor",
-        "line": 934
+        "line": 1077
       },
       {
         "name": "calcs.actionSpeedMod",
         "local": false,
         "params": "actor",
-        "line": 1093
+        "line": 1236
       },
       {
         "name": "initMinionModDB",
         "local": true,
         "params": "env, activeSkill",
-        "line": 1121
+        "line": 1264
       },
       {
         "name": "addMinionModifiers",
         "local": true,
         "params": "modList, skillCfg, minion",
-        "line": 1233
+        "line": 1376
       },
       {
         "name": "setSpectreSource",
         "local": true,
         "params": "modList, sourceSkill, activeSkill, castingMinion",
-        "line": 1241
+        "line": 1384
       },
       {
         "name": "calcs.perform",
         "local": false,
         "params": "env, skipEHP",
-        "line": 1265
+        "line": 1408
       },
       {
         "name": "calcFlaskRecovery",
         "local": true,
         "params": "type, item",
-        "line": 1655
+        "line": 1807
+      },
+      {
+        "name": "addFlaskGuard",
+        "local": true,
+        "params": "type, item",
+        "line": 1852
       },
       {
         "name": "calcFlaskMods",
         "local": true,
         "params": "item, baseName, buffModList, modList, onlyMinion, flaskBuffs, flaskBuffsPerBase, onlyRecovery, checkNonRecoveryFlasksForMinions, flaskBuffsNonPlayer, flaskBuffsPerBaseNonPlayer",
-        "line": 1701
+        "line": 1861
       },
       {
         "name": "mergeFlasks",
         "local": true,
         "params": "flasks, onlyRecovery, checkNonRecoveryFlasksForMinions",
-        "line": 1753
+        "line": 1913
       },
       {
         "name": "calcCharmMods",
         "local": true,
         "params": "item, baseName, buffModList, modList, charmBuffs, charmBuffsPerBase",
-        "line": 1840
+        "line": 2008
       },
       {
         "name": "mergeCharms",
         "local": true,
         "params": "charms",
-        "line": 1871
+        "line": 2039
       },
       {
         "name": "getSourceNameTooltipFunc",
         "local": true,
         "params": "item, reqSource",
-        "line": 1941
+        "line": 2109
       },
       {
         "name": "calcMinionLifePool",
         "local": true,
         "params": "env, buffs, includeSkill",
-        "line": 3459
+        "line": 3639
       },
       {
         "name": "getSkillExposureEffect",
         "local": true,
         "params": "source, element",
-        "line": 3526
+        "line": 3706
       }
     ],
     "sections": [
@@ -783,269 +813,281 @@
         "line": 133
       },
       {
+        "title": "Decay from multiple uses of the same skill does not stack",
+        "line": 270
+      },
+      {
         "title": "Merge keystone modifiers",
-        "line": 212
+        "line": 345
       },
       {
         "title": "Section for martial weapons only for now",
-        "line": 232
+        "line": 365
       },
       {
         "title": "Add base min and max damage",
-        "line": 234
+        "line": 367
       },
       {
         "title": "Add total local accuracy",
-        "line": 243
+        "line": 376
       },
       {
         "title": "Calculate modifications to radius first",
-        "line": 272
+        "line": 405
       },
       {
         "title": "Calculate modifications to area second",
-        "line": 277
+        "line": 410
       },
       {
         "title": "Convert back to final radius",
-        "line": 282
+        "line": 415
       },
       {
         "title": "Set conditions",
-        "line": 339
+        "line": 472
       },
       {
         "title": "Calculate total attributes",
-        "line": 554
+        "line": 687
       },
       {
         "title": "Special case for Devotion / Tribute",
-        "line": 558
+        "line": 691
       },
       {
         "title": "Add attribute bonuses",
-        "line": 562
+        "line": 695
       },
       {
         "title": "Calculate Presence / Surrounded value and set condition",
-        "line": 588
+        "line": 721
       },
       {
         "title": "Process enemy modifiers and other buffs",
-        "line": 648
+        "line": 781
       },
       {
         "title": "Add misc buffs/debuffs",
-        "line": 658
+        "line": 791
       },
       {
         "title": "Minimum Rage",
-        "line": 663
+        "line": 796
       },
       {
         "title": "Fortify",
-        "line": 672
+        "line": 805
       },
       {
         "title": "Process enemy modifiers",
-        "line": 916
+        "line": 1059
       },
       {
         "title": "Process charges",
-        "line": 931
+        "line": 1074
       },
       {
         "title": "Calculate current and maximum charges",
-        "line": 939
+        "line": 1082
       },
       {
         "title": "Initialize Charges",
-        "line": 975
+        "line": 1118
       },
       {
         "title": "Conditionally over-write Charge values",
-        "line": 990
+        "line": 1133
       },
       {
         "title": "Merge keystone modifiers",
-        "line": 1271
+        "line": 1414
       },
       {
         "title": "Build minion skills",
-        "line": 1275
+        "line": 1418
       },
       {
         "title": "Initialise minion modifier database",
-        "line": 1297
+        "line": 1440
       },
       {
         "title": "Banners",
-        "line": 1314
+        "line": 1457
+      },
+      {
+        "title": "TotemCastsWhenNotDetached is to remove blasphemy",
+        "line": 1519
       },
       {
         "title": "Update the max doom limit",
-        "line": 1382
+        "line": 1525
       },
       {
         "title": "Update the Hex Doom to apply",
-        "line": 1384
+        "line": 1527
       },
       {
         "title": "Shock effect applies to shocked ground",
-        "line": 1389
+        "line": 1532
       },
       {
         "title": "The Saviour",
-        "line": 1493
+        "line": 1645
       },
       {
         "title": "Stat sorting category calcs",
-        "line": 1499
+        "line": 1651
       },
       {
         "title": "Initialise breakdown module",
-        "line": 1515
+        "line": 1667
       },
       {
         "title": "Filter out SocketedIn type mods",
-        "line": 1555
+        "line": 1707
       },
       {
         "title": "Merge flask modifiers",
-        "line": 1654
+        "line": 1806
       },
       {
         "title": "Merge keystones again to catch any that were added by flasks",
-        "line": 1914
+        "line": 2082
       },
       {
         "title": "Calculate attributes",
-        "line": 1918
+        "line": 2086
       },
       {
         "title": "Process attribute requirements",
-        "line": 1940
+        "line": 2108
       },
       {
         "title": "Calculate number of active heralds and auras affecting self",
-        "line": 2044
+        "line": 2212
       },
       {
         "title": "Deal with Consecrated Ground",
-        "line": 2060
+        "line": 2228
       },
       {
         "title": "Maximum Mana conversion from Lightning Mastery",
-        "line": 2068
+        "line": 2236
       },
       {
         "title": "Furious Wellspring",
-        "line": 2077
+        "line": 2245
       },
       {
         "title": "Combine buffs/debuffs",
-        "line": 2084
+        "line": 2252
       },
       {
         "title": "Add all damage types",
-        "line": 2328
+        "line": 2501
       },
       {
         "title": "Check for extra modifiers to apply to aura skills",
-        "line": 2354
+        "line": 2527
       },
       {
         "title": "A full modlist causes issues with copy table for mine auras",
-        "line": 2531
+        "line": 2704
       },
       {
         "title": "Check for extra modifiers to apply to link skills",
-        "line": 2608
+        "line": 2781
       },
       {
         "title": "Handle combustion",
-        "line": 2662
+        "line": 2838
       },
       {
         "title": "Check for extra modifiers to apply to aura skills",
-        "line": 2725
+        "line": 2901
       },
       {
         "title": "Process stats from alternate charges",
-        "line": 3020
+        "line": 3196
       },
       {
         "title": "None currently in PoE 2",
-        "line": 3021
+        "line": 3197
       },
       {
         "title": "Check for extra curses",
-        "line": 3023
+        "line": 3199
       },
       {
         "title": "Set curse limit",
-        "line": 3090
+        "line": 3266
       },
       {
         "title": "Calculate curses that ignore hex limit after",
-        "line": 3099
+        "line": 3275
       },
       {
         "title": "Process guard buffs",
-        "line": 3183
+        "line": 3359
       },
       {
         "title": "Apply buff/debuff modifiers",
-        "line": 3208
+        "line": 3385
       },
       {
         "title": "Fix the configured impale stacks on the enemy",
-        "line": 3249
+        "line": 3426
       },
       {
         "title": "Check for extra auras",
-        "line": 3259
+        "line": 3436
       },
       {
         "title": "Merge keystones again to catch any that were added by buffs",
-        "line": 3317
+        "line": 3494
       },
       {
         "title": "Special handling for Dancing Dervish",
-        "line": 3320
+        "line": 3497
       },
       {
         "title": "Process misc buffs/modifiers",
-        "line": 3331
+        "line": 3508
+      },
+      {
+        "title": "Total the Decay inflicted on and removed from the enemy",
+        "line": 3516
       },
       {
         "title": "Life cultivated mod",
-        "line": 3387
+        "line": 3567
       },
       {
         "title": "Update chill and shock multipliers",
-        "line": 3440
+        "line": 3620
       },
       {
         "title": "Handle consecrated ground effects on enemies",
-        "line": 3453
+        "line": 3633
       },
       {
         "title": "Defence/offence calculations",
-        "line": 3524
+        "line": 3704
       },
       {
         "title": "Export modifiers to enemy conditions and stats for party tab",
-        "line": 3595
+        "line": 3775
       },
       {
         "title": "Cache skill data",
-        "line": 3786
+        "line": 3966
       }
     ]
   },
   "Modules/CalcOffence.lua": {
-    "line_count": 6795,
+    "line_count": 6836,
     "functions": [
       {
         "name": "processDamageConversion",
@@ -1231,61 +1273,61 @@
         "name": "combineStat",
         "local": true,
         "params": "stat, mode, ...",
-        "line": 2750
+        "line": 2766
       },
       {
         "name": "calcAncestralBoost",
         "local": true,
         "params": "skillName, moreDmg, uptimeOverride, combinedCalcs",
-        "line": 3495
+        "line": 3513
       },
       {
         "name": "calcCombinedAncestralBoost",
         "local": true,
         "params": "skillName, moreDmg, uptimeOverride, additionalSkillName",
-        "line": 3530
+        "line": 3548
       },
       {
         "name": "checkWeapon1HFlags",
         "local": true,
         "params": "targetCfg",
-        "line": 5341
+        "line": 5359
       },
       {
         "name": "canDoAilment",
         "local": true,
         "params": "ailmentType, damageType, defaultDamageTypes",
-        "line": 5346
+        "line": 5364
       },
       {
         "name": "calcAverageUnmitigatedSourceDamage",
         "local": true,
         "params": "ailment, defaultDamageTypes",
-        "line": 5369
+        "line": 5387
       },
       {
         "name": "calcMinMaxUnmitigatedAilmentSourceDamage",
         "local": true,
         "params": "ailment, defaultDamageTypes, afterMitigation",
-        "line": 5388
+        "line": 5406
       },
       {
         "name": "calcMinMaxPoiseSourceDamage",
         "local": true,
         "params": "ailment, defaultDamageTypes",
-        "line": 5416
+        "line": 5434
       },
       {
         "name": "calcAilmentDamage",
         "local": true,
         "params": "ailment, sourceCritChance, sourceHitDmg, sourceCritDmg, hideFromBreakdown",
-        "line": 5459
+        "line": 5477
       },
       {
         "name": "calcDamagingAilmentOutputs",
         "local": true,
         "params": "ailment, ailmentDamageType, defaultDamageTypes",
-        "line": 5544
+        "line": 5562
       }
     ],
     "sections": [
@@ -1463,156 +1505,156 @@
       },
       {
         "title": "Calculate additional mine throw",
-        "line": 2007
+        "line": 2008
       },
       {
         "title": "Skill duration",
-        "line": 2144
+        "line": 2145
       },
       {
         "title": "Skill uptime",
-        "line": 2295
+        "line": 2296
       },
       {
         "title": "Apply cost efficiency for unaffected costs too",
-        "line": 2499
+        "line": 2514
       },
       {
         "title": "Handle corpse and enemy explosions",
-        "line": 2559
+        "line": 2574
       },
       {
         "title": "Cache global damage disabling flags",
-        "line": 2575
+        "line": 2590
       },
       {
         "title": "Calculate damage conversion percentages",
-        "line": 2581
+        "line": 2597
       },
       {
         "title": "Initialize conversion tables",
-        "line": 2585
+        "line": 2601
       },
       {
         "title": "Handle global conversion of unconverted damage first",
-        "line": 2607
+        "line": 2623
       },
       {
         "title": "Process global conversion on skill-converted damage",
-        "line": 2622
-      },
-      {
-        "title": "Apply all conversions simultaneously",
         "line": 2638
       },
       {
+        "title": "Apply all conversions simultaneously",
+        "line": 2654
+      },
+      {
         "title": "Configure damage passes",
-        "line": 2664
+        "line": 2680
       },
       {
         "title": "Unarmed override for Concoction skills",
-        "line": 2677
+        "line": 2693
       },
       {
         "title": "Unarmed override for Concoction skills",
-        "line": 2707
+        "line": 2723
       },
       {
         "title": "Calculate hit chance",
-        "line": 2857
+        "line": 2873
       },
       {
         "title": "Calculating individual hit chances at different distances",
-        "line": 2936
+        "line": 2952
       },
       {
         "title": "Calculate attack/cast speed",
-        "line": 2998
+        "line": 3014
       },
       {
         "title": "Skill is overriding weapon attack speed",
-        "line": 3029
+        "line": 3047
       },
       {
         "title": "Calculates the max number of trauma stacks you can sustain",
-        "line": 3042
+        "line": 3060
       },
       {
         "title": "Brands always have hitTimeOverride",
-        "line": 3293
+        "line": 3311
       },
       {
         "title": "Mantra of Flames buff count",
-        "line": 3322
+        "line": 3340
       },
       {
         "title": "Combine hit chance and attack speed",
-        "line": 3326
+        "line": 3344
       },
       {
         "title": "Grab quantity multiplier",
-        "line": 3461
+        "line": 3479
       },
       {
         "title": "Exerted Attack members",
-        "line": 3588
+        "line": 3606
       },
       {
         "title": "Calculate Empowered Attack Uptime",
-        "line": 3867
+        "line": 3885
       },
       {
         "title": "Calculate Ancestrally Boosted Attack Uptime",
-        "line": 3915
+        "line": 3933
       },
       {
         "title": "Does not take into account mines or traps",
-        "line": 3955
+        "line": 3973
       },
       {
         "title": "Calculate culling DPS",
-        "line": 4235
+        "line": 4253
       },
       {
         "title": "Calculate reservation DPS",
-        "line": 4267
+        "line": 4285
       },
       {
         "title": "Calculate base hit damage",
-        "line": 4295
+        "line": 4313
       },
       {
         "title": "Calculate hit damage for each damage type",
-        "line": 4360
+        "line": 4378
       },
       {
         "title": "Apply crit multiplier",
-        "line": 4410
+        "line": 4428
       },
       {
         "title": "Apply enemy resistances and damage taken modifiers",
-        "line": 4441
+        "line": 4459
       },
       {
         "title": "Default to using the current damage type",
-        "line": 4481
+        "line": 4499
       },
       {
         "title": "Update the penetration based on the element used",
-        "line": 4504
+        "line": 4522
       },
       {
         "title": "Update enemy hit-by-damage-type conditions",
-        "line": 4593
+        "line": 4611
       },
       {
         "title": "Calculate ratio of total damage",
-        "line": 4676
+        "line": 4694
       }
     ]
   },
   "Modules/CalcDefence.lua": {
-    "line_count": 4356,
+    "line_count": 4364,
     "functions": [
       {
         "name": "calcs.hitChance",
@@ -1651,7 +1693,7 @@
         "line": 74
       },
       {
-        "name": "calcs.doActorDarkness",
+        "name": "calcs.doActorNightguard",
         "local": false,
         "params": "actor",
         "line": 134
@@ -1660,73 +1702,73 @@
         "name": "calcs.getActiveSkillCount",
         "local": false,
         "params": "activeSkill",
-        "line": 149
+        "line": 148
       },
       {
         "name": "calcs.doActorLifeManaSpiritReservation",
         "local": false,
         "params": "actor",
-        "line": 177
+        "line": 176
       },
       {
         "name": "calcs.applyDmgTakenConversion",
         "local": false,
         "params": "activeSkill, output, breakdown, sourceType, baseDmg",
-        "line": 367
+        "line": 366
       },
       {
         "name": "damageMitigationMultiplierForType",
         "local": true,
         "params": "output, modDB, damageType, damage, type",
-        "line": 427
+        "line": 426
       },
       {
         "name": "calcs.takenHitFromDamage",
         "local": false,
         "params": "rawDamage, damageType, actor",
-        "line": 443
+        "line": 442
       },
       {
         "name": "calcLifeHitPoolWithLossPrevention",
         "local": true,
         "params": "life, maxLife, lifeLossPrevented, lifeLossBelowHalfPrevented",
-        "line": 462
+        "line": 461
       },
       {
         "name": "calcs.reducePoolsByDamage",
         "local": false,
         "params": "poolTable, damageTable, actor",
-        "line": 473
+        "line": 472
       },
       {
         "name": "incomingDamageBreakdown",
         "local": true,
         "params": "breakdownTable, poolsRemaining, output",
-        "line": 706
+        "line": 705
       },
       {
         "name": "calcRecoup",
         "local": true,
         "params": "output, breakdown, modDB, recoup, recoupType, damageType",
-        "line": 774
+        "line": 773
       },
       {
         "name": "calcs.defence",
         "local": false,
         "params": "env, actor",
-        "line": 790
+        "line": 789
       },
       {
         "name": "numberOfHitsToDie",
         "local": true,
         "params": "output, actor, DamageIn",
-        "line": 2022
+        "line": 2021
       },
       {
         "name": "calcs.buildDefenceEstimations",
         "local": false,
         "params": "env, actor",
-        "line": 2190
+        "line": 2189
       }
     ],
     "sections": [
@@ -1751,189 +1793,189 @@
         "line": 72
       },
       {
-        "title": "Calculate Darkness and Darkness Reservation",
+        "title": "Calculate Nightguard and Nightguard Reservation",
         "line": 132
       },
       {
         "title": "Calculate life/mana/spirit reservation",
-        "line": 175
+        "line": 174
       },
       {
         "title": "Blood Sacrament increases reservation per stage channelled",
-        "line": 292
+        "line": 291
       },
       {
         "title": "Performs all ingame and related defensive calculations",
-        "line": 789
+        "line": 788
       },
       {
         "title": "Action Speed",
-        "line": 801
+        "line": 800
       },
       {
         "title": "Armour defence types for conditionals",
-        "line": 804
+        "line": 803
       },
       {
         "title": "Resistances",
-        "line": 860
+        "line": 859
       },
       {
         "title": "Process Resistance conversion mods",
-        "line": 863
+        "line": 862
       },
       {
         "title": "Highest Maximum Elemental Resistance for Melding of the Flesh",
-        "line": 910
+        "line": 909
       },
       {
         "title": "Fractional resistances are truncated",
-        "line": 946
+        "line": 945
       },
       {
         "title": "Block",
-        "line": 1004
+        "line": 1003
       },
       {
         "title": "Mana Regen conversion from Waveshaper",
-        "line": 1124
+        "line": 1123
       },
       {
         "title": "Dodge",
-        "line": 1584
+        "line": 1583
       },
       {
         "title": "Dodge",
-        "line": 1614
+        "line": 1613
       },
       {
         "title": "Calculate life/mana pools",
-        "line": 1647
+        "line": 1646
       },
       {
         "title": "Calculate life and mana reservations",
-        "line": 1650
+        "line": 1649
       },
       {
-        "title": "Calculate darkness and darkness reservation",
-        "line": 1653
+        "title": "Calculate nightguard and nightguard reservation",
+        "line": 1652
       },
       {
         "title": "Recovery modifiers",
-        "line": 1670
+        "line": 1669
       },
       {
         "title": "Regeneration",
-        "line": 1678
+        "line": 1677
       },
       {
         "title": "Energy Shield Recharge",
-        "line": 1758
+        "line": 1757
       },
       {
         "title": "Damage Reduction",
-        "line": 1876
+        "line": 1875
       },
       {
         "title": "Status effect / ailment immunities",
-        "line": 1946
+        "line": 1945
       },
       {
         "title": "Ancestral Vision",
-        "line": 1954
+        "line": 1953
       },
       {
         "title": "This is only used for breakdown purposes",
-        "line": 1958
+        "line": 1957
       },
       {
         "title": "Ailment duration on self",
-        "line": 1987
+        "line": 1986
       },
       {
         "title": "This is only used for breakdown purposes",
-        "line": 1993
+        "line": 1992
       },
       {
         "title": "Recalculate total hit damage",
-        "line": 2176
+        "line": 2175
       },
       {
         "title": "Enemy damage input and modifications",
-        "line": 2225
+        "line": 2224
       },
       {
         "title": "Add min-max enemy damage from mods",
-        "line": 2277
+        "line": 2276
       },
       {
         "title": "Conversion and Gain As Mods",
-        "line": 2280
+        "line": 2279
       },
       {
         "title": "Calculate the amount converted/gained as",
-        "line": 2307
+        "line": 2306
       },
       {
         "title": "Damage Taken as",
-        "line": 2356
+        "line": 2355
       },
       {
         "title": "Build damage shift tables",
-        "line": 2361
+        "line": 2360
       },
       {
         "title": "Damage taken multipliers/Degen calculations",
-        "line": 2434
+        "line": 2433
       },
       {
         "title": "Reflect",
-        "line": 2459
+        "line": 2458
       },
       {
         "title": "Incoming hit damage multipliers",
-        "line": 2496
+        "line": 2495
       },
       {
         "title": "Calculate incoming damage multiplier",
-        "line": 2512
+        "line": 2511
       },
       {
         "title": "Life Recoverable",
-        "line": 2830
+        "line": 2829
       },
       {
         "title": "Dissolution of the flesh life pool change",
-        "line": 2839
+        "line": 2838
       },
       {
         "title": "Energy Shield bypass",
-        "line": 2894
+        "line": 2893
       },
       {
         "title": "Mind over Matter",
-        "line": 2912
+        "line": 2911
       },
       {
         "title": "Guard",
-        "line": 3008
+        "line": 3007
       },
       {
         "title": "Vaal Arctic Armour",
-        "line": 3158
+        "line": 3166
       },
       {
         "title": "Pious Path",
-        "line": 3432
+        "line": 3440
       },
       {
         "title": "Which means that",
-        "line": 3702
+        "line": 3710
       }
     ]
   },
   "Modules/CalcActiveSkill.lua": {
-    "line_count": 1216,
+    "line_count": 1235,
     "functions": [
       {
         "name": "mergeLevelMod",
@@ -1966,64 +2008,70 @@
         "line": 116
       },
       {
+        "name": "calcs.resolveStatSetIndex",
+        "local": false,
+        "params": "grantedEffect, selections, key",
+        "line": 143
+      },
+      {
         "name": "calcs.createActiveSkill",
         "local": false,
         "params": "activeEffect, supportList, env, actor, socketGroup, summonSkill",
-        "line": 144
+        "line": 154
       },
       {
         "name": "getSourceGemPropertyInfo",
         "local": true,
         "params": "env, activeSkill",
-        "line": 236
+        "line": 249
       },
       {
         "name": "calcs.getActiveSkillDisplayName",
         "local": false,
         "params": "activeSkill",
-        "line": 265
+        "line": 278
       },
       {
         "name": "calcs.copyActiveSkill",
         "local": false,
         "params": "env, mode, skill",
-        "line": 279
+        "line": 296
       },
       {
         "name": "checkAsThoughWeaponTypes",
         "local": true,
         "params": "weaponData, weaponTypes",
-        "line": 304
+        "line": 321
       },
       {
         "name": "getWeaponFlags",
         "local": true,
         "params": "env, weaponData, weaponTypes, gemTags",
-        "line": 319
+        "line": 336
       },
       {
         "name": "getTotemBaseStats",
         "local": true,
         "params": "activeSkill",
-        "line": 358
+        "line": 375
       },
       {
         "name": "applyExtraEmpowerMods",
         "local": true,
         "params": "activeSkill",
-        "line": 399
+        "line": 416
       },
       {
         "name": "calcs.buildActiveSkillModList",
         "local": false,
         "params": "env, activeSkill",
-        "line": 426
+        "line": 443
       },
       {
         "name": "calcs.createMinionSkills",
         "local": false,
         "params": "env, activeSkill",
-        "line": 1147
+        "line": 1167
       }
     ],
     "sections": [
@@ -2045,144 +2093,144 @@
       },
       {
         "title": "Initialise skill types",
-        "line": 158
+        "line": 168
       },
       {
         "title": "Process support skills",
-        "line": 181
+        "line": 194
       },
       {
         "title": "Copy an Active Skill",
-        "line": 278
+        "line": 295
       },
       {
         "title": "Get weapon flags and info for given weapon",
-        "line": 318
+        "line": 335
       },
       {
         "title": "Build list of modifiers for given active skill",
-        "line": 425
+        "line": 442
       },
       {
         "title": "Set mode flags",
-        "line": 464
+        "line": 481
       },
       {
         "title": "Handle multipart skills",
-        "line": 475
+        "line": 492
       },
       {
         "title": "Skill requires a shield to be equipped",
-        "line": 501
+        "line": 518
       },
       {
         "title": "Initialise skill modifier list",
-        "line": 509
+        "line": 526
       },
       {
         "title": "Handle Spectral Shield Throw",
-        "line": 517
+        "line": 534
       },
       {
         "title": "Special handling for Spectral Shield Throw",
-        "line": 519
+        "line": 536
       },
       {
         "title": "Set weapon flags",
-        "line": 523
+        "line": 540
       },
       {
         "title": "Minion skills seem to ignore weapon types",
-        "line": 532
-      },
-      {
-        "title": "Concoction skills ignore weapon flags",
-        "line": 539
-      },
-      {
-        "title": "Skill requires a compatible main hand weapon",
         "line": 549
       },
       {
+        "title": "Concoction skills ignore weapon flags",
+        "line": 556
+      },
+      {
+        "title": "Skill requires a compatible main hand weapon",
+        "line": 566
+      },
+      {
         "title": "Skill requires a compatible off hand weapon",
-        "line": 565
+        "line": 582
       },
       {
         "title": "Neither weapon is compatible",
-        "line": 569
+        "line": 586
       },
       {
         "title": "Build skill mod flag set",
-        "line": 585
+        "line": 602
       },
       {
         "title": "Build skill keyword flag set",
-        "line": 610
+        "line": 627
       },
       {
         "title": "Find totem base stats",
-        "line": 670
+        "line": 687
       },
       {
         "title": "Get skill totem ID for totem skills",
-        "line": 678
-      },
-      {
-        "title": "This is used to calculate totem life",
-        "line": 679
-      },
-      {
-        "title": "Calculate distance from enemy",
-        "line": 692
-      },
-      {
-        "title": "Build config structure for modifier searches",
         "line": 695
       },
       {
+        "title": "This is used to calculate totem life",
+        "line": 696
+      },
+      {
+        "title": "Calculate distance from enemy",
+        "line": 709
+      },
+      {
+        "title": "Build config structure for modifier searches",
+        "line": 712
+      },
+      {
         "title": "Add support gem modifiers to skill mod list",
-        "line": 749
+        "line": 766
       },
       {
         "title": "Apply gem/quality modifiers from support gems",
-        "line": 796
+        "line": 813
       },
       {
         "title": "Add active gem modifiers",
-        "line": 823
-      },
-      {
-        "title": "Add extra modifiers from granted effect level",
         "line": 840
       },
       {
+        "title": "Add extra modifiers from granted effect level",
+        "line": 857
+      },
+      {
         "title": "Add extra modifiers from other sources",
-        "line": 868
+        "line": 888
       },
       {
         "title": "Add active mine multiplier",
-        "line": 877
+        "line": 897
       },
       {
         "title": "Extract skill data",
-        "line": 925
+        "line": 945
       },
       {
         "title": "Create minion",
-        "line": 933
+        "line": 953
       },
       {
         "title": "Inherit buff configuration from the active skill",
-        "line": 1110
+        "line": 1130
       },
       {
         "title": "Add to auxiliary skill list",
-        "line": 1141
+        "line": 1161
       }
     ]
   },
   "Modules/CalcTriggers.lua": {
-    "line_count": 1036,
+    "line_count": 1044,
     "functions": [
       {
         "name": "addTriggerSkillMods",
@@ -2371,22 +2419,28 @@
         "line": 938
       },
       {
-        "name": "isProjectileAttack",
+        "name": "isAttack",
         "local": true,
         "params": "skill",
         "line": 943
       },
       {
+        "name": "isProjectileAttack",
+        "local": true,
+        "params": "skill",
+        "line": 948
+      },
+      {
         "name": "calcs.hasTriggerConfig",
         "local": false,
         "params": "skill",
-        "line": 1008
+        "line": 1016
       },
       {
         "name": "calcs.triggers",
         "local": false,
         "params": "env, actor",
-        "line": 1014
+        "line": 1022
       }
     ],
     "sections": [
@@ -2424,23 +2478,23 @@
       },
       {
         "title": "Invoker",
-        "line": 956
+        "line": 961
       },
       {
         "title": "Assumes the Buff is active",
-        "line": 977
+        "line": 982
       },
       {
         "title": "Unique items",
-        "line": 979
+        "line": 984
       },
       {
         "title": "Support gems",
-        "line": 983
+        "line": 988
       },
       {
         "title": "Melee Strike Skills you use yourself",
-        "line": 997
+        "line": 1003
       }
     ]
   },
@@ -3148,7 +3202,7 @@
     ]
   },
   "Modules/ModParser.lua": {
-    "line_count": 7455,
+    "line_count": 7510,
     "functions": [
       {
         "name": "firstToUpper",
@@ -3172,79 +3226,79 @@
         "name": "flag",
         "local": true,
         "params": "name, ...",
-        "line": 2186
+        "line": 2202
       },
       {
         "name": "grantedExtraSkill",
         "local": true,
         "params": "name, level, noSupports",
-        "line": 2209
+        "line": 2225
       },
       {
         "name": "triggerExtraSkill",
         "local": true,
         "params": "name, level, options",
-        "line": 2218
+        "line": 2234
       },
       {
         "name": "triggeredSkillVariant",
         "local": true,
         "params": "name",
-        "line": 2233
+        "line": 2249
       },
       {
         "name": "extraSupport",
         "local": true,
         "params": "name, level, slot",
-        "line": 2239
+        "line": 2255
       },
       {
         "name": "parseLeechRateMod",
         "local": true,
         "params": "resStr, numStr, modType, neg",
-        "line": 2295
+        "line": 2311
       },
       {
         "name": "appendMod",
         "local": true,
         "params": "inputTable, string",
-        "line": 6487
+        "line": 6529
       },
       {
         "name": "scan",
         "local": true,
         "params": "line, patternList, plain",
-        "line": 6624
+        "line": 6666
       },
       {
         "name": "parseMod",
         "local": true,
         "params": "line, order",
-        "line": 6651
+        "line": 6693
       },
       {
         "name": "getEffectFromStatus",
         "local": true,
         "params": "statusString",
-        "line": 6881
+        "line": 6936
       },
       {
         "name": "capitalizeWordsInString",
         "local": true,
         "params": "string",
-        "line": 7071
+        "line": 7126
       },
       {
         "name": "getPerStat",
         "local": true,
         "params": "dst, modType, flags, stat, factor",
-        "line": 7253
+        "line": 7308
       },
       {
         "name": "getThreshold",
         "local": true,
         "params": "attrib, name, modType, value, ...",
-        "line": 7315
+        "line": 7370
       }
     ],
     "sections": [
@@ -3266,312 +3320,312 @@
       },
       {
         "title": "Map of modifier names",
-        "line": 160
+        "line": 161
       },
       {
         "title": "Attributes",
-        "line": 162
+        "line": 163
       },
       {
-        "title": "Life/Mana/Spirit/Runic Ward/Darkness",
-        "line": 173
+        "title": "Life/Mana/Spirit/Runic Ward/Nightguard",
+        "line": 174
       },
       {
         "title": "Cost efficiency",
-        "line": 201
+        "line": 202
       },
       {
         "title": "Primary defences",
-        "line": 238
+        "line": 239
       },
       {
         "title": "Resistances",
-        "line": 271
+        "line": 272
       },
       {
         "title": "Damage taken",
-        "line": 299
+        "line": 300
       },
       {
         "title": "Other defences",
-        "line": 359
+        "line": 360
       },
       {
         "title": "Stun/knockback modifiers",
-        "line": 455
+        "line": 456
       },
       {
         "title": "Auras/curses/buffs",
-        "line": 468
+        "line": 469
       },
       {
         "title": "Charges",
-        "line": 520
+        "line": 521
       },
       {
         "title": "On hit/kill/leech effects",
-        "line": 549
+        "line": 550
       },
       {
         "title": "Projectile modifiers",
-        "line": 587
+        "line": 588
       },
       {
         "title": "Totem/trap/mine/brand modifiers",
-        "line": 595
+        "line": 596
       },
       {
         "title": "Minion modifiers",
-        "line": 620
+        "line": 622
       },
       {
         "title": "Other skill modifiers",
-        "line": 636
+        "line": 638
       },
       {
         "title": "Effects",
-        "line": 680
+        "line": 683
       },
       {
         "title": "Basic damage types",
-        "line": 693
+        "line": 696
       },
       {
         "title": "Other damage forms",
-        "line": 702
+        "line": 705
       },
       {
         "title": "Crit/accuracy/speed modifiers",
-        "line": 746
+        "line": 749
       },
       {
         "title": "Elemental ailments",
-        "line": 765
+        "line": 768
       },
       {
         "title": "Other ailments",
-        "line": 841
+        "line": 846
       },
       {
         "title": "Other negative effects",
-        "line": 865
+        "line": 870
       },
       {
         "title": "Build-up effects",
-        "line": 868
+        "line": 873
       },
       {
         "title": "Misc modifiers",
-        "line": 875
+        "line": 880
       },
       {
         "title": "Flask and Charm modifiers",
-        "line": 915
+        "line": 920
       },
       {
         "title": "Buffs",
-        "line": 956
+        "line": 961
       },
       {
         "title": "Count related",
-        "line": 971
-      },
-      {
-        "title": "List of modifier flags",
         "line": 976
       },
       {
+        "title": "List of modifier flags",
+        "line": 981
+      },
+      {
         "title": "Weapon types",
-        "line": 978
+        "line": 983
       },
       {
         "title": "Skill types",
-        "line": 1034
+        "line": 1039
       },
       {
         "title": "Damage types",
-        "line": 1170
+        "line": 1177
       },
       {
         "title": "Other",
-        "line": 1176
+        "line": 1183
       },
       {
         "title": "Weapon types",
-        "line": 1193
+        "line": 1200
       },
       {
         "title": "Damage types",
-        "line": 1211
+        "line": 1219
       },
       {
         "title": "Add to minion",
-        "line": 1220
+        "line": 1228
       },
       {
         "title": "Totem/trap/mine",
-        "line": 1269
+        "line": 1277
       },
       {
         "title": "Local damage",
-        "line": 1278
+        "line": 1286
       },
       {
         "title": "Skill types",
-        "line": 1282
+        "line": 1290
       },
       {
         "title": "Slot specific",
-        "line": 1340
+        "line": 1348
       },
       {
         "title": "Enemy modifiers",
-        "line": 1356
+        "line": 1364
       },
       {
         "title": "Other",
-        "line": 1398
+        "line": 1406
       },
       {
         "title": "List of modifier tags",
-        "line": 1441
+        "line": 1449
       },
       {
         "title": "Multipliers",
-        "line": 1452
+        "line": 1460
       },
       {
         "title": "Per stat",
-        "line": 1578
+        "line": 1590
       },
       {
         "title": "Stat conditions",
-        "line": 1677
+        "line": 1690
       },
       {
         "title": "Gem conditions",
-        "line": 1704
+        "line": 1717
       },
       {
         "title": "Slot conditions",
-        "line": 1711
+        "line": 1724
       },
       {
         "title": "Equipment conditions",
-        "line": 1723
+        "line": 1736
       },
       {
         "title": "Player status conditions",
-        "line": 1782
+        "line": 1795
       },
       {
         "title": "Enemy status conditions",
-        "line": 2096
+        "line": 2110
       },
       {
         "title": "Enemy multipliers",
-        "line": 2173
+        "line": 2189
       },
       {
         "title": "List of special modifiers",
-        "line": 2305
+        "line": 2321
       },
       {
         "title": "Explode mods",
-        "line": 2308
+        "line": 2324
       },
       {
         "title": "Keystones",
-        "line": 2383
+        "line": 2399
       },
       {
         "title": "Legacy support",
-        "line": 2683
+        "line": 2703
       },
       {
         "title": "Masteries",
-        "line": 2689
+        "line": 2709
       },
       {
         "title": "Exerted Attacks",
-        "line": 2733
+        "line": 2753
       },
       {
         "title": "Empowered Attacks",
-        "line": 2736
+        "line": 2756
       },
       {
         "title": "Ancestrally Boosted",
-        "line": 2738
+        "line": 2758
       },
       {
         "title": "Leech Related",
-        "line": 2745
+        "line": 2765
       },
       {
         "title": "Amazon",
-        "line": 2814
-      },
-      {
-        "title": "Ascendant",
-        "line": 2825
-      },
-      {
-        "title": "Assassin",
         "line": 2834
       },
       {
+        "title": "Ascendant",
+        "line": 2845
+      },
+      {
+        "title": "Assassin",
+        "line": 2854
+      },
+      {
         "title": "Berserker",
-        "line": 2842
+        "line": 2862
       },
       {
         "title": "Blood Mage",
-        "line": 2906
+        "line": 2926
       },
       {
         "title": "Champion",
-        "line": 2917
+        "line": 2937
       },
       {
         "title": "Chieftain",
-        "line": 2934
+        "line": 2954
       },
       {
         "title": "Ignore Timeless Jewels",
-        "line": 2948
+        "line": 2968
       },
       {
         "title": "Chronomancer",
-        "line": 2961
+        "line": 2981
       },
       {
         "title": "Deadeye",
-        "line": 2963
+        "line": 2983
       },
       {
         "title": "Spirit Walker",
-        "line": 2989
+        "line": 3009
       },
       {
         "title": "Disciple of Varashta",
-        "line": 2994
+        "line": 3014
       },
       {
         "title": "Elementalist",
-        "line": 2998
+        "line": 3018
       },
       {
         "title": "Three Dragons",
-        "line": 3098
+        "line": 3118
       },
       {
         "title": "Gladiator",
-        "line": 3126
+        "line": 3146
       }
     ]
   },
   "Modules/ModTools.lua": {
-    "line_count": 315,
+    "line_count": 326,
     "functions": [
       {
         "name": "modLib.createMod",
@@ -3646,16 +3700,22 @@
         "line": 273
       },
       {
+        "name": "modLib.getSourceType",
+        "local": false,
+        "params": "mod, actor, breakdown",
+        "line": 277
+      },
+      {
         "name": "modLib.setSource",
         "local": false,
         "params": "mod, source",
-        "line": 277
+        "line": 288
       },
       {
         "name": "modLib.hasTag",
         "local": false,
         "params": "mod, searchTag",
-        "line": 291
+        "line": 302
       }
     ],
     "sections": [
@@ -3669,12 +3729,12 @@
       },
       {
         "title": "Check if a mod contains a specific tag already",
-        "line": 285
+        "line": 296
       }
     ]
   },
   "Data/Global.lua": {
-    "line_count": 642,
+    "line_count": 693,
     "functions": [
       {
         "name": "updateColorCode",
@@ -3746,7 +3806,7 @@
         "name": "MatchKeywordFlags",
         "local": false,
         "params": "keywordFlags, modKeywordFlags",
-        "line": 321
+        "line": 322
       }
     ],
     "sections": [
@@ -3816,31 +3876,31 @@
       },
       {
         "title": "Weapon classes",
-        "line": 267
+        "line": 268
       },
       {
         "title": "Skill keywords",
-        "line": 275
+        "line": 276
       },
       {
         "title": "Skill types",
-        "line": 288
+        "line": 289
       },
       {
         "title": "Other effects",
-        "line": 298
+        "line": 299
       },
       {
         "title": "Damage over Time types",
-        "line": 302
+        "line": 303
       },
       {
         "title": "Helper function to compare KeywordFlags",
-        "line": 312
+        "line": 313
       },
       {
         "title": "Cache lookup",
-        "line": 322
+        "line": 323
       }
     ]
   }

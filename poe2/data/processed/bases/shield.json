@@ -1,5 +1,33 @@
 [
   {
+    "name": "Golden Shield",
+    "base_id": "Metadata/Items/Armours/Shields/FourShieldDemigod",
+    "slot": "shield",
+    "type": "Shield",
+    "sub_type": "",
+    "item_class": "TowerShield",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "default",
+      "shield"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {
+      "BlockChance": 25,
+      "MovementPenalty": 0.03
+    },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
     "name": "Leather Buckler",
     "base_id": "Metadata/Items/Armours/Shields/FourShieldDex1",
     "slot": "shield",
@@ -24,8 +52,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 10,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 10
     },
     "flask": null,
     "charm": null,
@@ -59,8 +87,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 116,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 116
     },
     "flask": null,
     "charm": null,
@@ -120,18 +148,19 @@
       "default",
       "dex_armour",
       "dex_shield",
+      "oriath_basetype",
       "shield"
     ],
     "requirements": {
-      "level": 52,
-      "dex": 74
+      "level": 54,
+      "dex": 77
     },
     "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 120,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 124
     },
     "flask": null,
     "charm": null,
@@ -158,15 +187,16 @@
       "shield"
     ],
     "requirements": {
-      "level": 52,
-      "dex": 74
+      "level": 54,
+      "dex": 77
     },
     "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 117,
-      "BlockChance": 20
+      "Ward": 34,
+      "BlockChance": 20,
+      "Evasion": 124
     },
     "flask": null,
     "charm": null,
@@ -225,18 +255,19 @@
       "default",
       "dex_armour",
       "dex_shield",
+      "oriath_basetype",
       "shield"
     ],
     "requirements": {
-      "level": 55,
-      "dex": 78
+      "level": 59,
+      "dex": 83
     },
     "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 126,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 135
     },
     "flask": null,
     "charm": null,
@@ -263,15 +294,16 @@
       "shield"
     ],
     "requirements": {
-      "level": 55,
-      "dex": 78
+      "level": 59,
+      "dex": 83
     },
     "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 122,
-      "BlockChance": 20
+      "Ward": 52,
+      "BlockChance": 20,
+      "Evasion": 122
     },
     "flask": null,
     "charm": null,
@@ -330,18 +362,19 @@
       "default",
       "dex_armour",
       "dex_shield",
-      "shield"
+      "shield",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "dex": 91
+      "level": 61,
+      "dex": 86
     },
     "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 148,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 139
     },
     "flask": null,
     "charm": null,
@@ -368,15 +401,16 @@
       "shield"
     ],
     "requirements": {
-      "level": 65,
-      "dex": 91
+      "level": 61,
+      "dex": 86
     },
     "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 141,
-      "BlockChance": 20
+      "Ward": 67,
+      "BlockChance": 20,
+      "Evasion": 111
     },
     "flask": null,
     "charm": null,
@@ -481,8 +515,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 18,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 18
     },
     "flask": null,
     "charm": null,
@@ -515,8 +549,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 105,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 105
     },
     "flask": null,
     "charm": null,
@@ -624,8 +658,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 31,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 31
     },
     "flask": null,
     "charm": null,
@@ -658,8 +692,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 111,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 111
     },
     "flask": null,
     "charm": null,
@@ -692,8 +726,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 148,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 148
     },
     "flask": null,
     "charm": null,
@@ -837,8 +871,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 42,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 42
     },
     "flask": null,
     "charm": null,
@@ -946,8 +980,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 55,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 55
     },
     "flask": null,
     "charm": null,
@@ -980,8 +1014,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 118,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 118
     },
     "flask": null,
     "charm": null,
@@ -1089,8 +1123,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 64,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 64
     },
     "flask": null,
     "charm": null,
@@ -1123,8 +1157,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 124,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 124
     },
     "flask": null,
     "charm": null,
@@ -1193,8 +1227,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 163,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 163
     },
     "flask": null,
     "charm": null,
@@ -1338,8 +1372,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 79,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 79
     },
     "flask": null,
     "charm": null,
@@ -1372,8 +1406,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 135,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 135
     },
     "flask": null,
     "charm": null,
@@ -1480,8 +1514,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 92,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 92
     },
     "flask": null,
     "charm": null,
@@ -1514,8 +1548,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 139,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 139
     },
     "flask": null,
     "charm": null,
@@ -1584,8 +1618,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 178,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 178
     },
     "flask": null,
     "charm": null,
@@ -1692,8 +1726,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 105,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 105
     },
     "flask": null,
     "charm": null,
@@ -1727,8 +1761,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 192,
-      "BlockChance": 20
+      "BlockChance": 20,
+      "Evasion": 192
     },
     "flask": null,
     "charm": null,
@@ -1832,9 +1866,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 18,
-      "MovementPenalty": 0.03
+      "Armour": 18
     },
     "flask": null,
     "charm": null,
@@ -1867,9 +1901,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 160,
-      "MovementPenalty": 0.03
+      "Armour": 160
     },
     "flask": null,
     "charm": null,
@@ -1902,9 +1936,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 264,
-      "MovementPenalty": 0.03
+      "Armour": 264
     },
     "flask": null,
     "charm": null,
@@ -1938,10 +1972,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 176,
       "BlockChance": 26,
-      "Armour": 112,
-      "MovementPenalty": 0.03
+      "Armour": 112
     },
     "flask": null,
     "charm": null,
@@ -1975,9 +2009,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 148,
+      "MovementPenalty": 0.03,
+      "Ward": 42,
       "BlockChance": 26,
-      "MovementPenalty": 0.03
+      "Armour": 160
     },
     "flask": null,
     "charm": null,
@@ -1997,21 +2032,22 @@
     "tags": [
       "armour",
       "default",
+      "oriath_basetype",
       "shield",
       "str_armour",
       "str_shield"
     ],
     "requirements": {
-      "level": 52,
-      "str": 74
+      "level": 54,
+      "str": 77
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 166,
-      "MovementPenalty": 0.03
+      "Armour": 171
     },
     "flask": null,
     "charm": null,
@@ -2037,16 +2073,17 @@
       "str_shield"
     ],
     "requirements": {
-      "level": 52,
-      "str": 74
+      "level": 54,
+      "str": 77
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 146,
+      "MovementPenalty": 0.03,
+      "Ward": 42,
       "BlockChance": 26,
-      "MovementPenalty": 0.03
+      "Armour": 171
     },
     "flask": null,
     "charm": null,
@@ -2066,6 +2103,7 @@
     "tags": [
       "armour",
       "default",
+      "oriath_basetype",
       "shield",
       "str_armour",
       "str_shield"
@@ -2078,9 +2116,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 183,
-      "MovementPenalty": 0.03
+      "Armour": 183
     },
     "flask": null,
     "charm": null,
@@ -2113,9 +2151,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 160,
+      "MovementPenalty": 0.03,
+      "Ward": 64,
       "BlockChance": 26,
-      "MovementPenalty": 0.03
+      "Armour": 165
     },
     "flask": null,
     "charm": null,
@@ -2137,19 +2176,20 @@
       "default",
       "shield",
       "str_armour",
-      "str_shield"
+      "str_shield",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "str": 91
+      "level": 61,
+      "str": 86
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 203,
-      "MovementPenalty": 0.03
+      "Armour": 192
     },
     "flask": null,
     "charm": null,
@@ -2175,16 +2215,17 @@
       "str_shield"
     ],
     "requirements": {
-      "level": 65,
-      "str": 91
+      "level": 61,
+      "str": 86
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 176,
+      "MovementPenalty": 0.03,
+      "Ward": 83,
       "BlockChance": 26,
-      "MovementPenalty": 0.03
+      "Armour": 153
     },
     "flask": null,
     "charm": null,
@@ -2217,10 +2258,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 88,
       "BlockChance": 26,
-      "Armour": 102,
-      "MovementPenalty": 0.03
+      "Armour": 102
     },
     "flask": null,
     "charm": null,
@@ -2251,10 +2292,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 12,
       "BlockChance": 26,
-      "Armour": 18,
-      "MovementPenalty": 0.03
+      "Armour": 18
     },
     "flask": null,
     "charm": null,
@@ -2288,10 +2329,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 23,
       "BlockChance": 26,
-      "Armour": 100,
-      "MovementPenalty": 0.03
+      "Armour": 100
     },
     "flask": null,
     "charm": null,
@@ -2324,9 +2365,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 33,
-      "MovementPenalty": 0.03
+      "Armour": 33
     },
     "flask": null,
     "charm": null,
@@ -2358,9 +2399,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 145,
-      "MovementPenalty": 0.03
+      "Armour": 145
     },
     "flask": null,
     "charm": null,
@@ -2394,10 +2435,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 15,
       "BlockChance": 26,
-      "Armour": 33,
-      "MovementPenalty": 0.03
+      "Armour": 33
     },
     "flask": null,
     "charm": null,
@@ -2431,10 +2472,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 57,
       "BlockChance": 26,
-      "Armour": 63,
-      "MovementPenalty": 0.03
+      "Armour": 63
     },
     "flask": null,
     "charm": null,
@@ -2467,9 +2508,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 50,
-      "MovementPenalty": 0.03
+      "Armour": 50
     },
     "flask": null,
     "charm": null,
@@ -2501,9 +2542,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 154,
-      "MovementPenalty": 0.03
+      "Armour": 154
     },
     "flask": null,
     "charm": null,
@@ -2535,9 +2576,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 203,
-      "MovementPenalty": 0.03
+      "Armour": 203
     },
     "flask": null,
     "charm": null,
@@ -2570,10 +2611,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 44,
       "BlockChance": 26,
-      "Armour": 193,
-      "MovementPenalty": 0.03
+      "Armour": 193
     },
     "flask": null,
     "charm": null,
@@ -2607,10 +2648,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 18,
       "BlockChance": 26,
-      "Armour": 50,
-      "MovementPenalty": 0.03
+      "Armour": 50
     },
     "flask": null,
     "charm": null,
@@ -2644,10 +2685,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 34,
       "BlockChance": 26,
-      "Armour": 88,
-      "MovementPenalty": 0.03
+      "Armour": 88
     },
     "flask": null,
     "charm": null,
@@ -2680,9 +2721,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 62,
-      "MovementPenalty": 0.03
+      "Armour": 62
     },
     "flask": null,
     "charm": null,
@@ -2716,10 +2757,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 22,
       "BlockChance": 26,
-      "Armour": 62,
-      "MovementPenalty": 0.03
+      "Armour": 62
     },
     "flask": null,
     "charm": null,
@@ -2753,10 +2794,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 28,
       "BlockChance": 26,
-      "Armour": 94,
-      "MovementPenalty": 0.03
+      "Armour": 94
     },
     "flask": null,
     "charm": null,
@@ -2789,9 +2830,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 76,
-      "MovementPenalty": 0.03
+      "Armour": 76
     },
     "flask": null,
     "charm": null,
@@ -2823,9 +2864,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 163,
-      "MovementPenalty": 0.03
+      "Armour": 163
     },
     "flask": null,
     "charm": null,
@@ -2859,10 +2900,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 25,
       "BlockChance": 26,
-      "Armour": 76,
-      "MovementPenalty": 0.03
+      "Armour": 76
     },
     "flask": null,
     "charm": null,
@@ -2931,9 +2972,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 96,
-      "MovementPenalty": 0.03
+      "Armour": 96
     },
     "flask": null,
     "charm": null,
@@ -2965,9 +3006,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 171,
-      "MovementPenalty": 0.03
+      "Armour": 171
     },
     "flask": null,
     "charm": null,
@@ -3000,10 +3041,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 53,
       "BlockChance": 26,
-      "Armour": 144,
-      "MovementPenalty": 0.03
+      "Armour": 144
     },
     "flask": null,
     "charm": null,
@@ -3035,9 +3076,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 223,
-      "MovementPenalty": 0.03
+      "Armour": 223
     },
     "flask": null,
     "charm": null,
@@ -3070,10 +3111,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 106,
       "BlockChance": 26,
-      "Armour": 156,
-      "MovementPenalty": 0.03
+      "Armour": 156
     },
     "flask": null,
     "charm": null,
@@ -3107,10 +3148,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 27,
       "BlockChance": 26,
-      "Armour": 96,
-      "MovementPenalty": 0.03
+      "Armour": 96
     },
     "flask": null,
     "charm": null,
@@ -3144,10 +3185,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 29,
       "BlockChance": 26,
-      "Armour": 98,
-      "MovementPenalty": 0.03
+      "Armour": 98
     },
     "flask": null,
     "charm": null,
@@ -3180,9 +3221,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 111,
-      "MovementPenalty": 0.03
+      "Armour": 111
     },
     "flask": null,
     "charm": null,
@@ -3214,9 +3255,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 186,
-      "MovementPenalty": 0.03
+      "Armour": 186
     },
     "flask": null,
     "charm": null,
@@ -3249,10 +3290,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 41,
       "BlockChance": 26,
-      "Armour": 171,
-      "MovementPenalty": 0.03
+      "Armour": 171
     },
     "flask": null,
     "charm": null,
@@ -3286,10 +3327,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 30,
       "BlockChance": 26,
-      "Armour": 111,
-      "MovementPenalty": 0.03
+      "Armour": 111
     },
     "flask": null,
     "charm": null,
@@ -3323,10 +3364,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 42,
       "BlockChance": 26,
-      "Armour": 96,
-      "MovementPenalty": 0.03
+      "Armour": 200
     },
     "flask": null,
     "charm": null,
@@ -3359,9 +3400,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 119,
-      "MovementPenalty": 0.03
+      "Armour": 119
     },
     "flask": null,
     "charm": null,
@@ -3393,9 +3434,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 192,
-      "MovementPenalty": 0.03
+      "Armour": 192
     },
     "flask": null,
     "charm": null,
@@ -3428,10 +3469,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 58,
       "BlockChance": 26,
-      "Armour": 153,
-      "MovementPenalty": 0.03
+      "Armour": 153
     },
     "flask": null,
     "charm": null,
@@ -3463,9 +3504,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 244,
-      "MovementPenalty": 0.03
+      "Armour": 244
     },
     "flask": null,
     "charm": null,
@@ -3498,10 +3539,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 35,
       "BlockChance": 26,
-      "Armour": 221,
-      "MovementPenalty": 0.03
+      "Armour": 221
     },
     "flask": null,
     "charm": null,
@@ -3534,10 +3575,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 70,
       "BlockChance": 26,
-      "Armour": 203,
-      "MovementPenalty": 0.03
+      "Armour": 203
     },
     "flask": null,
     "charm": null,
@@ -3571,10 +3612,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 33,
       "BlockChance": 26,
-      "Armour": 119,
-      "MovementPenalty": 0.03
+      "Armour": 119
     },
     "flask": null,
     "charm": null,
@@ -3607,9 +3648,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 145,
-      "MovementPenalty": 0.03
+      "Armour": 145
     },
     "flask": null,
     "charm": null,
@@ -3643,10 +3684,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 36,
       "BlockChance": 26,
-      "Armour": 145,
-      "MovementPenalty": 0.03
+      "Armour": 145
     },
     "flask": null,
     "charm": null,
@@ -3712,16 +3753,17 @@
       "level": 65,
       "str": 91
     },
-    "implicits": "Recover (15-25) Runic Ward when you Block\nGrants Skill: Raise Shield",
+    "implicits": "Grants Skill: Raise Shield\nRecover (15-25) Runic Ward when you Block",
     "implicit_mod_types": [
+      {},
       {}
     ],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 100,
       "BlockChance": 26,
-      "Armour": 100,
-      "MovementPenalty": 0.03
+      "Armour": 100
     },
     "flask": null,
     "charm": null,
@@ -3755,10 +3797,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 35,
       "BlockChance": 26,
-      "Evasion": 148,
-      "MovementPenalty": 0.03
+      "Evasion": 148
     },
     "flask": null,
     "charm": null,
@@ -3788,8 +3830,9 @@
       "level": 65,
       "str": 91
     },
-    "implicits": "(15-25)% of Damage is taken from Mana before Life\nGrants Skill: Raise Shield",
+    "implicits": "Grants Skill: Raise Shield\n(15-25)% of Damage is taken from Mana before Life",
     "implicit_mod_types": [
+      {},
       [
         "resource",
         "life",
@@ -3798,10 +3841,10 @@
     ],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 35,
       "BlockChance": 26,
-      "Armour": 162,
-      "MovementPenalty": 0.03
+      "Armour": 162
     },
     "flask": null,
     "charm": null,
@@ -3824,17 +3867,18 @@
       "ezomyte_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {},
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 7,
       "BlockChance": 25,
-      "Armour": 10,
-      "Evasion": 7
+      "Armour": 10
     },
     "flask": null,
     "charm": null,
@@ -3854,24 +3898,25 @@
     "tags": [
       "armour",
       "default",
-      "karui_basetype",
+      "oriath_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 57,
       "str": 45,
       "dex": 45
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 90,
       "BlockChance": 25,
-      "Armour": 99,
-      "Evasion": 90
+      "Armour": 99
     },
     "flask": null,
     "charm": null,
@@ -3894,21 +3939,22 @@
       "karui_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 80,
       "str": 63,
       "dex": 63
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 132,
       "BlockChance": 25,
-      "Armour": 145,
-      "Evasion": 132
+      "Armour": 145
     },
     "flask": null,
     "charm": null,
@@ -3932,22 +3978,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 80,
       "str": 63,
       "dex": 63
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 57,
       "Ward": 185,
-      "Evasion": 52,
-      "MovementPenalty": 0.015
+      "Armour": 57,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 52
     },
     "flask": null,
     "charm": null,
@@ -3971,20 +4018,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 57,
       "str": 45,
       "dex": 45
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 157,
+      "Ward": 63,
+      "Armour": 89,
+      "MovementPenalty": 0.015,
       "BlockChance": 25,
-      "MovementPenalty": 0.015
+      "Evasion": 81
     },
     "flask": null,
     "charm": null,
@@ -4006,21 +4056,23 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "str": 50,
-      "dex": 50
+      "level": 61,
+      "str": 48,
+      "dex": 48
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 96,
       "BlockChance": 25,
-      "Armour": 112,
-      "Evasion": 102
+      "Armour": 105
     },
     "flask": null,
     "charm": null,
@@ -4043,20 +4095,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
-      "level": 65,
-      "str": 50,
-      "dex": 50
+      "level": 61,
+      "str": 48,
+      "dex": 48
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 176,
+      "Ward": 83,
+      "Armour": 84,
+      "MovementPenalty": 0.015,
       "BlockChance": 25,
-      "MovementPenalty": 0.015
+      "Evasion": 77
     },
     "flask": null,
     "charm": null,
@@ -4078,21 +4133,22 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 45,
       "str": 36,
       "dex": 36
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 72,
       "BlockChance": 25,
-      "Armour": 80,
-      "Evasion": 72
+      "Armour": 80
     },
     "flask": null,
     "charm": null,
@@ -4116,18 +4172,19 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {},
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 10,
       "Ward": 12,
-      "Evasion": 7,
-      "MovementPenalty": 0.015
+      "Armour": 10,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 7
     },
     "flask": null,
     "charm": null,
@@ -4151,22 +4208,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 38,
       "str": 31,
       "dex": 31
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 55,
       "Ward": 23,
-      "Evasion": 49,
-      "MovementPenalty": 0.015
+      "Armour": 55,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 49
     },
     "flask": null,
     "charm": null,
@@ -4189,21 +4247,22 @@
       "ezomyte_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 8,
       "str": 9,
       "dex": 9
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 17,
       "BlockChance": 25,
-      "Armour": 21,
-      "Evasion": 17
+      "Armour": 21
     },
     "flask": null,
     "charm": null,
@@ -4225,21 +4284,22 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 48,
       "str": 38,
       "dex": 38
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 76,
       "BlockChance": 25,
-      "Armour": 85,
-      "Evasion": 76
+      "Armour": 85
     },
     "flask": null,
     "charm": null,
@@ -4261,21 +4321,22 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 65,
       "str": 50,
       "dex": 50
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 102,
       "BlockChance": 25,
-      "Armour": 112,
-      "Evasion": 102
+      "Armour": 112
     },
     "flask": null,
     "charm": null,
@@ -4298,22 +4359,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 65,
       "str": 50,
       "dex": 50
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 106,
       "Ward": 44,
-      "Evasion": 97,
-      "MovementPenalty": 0.015
+      "Armour": 106,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 97
     },
     "flask": null,
     "charm": null,
@@ -4337,22 +4399,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 8,
       "str": 9,
       "dex": 9
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 21,
       "Ward": 17,
-      "Evasion": 17,
-      "MovementPenalty": 0.015
+      "Armour": 21,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 17
     },
     "flask": null,
     "charm": null,
@@ -4375,21 +4438,22 @@
       "maraketh_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 16,
       "str": 15,
       "dex": 15
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 29,
       "BlockChance": 25,
-      "Armour": 34,
-      "Evasion": 29
+      "Armour": 34
     },
     "flask": null,
     "charm": null,
@@ -4411,21 +4475,22 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 51,
       "str": 40,
       "dex": 40
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 81,
       "BlockChance": 25,
-      "Armour": 89,
-      "Evasion": 81
+      "Armour": 89
     },
     "flask": null,
     "charm": null,
@@ -4449,22 +4514,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 16,
       "str": 15,
       "dex": 15
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 34,
       "Ward": 22,
-      "Evasion": 29,
-      "MovementPenalty": 0.015
+      "Armour": 34,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 29
     },
     "flask": null,
     "charm": null,
@@ -4487,21 +4553,22 @@
       "maraketh_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 26,
       "str": 22,
       "dex": 22
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 44,
       "BlockChance": 25,
-      "Armour": 50,
-      "Evasion": 44
+      "Armour": 50
     },
     "flask": null,
     "charm": null,
@@ -4523,21 +4590,22 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 54,
       "str": 42,
       "dex": 42
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 85,
       "BlockChance": 25,
-      "Armour": 94,
-      "Evasion": 85
+      "Armour": 94
     },
     "flask": null,
     "charm": null,
@@ -4560,22 +4628,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 54,
       "str": 42,
       "dex": 42
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 79,
       "Ward": 53,
-      "Evasion": 72,
-      "MovementPenalty": 0.015
+      "Armour": 79,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 72
     },
     "flask": null,
     "charm": null,
@@ -4597,21 +4666,22 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 70,
       "str": 54,
       "dex": 54
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 112,
       "BlockChance": 25,
-      "Armour": 123,
-      "Evasion": 112
+      "Armour": 123
     },
     "flask": null,
     "charm": null,
@@ -4634,22 +4704,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 70,
       "str": 54,
       "dex": 54
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 86,
       "Ward": 106,
-      "Evasion": 78,
-      "MovementPenalty": 0.015
+      "Armour": 86,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 78
     },
     "flask": null,
     "charm": null,
@@ -4673,22 +4744,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 26,
       "str": 22,
       "dex": 22
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 50,
       "Ward": 30,
-      "Evasion": 44,
-      "MovementPenalty": 0.015
+      "Armour": 50,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 44
     },
     "flask": null,
     "charm": null,
@@ -4712,22 +4784,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 38,
       "str": 31,
       "dex": 31
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 52,
       "Ward": 28,
-      "Evasion": 46,
-      "MovementPenalty": 0.015
+      "Armour": 52,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 46
     },
     "flask": null,
     "charm": null,
@@ -4750,6 +4823,7 @@
       "shield",
       "str_dex_armour",
       "str_dex_shield",
+      "targe",
       "vaal_basetype"
     ],
     "requirements": {
@@ -4757,14 +4831,14 @@
       "str": 27,
       "dex": 27
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 54,
       "BlockChance": 25,
-      "Armour": 61,
-      "Evasion": 54
+      "Armour": 61
     },
     "flask": null,
     "charm": null,
@@ -4786,21 +4860,22 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 59,
       "str": 46,
       "dex": 46
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 93,
       "BlockChance": 25,
-      "Armour": 102,
-      "Evasion": 93
+      "Armour": 102
     },
     "flask": null,
     "charm": null,
@@ -4823,22 +4898,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 59,
       "str": 46,
       "dex": 46
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 94,
       "Ward": 41,
-      "Evasion": 85,
-      "MovementPenalty": 0.015
+      "Armour": 94,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 85
     },
     "flask": null,
     "charm": null,
@@ -4862,6 +4938,7 @@
       "shield",
       "str_dex_armour",
       "str_dex_shield",
+      "targe",
       "vaal_basetype"
     ],
     "requirements": {
@@ -4869,15 +4946,15 @@
       "str": 27,
       "dex": 27
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 61,
       "Ward": 33,
-      "Evasion": 54,
-      "MovementPenalty": 0.015
+      "Armour": 61,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 54
     },
     "flask": null,
     "charm": null,
@@ -4900,6 +4977,7 @@
       "shield",
       "str_dex_armour",
       "str_dex_shield",
+      "targe",
       "vaal_basetype"
     ],
     "requirements": {
@@ -4907,14 +4985,14 @@
       "str": 30,
       "dex": 30
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 60,
       "BlockChance": 25,
-      "Armour": 67,
-      "Evasion": 60
+      "Armour": 67
     },
     "flask": null,
     "charm": null,
@@ -4936,21 +5014,22 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 62,
       "str": 48,
       "dex": 48
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 97,
       "BlockChance": 25,
-      "Armour": 107,
-      "Evasion": 97
+      "Armour": 107
     },
     "flask": null,
     "charm": null,
@@ -4973,22 +5052,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 62,
       "str": 48,
       "dex": 48
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 86,
       "Ward": 59,
-      "Evasion": 78,
-      "MovementPenalty": 0.015
+      "Armour": 86,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 78
     },
     "flask": null,
     "charm": null,
@@ -5010,21 +5090,22 @@
       "default",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 75,
       "str": 59,
       "dex": 59
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 122,
       "BlockChance": 25,
-      "Armour": 134,
-      "Evasion": 122
+      "Armour": 134
     },
     "flask": null,
     "charm": null,
@@ -5047,22 +5128,26 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 75,
       "str": 59,
       "dex": 59
     },
-    "implicits": "Grants Skill: Raise Shield",
-    "implicit_mod_types": [],
+    "implicits": "Grants Skill: Parry\nMaintain Ready Stance when you Parry",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 113,
       "Ward": 53,
-      "Evasion": 103,
-      "MovementPenalty": 0.015
+      "Armour": 113,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 103
     },
     "flask": null,
     "charm": null,
@@ -5086,6 +5171,7 @@
       "shield",
       "str_dex_armour",
       "str_dex_shield",
+      "targe",
       "vaal_basetype"
     ],
     "requirements": {
@@ -5093,15 +5179,15 @@
       "str": 30,
       "dex": 30
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 67,
       "Ward": 34,
-      "Evasion": 60,
-      "MovementPenalty": 0.015
+      "Armour": 67,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 60
     },
     "flask": null,
     "charm": null,
@@ -5121,23 +5207,25 @@
     "tags": [
       "armour",
       "default",
+      "karui_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
-      "level": 46,
-      "str": 37,
-      "dex": 37
+      "level": 45,
+      "str": 36,
+      "dex": 36
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 72,
       "BlockChance": 25,
-      "Armour": 82,
-      "Evasion": 74
+      "Armour": 80
     },
     "flask": null,
     "charm": null,
@@ -5160,22 +5248,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 46,
       "str": 37,
       "dex": 37
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 82,
       "Ward": 38,
-      "Evasion": 74,
-      "MovementPenalty": 0.015
+      "Armour": 82,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 74
     },
     "flask": null,
     "charm": null,
@@ -5195,23 +5284,25 @@
     "tags": [
       "armour",
       "default",
+      "karui_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 51,
       "str": 40,
       "dex": 40
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 81,
       "BlockChance": 25,
-      "Armour": 89,
-      "Evasion": 81
+      "Armour": 89
     },
     "flask": null,
     "charm": null,
@@ -5234,22 +5325,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 51,
       "str": 40,
       "dex": 40
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 89,
       "Ward": 40,
-      "Evasion": 81,
-      "MovementPenalty": 0.015
+      "Armour": 89,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 81
     },
     "flask": null,
     "charm": null,
@@ -5269,24 +5361,25 @@
     "tags": [
       "armour",
       "default",
-      "karui_basetype",
+      "oriath_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
-      "level": 52,
-      "str": 41,
-      "dex": 41
+      "level": 54,
+      "str": 42,
+      "dex": 42
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 85,
       "BlockChance": 25,
-      "Armour": 91,
-      "Evasion": 82
+      "Armour": 94
     },
     "flask": null,
     "charm": null,
@@ -5310,20 +5403,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
-      "level": 52,
-      "str": 41,
-      "dex": 41
+      "level": 54,
+      "str": 42,
+      "dex": 42
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 146,
+      "Ward": 42,
+      "Armour": 94,
+      "MovementPenalty": 0.015,
       "BlockChance": 25,
-      "MovementPenalty": 0.015
+      "Evasion": 85
     },
     "flask": null,
     "charm": null,
@@ -5346,21 +5442,22 @@
       "karui_basetype",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 62,
       "str": 64,
       "dex": 64
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "Evasion": 97,
       "BlockChance": 28,
-      "Armour": 107,
-      "Evasion": 97
+      "Armour": 107
     },
     "flask": null,
     "charm": null,
@@ -5384,7 +5481,8 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 65,
@@ -5394,10 +5492,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 53,
       "BlockChance": 26,
-      "Armour": 203,
-      "MovementPenalty": 0.03
+      "Armour": 203
     },
     "flask": null,
     "charm": null,
@@ -5421,13 +5519,14 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 65,
       "int": 107
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
@@ -5452,25 +5551,25 @@
     "charm_limit": null,
     "tags": [
       "armour",
-      "buckler",
       "default",
       "karui_basetype",
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 65,
       "dex": 107
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 42,
+      "Ward": 53,
       "BlockChance": 20,
-      "Evasion": 148
+      "Evasion": 185
     },
     "flask": null,
     "charm": null,
@@ -5494,22 +5593,23 @@
       "runeforged",
       "shield",
       "str_dex_armour",
-      "str_dex_shield"
+      "str_dex_shield",
+      "targe"
     ],
     "requirements": {
       "level": 65,
       "str": 67,
       "dex": 67
     },
-    "implicits": "Grants Skill: Raise Shield",
+    "implicits": "Grants Skill: Parry",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 112,
       "Ward": 53,
-      "Evasion": 102,
-      "MovementPenalty": 0.015
+      "Armour": 112,
+      "MovementPenalty": 0.015,
+      "BlockChance": 25,
+      "Evasion": 102
     },
     "flask": null,
     "charm": null,
@@ -5528,6 +5628,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "shield",
@@ -5540,9 +5641,9 @@
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 6,
       "BlockChance": 25,
-      "Armour": 10,
-      "EnergyShield": 6
+      "Armour": 10
     },
     "flask": null,
     "charm": null,
@@ -5561,24 +5662,26 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
+      "oriath_basetype",
       "shield",
       "str_int_armour",
       "str_int_shield"
     ],
     "requirements": {
       "level": 57,
-      "str": 45,
-      "int": 45
+      "int": 45,
+      "str": 45
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 28,
       "BlockChance": 25,
-      "Armour": 99,
-      "EnergyShield": 28
+      "Armour": 99
     },
     "flask": null,
     "charm": null,
@@ -5597,6 +5700,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -5605,14 +5709,16 @@
     ],
     "requirements": {
       "level": 57,
-      "str": 45,
-      "int": 45
+      "int": 45,
+      "str": 45
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 157,
+      "Ward": 63,
+      "EnergyShield": 25,
+      "Armour": 89,
       "BlockChance": 25,
       "MovementPenalty": 0.015
     },
@@ -5633,24 +5739,26 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
-      "str_int_shield"
+      "str_int_shield",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "str": 50,
-      "int": 50
+      "level": 61,
+      "int": 48,
+      "str": 48
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 29,
       "BlockChance": 25,
-      "Armour": 112,
-      "EnergyShield": 31
+      "Armour": 105
     },
     "flask": null,
     "charm": null,
@@ -5669,6 +5777,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -5676,15 +5785,17 @@
       "str_int_shield"
     ],
     "requirements": {
-      "level": 65,
-      "str": 50,
-      "int": 50
+      "level": 61,
+      "int": 48,
+      "str": 48
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 176,
+      "Ward": 83,
+      "EnergyShield": 24,
+      "Armour": 84,
       "BlockChance": 25,
       "MovementPenalty": 0.015
     },
@@ -5705,6 +5816,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -5712,17 +5824,17 @@
     ],
     "requirements": {
       "level": 45,
-      "str": 36,
-      "int": 36
+      "int": 36,
+      "str": 36
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 23,
       "BlockChance": 25,
-      "Armour": 80,
-      "EnergyShield": 23
+      "Armour": 80
     },
     "flask": null,
     "charm": null,
@@ -5741,6 +5853,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "runeforged",
@@ -5753,11 +5866,11 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 10,
       "Ward": 12,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 6
+      "EnergyShield": 6,
+      "Armour": 10,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -5776,6 +5889,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "runeforged",
@@ -5785,18 +5899,18 @@
     ],
     "requirements": {
       "level": 40,
-      "str": 32,
-      "int": 32
+      "int": 32,
+      "str": 32
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 43,
       "Ward": 47,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 13
+      "EnergyShield": 13,
+      "Armour": 43,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -5815,6 +5929,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "shield",
@@ -5823,17 +5938,17 @@
     ],
     "requirements": {
       "level": 7,
-      "str": 8,
-      "int": 8
+      "int": 8,
+      "str": 8
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 9,
       "BlockChance": 25,
-      "Armour": 20,
-      "EnergyShield": 9
+      "Armour": 20
     },
     "flask": null,
     "charm": null,
@@ -5852,6 +5967,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -5859,17 +5975,17 @@
     ],
     "requirements": {
       "level": 48,
-      "str": 38,
-      "int": 38
+      "int": 38,
+      "str": 38
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 24,
       "BlockChance": 25,
-      "Armour": 85,
-      "EnergyShield": 24
+      "Armour": 85
     },
     "flask": null,
     "charm": null,
@@ -5888,6 +6004,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -5895,17 +6012,17 @@
     ],
     "requirements": {
       "level": 65,
-      "str": 50,
-      "int": 50
+      "int": 50,
+      "str": 50
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 31,
       "BlockChance": 25,
-      "Armour": 112,
-      "EnergyShield": 31
+      "Armour": 112
     },
     "flask": null,
     "charm": null,
@@ -5924,6 +6041,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -5932,18 +6050,18 @@
     ],
     "requirements": {
       "level": 65,
-      "str": 50,
-      "int": 50
+      "int": 50,
+      "str": 50
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 106,
       "Ward": 44,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 29
+      "EnergyShield": 29,
+      "Armour": 106,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -5962,6 +6080,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -5970,18 +6089,18 @@
     ],
     "requirements": {
       "level": 65,
-      "str": 50,
-      "int": 50
+      "int": 50,
+      "str": 50
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 78,
       "Ward": 62,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 22
+      "EnergyShield": 22,
+      "Armour": 78,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6000,6 +6119,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "runeforged",
@@ -6009,18 +6129,18 @@
     ],
     "requirements": {
       "level": 7,
-      "str": 8,
-      "int": 8
+      "int": 8,
+      "str": 8
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 20,
       "Ward": 16,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 9
+      "EnergyShield": 9,
+      "Armour": 20,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6039,6 +6159,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "ezomyte_basetype",
       "runeforged",
@@ -6048,18 +6169,18 @@
     ],
     "requirements": {
       "level": 40,
-      "str": 32,
-      "int": 32
+      "int": 32,
+      "str": 32
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 65,
       "Ward": 12,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 19
+      "EnergyShield": 19,
+      "Armour": 65,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6078,6 +6199,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "shield",
@@ -6086,17 +6208,17 @@
     ],
     "requirements": {
       "level": 16,
-      "str": 15,
-      "int": 15
+      "int": 15,
+      "str": 15
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 12,
       "BlockChance": 25,
-      "Armour": 34,
-      "EnergyShield": 12
+      "Armour": 34
     },
     "flask": null,
     "charm": null,
@@ -6115,6 +6237,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -6122,17 +6245,17 @@
     ],
     "requirements": {
       "level": 51,
-      "str": 40,
-      "int": 40
+      "int": 40,
+      "str": 40
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 26,
       "BlockChance": 25,
-      "Armour": 89,
-      "EnergyShield": 26
+      "Armour": 89
     },
     "flask": null,
     "charm": null,
@@ -6151,6 +6274,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "runeforged",
@@ -6160,18 +6284,18 @@
     ],
     "requirements": {
       "level": 16,
-      "str": 15,
-      "int": 15
+      "int": 15,
+      "str": 15
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 34,
       "Ward": 22,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 12
+      "EnergyShield": 12,
+      "Armour": 34,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6190,6 +6314,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "runeforged",
@@ -6199,18 +6324,18 @@
     ],
     "requirements": {
       "level": 38,
-      "str": 31,
-      "int": 31
+      "int": 31,
+      "str": 31
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 48,
       "Ward": 34,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 14
+      "EnergyShield": 14,
+      "Armour": 48,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6229,6 +6354,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "shield",
@@ -6237,17 +6363,17 @@
     ],
     "requirements": {
       "level": 28,
-      "str": 23,
-      "int": 23
+      "int": 23,
+      "str": 23
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 17,
       "BlockChance": 25,
-      "Armour": 53,
-      "EnergyShield": 17
+      "Armour": 53
     },
     "flask": null,
     "charm": null,
@@ -6266,6 +6392,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -6273,17 +6400,17 @@
     ],
     "requirements": {
       "level": 54,
-      "str": 42,
-      "int": 42
+      "int": 42,
+      "str": 42
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 27,
       "BlockChance": 25,
-      "Armour": 94,
-      "EnergyShield": 27
+      "Armour": 94
     },
     "flask": null,
     "charm": null,
@@ -6302,6 +6429,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -6310,18 +6438,18 @@
     ],
     "requirements": {
       "level": 54,
-      "str": 42,
-      "int": 42
+      "int": 42,
+      "str": 42
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 79,
       "Ward": 53,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 22
+      "EnergyShield": 22,
+      "Armour": 79,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6340,6 +6468,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -6347,17 +6476,17 @@
     ],
     "requirements": {
       "level": 70,
-      "str": 54,
-      "int": 54
+      "int": 54,
+      "str": 54
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 34,
       "BlockChance": 25,
-      "Armour": 123,
-      "EnergyShield": 34
+      "Armour": 123
     },
     "flask": null,
     "charm": null,
@@ -6376,6 +6505,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -6384,18 +6514,18 @@
     ],
     "requirements": {
       "level": 70,
-      "str": 54,
-      "int": 54
+      "int": 54,
+      "str": 54
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 86,
       "Ward": 106,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 24
+      "EnergyShield": 24,
+      "Armour": 86,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6414,6 +6544,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "runeforged",
@@ -6423,18 +6554,18 @@
     ],
     "requirements": {
       "level": 28,
-      "str": 23,
-      "int": 23
+      "int": 23,
+      "str": 23
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 53,
       "Ward": 31,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 17
+      "EnergyShield": 17,
+      "Armour": 53,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6453,6 +6584,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "maraketh_basetype",
       "runeforged",
@@ -6462,18 +6594,18 @@
     ],
     "requirements": {
       "level": 38,
-      "str": 31,
-      "int": 31
+      "int": 31,
+      "str": 31
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 41,
       "Ward": 45,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 12
+      "EnergyShield": 12,
+      "Armour": 41,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6492,6 +6624,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -6500,17 +6633,17 @@
     ],
     "requirements": {
       "level": 33,
-      "str": 27,
-      "int": 27
+      "int": 27,
+      "str": 27
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 19,
       "BlockChance": 25,
-      "Armour": 61,
-      "EnergyShield": 19
+      "Armour": 61
     },
     "flask": null,
     "charm": null,
@@ -6529,6 +6662,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -6536,17 +6670,17 @@
     ],
     "requirements": {
       "level": 59,
-      "str": 46,
-      "int": 46
+      "int": 46,
+      "str": 46
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 29,
       "BlockChance": 25,
-      "Armour": 102,
-      "EnergyShield": 29
+      "Armour": 102
     },
     "flask": null,
     "charm": null,
@@ -6565,6 +6699,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -6573,18 +6708,18 @@
     ],
     "requirements": {
       "level": 59,
-      "str": 46,
-      "int": 46
+      "int": 46,
+      "str": 46
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 94,
       "Ward": 41,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 26
+      "EnergyShield": 26,
+      "Armour": 94,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6603,6 +6738,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -6612,18 +6748,18 @@
     ],
     "requirements": {
       "level": 33,
-      "str": 27,
-      "int": 27
+      "int": 27,
+      "str": 27
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 61,
       "Ward": 33,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 19
+      "EnergyShield": 19,
+      "Armour": 61,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6642,6 +6778,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -6650,17 +6787,17 @@
     ],
     "requirements": {
       "level": 36,
-      "str": 30,
-      "int": 30
+      "int": 30,
+      "str": 30
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 20,
       "BlockChance": 25,
-      "Armour": 66,
-      "EnergyShield": 20
+      "Armour": 66
     },
     "flask": null,
     "charm": null,
@@ -6679,6 +6816,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -6686,17 +6824,17 @@
     ],
     "requirements": {
       "level": 62,
-      "str": 48,
-      "int": 48
+      "int": 48,
+      "str": 48
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 30,
       "BlockChance": 25,
-      "Armour": 107,
-      "EnergyShield": 30
+      "Armour": 107
     },
     "flask": null,
     "charm": null,
@@ -6715,6 +6853,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -6723,18 +6862,18 @@
     ],
     "requirements": {
       "level": 62,
-      "str": 48,
-      "int": 48
+      "int": 48,
+      "str": 48
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 86,
       "Ward": 59,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 24
+      "EnergyShield": 24,
+      "Armour": 86,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6753,6 +6892,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "shield",
       "str_int_armour",
@@ -6760,17 +6900,17 @@
     ],
     "requirements": {
       "level": 75,
-      "str": 59,
-      "int": 59
+      "int": 59,
+      "str": 59
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 37,
       "BlockChance": 25,
-      "Armour": 134,
-      "EnergyShield": 37
+      "Armour": 134
     },
     "flask": null,
     "charm": null,
@@ -6789,6 +6929,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -6797,18 +6938,18 @@
     ],
     "requirements": {
       "level": 75,
-      "str": 59,
-      "int": 59
+      "int": 59,
+      "str": 59
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 126,
       "Ward": 26,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 35
+      "EnergyShield": 35,
+      "Armour": 126,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6827,6 +6968,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -6836,18 +6978,18 @@
     ],
     "requirements": {
       "level": 36,
-      "str": 30,
-      "int": 30
+      "int": 30,
+      "str": 30
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 66,
       "Ward": 34,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 20
+      "EnergyShield": 20,
+      "Armour": 66,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6866,6 +7008,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -6875,18 +7018,18 @@
     ],
     "requirements": {
       "level": 48,
-      "str": 38,
-      "int": 38
+      "int": 38,
+      "str": 38
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 42,
       "Ward": 82,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 12
+      "EnergyShield": 12,
+      "Armour": 42,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -6905,6 +7048,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "shield",
@@ -6913,17 +7057,17 @@
     ],
     "requirements": {
       "level": 45,
-      "str": 36,
-      "int": 36
+      "int": 36,
+      "str": 36
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 23,
       "BlockChance": 25,
-      "Armour": 80,
-      "EnergyShield": 23
+      "Armour": 80
     },
     "flask": null,
     "charm": null,
@@ -6942,6 +7086,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "shield",
@@ -6950,17 +7095,17 @@
     ],
     "requirements": {
       "level": 80,
-      "str": 63,
-      "int": 63
+      "int": 63,
+      "str": 63
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 40,
       "BlockChance": 25,
-      "Armour": 145,
-      "EnergyShield": 40
+      "Armour": 145
     },
     "flask": null,
     "charm": null,
@@ -6979,6 +7124,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "runeforged",
@@ -6988,18 +7134,18 @@
     ],
     "requirements": {
       "level": 80,
-      "str": 63,
-      "int": 63
+      "int": 63,
+      "str": 63
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 52,
       "Ward": 194,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 15
+      "EnergyShield": 15,
+      "Armour": 52,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -7018,6 +7164,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "runeforged",
@@ -7027,18 +7174,18 @@
     ],
     "requirements": {
       "level": 45,
-      "str": 36,
-      "int": 36
+      "int": 36,
+      "str": 36
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 80,
       "Ward": 38,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 23
+      "EnergyShield": 23,
+      "Armour": 80,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -7057,6 +7204,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "shield",
@@ -7065,17 +7213,17 @@
     ],
     "requirements": {
       "level": 50,
-      "str": 39,
-      "int": 39
+      "int": 39,
+      "str": 39
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 25,
       "BlockChance": 25,
-      "Armour": 88,
-      "EnergyShield": 25
+      "Armour": 88
     },
     "flask": null,
     "charm": null,
@@ -7094,6 +7242,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "karui_basetype",
       "runeforged",
@@ -7103,18 +7252,18 @@
     ],
     "requirements": {
       "level": 50,
-      "str": 39,
-      "int": 39
+      "int": 39,
+      "str": 39
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "BlockChance": 25,
-      "Armour": 88,
       "Ward": 40,
-      "MovementPenalty": 0.015,
-      "EnergyShield": 25
+      "EnergyShield": 25,
+      "Armour": 88,
+      "BlockChance": 25,
+      "MovementPenalty": 0.015
     },
     "flask": null,
     "charm": null,
@@ -7133,24 +7282,26 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
+      "oriath_basetype",
       "shield",
       "str_int_armour",
       "str_int_shield"
     ],
     "requirements": {
-      "level": 52,
-      "str": 41,
-      "int": 41
+      "level": 54,
+      "int": 42,
+      "str": 42
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
       "MovementPenalty": 0.015,
+      "EnergyShield": 27,
       "BlockChance": 25,
-      "Armour": 91,
-      "EnergyShield": 26
+      "Armour": 94
     },
     "flask": null,
     "charm": null,
@@ -7169,6 +7320,7 @@
     "charm_limit": null,
     "tags": [
       "armour",
+      "crest",
       "default",
       "runeforged",
       "shield",
@@ -7176,15 +7328,17 @@
       "str_int_shield"
     ],
     "requirements": {
-      "level": 52,
-      "str": 41,
-      "int": 41
+      "level": 54,
+      "int": 42,
+      "str": 42
     },
     "implicits": "Grants Skill: Raise Shield",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 146,
+      "Ward": 42,
+      "EnergyShield": 27,
+      "Armour": 94,
       "BlockChance": 25,
       "MovementPenalty": 0.015
     },
@@ -7218,9 +7372,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "BlockChance": 26,
-      "Armour": 223,
-      "MovementPenalty": 0.03
+      "Armour": 223
     },
     "flask": null,
     "charm": null,
@@ -7253,10 +7407,10 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "MovementPenalty": 0.03,
       "Ward": 53,
       "BlockChance": 26,
-      "Armour": 203,
-      "MovementPenalty": 0.03
+      "Armour": 203
     },
     "flask": null,
     "charm": null,

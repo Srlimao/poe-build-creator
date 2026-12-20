@@ -1,9 +1,9 @@
 [
   {
-    "name": "Clay Trap",
+    "name": "Basket Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap1",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 1,
@@ -12,13 +12,23 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "ezomyte_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
     "requirements": {},
-    "implicits": "",
+    "implicits": "Grants Skill: Shrapnel Trap",
     "implicit_mod_types": [],
-    "weapon": null,
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.8,
+      "Range": 120,
+      "PhysicalMin": 6,
+      "PhysicalMax": 9
+    },
     "armour": null,
     "flask": null,
     "charm": null,
@@ -28,7 +38,7 @@
     "name": "Lead Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap10",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 48,
@@ -37,13 +47,74 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "karui_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
-    "implicit_mod_types": [],
-    "weapon": null,
+    "requirements": {
+      "level": 48,
+      "int": 48,
+      "dex": 48
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm",
+    "implicit_mod_types": [
+      {},
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.5,
+      "Range": 120,
+      "PhysicalMin": 40,
+      "PhysicalMax": 61
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Heavy Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap10Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "sub_type": "",
+    "item_class": "TrapTool",
+    "drop_level": 77,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 77,
+      "int": 89,
+      "dex": 89
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nTrap Rearm time is 4 seconds\nTraps have 100% Surpassing Chance to Rearm",
+    "implicit_mod_types": [
+      {},
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.5,
+      "Range": 120,
+      "PhysicalMin": 59,
+      "PhysicalMax": 88
+    },
     "armour": null,
     "flask": null,
     "charm": null,
@@ -53,7 +124,7 @@
     "name": "Medallion Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap11",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 54,
@@ -62,23 +133,37 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "oriath_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
+    "requirements": {
+      "level": 54,
+      "int": 53,
+      "dex": 53
+    },
+    "implicits": "Grants Skill: Shrapnel Trap",
     "implicit_mod_types": [],
-    "weapon": null,
+    "weapon": {
+      "CritChanceBase": 12,
+      "AttackRateBase": 1.7,
+      "Range": 120,
+      "PhysicalMin": 34,
+      "PhysicalMax": 56
+    },
     "armour": null,
     "flask": null,
     "charm": null,
     "shield": null
   },
   {
-    "name": "Intricate Trap",
+    "name": "Clockwork Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 57,
@@ -87,13 +172,72 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "oriath_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
-    "implicit_mod_types": [],
-    "weapon": null,
+    "requirements": {
+      "level": 57,
+      "int": 56,
+      "dex": 56
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nSkills which Throw Traps have +1 Cooldown Use",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.8,
+      "Range": 120,
+      "PhysicalMin": 31,
+      "PhysicalMax": 58
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Mechanised Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap12Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "sub_type": "",
+    "item_class": "TrapTool",
+    "drop_level": 79,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "oriath_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 79,
+      "int": 93,
+      "dex": 93
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nSkills which Throw Traps have +1 Cooldown Use",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.75,
+      "Range": 120,
+      "PhysicalMin": 41,
+      "PhysicalMax": 75
+    },
     "armour": null,
     "flask": null,
     "charm": null,
@@ -103,7 +247,7 @@
     "name": "Refined Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 61,
@@ -112,23 +256,82 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "ranged",
+      "thebeast_basetype",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
-    "implicit_mod_types": [],
-    "weapon": null,
+    "requirements": {
+      "level": 61,
+      "int": 64,
+      "dex": 54
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\n+1 to Trap Limit",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.7,
+      "Range": 120,
+      "PhysicalMin": 36,
+      "PhysicalMax": 59
+    },
     "armour": null,
     "flask": null,
     "charm": null,
     "shield": null
   },
   {
-    "name": "Clamping Trap",
+    "name": "Masterwork Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap13Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "sub_type": "",
+    "item_class": "TrapTool",
+    "drop_level": 78,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ranged",
+      "thebeast_basetype",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "int": 100,
+      "dex": 86
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\n+1 to Trap Limit",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.7,
+      "Range": 120,
+      "PhysicalMin": 43,
+      "PhysicalMax": 71
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Clay Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap2",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 5,
@@ -137,23 +340,37 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "ezomyte_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
+    "requirements": {
+      "level": 5,
+      "int": 9,
+      "dex": 9
+    },
+    "implicits": "Grants Skill: Shrapnel Trap",
     "implicit_mod_types": [],
-    "weapon": null,
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.75,
+      "Range": 120,
+      "PhysicalMin": 8,
+      "PhysicalMax": 14
+    },
     "armour": null,
     "flask": null,
     "charm": null,
     "shield": null
   },
   {
-    "name": "Shrapnel Trap",
+    "name": "Clamping Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 11,
@@ -162,13 +379,76 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "ezomyte_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
-    "implicit_mod_types": [],
-    "weapon": null,
+    "requirements": {
+      "level": 11,
+      "int": 14,
+      "dex": 14
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nPhysical Damage is Pinning",
+    "implicit_mod_types": [
+      {},
+      [
+        "physical"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.7,
+      "Range": 120,
+      "PhysicalMin": 11,
+      "PhysicalMax": 20
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Jaw Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap3Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "sub_type": "",
+    "item_class": "TrapTool",
+    "drop_level": 67,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ezomyte_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 67,
+      "int": 67,
+      "dex": 67
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nPhysical Damage is Pinning",
+    "implicit_mod_types": [
+      {},
+      [
+        "physical"
+      ]
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.7,
+      "Range": 120,
+      "PhysicalMin": 39,
+      "PhysicalMax": 73
+    },
     "armour": null,
     "flask": null,
     "charm": null,
@@ -178,7 +458,7 @@
     "name": "Urn Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 16,
@@ -187,23 +467,76 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "maraketh_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
+    "requirements": {
+      "level": 16,
+      "int": 19,
+      "dex": 19
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nGrants Skill: Level (1-20) Release Toxins",
     "implicit_mod_types": [],
-    "weapon": null,
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.75,
+      "Range": 120,
+      "PhysicalMin": 13,
+      "PhysicalMax": 20
+    },
     "armour": null,
     "flask": null,
     "charm": null,
     "shield": null
   },
   {
-    "name": "Incense Trap",
+    "name": "Amphora Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap4Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "sub_type": "",
+    "item_class": "TrapTool",
+    "drop_level": 72,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 72,
+      "int": 79,
+      "dex": 79
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nGrants Skill: Level (1-20) Release Toxins",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.75,
+      "Range": 120,
+      "PhysicalMin": 46,
+      "PhysicalMax": 69
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Brazier Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap5",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 21,
@@ -212,15 +545,78 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "maraketh_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "(20-30)% increased Cooldown Recovery Rate for throwing Traps",
+    "requirements": {
+      "level": 21,
+      "int": 23,
+      "dex": 23
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nIgnites you inflict spread to other Enemies that\nstay within 1.5 metres for 0.5 seconds",
     "implicit_mod_types": [
+      {},
+      {},
       {}
     ],
-    "weapon": null,
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.65,
+      "Range": 120,
+      "PhysicalMin": 14,
+      "FireMin": 7,
+      "FireMax": 12,
+      "PhysicalMax": 24
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Arsonist's Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap5Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "sub_type": "",
+    "item_class": "TrapTool",
+    "drop_level": 75,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 75,
+      "int": 85,
+      "dex": 85
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nIgnites you inflict spread to other Enemies that\nstay within 1.5 metres for 0.5 seconds",
+    "implicit_mod_types": [
+      {},
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.65,
+      "Range": 120,
+      "PhysicalMin": 38,
+      "FireMin": 20,
+      "FireMax": 34,
+      "PhysicalMax": 63
+    },
     "armour": null,
     "flask": null,
     "charm": null,
@@ -230,7 +626,7 @@
     "name": "Bladed Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 26,
@@ -239,23 +635,76 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "maraketh_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
+    "requirements": {
+      "level": 26,
+      "int": 28,
+      "dex": 28
+    },
+    "implicits": "Grants Skill: Shrapnel Trap",
     "implicit_mod_types": [],
-    "weapon": null,
+    "weapon": {
+      "CritChanceBase": 14,
+      "AttackRateBase": 1.75,
+      "Range": 120,
+      "PhysicalMin": 18,
+      "PhysicalMax": 33
+    },
     "armour": null,
     "flask": null,
     "charm": null,
     "shield": null
   },
   {
-    "name": "Dart Trap",
+    "name": "Lethal Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap6Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "sub_type": "",
+    "item_class": "TrapTool",
+    "drop_level": 74,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "maraketh_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 74,
+      "int": 83,
+      "dex": 83
+    },
+    "implicits": "Grants Skill: Shrapnel Trap",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 14,
+      "AttackRateBase": 1.75,
+      "Range": 120,
+      "PhysicalMin": 36,
+      "PhysicalMax": 67
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Spike Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap7",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 33,
@@ -264,23 +713,40 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
-    "implicit_mod_types": [],
-    "weapon": null,
+    "requirements": {
+      "level": 33,
+      "int": 34,
+      "dex": 34
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nImpaling Hits with this Weapon Impale +1 time",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.7,
+      "Range": 120,
+      "PhysicalMin": 21,
+      "PhysicalMax": 43
+    },
     "armour": null,
     "flask": null,
     "charm": null,
     "shield": null
   },
   {
-    "name": "Spike Trap",
+    "name": "Conduit Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap8",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 38,
@@ -289,23 +755,80 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
+    "requirements": {
+      "level": 38,
+      "int": 39,
+      "dex": 39
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nGrants Skill: Level (1-20) Conduit",
     "implicit_mod_types": [],
-    "weapon": null,
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.75,
+      "Range": 120,
+      "LightningMin": 5,
+      "LightningMax": 14,
+      "PhysicalMin": 15,
+      "PhysicalMax": 44
+    },
     "armour": null,
     "flask": null,
     "charm": null,
     "shield": null
   },
   {
-    "name": "Coiled Trap",
+    "name": "Voltaic Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap8Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "sub_type": "",
+    "item_class": "TrapTool",
+    "drop_level": 78,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "vaal_basetype",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 78,
+      "int": 91,
+      "dex": 91
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nGrants Skill: Level (1-20) Conduit",
+    "implicit_mod_types": [],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.75,
+      "Range": 120,
+      "LightningMin": 8,
+      "LightningMax": 25,
+      "PhysicalMin": 25,
+      "PhysicalMax": 76
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Snare Trap",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9",
     "slot": "traptool",
-    "type": "TrapTool",
+    "type": "Trap",
     "sub_type": "",
     "item_class": "TrapTool",
     "drop_level": 45,
@@ -314,13 +837,72 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "karui_basetype",
+      "ranged",
       "trap",
-      "twohand"
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
     ],
-    "requirements": {},
-    "implicits": "",
-    "implicit_mod_types": [],
-    "weapon": null,
+    "requirements": {
+      "level": 45,
+      "int": 45,
+      "dex": 45
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nSnares targets Hit",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.7,
+      "Range": 120,
+      "PhysicalMin": 28,
+      "PhysicalMax": 47
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Hook Trap",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Traps/FourTrap9Endgame",
+    "slot": "traptool",
+    "type": "Trap",
+    "sub_type": "",
+    "item_class": "TrapTool",
+    "drop_level": 76,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "karui_basetype",
+      "ranged",
+      "trap",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 76,
+      "int": 87,
+      "dex": 87
+    },
+    "implicits": "Grants Skill: Shrapnel Trap\nSnares targets Hit",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.7,
+      "Range": 120,
+      "PhysicalMin": 40,
+      "PhysicalMax": 67
+    },
     "armour": null,
     "flask": null,
     "charm": null,

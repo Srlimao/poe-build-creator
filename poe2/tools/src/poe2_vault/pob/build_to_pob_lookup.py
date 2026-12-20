@@ -13,19 +13,41 @@ from poe2_vault.pob.xml_builder import _resolve_class_and_asc
 
 SLOT_MAP: dict[str, str] = {
     "Weapon1": "Weapon 1",
+    "Weapon": "Weapon 1",
     "Offhand1": "Weapon 2",
+    "Offhand": "Weapon 2",
     "Weapon2": "Weapon 1 Swap",
     "Offhand2": "Weapon 2 Swap",
     "Helm1": "Helmet",
+    "Helm": "Helmet",
     "BodyArmour1": "Body Armour",
+    "BodyArmour": "Body Armour",
     "Gloves1": "Gloves",
+    "Gloves": "Gloves",
     "Boots1": "Boots",
+    "Boots": "Boots",
     "Amulet1": "Amulet",
+    "Amulet": "Amulet",
     "Ring1": "Ring 1",
+    "Ring": "Ring 1",
     "Ring2": "Ring 2",
+    "Ring3": "Ring 3",
     "Belt1": "Belt",
+    "Belt": "Belt",
     "Flask1": "Flask 1",
+    "Flask2": "Flask 2",
+    "Trinket1": "Charm 1",
+    "Charm1": "Charm 1",
 }
+
+
+def get_slot_entries(build_data: dict[str, Any]) -> list[Any]:
+    """Return gear slot entries from 'inventory_slots' or third-party 'items' alias."""
+    raw = build_data.get("inventory_slots")
+    if isinstance(raw, list) and raw:
+        return raw
+    alt = build_data.get("items")
+    return alt if isinstance(alt, list) else []
 
 
 def strip_markup(text: str) -> str:
@@ -54,35 +76,6 @@ def strip_markup(text: str) -> str:
     return "".join(out)
 
 
-def detect_progression_stages(build_data: dict[str, Any]) -> list[tuple[int, int, int, str]]:
-    """Detect contiguous progression stages (idx, lo, hi, title) from .build intervals."""
-    errors: list[str] = []
-    passive_starts = {
-        max(1, iv[0])
-        for p in (build_data.get("passives") or [])
-        if (iv := parse_level_interval(p.get("level_interval") if isinstance(p, dict) else None, "p", errors))
-        is not None
-    }
-    starts = sorted(passive_starts)
-    if len(starts) < 2:
-        slot_starts = {
-            max(1, iv[0])
-            for sl in (build_data.get("inventory_slots") or [])
-            if isinstance(sl, dict)
-            and (iv := parse_level_interval(sl.get("level_interval"), "slot", errors)) is not None
-        }
-        if len(slot_starts) >= 2:
-            starts = sorted(slot_starts)
-        elif not starts:
-            starts = [1]
-    stages: list[tuple[int, int, int, str]] = []
-    for idx, lo in enumerate(starts, start=1):
-        hi = starts[idx] - 1 if idx < len(starts) else 100
-        stages.append((idx, lo, hi, f"Stage {idx} (Lv {lo}-{hi})"))
-    return stages
-
-
-@lru_cache(maxsize=1)
 def _load_gem_tables() -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, Any]], dict[str, dict[str, Any]]]:
     idx_path = PROCESSED_ROOT / "skills" / "gems_index.json"
     gems_list = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.is_file() else []
@@ -113,7 +106,12 @@ def load_unique_raw_texts() -> dict[str, str]:
 
 
 def resolve_gem_meta(gem_id: str) -> dict[str, str]:
-    """Resolve a .build gem BaseItemTypes ID to PoB2 XML <Gem> attributes."""
+    """Resolve a .build gem BaseItemTypes ID to PoB2 XML <Gem> attributes.
+
+    When a granted effect `skillId` is known, omit `gemId`/`variantId` so PoB2's
+    `SkillsTab.lua` takes the `skillId` lookup branch instead of failing on
+    table-key vs `gameId` path mismatches (e.g. `Gems/` vs `Gem/`).
+    """
     pob_by_id, pob_by_name, repoe_gems = _load_gem_tables()
     rg = repoe_gems.get(gem_id) or {}
     display_name = str((rg.get("base_item") or {}).get("display_name") or "").strip()
@@ -121,15 +119,21 @@ def resolve_gem_meta(gem_id: str) -> dict[str, str]:
     repoe_skill = str(grants[0]) if grants else ""
     hit = pob_by_id.get(gem_id) or (pob_by_name.get(display_name.lower()) if display_name else None)
     if hit:
+        name_spec = str(hit.get("name") or display_name or gem_id)
+        skill_id = str(hit.get("granted_effect_id") or repoe_skill)
+        if skill_id:
+            return {"nameSpec": name_spec, "skillId": skill_id}
         return {
-            "nameSpec": str(hit.get("name") or display_name or gem_id),
-            "skillId": str(hit.get("granted_effect_id") or repoe_skill),
+            "nameSpec": name_spec,
+            "skillId": "",
             "gemId": str(hit.get("id") or gem_id),
             "variantId": str(hit.get("variant_id") or ""),
         }
+    if repoe_skill:
+        return {"nameSpec": display_name or gem_id.rsplit("/", 1)[-1], "skillId": repoe_skill}
     return {
         "nameSpec": display_name or gem_id.rsplit("/", 1)[-1],
-        "skillId": repoe_skill,
+        "skillId": "",
         "gemId": gem_id,
         "variantId": "",
     }
@@ -172,7 +176,7 @@ def format_build_notes(build_data: dict[str, Any], stages: list[tuple[int, int, 
     ref = load_ref_data()
     errors: list[str] = []
     lines: list[str] = [str(build_data.get("name") or "Build")]
-    desc = str(build_data.get("description") or "").strip()
+    desc = strip_markup(str(build_data.get("description") or "")).strip()
     if desc:
         lines.append(desc)
 
@@ -189,7 +193,7 @@ def format_build_notes(build_data: dict[str, Any], stages: list[tuple[int, int, 
             if not isinstance(p, dict):
                 continue
             iv = parse_level_interval(p.get("level_interval"), "p", errors)
-            if iv is None or max(1, iv[0]) != lo:
+            if iv is None or not (lo <= max(1, iv[0]) <= hi):
                 continue
             plain = strip_markup(str(p.get("additional_text") or "")).strip()
             if not plain or re.search(r"\b(?:strength|dexterity|intelligence)\s*\+5\b", plain, re.I):
@@ -212,7 +216,7 @@ def format_build_notes(build_data: dict[str, Any], stages: list[tuple[int, int, 
         lines.append(f"- [Lv {iv[0]}-{iv[1]}] {nm}" + (f": {plain}" if plain else ""))
 
     brackets: dict[tuple[int, int], list[str]] = {}
-    for sl in build_data.get("inventory_slots") or []:
+    for sl in get_slot_entries(build_data):
         if not isinstance(sl, dict):
             continue
         iv = parse_level_interval(sl.get("level_interval"), "slot", errors)

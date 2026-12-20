@@ -59,14 +59,14 @@
     ],
     "explicits": [
       "Adds (503-589) to (647-713) Fire Damage",
+      "Bear Skills Convert 80% of Physical Damage to Fire Damage",
       "(15-20)% reduced Attack Speed",
       "+(30-40) to Strength",
-      "Bear Skills Convert 80% of Physical Damage to Fire Damage",
       "Skills which require Glory generate (2-5) Glory every 2 seconds",
       "Enemies in your Presence have Exposure"
     ],
     "tags": [],
-    "raw_text": "Fury of the King\nAshbark Talisman\nLeague: Fate of the Vaal\nImplicits: 2\nGrants Skill: Level (1-20) Molten Crash\n(50-80)% increased Flammability Magnitude\nAdds (503-589) to (647-713) Fire Damage\n(15-20)% reduced Attack Speed\n+(30-40) to Strength\nBear Skills Convert 80% of Physical Damage to Fire Damage\nSkills which require Glory generate (2-5) Glory every 2 seconds\nEnemies in your Presence have Exposure",
+    "raw_text": "Fury of the King\nAshbark Talisman\nLeague: Fate of the Vaal\nImplicits: 2\nGrants Skill: Level (1-20) Molten Crash\n(50-80)% increased Flammability Magnitude\nAdds (503-589) to (647-713) Fire Damage\nBear Skills Convert 80% of Physical Damage to Fire Damage\n(15-20)% reduced Attack Speed\n+(30-40) to Strength\nSkills which require Glory generate (2-5) Glory every 2 seconds\nEnemies in your Presence have Exposure",
     "item_class": "Talisman",
     "inventory_width": 2,
     "inventory_height": 2
@@ -111,11 +111,11 @@
       "(60-90)% increased Physical Damage",
       "(6-10)% increased Attack Speed",
       "+(7-14) to Strength",
-      "(20-30)% chance to cause Bleeding on Hit",
+      "50% chance to inflict Bleeding on Hit",
       "Every 5 Rage also grants 5% of Damage taken Recouped as Life"
     ],
     "tags": [],
-    "raw_text": "Spiteful Floret\nNettle Talisman\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Sanguine Revelry\n(60-90)% increased Physical Damage\n(6-10)% increased Attack Speed\n+(7-14) to Strength\n(20-30)% chance to cause Bleeding on Hit\nEvery 5 Rage also grants 5% of Damage taken Recouped as Life",
+    "raw_text": "Spiteful Floret\nNettle Talisman\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Sanguine Revelry\n(60-90)% increased Physical Damage\n(6-10)% increased Attack Speed\n+(7-14) to Strength\n50% chance to inflict Bleeding on Hit\nEvery 5 Rage also grants 5% of Damage taken Recouped as Life",
     "item_class": "Talisman",
     "inventory_width": 2,
     "inventory_height": 2

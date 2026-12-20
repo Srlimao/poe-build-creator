@@ -13,9 +13,12 @@ tags:
 updated: 2026-12-15
 ---
 
-# Knight Blood-Stance Cyclone & Squire (1.0.0) — Leveling Progression
+# Knight Blood-Stance Cyclone & Squire (1.0.0) — Campaign Leveling (Lv 1–66)
 
-This guide mirrors the 4 progressive `level_interval` stages (`[1, 100]`, `[23, 100]`, `[41, 100]`, `[66, 100]`, `127` unique non-duplicated passive nodes: `119` main + `8` Ascendancy) in [`knight-blood-cyclone.build`](knight-blood-cyclone.build).
+This guide mirrors the 3 campaign `level_interval` stages (`[1, 100]`, `[23, 100]`, `[41, 100]`, `90` total passive nodes: `84` main + `6` Ascendancy) in [`knight-blood-cyclone.build`](knight-blood-cyclone.build).
+
+> [!TIP] Post-Campaign Mapping Pivot (Lv 66+)
+> Once you finish the campaign and reach Level 66, switch to [**Knight Blood Cyclone — Mapping Lazhwar Block (`Lv 66–100`)**](../knight-blood-cyclone-giants-blood/progression.md) for **`Stone of Lazhwar`** shieldless Block (`50–54%`), `Righteous Bastion` Guard, `Sturdy Metal`, `Tempered Defences`, and `Lay Siege` (`+50–54%` increased Damage) on a single 2H Sword (since `Cyclone` cannot be used with a Shield).
 
 ---
 
@@ -57,7 +60,7 @@ Your Squire casts socketed **Melee Attacks, Warcries, and Marks**. Supports rest
   1. **`Intimidate`** *(Magnified Area I/II + Cooldown Recovery I/II)* — Intimidates nearby enemies for 8s (`10%` increased damage taken) and adds a unique skill stack for Squire's `+20%` more damage passive.
   2. **`Bloodhound's Mark`** *(Cooldown Recovery I/II + Prolonged Duration I/II + Magnified Area II)* — Turns your Bleed/Blood Loss into Heavy Stun buildup and triggers Blood Explosions on stun/kill.
   3. **`Haemorrhage`** *(Brutality I/II + Rapid Attacks I/II + Maim + Close Combat I/II + Impale)* — Cannot inflict Bleed (never overwrites yours), **stacks up to 20 Impales** (extracted by your `Cyclone` & `Worldcutter` hits to boost base Phys & Bleed), applies **Maim**, and triggers gore explosions.
-  4. **`Perforate`** *(Brutality I/II + Open Wound I/II + Deep Cuts I/II + Close Combat I/II + Heft)* — Hand over after Acts 2–3 for bossing backup + 4th unique skill stack.
+*(Retire `Perforate` at Lv 40 once `Cyclone` and `Worldcutter` are online—Squire only needs `Intimidate`, `Bloodhound's Mark`, and `Haemorrhage`.)*
 
 ---
 
@@ -113,28 +116,15 @@ Your Squire can equip **any non-Talisman Melee weapon** and **Helm, Body Armour,
   - Move **`Haemorrhage`** (`Brutality I` + `Rapid Attacks I` + `Maim` + `Close Combat I`) onto **Summon Squire** alongside **`Intimidate`** and (L31) **`Bloodhound's Mark`**.
 - **Gear**: As soon as you get **`Hiltless`** (L27 Arced Blade), put it on **Weapon Set 2** for `Blade Plunge` and **drop your Buckler permanently**. Get `Physical Attack Damage Leeched as Mana` on `Ring2`.
 
-### Stage 3: Levels 41–65 (Acts 4–6 & Early Maps — `Vaal Standard`, `Blood Reave`, `Inspiring Leader` & Retire `Bloodied Blade`)
+### Stage 3: Levels 41–66 (Acts 4–6 — `Vaal Standard`, `Blood Reave`, `Inspiring Leader` & Campaign Finish)
 - **Passive Tree (`84` main + `6` Ascendancy = `90` pts)**:
   - Main Tree: **`Perpetual Motion`** (`50%` Stun Avoidance while Channelling + `25%` Channelling Mana Cost Efficiency) → **`Presence Present`** (`+35%` Attack Dmg with Squire in Presence) → `Nourishing Ally` → **`Sanguinic Corruption`** (Blood Ground applies Blood Fever / Corrupted Blood) → **`Rivers of Blood`** (`10%` Blood Ground corpse explosions) → `Jewel Socket` (`jewel_slot1980`) → **`Symbol of Defiance`** (`banners3` → `banners14` → `banners11`: `8%` Life & Mana recovery on Banner placement) → `Jewel Socket` (`jewel_slot1984`) → **`Inspiring Leader`** (`banners10`: Banners grant `+25%` all Elemental Resistances to you & Squire). *(We skip `Champion of Theopolis` & `Slicing Stance` because Set 2 `Hiltless` + `Blood Reave` + `Vaal Standard` bypass manual Ready Stance completely.)*
   - Ascendancy: `Banner Duration` → **`Bannerlord`** (**`Vaal Standard`**) → `Armour and Evasion` → **`Honourbound`**.
 - **Skills**:
-  - **Retire `Bloodied Blade` & Buckler** at L41!
+  - **Retire `Bloodied Blade`, `Perforate`, and Buckler** at L41!
   - Bind **`Blade Plunge`** to **Weapon Set 2 (`Hiltless`)** and **`Cyclone`** (`Rapid Attacks II` + `Brutality II` + `Deep Cuts II` + `Life Leech II` + `Close Combat II`) to **Weapon Set 1** (`Saw Blade` / `Claymore` / `Montante` / `Dread Longsword`).
-  - Hand **`Perforate`** (+ `Heft`) to **Summon Squire** and add **`Impale`** onto Squire's **`Haemorrhage`**.
+  - Keep Squire on **`Haemorrhage`** (+ **`Impale`**), **`Intimidate`**, and **`Bloodhound's Mark`**.
   - Link **`Blood Reave`** + **`Sharpened Blades`** onto **`Rending Dash`** for permanent mapping `Blood-Soaked`.
   - Add **`Worldcutter`** (`Brutality II` + `Heavy Swing` + `Vampirism` + `Heft` + `Magnified Area II`) on Weapon Set 1.
 - **Anoint**: **`Barbed Head`** (`12%` faster Bleed) or **`Strike Fast`** (`+50%` Bleed Magnitude).
-
-### Stage 4: Levels 66–100 (Maps & Endgame)
-- **Passive Tree (`119` main + `8` Ascendancy = `127` pts)**:
-  - Main Tree: **`Thrill of the Fight`** (`strength71` → `attributes6` → `strength70` → `glory13` → `glory11` → `glory12` → `glory16`: up to **`+60%` Attack Damage** for 6s after placing `War Banner` / `Liberator's Chariot`!) → `Bloodthirsty` → `Brother in Arms` → `Sturdy Ally` → `Knight of Tarcus` → `Mutewind Agility` → `Brinerot Ferocity` → `Path of the Renegade`.
-  - Ascendancy: `Glory Generation` → **`Glorious Entrance`** (**Liberator's Chariot**).
-- **Skills & 90 Spirit**: Reach `90` total Spirit (`Solar Amulet` + Body Armour `+Spirit`) to turn on **`Wind Dancer`** (`Herbalism II` + `Warm Blooded`). Upgrade Squire's `Loyalty` to **`Romira's Requital`**.
-- **Endgame Gear & Chase Uniques**:
-  - **Weapon Set 1 (2H Sword)**: T1 `% Phys` + Hybrid `% Phys` + Flat Phys + Attack Speed + `+3–4 Melee Skills` on `Flamberge` (L71, refreshes Bleed on hit), `Greatsword` (L73, highest single-hit Phys), or `Balanced Longsword` (L79).
-  - **Weapon Set 2 (`Hiltless`)**: Base or Verisium Runeforged `Hiltless` (L48) strictly for Set 2 `Blade Plunge` Blood Ground openers.
-  - **Body Armour / Gloves**: `Death Mail` / `Thane Mail` (`+Spirit` + Life/AR/EV) or **`Couture of Crimson`**; rare Flat Phys + AS + `+Melee Skills` gloves or **`Atziri's Acuity` (Variant 3)**.
-  - **Belt / Charms**: 3+ Charm slots (`Thawing`, `Staunching`, `Stone`, `Grounding`) + Instant Low-Life Flask.
-
-> [!TIP] Optional Endgame Bossing Pivot (`Beetlebite` Boots)
-> If you acquire **`Beetlebite`** boots (*Aggravate Bleeding on Enemies when they Enter your Presence*), you can **respec out of `Crimson Assault`** (`1` point) to restore the full **8-second 1.0.0 Bleed duration** while keeping every enemy permanently Aggravated. In that variant, you can also self-cast **`Haemorrhage` + `Haemocrystals`** for massive 8s Rupture boss bursts instead of leaving `Haemorrhage` solely on your Squire.
+- **Next Build at Lv 66+**: Switch to [Knight Blood Cyclone — Mapping Lazhwar Block (`Lv 66–100`)](../knight-blood-cyclone-giants-blood/progression.md).

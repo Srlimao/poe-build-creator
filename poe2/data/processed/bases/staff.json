@@ -54,17 +54,19 @@
     ],
     "requirements": {
       "level": 49,
-      "dex": 68,
-      "int": 28
+      "int": 28,
+      "dex": 68
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "50% increased Broken Stance Magnitude",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 0,
-      "AttackRateBase": 1.5,
+      "AttackRateBase": 1.4,
       "Range": 14,
-      "PhysicalMin": 59,
-      "PhysicalMax": 79
+      "PhysicalMin": 57,
+      "PhysicalMax": 78
     },
     "armour": null,
     "flask": null,
@@ -92,17 +94,19 @@
     ],
     "requirements": {
       "level": 78,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "50% increased Broken Stance Magnitude",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 0,
-      "AttackRateBase": 1.5,
+      "AttackRateBase": 1.4,
       "Range": 14,
-      "PhysicalMin": 99,
-      "PhysicalMax": 133
+      "PhysicalMin": 97,
+      "PhysicalMax": 131
     },
     "armour": null,
     "flask": null,
@@ -122,24 +126,67 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "warstaff",
       "weapon"
     ],
     "requirements": {
-      "level": 52,
-      "dex": 72,
-      "int": 29
+      "level": 54,
+      "int": 30,
+      "dex": 75
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "(10-12)% increased Spirit",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.3,
       "Range": 14,
       "PhysicalMin": 47,
       "PhysicalMax": 79
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Pious Quarterstaff",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff11Endgame",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "Warstaff",
+    "item_class": "Warstaff",
+    "drop_level": 76,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "oriath_basetype",
+      "two_hand_weapon",
+      "twohand",
+      "warstaff",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 76,
+      "int": 68,
+      "dex": 112
+    },
+    "implicits": "(10-12)% increased Spirit",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "CritChanceBase": 10,
+      "AttackRateBase": 1.3,
+      "Range": 14,
+      "PhysicalMin": 59,
+      "PhysicalMax": 98
     },
     "armour": null,
     "flask": null,
@@ -159,24 +206,27 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "warstaff",
       "weapon"
     ],
     "requirements": {
-      "level": 56,
-      "dex": 77,
-      "int": 31
+      "level": 58,
+      "int": 32,
+      "dex": 80
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Gain 1 Tailwind after expending a total of 10 Combo",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "CritChanceBase": 12,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 47,
-      "PhysicalMax": 87
+      "PhysicalMin": 42,
+      "PhysicalMax": 78
     },
     "armour": null,
     "flask": null,
@@ -184,7 +234,7 @@
     "shield": null
   },
   {
-    "name": "Wyrm Quarterstaff",
+    "name": "Aeonic Quarterstaff",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourQuarterstaff13",
     "slot": "staff",
     "type": "Staff",
@@ -196,24 +246,30 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "thebeast_basetype",
       "two_hand_weapon",
       "twohand",
       "warstaff",
       "weapon"
     ],
     "requirements": {
-      "level": 65,
-      "dex": 89,
-      "int": 36
+      "level": 61,
+      "int": 34,
+      "dex": 84
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "You can apply an additional Curse",
+    "implicit_mod_types": [
+      [
+        "caster",
+        "curse"
+      ]
+    ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.3,
       "Range": 14,
-      "PhysicalMin": 57,
-      "PhysicalMax": 94
+      "PhysicalMin": 49,
+      "PhysicalMax": 82
     },
     "armour": null,
     "flask": null,
@@ -250,10 +306,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 9,
-      "PhysicalMax": 18
+      "PhysicalMin": 8,
+      "PhysicalMax": 17
     },
     "armour": null,
     "flask": null,
@@ -280,8 +336,8 @@
     ],
     "requirements": {
       "level": 45,
-      "dex": 63,
-      "int": 26
+      "int": 26,
+      "dex": 63
     },
     "implicits": "16% increased Melee Strike Range with this weapon",
     "implicit_mod_types": [
@@ -291,10 +347,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 35,
-      "PhysicalMax": 72
+      "PhysicalMin": 34,
+      "PhysicalMax": 70
     },
     "armour": null,
     "flask": null,
@@ -321,8 +377,8 @@
     ],
     "requirements": {
       "level": 77,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
     "implicits": "16% increased Melee Strike Range with this weapon",
     "implicit_mod_types": [
@@ -332,10 +388,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 53,
-      "PhysicalMax": 111
+      "PhysicalMin": 51,
+      "PhysicalMax": 107
     },
     "armour": null,
     "flask": null,
@@ -363,14 +419,14 @@
     ],
     "requirements": {
       "level": 11,
-      "dex": 18,
-      "int": 9
+      "int": 9,
+      "dex": 18
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "CritChanceBase": 12,
-      "AttackRateBase": 1.4,
+      "CritChanceBase": 13,
+      "AttackRateBase": 1.3,
       "Range": 14,
       "PhysicalMin": 16,
       "PhysicalMax": 26
@@ -400,17 +456,17 @@
     ],
     "requirements": {
       "level": 48,
-      "dex": 67,
-      "int": 27
+      "int": 27,
+      "dex": 67
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "CritChanceBase": 12,
-      "AttackRateBase": 1.4,
+      "CritChanceBase": 13,
+      "AttackRateBase": 1.3,
       "Range": 14,
       "PhysicalMin": 42,
-      "PhysicalMax": 71
+      "PhysicalMax": 70
     },
     "armour": null,
     "flask": null,
@@ -437,17 +493,17 @@
     ],
     "requirements": {
       "level": 67,
-      "dex": 104,
-      "int": 41
+      "int": 41,
+      "dex": 104
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "CritChanceBase": 12,
-      "AttackRateBase": 1.4,
+      "CritChanceBase": 13,
+      "AttackRateBase": 1.3,
       "Range": 14,
-      "PhysicalMin": 55,
-      "PhysicalMax": 91
+      "PhysicalMin": 54,
+      "PhysicalMax": 90
     },
     "armour": null,
     "flask": null,
@@ -475,19 +531,19 @@
     ],
     "requirements": {
       "level": 16,
-      "dex": 25,
-      "int": 12
+      "int": 12,
+      "dex": 25
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
       "LightningMin": 1,
       "LightningMax": 35,
-      "PhysicalMin": 5,
-      "PhysicalMax": 22
+      "PhysicalMin": 6,
+      "PhysicalMax": 23
     },
     "armour": null,
     "flask": null,
@@ -514,19 +570,19 @@
     ],
     "requirements": {
       "level": 51,
-      "dex": 71,
-      "int": 29
+      "int": 29,
+      "dex": 71
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
       "LightningMin": 1,
       "LightningMax": 75,
-      "PhysicalMin": 14,
-      "PhysicalMax": 55
+      "PhysicalMin": 13,
+      "PhysicalMax": 53
     },
     "armour": null,
     "flask": null,
@@ -553,19 +609,19 @@
     ],
     "requirements": {
       "level": 78,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
       "LightningMin": 1,
       "LightningMax": 100,
-      "PhysicalMin": 24,
-      "PhysicalMax": 97
+      "PhysicalMin": 23,
+      "PhysicalMax": 93
     },
     "armour": null,
     "flask": null,
@@ -593,17 +649,19 @@
     ],
     "requirements": {
       "level": 20,
-      "dex": 30,
-      "int": 14
+      "int": 14,
+      "dex": 30
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Freeze you inflict can be Consumed +1 times before being removed",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.5,
+      "AttackRateBase": 1.4,
       "Range": 14,
-      "PhysicalMin": 19,
-      "PhysicalMax": 39
+      "PhysicalMin": 18,
+      "PhysicalMax": 38
     },
     "armour": null,
     "flask": null,
@@ -630,17 +688,17 @@
     ],
     "requirements": {
       "level": 54,
-      "dex": 75,
-      "int": 30
+      "int": 30,
+      "dex": 75
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.5,
+      "AttackRateBase": 1.4,
       "Range": 14,
       "PhysicalMin": 39,
-      "PhysicalMax": 82
+      "PhysicalMax": 80
     },
     "armour": null,
     "flask": null,
@@ -667,17 +725,19 @@
     ],
     "requirements": {
       "level": 72,
-      "dex": 115,
-      "int": 46
+      "int": 46,
+      "dex": 115
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Freeze you inflict can be Consumed +1 times before being removed",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.5,
+      "AttackRateBase": 1.4,
       "Range": 14,
-      "PhysicalMin": 50,
-      "PhysicalMax": 103
+      "PhysicalMin": 44,
+      "PhysicalMax": 91
     },
     "armour": null,
     "flask": null,
@@ -705,17 +765,17 @@
     ],
     "requirements": {
       "level": 28,
-      "dex": 41,
-      "int": 18
+      "int": 18,
+      "dex": 41
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 28,
-      "PhysicalMax": 51
+      "PhysicalMin": 27,
+      "PhysicalMax": 49
     },
     "armour": null,
     "flask": null,
@@ -743,17 +803,19 @@
     ],
     "requirements": {
       "level": 33,
-      "dex": 47,
-      "int": 20
+      "int": 20,
+      "dex": 47
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Fissures Branch an additional time",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 29,
-      "PhysicalMax": 60
+      "PhysicalMin": 28,
+      "PhysicalMax": 58
     },
     "armour": null,
     "flask": null,
@@ -780,17 +842,17 @@
     ],
     "requirements": {
       "level": 59,
-      "dex": 81,
-      "int": 33
+      "int": 33,
+      "dex": 81
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 45,
-      "PhysicalMax": 94
+      "PhysicalMin": 44,
+      "PhysicalMax": 91
     },
     "armour": null,
     "flask": null,
@@ -817,17 +879,19 @@
     ],
     "requirements": {
       "level": 77,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Fissures Branch an additional time",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 65,
-      "PhysicalMax": 108
+      "PhysicalMin": 62,
+      "PhysicalMax": 104
     },
     "armour": null,
     "flask": null,
@@ -855,8 +919,8 @@
     ],
     "requirements": {
       "level": 37,
-      "dex": 52,
-      "int": 22
+      "int": 22,
+      "dex": 52
     },
     "implicits": "+(12-18)% to Block chance",
     "implicit_mod_types": [
@@ -866,10 +930,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.3,
       "Range": 14,
-      "PhysicalMin": 35,
-      "PhysicalMax": 58
+      "PhysicalMin": 37,
+      "PhysicalMax": 62
     },
     "armour": null,
     "flask": null,
@@ -896,8 +960,8 @@
     ],
     "requirements": {
       "level": 62,
-      "dex": 85,
-      "int": 34
+      "int": 34,
+      "dex": 85
     },
     "implicits": "+(12-18)% to Block chance",
     "implicit_mod_types": [
@@ -907,10 +971,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.3,
       "Range": 14,
-      "PhysicalMin": 52,
-      "PhysicalMax": 86
+      "PhysicalMin": 55,
+      "PhysicalMax": 92
     },
     "armour": null,
     "flask": null,
@@ -937,8 +1001,8 @@
     ],
     "requirements": {
       "level": 79,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
     "implicits": "+(12-18)% to Block chance",
     "implicit_mod_types": [
@@ -948,10 +1012,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.3,
       "Range": 14,
-      "PhysicalMin": 58,
-      "PhysicalMax": 97
+      "PhysicalMin": 63,
+      "PhysicalMax": 104
     },
     "armour": null,
     "flask": null,
@@ -979,8 +1043,8 @@
     ],
     "requirements": {
       "level": 45,
-      "dex": 63,
-      "int": 26
+      "int": 26,
+      "dex": 63
     },
     "implicits": "(20-50)% chance to Daze on Hit",
     "implicit_mod_types": [
@@ -988,10 +1052,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.3,
+      "AttackRateBase": 1.25,
       "Range": 14,
-      "PhysicalMin": 39,
-      "PhysicalMax": 81
+      "PhysicalMin": 37,
+      "PhysicalMax": 78
     },
     "armour": null,
     "flask": null,
@@ -1019,8 +1083,8 @@
     ],
     "requirements": {
       "level": 75,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
     "implicits": "(20-50)% chance to Daze on Hit",
     "implicit_mod_types": [
@@ -1028,10 +1092,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.3,
+      "AttackRateBase": 1.25,
       "Range": 14,
-      "PhysicalMin": 59,
-      "PhysicalMax": 122
+      "PhysicalMin": 57,
+      "PhysicalMax": 118
     },
     "armour": null,
     "flask": null,
@@ -1058,8 +1122,8 @@
     ],
     "requirements": {
       "level": 65,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
     "implicits": "+(30-50) to maximum Runic Ward",
     "implicit_mod_types": [
@@ -1071,8 +1135,8 @@
       "CritChanceBase": 10,
       "AttackRateBase": 1.4,
       "Range": 14,
-      "PhysicalMin": 51,
-      "PhysicalMax": 85
+      "PhysicalMin": 47,
+      "PhysicalMax": 78
     },
     "armour": null,
     "flask": null,
@@ -1100,8 +1164,8 @@
     ],
     "requirements": {
       "level": 65,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
     "implicits": "+(30-50) to maximum Runic Ward",
     "implicit_mod_types": [
@@ -1113,8 +1177,8 @@
       "CritChanceBase": 10,
       "AttackRateBase": 1.6,
       "Range": 14,
-      "PhysicalMin": 51,
-      "PhysicalMax": 85
+      "PhysicalMin": 47,
+      "PhysicalMax": 78
     },
     "armour": null,
     "flask": null,
@@ -1142,8 +1206,8 @@
     ],
     "requirements": {
       "level": 65,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
     "implicits": "+(30-50) to maximum Runic Ward",
     "implicit_mod_types": [
@@ -1155,8 +1219,8 @@
       "CritChanceBase": 15,
       "AttackRateBase": 1.4,
       "Range": 14,
-      "PhysicalMin": 51,
-      "PhysicalMax": 85
+      "PhysicalMin": 47,
+      "PhysicalMax": 78
     },
     "armour": null,
     "flask": null,
@@ -1184,8 +1248,8 @@
     ],
     "requirements": {
       "level": 65,
-      "dex": 127,
-      "int": 50
+      "int": 50,
+      "dex": 127
     },
     "implicits": "+(30-50) to maximum Runic Ward",
     "implicit_mod_types": [
@@ -1197,8 +1261,8 @@
       "CritChanceBase": 10,
       "AttackRateBase": 1.4,
       "Range": 14,
-      "PhysicalMin": 85,
-      "PhysicalMax": 141
+      "PhysicalMin": 78,
+      "PhysicalMax": 129
     },
     "armour": null,
     "flask": null,
@@ -1227,8 +1291,8 @@
     ],
     "requirements": {
       "level": 38,
-      "dex": 54,
-      "int": 23
+      "int": 23,
+      "dex": 54
     },
     "implicits": "50% increased Magnitude of Bleeding you inflict",
     "implicit_mod_types": [
@@ -1245,8 +1309,8 @@
       "CritChanceBase": 10,
       "AttackRateBase": 1.4,
       "Range": 14,
-      "PhysicalMin": 93,
-      "PhysicalMax": 155
+      "PhysicalMin": 85,
+      "PhysicalMax": 141
     },
     "armour": null,
     "flask": null,
@@ -1275,8 +1339,8 @@
     ],
     "requirements": {
       "level": 38,
-      "dex": 54,
-      "int": 23
+      "int": 23,
+      "dex": 54
     },
     "implicits": "16% increased Melee Strike Range with this weapon",
     "implicit_mod_types": [
@@ -1286,10 +1350,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 21,
-      "PhysicalMax": 43
+      "PhysicalMin": 20,
+      "PhysicalMax": 42
     },
     "armour": null,
     "flask": null,
@@ -1318,8 +1382,8 @@
     ],
     "requirements": {
       "level": 55,
-      "dex": 76,
-      "int": 31
+      "int": 31,
+      "dex": 76
     },
     "implicits": "16% increased Melee Strike Range with this weapon",
     "implicit_mod_types": [
@@ -1329,10 +1393,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.5,
       "Range": 14,
-      "ColdMin": 43,
-      "ColdMax": 89
+      "ColdMin": 37,
+      "ColdMax": 76
     },
     "armour": null,
     "flask": null,
@@ -1361,17 +1425,17 @@
     ],
     "requirements": {
       "level": 38,
-      "dex": 54,
-      "int": 23
+      "int": 23,
+      "dex": 54
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "CritChanceBase": 12,
+      "CritChanceBase": 13,
       "AttackRateBase": 1.4,
       "Range": 14,
-      "FireMin": 80,
-      "FireMax": 134
+      "FireMin": 72,
+      "FireMax": 120
     },
     "armour": null,
     "flask": null,
@@ -1400,8 +1464,8 @@
     ],
     "requirements": {
       "level": 55,
-      "dex": 76,
-      "int": 31
+      "int": 31,
+      "dex": 76
     },
     "implicits": "Ignites you inflict deal Damage (30-40)% faster",
     "implicit_mod_types": [
@@ -1414,11 +1478,11 @@
       ]
     ],
     "weapon": {
-      "CritChanceBase": 12,
-      "AttackRateBase": 1.4,
+      "CritChanceBase": 13,
+      "AttackRateBase": 1.5,
       "Range": 14,
-      "FireMin": 118,
-      "FireMax": 196
+      "FireMin": 98,
+      "FireMax": 163
     },
     "armour": null,
     "flask": null,
@@ -1447,19 +1511,19 @@
     ],
     "requirements": {
       "level": 40,
-      "dex": 56,
-      "int": 23
+      "int": 23,
+      "dex": 56
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.5,
+      "AttackRateBase": 1.4,
       "Range": 14,
-      "ColdMin": 39,
-      "ColdMax": 81,
-      "LightningMin": 39,
-      "LightningMax": 81
+      "ColdMin": 38,
+      "ColdMax": 79,
+      "LightningMax": 79,
+      "LightningMin": 38
     },
     "armour": null,
     "flask": null,
@@ -1488,17 +1552,17 @@
     ],
     "requirements": {
       "level": 40,
-      "dex": 56,
-      "int": 23
+      "int": 23,
+      "dex": 56
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 14,
-      "PhysicalMin": 90,
-      "PhysicalMax": 167
+      "PhysicalMin": 87,
+      "PhysicalMax": 161
     },
     "armour": null,
     "flask": null,
@@ -1585,8 +1649,8 @@
       "twohand"
     ],
     "requirements": {
-      "level": 52,
-      "int": 92
+      "level": 54,
+      "int": 96
     },
     "implicits": "Grants Skill: Level (1-20) Enervating Nova",
     "implicit_mod_types": [],
@@ -1613,8 +1677,8 @@
       "twohand"
     ],
     "requirements": {
-      "level": 56,
-      "int": 99
+      "level": 58,
+      "int": 102
     },
     "implicits": "Grants Skill: Level (1-20) Consecrate",
     "implicit_mod_types": [],
@@ -1641,8 +1705,8 @@
       "twohand"
     ],
     "requirements": {
-      "level": 65,
-      "int": 114
+      "level": 61,
+      "int": 108
     },
     "implicits": "Grants Skill: Level (1-20) Dark Pact",
     "implicit_mod_types": [],
@@ -1741,7 +1805,7 @@
     "shield": null
   },
   {
-    "name": "Spriggan Staff",
+    "name": "Druidic Staff",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaff4",
     "slot": "staff",
     "type": "Staff",
@@ -1753,6 +1817,11 @@
     "charm_limit": null,
     "tags": [
       "default",
+      "no_chaos_spell_mods",
+      "no_cold_spell_mods",
+      "no_fire_spell_mods",
+      "no_lightning_spell_mods",
+      "physical_implicit_skill",
       "staff",
       "twohand"
     ],
@@ -1760,7 +1829,7 @@
       "level": 11,
       "int": 23
     },
-    "implicits": "Grants Skill: Level (1-20) Firebolt",
+    "implicits": "Grants Skill: Level (1-20) Crushing Earth",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": null,
@@ -2004,7 +2073,35 @@
       "level": 65,
       "int": 114
     },
-    "implicits": "Grants Skill: Level (1-20) Spiraling Conspiracy",
+    "implicits": "Grants Skill: Level (1-20) Spiralling Conspiracy",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Rotwood Oar",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Staves/FourStaffUnique5",
+    "slot": "staff",
+    "type": "Staff",
+    "sub_type": "",
+    "item_class": "Staff",
+    "drop_level": 65,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default",
+      "staff",
+      "twohand"
+    ],
+    "requirements": {
+      "level": 65,
+      "int": 114
+    },
+    "implicits": "Grants Skill: Level (1-20) Abyssal Pact",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": null,

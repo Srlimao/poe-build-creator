@@ -35,12 +35,12 @@
       "Grants Skill: Level (1-20) Sigil of Power"
     ],
     "explicits": [
+      "Skills Gain 1% of Damage as Chaos Damage per 3 Life Cost",
       "(20-30)% increased Cast Speed",
-      "Skill Mana Costs Converted to Life Costs",
-      "Skills gain 1% of Damage as Chaos Damage per 3 Life Cost"
+      "Skill Mana Costs Converted to Life Costs"
     ],
     "tags": [],
-    "raw_text": "The Burden of Shadows\nChiming Staff\nSource: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}\nRequires Level 56\nImplicits: 1\nGrants Skill: Level (1-20) Sigil of Power\n(20-30)% increased Cast Speed\nSkill Mana Costs Converted to Life Costs\nSkills gain 1% of Damage as Chaos Damage per 3 Life Cost",
+    "raw_text": "The Burden of Shadows\nChiming Staff\nSource: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}\nRequires Level 56\nImplicits: 1\nGrants Skill: Level (1-20) Sigil of Power\nSkills Gain 1% of Damage as Chaos Damage per 3 Life Cost\n(20-30)% increased Cast Speed\nSkill Mana Costs Converted to Life Costs",
     "item_class": "Staff",
     "inventory_width": 2,
     "inventory_height": 4
@@ -112,7 +112,7 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "Grants Skill: Level (1-20) Spiraling Conspiracy"
+      "Grants Skill: Level (1-20) Spiralling Conspiracy"
     ],
     "explicits": [
       "(8-16)% increased Cast Speed",
@@ -122,7 +122,7 @@
       "(30-50)% increased Spirit Reservation Efficiency"
     ],
     "tags": [],
-    "raw_text": "The Raven's Flock\nPerching Staff\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Spiraling Conspiracy\n(8-16)% increased Cast Speed\n+(20-30) to Intelligence\nMinions deal (80-120)% increased Damage\nMinions have (10-20)% chance to inflict Gruelling Madness on Hit\n(30-50)% increased Spirit Reservation Efficiency",
+    "raw_text": "The Raven's Flock\nPerching Staff\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Spiralling Conspiracy\n(8-16)% increased Cast Speed\n+(20-30) to Intelligence\nMinions deal (80-120)% increased Damage\nMinions have (10-20)% chance to inflict Gruelling Madness on Hit\n(30-50)% increased Spirit Reservation Efficiency",
     "item_class": "Staff",
     "inventory_width": 2,
     "inventory_height": 4
@@ -146,10 +146,11 @@
       "(10-20)% increased Cast Speed",
       "100% increased Flammability Magnitude",
       "100% increased Ignite Magnitude",
-      "{variant:2}Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second"
+      "{variant:2}Ignites you inflict spread to other Enemies that",
+      "{variant:2}stay within 1.5 metres for 0.5 seconds"
     ],
     "tags": [],
-    "raw_text": "The Searing Touch\nPyrophyte Staff\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGrants Skill: Level (1-20) Solar Orb\n(80-120)% increased Fire Damage\n(10-20)% increased Cast Speed\n100% increased Flammability Magnitude\n100% increased Ignite Magnitude\n{variant:2}Ignites you inflict spread to other Enemies that stay within 1.5 metres for 1 second",
+    "raw_text": "The Searing Touch\nPyrophyte Staff\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGrants Skill: Level (1-20) Solar Orb\n(80-120)% increased Fire Damage\n(10-20)% increased Cast Speed\n100% increased Flammability Magnitude\n100% increased Ignite Magnitude\n{variant:2}Ignites you inflict spread to other Enemies that\n{variant:2}stay within 1.5 metres for 0.5 seconds",
     "item_class": "Staff",
     "inventory_width": 2,
     "inventory_height": 4
@@ -194,8 +195,8 @@
       "Grants Skill: Level (1-20) Freezing Shards"
     ],
     "explicits": [
+      "{variant:1}UniqueColdDamageOnWeapon1",
       "{variant:2}(80-120)% increased Spell Damage",
-      "{variant:1}(80-120)% increased Cold Damage",
       "(10-20)% increased Cast Speed",
       "{variant:1}100% increased Freeze Buildup",
       "{variant:2}30% increased Freeze Buildup",
@@ -203,7 +204,7 @@
       "{variant:2}Enemies Frozen by you take 100% increased Damage"
     ],
     "tags": [],
-    "raw_text": "Taryn's Shiver\nGelid Staff\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGrants Skill: Level (1-20) Freezing Shards\n{variant:2}(80-120)% increased Spell Damage\n{variant:1}(80-120)% increased Cold Damage\n(10-20)% increased Cast Speed\n{variant:1}100% increased Freeze Buildup\n{variant:2}30% increased Freeze Buildup\n{variant:1}Enemies Frozen by you take 50% increased Damage\n{variant:2}Enemies Frozen by you take 100% increased Damage",
+    "raw_text": "Taryn's Shiver\nGelid Staff\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nGrants Skill: Level (1-20) Freezing Shards\n{variant:1}UniqueColdDamageOnWeapon1\n{variant:2}(80-120)% increased Spell Damage\n(10-20)% increased Cast Speed\n{variant:1}100% increased Freeze Buildup\n{variant:2}30% increased Freeze Buildup\n{variant:1}Enemies Frozen by you take 50% increased Damage\n{variant:2}Enemies Frozen by you take 100% increased Damage",
     "item_class": "Staff",
     "inventory_width": 2,
     "inventory_height": 4
@@ -256,32 +257,34 @@
       "{variant:1}Adds (3-5) to (9-11) Physical Damage",
       "{variant:2}Adds (8-12) to (16-18) Physical Damage",
       "+(10-15) to Strength",
-      "Causes Bleeding on Hit",
+      "Inflicts Bleeding on Hit",
       "(4-5) to (8-10) Physical Thorns damage"
     ],
     "tags": [],
-    "raw_text": "The Blood Thorn\nWrapped Quarterstaff\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}Adds (3-5) to (9-11) Physical Damage\n{variant:2}Adds (8-12) to (16-18) Physical Damage\n+(10-15) to Strength\nCauses Bleeding on Hit\n(4-5) to (8-10) Physical Thorns damage",
+    "raw_text": "The Blood Thorn\nWrapped Quarterstaff\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}Adds (3-5) to (9-11) Physical Damage\n{variant:2}Adds (8-12) to (16-18) Physical Damage\n+(10-15) to Strength\nInflicts Bleeding on Hit\n(4-5) to (8-10) Physical Thorns damage",
     "item_class": "Warstaff",
     "inventory_width": 2,
     "inventory_height": 4
   },
   {
     "name": "Collapsing Horizon",
-    "base_type": "Wyrm Quarterstaff",
+    "base_type": "Aeonic Quarterstaff",
     "slot": "staff",
     "league": "",
     "source": "Drops from unique{Kosis, The Revelation}",
     "requires_level": 0,
     "variants": [],
-    "implicits": [],
+    "implicits": [
+      "You can apply an additional Curse"
+    ],
     "explicits": [
-      "+(5-10)% to Critical Hit Chance",
+      "+(3-6)% to Critical Hit Chance",
       "+(2-4) to Level of all Elemental Skills",
       "100% increased Elemental Damage",
       "Trigger skills refund half of Energy spent"
     ],
     "tags": [],
-    "raw_text": "Collapsing Horizon\nWyrm Quarterstaff\nSource: Drops from unique{Kosis, The Revelation}\n+(5-10)% to Critical Hit Chance\n+(2-4) to Level of all Elemental Skills\n100% increased Elemental Damage\nTrigger skills refund half of Energy spent",
+    "raw_text": "Collapsing Horizon\nAeonic Quarterstaff\nSource: Drops from unique{Kosis, The Revelation}\nImplicits: 1\nYou can apply an additional Curse\n+(3-6)% to Critical Hit Chance\n+(2-4) to Level of all Elemental Skills\n100% increased Elemental Damage\nTrigger skills refund half of Energy spent",
     "item_class": "Warstaff",
     "inventory_width": 2,
     "inventory_height": 4
@@ -321,7 +324,9 @@
       "Pre 0.1.1",
       "Current"
     ],
-    "implicits": [],
+    "implicits": [
+      "Freeze you inflict can be Consumed +1 times before being removed"
+    ],
     "explicits": [
       "{variant:2}Adds (6-9) to (10-15) Cold Damage",
       "{variant:2}Adds 1 to (19-29) Lightning Damage",
@@ -331,7 +336,7 @@
       "Skills reserve 50% less Spirit"
     ],
     "tags": [],
-    "raw_text": "Matsya\nCrescent Quarterstaff\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}Adds (6-9) to (10-15) Cold Damage\n{variant:2}Adds 1 to (19-29) Lightning Damage\n+(3-5)% to Critical Hit Chance\n(15-20)% increased Attack Speed\n(25-40)% increased Mana Regeneration Rate\nSkills reserve 50% less Spirit",
+    "raw_text": "Matsya\nCrescent Quarterstaff\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 1\nFreeze you inflict can be Consumed +1 times before being removed\n{variant:2}Adds (6-9) to (10-15) Cold Damage\n{variant:2}Adds 1 to (19-29) Lightning Damage\n+(3-5)% to Critical Hit Chance\n(15-20)% increased Attack Speed\n(25-40)% increased Mana Regeneration Rate\nSkills reserve 50% less Spirit",
     "item_class": "Warstaff",
     "inventory_width": 2,
     "inventory_height": 4
@@ -407,12 +412,12 @@
       "{variant:1}Adds (8-12) to (16-20) Fire Damage",
       "{variant:2}Adds (25-32) to (40-50) Fire Damage",
       "{variant:2}+(30-50) to Accuracy Rating",
-      "+20% to Fire Resistance",
+      "+(20-30)% to Fire Resistance",
       "100% increased Flammability Magnitude",
       "30% increased Light Radius"
     ],
     "tags": [],
-    "raw_text": "The Sentry\nGothic Quarterstaff\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}No Physical Damage\n{variant:1}Adds (8-12) to (16-20) Fire Damage\n{variant:2}Adds (25-32) to (40-50) Fire Damage\n{variant:2}+(30-50) to Accuracy Rating\n+20% to Fire Resistance\n100% increased Flammability Magnitude\n30% increased Light Radius",
+    "raw_text": "The Sentry\nGothic Quarterstaff\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}No Physical Damage\n{variant:1}Adds (8-12) to (16-20) Fire Damage\n{variant:2}Adds (25-32) to (40-50) Fire Damage\n{variant:2}+(30-50) to Accuracy Rating\n+(20-30)% to Fire Resistance\n100% increased Flammability Magnitude\n30% increased Light Radius",
     "item_class": "Warstaff",
     "inventory_width": 2,
     "inventory_height": 4
@@ -465,13 +470,13 @@
       "{variant:7}{desecrated}(100-160)% increased Elemental Damage",
       "{variant:11}{desecrated}Enemies you kill have a (5-10)% chance to explode, dealing a quarter of their maximum Life as Chaos damage",
       "{variant:9}{desecrated}Enemies you Curse have -(8-5)% to Chaos Resistance",
-      "{variant:10}{desecrated}(20-30)% chance to inflict Bleeding on Hit",
       "{variant:8}{desecrated}(6-10)% increased Spirit Reservation Efficiency",
       "{variant:12}{desecrated}(28-56)% increased Magnitude of Unholy Might buffs you grant",
-      "{variant:12}{desecrated}You have Unholy Might"
+      "{variant:12}{desecrated}You have Unholy Might",
+      "{variant:10}{desecrated}(40-50)% increased Pin Buildup"
     ],
     "tags": [],
-    "raw_text": "The Unborn Lich\nRavenous Staff\nLeague: Rise of the Abyssal\nHas Alt Variant: true\nHas Alt Variant Two: true\nHas Alt Variant Three: true\nCrafted: true\nSelected Variant: 7\nSelected Alt Variant: 8\nSelected Alt Variant Two: 9\nSelected Alt Variant Three: 10\nVariant: His Dark Horizon\nVariant: His Foul Emergence\nVariant: His Grave Command\nVariant: His Scattering Calamity\nVariant: His Vile Intrusion\nVariant: His Winnowing Flame\nVariant: Elemental Damage and Ailment Duration\nVariant: Spirit and Spirit Reservation Efficiency\nVariant: Chaos Damage and Curse\nVariant: Spell Physical Damage and Bleed Chance\nVariant: Chaos Damage and Explode\nVariant: Unholy Might\nImplicits: 7\nGrants Skill: Level (1-20) Feast of Flesh\n{variant:1}Grants Skill: Level (1-20) His Dark Horizon\n{variant:2}Grants Skill: Level (1-20) His Foul Emergence\n{variant:3}Grants Skill: Level (1-20) His Grave Command\n{variant:4}Grants Skill: Level (1-20) His Scattering Calamity\n{variant:5}Grants Skill: Level (1-20) His Vile Intrusion\n{variant:6}Grants Skill: Level (1-20) His Winnowing Flame\n(60-80)% increased Desecrated Modifier magnitudes\n{variant:9}{desecrated}(100-160)% increased Chaos Damage\n{variant:11}{desecrated}(100-160)% increased Chaos Damage\n{variant:10}{desecrated}(100-160)% increased Spell Physical Damage\n{variant:8}{desecrated}+(40-60) to Spirit\n{variant:7}{desecrated}(10-20)% increased Duration of Elemental Ailments on Enemies\n{variant:7}{desecrated}(100-160)% increased Elemental Damage\n{variant:11}{desecrated}Enemies you kill have a (5-10)% chance to explode, dealing a quarter of their maximum Life as Chaos damage\n{variant:9}{desecrated}Enemies you Curse have -(8-5)% to Chaos Resistance\n{variant:10}{desecrated}(20-30)% chance to inflict Bleeding on Hit\n{variant:8}{desecrated}(6-10)% increased Spirit Reservation Efficiency\n{variant:12}{desecrated}(28-56)% increased Magnitude of Unholy Might buffs you grant\n{variant:12}{desecrated}You have Unholy Might",
+    "raw_text": "The Unborn Lich\nRavenous Staff\nLeague: Rise of the Abyssal\nHas Alt Variant: true\nHas Alt Variant Two: true\nHas Alt Variant Three: true\nCrafted: true\nSelected Variant: 7\nSelected Alt Variant: 8\nSelected Alt Variant Two: 9\nSelected Alt Variant Three: 10\nVariant: His Dark Horizon\nVariant: His Foul Emergence\nVariant: His Grave Command\nVariant: His Scattering Calamity\nVariant: His Vile Intrusion\nVariant: His Winnowing Flame\nVariant: Elemental Damage and Ailment Duration\nVariant: Spirit and Spirit Reservation Efficiency\nVariant: Chaos Damage and Curse\nVariant: Spell Physical Damage and Bleed Chance\nVariant: Chaos Damage and Explode\nVariant: Unholy Might\nImplicits: 7\nGrants Skill: Level (1-20) Feast of Flesh\n{variant:1}Grants Skill: Level (1-20) His Dark Horizon\n{variant:2}Grants Skill: Level (1-20) His Foul Emergence\n{variant:3}Grants Skill: Level (1-20) His Grave Command\n{variant:4}Grants Skill: Level (1-20) His Scattering Calamity\n{variant:5}Grants Skill: Level (1-20) His Vile Intrusion\n{variant:6}Grants Skill: Level (1-20) His Winnowing Flame\n(60-80)% increased Desecrated Modifier magnitudes\n{variant:9}{desecrated}(100-160)% increased Chaos Damage\n{variant:11}{desecrated}(100-160)% increased Chaos Damage\n{variant:10}{desecrated}(100-160)% increased Spell Physical Damage\n{variant:8}{desecrated}+(40-60) to Spirit\n{variant:7}{desecrated}(10-20)% increased Duration of Elemental Ailments on Enemies\n{variant:7}{desecrated}(100-160)% increased Elemental Damage\n{variant:11}{desecrated}Enemies you kill have a (5-10)% chance to explode, dealing a quarter of their maximum Life as Chaos damage\n{variant:9}{desecrated}Enemies you Curse have -(8-5)% to Chaos Resistance\n{variant:8}{desecrated}(6-10)% increased Spirit Reservation Efficiency\n{variant:12}{desecrated}(28-56)% increased Magnitude of Unholy Might buffs you grant\n{variant:12}{desecrated}You have Unholy Might\n{variant:10}{desecrated}(40-50)% increased Pin Buildup",
     "item_class": "Staff",
     "inventory_width": 2,
     "inventory_height": 4

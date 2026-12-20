@@ -50,6 +50,8 @@ def validate_skills(
                 errors.append(f"{ctx}: Meta gem '{sid}' is not supported by PoE2 Build Planner.")
             elif "SupportGem" in leaf:
                 errors.append(f"{ctx}: support gem '{sid}' cannot be used as an active skill.")
+            elif sid in ref.unobtainable_gem_ids:
+                errors.append(f"{ctx}: gem '{sid}' is removed or unobtainable in PoE2 1.0.")
         if (sid, iv) in seen_skills and isinstance(sid, str):
             warnings.append(f"{ctx}: duplicate skill '{sid}' for the same level_interval.")
         if isinstance(sid, str):
@@ -72,6 +74,8 @@ def validate_skills(
                 errors.append(f"{sctx}: unknown BaseItemTypes support id {sup_id!r}.")
             elif "SupportGem" not in sup_id.rsplit("/", 1)[-1]:
                 errors.append(f"{sctx}: '{sup_id}' is not a support gem.")
+            elif sup_id in ref.unobtainable_gem_ids:
+                errors.append(f"{sctx}: gem '{sup_id}' is removed or unobtainable in PoE2 1.0.")
             if isinstance(sup_id, str) and (sup_id, sup_iv) in seen_sups:
                 warnings.append(f"{sctx}: duplicate support '{sup_id}' for the same level_interval.")
             if isinstance(sup_id, str):

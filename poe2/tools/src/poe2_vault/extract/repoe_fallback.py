@@ -7,6 +7,7 @@ import re
 from pathlib import Path
 from typing import Any
 
+from poe2_vault.extract.gem_obtainability import classify_gem_obtainability, load_removed_1_0_gem_names
 from poe2_vault.paths import PROCESSED_ROOT, RAW_REPOE_ROOT
 
 _COLOR_MAP = {"r": "str", "g": "dex", "b": "int", "w": "white"}
@@ -190,8 +191,8 @@ def extract_mods_from_repoe(raw_repoe: Path = RAW_REPOE_ROOT, out_root: Path = P
 
 def extract_skills_from_repoe(raw_repoe: Path = RAW_REPOE_ROOT, out_root: Path = PROCESSED_ROOT) -> dict[str, int]:
     """Extract skills, gems, Spirit costs, and support compatibility from RePoE JSONs."""
-    skill_gems = _load_json(raw_repoe / "skill_gems.json", {})
-    skills = _load_json(raw_repoe / "skills.json", {})
+    skill_gems, skills = _load_json(raw_repoe / "skill_gems.json", {}), _load_json(raw_repoe / "skills.json", {})
+    removed_names = load_removed_1_0_gem_names(out_root)
     out_dir = out_root / "skills"
     out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -244,6 +245,7 @@ def extract_skills_from_repoe(raw_repoe: Path = RAW_REPOE_ROOT, out_root: Path =
             "mana_multiplier": lvl_entry.get("mana_multiplier") if isinstance(lvl_entry, dict) else None,
             "stat_sets_count": len(stat_sets),
             "constant_stats": (stat_sets[0].get("constant_stats") or []) if stat_sets and isinstance(stat_sets[0], dict) else [],
+            **classify_gem_obtainability(name, is_support, g, removed_names),
         }
         gems_index.append(rec)
         bkey = f"{'supports' if is_support else 'active'}_{color}"
@@ -252,11 +254,7 @@ def extract_skills_from_repoe(raw_repoe: Path = RAW_REPOE_ROOT, out_root: Path =
     for bname, rows in buckets.items():
         (out_dir / f"{bname}.json").write_text(json.dumps(rows, indent=2), encoding="utf-8")
     (out_dir / "gems_index.json").write_text(json.dumps(gems_index, indent=2), encoding="utf-8")
-    (out_dir / "gem_tags.json").write_text(json.dumps({
-        "gem_tags": _load_json(raw_repoe / "gem_tags.json", {}),
-        "active_skill_types": _load_json(raw_repoe / "active_skill_types.json", []),
-        "keywords": _load_json(raw_repoe / "keywords.json", {}),
-    }, indent=2), encoding="utf-8")
+    (out_dir / "gem_tags.json").write_text(json.dumps({"gem_tags": _load_json(raw_repoe / "gem_tags.json", {}), "active_skill_types": _load_json(raw_repoe / "active_skill_types.json", []), "keywords": _load_json(raw_repoe / "keywords.json", {})}, indent=2), encoding="utf-8")
     (out_dir / "skill_support_rules.json").write_text(json.dumps({"evaluation_rule": "RePoE active_skill.types matched against support_gem.allowed_types / excluded_types RPN expressions."}, indent=2), encoding="utf-8")
     return {"gems": len(gems_index)}
 

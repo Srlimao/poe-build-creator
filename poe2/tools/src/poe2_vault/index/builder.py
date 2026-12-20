@@ -104,13 +104,18 @@ def _insert_gems_and_passives(conn: sqlite3.Connection, processed: Path) -> tupl
     for g in gems:
         tags_str = " ".join(g.get("tags", [])) + " " + g.get("tag_string", "")
         cur = conn.execute(
-            "INSERT INTO gems (game_id, name, granted_effect_id, gem_type, tier, color, is_support, tags_json, weapon_types_json, skill_types_json, require_skill_types_json, exclude_skill_types_json, data_json) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            "INSERT INTO gems (game_id, name, granted_effect_id, gem_type, tier, color, is_support, tags_json, weapon_types_json, skill_types_json, require_skill_types_json, exclude_skill_types_json, obtainable, is_lineage, crafting_level, obtainable_status, data_json) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
             (
                 g["id"], g["name"], g.get("granted_effect_id", ""), g.get("gem_type", ""),
                 int(g.get("tier") or 1), g.get("color", "white"), int(bool(g.get("is_support"))),
                 json.dumps(g.get("tags", [])), json.dumps(g.get("weapon_types", [])),
                 json.dumps(g.get("skill_types", [])), json.dumps(g.get("require_skill_types", [])),
-                json.dumps(g.get("exclude_skill_types", [])), json.dumps(g),
+                json.dumps(g.get("exclude_skill_types", [])),
+                int(bool(g.get("obtainable", True))),
+                int(bool(g.get("is_lineage", False))),
+                int(g.get("crafting_level") or 0),
+                str(g.get("obtainable_status") or "craftable"),
+                json.dumps(g),
             ),
         )
         conn.execute(

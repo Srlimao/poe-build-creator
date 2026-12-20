@@ -90,10 +90,11 @@ Each entry in `passives` is either a `PassiveSkills` string `id` (from [poe2/dat
 > In PoE2's in-game Build Planner, each passive node ID should appear **once** with an open-ended progressive interval (`[1, 100]`, `[23, 100]`, `[41, 100]`, `[66, 100]`). Do **not** repeat the same passive node ID across multiple disjoint brackets (`[1, 22]` and `[23, 40]`), because duplicate node entries can overwrite earlier brackets in-game and hide early passive highlights.
 >
 > - `[1, 100]`: Stage 1 nodes (connected to start; active for all levels 1–100)
-> - `[23, 100]`: Stage 2 nodes (connected via Stage 1; active from level 23 onward)
-> - `[41, 100]`: Stage 3 nodes (connected via Stages 1–2; active from level 41 onward)
-> - `[66, 100]`: Stage 4 nodes (connected via Stages 1–3; active from level 66 onward)
+> - `[16, 100]`: Stage 2 nodes (opened ~4–6 levels early for quest skill points)
+> - `[34, 100]`: Stage 3 nodes (opened ~4–6 levels early for quest skill points)
+> - `[56, 100]`: Stage 4 nodes (opened ~4–6 levels early for quest skill points)
 > - Only use a closed `[min, max]` range (e.g. `[1, 35]`) for a node that you intend to **respec out of** at level `max + 1`.
+> - **Always blend skill, support, and gear transitions by 2–3 levels** (e.g., outgoing `[..., 23]` overlapping incoming `[20, ...]`) so both old and new items/gems stay visible during swaps.
 
 ---
 

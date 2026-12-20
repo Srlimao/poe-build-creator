@@ -21,6 +21,7 @@ Automated validation scripts for PoE2 In-Game Build Planner (`.build`) files, pa
 | [`pull_characters.py`](pull_characters.py) | Authenticates via PoB2's PKCE OAuth2 flow (or reuses PoB2's `Settings.xml` token), pulls your PoE2 characters via `api.pathofexile.com/character/poe2`, and converts them into `pob.xml`, `share-code.txt`, and optional `calc.json` via headless PoB2. |
 | [`trade_search.py`](trade_search.py) | PoE2 Trade2 search, stat ID lookup, Currency Exchange Divine rates, and PoB2 weighted upgrade finder + DPS/EHP ranking (`TradeQueryGenerator.lua` + headless PoB2). |
 | [`mentor.py`](mentor.py) | Locally hosted (with optional `--lan`) PoE2 Gear Mentor web dashboard on a repeating timer: pulls character, runs diagnostics, scans 2 Trade2 pages per slot, and pings on upgrades. |
+| [`update_pob2.py`](update_pob2.py) | Checks upstream PoB2 (`dev`/`master`), GGG tree, RePoE2, and engine snapshot status; pulls updates (cleanly resetting dirty local overlays while preserving `.headless_user`), rebuilds SQLite FTS5, and verifies a new engine snapshot. |
 | [`run-tests.ps1`](run-tests.ps1) | PowerShell 5.1 runner that chains `.build` checks, optional tree reports, and `pytest`. |
 
 ---
@@ -97,6 +98,18 @@ uv run --project poe2/tools python poe2/scripts/mentor.py
 
 # Expose on your local network (e.g. tablet / second PC) and auto-start timer
 uv run --project poe2/tools python poe2/scripts/mentor.py --lan --character "WillSwords" --league "Conquerors of Wraeclast" --autostart
+```
+
+### 9. Check & Update PoB2 + Data Index
+```powershell
+# Check upstream PoB2, GGG tree, RePoE2, and engine snapshot status (exit 2 if updates exist)
+uv run --project poe2/tools python poe2/scripts/update_pob2.py --check
+
+# Update PoB2 + RePoE2 + SQLite index + verified engine snapshot (if updates are available)
+uv run --project poe2/tools python poe2/scripts/update_pob2.py
+
+# Fast PoB2-only engine + snapshot update (or track stable `master` branch)
+uv run --project poe2/tools python poe2/scripts/update_pob2.py --pob-only --branch master
 ```
 
 ---

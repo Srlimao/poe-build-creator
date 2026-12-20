@@ -15,12 +15,12 @@
     "explicits": [
       "+(50-100) to maximum Mana",
       "(10-50)% reduced Charm Effect Duration",
-      "+2 Charm Slots",
       "+(15-25) to Dexterity",
+      "Has +2 Charm Slots",
       "(20-30)% increased Charm Charges gained"
     ],
     "tags": [],
-    "raw_text": "Bijouborne\nDouble Belt\nLeague: Dawn of the Hunt\nImplicits: 3\nGrants Skill: Level (1-20) Cast on Charm Use\nHas (1-3) Charm Slot\n(20-30)% increased Charm Charges gained\n+(50-100) to maximum Mana\n(10-50)% reduced Charm Effect Duration\n+2 Charm Slots\n+(15-25) to Dexterity\n(20-30)% increased Charm Charges gained",
+    "raw_text": "Bijouborne\nDouble Belt\nLeague: Dawn of the Hunt\nImplicits: 3\nGrants Skill: Level (1-20) Cast on Charm Use\nHas (1-3) Charm Slot\n(20-30)% increased Charm Charges gained\n+(50-100) to maximum Mana\n(10-50)% reduced Charm Effect Duration\n+(15-25) to Dexterity\nHas +2 Charm Slots\n(20-30)% increased Charm Charges gained",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -146,7 +146,7 @@
       "Has (1-3) Charm Slot"
     ],
     "explicits": [
-      "Flasks gain 0.17 charges per Second",
+      "Flasks gain (0.25-0.33) charges per Second",
       "(50-100)% increased effect of Socketed Augment Items",
       "{variant:2}This item gains bonuses from Socketed Items as though it was a Body Armour",
       "{variant:4}This item gains bonuses from Socketed Items as though it was Boots",
@@ -155,7 +155,7 @@
       "{variant:5}This item gains bonuses from Socketed Items as though it was a Shield"
     ],
     "tags": [],
-    "raw_text": "Darkness Enthroned\nFine Belt\nLeague: Rise of the Abyssal\nVariant: Helmet\nVariant: Body Armour\nVariant: Gloves\nVariant: Boots\nVariant: Shield\nSockets: S S\nImplicits: 2\nHas (1-3) Charm Slot\nFlasks gain 0.17 charges per Second\n(50-100)% increased effect of Socketed Augment Items\n{variant:2}This item gains bonuses from Socketed Items as though it was a Body Armour\n{variant:4}This item gains bonuses from Socketed Items as though it was Boots\n{variant:3}This item gains bonuses from Socketed Items as though it was Gloves\n{variant:1}This item gains bonuses from Socketed Items as though it was a Helmet\n{variant:5}This item gains bonuses from Socketed Items as though it was a Shield",
+    "raw_text": "Darkness Enthroned\nFine Belt\nLeague: Rise of the Abyssal\nVariant: Helmet\nVariant: Body Armour\nVariant: Gloves\nVariant: Boots\nVariant: Shield\nSockets: S S\nImplicits: 2\nHas (1-3) Charm Slot\nFlasks gain (0.25-0.33) charges per Second\n(50-100)% increased effect of Socketed Augment Items\n{variant:2}This item gains bonuses from Socketed Items as though it was a Body Armour\n{variant:4}This item gains bonuses from Socketed Items as though it was Boots\n{variant:3}This item gains bonuses from Socketed Items as though it was Gloves\n{variant:1}This item gains bonuses from Socketed Items as though it was a Helmet\n{variant:5}This item gains bonuses from Socketed Items as though it was a Shield",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -221,17 +221,17 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "(20-30)% increased Stun Threshold",
-      "Has (1-3) Charm Slot"
+      "Has (1-3) Charm Slot",
+      "(20-30)% increased Stun Threshold"
     ],
     "explicits": [
       "+(40-60) to maximum Life",
-      "+(20-40) to Strength",
-      "+(20-40) to Dexterity",
+      "+(10-20) to Strength",
+      "+(10-20) to Dexterity",
       "When you kill a Rare monster, you gain its Modifiers for 60 seconds"
     ],
     "tags": [],
-    "raw_text": "Headhunter\nHeavy Belt\nImplicits: 2\n(20-30)% increased Stun Threshold\nHas (1-3) Charm Slot\n+(40-60) to maximum Life\n+(20-40) to Strength\n+(20-40) to Dexterity\nWhen you kill a Rare monster, you gain its Modifiers for 60 seconds",
+    "raw_text": "Headhunter\nHeavy Belt\nImplicits: 2\nHas (1-3) Charm Slot\n(20-30)% increased Stun Threshold\n+(40-60) to maximum Life\n+(10-20) to Strength\n+(10-20) to Dexterity\nWhen you kill a Rare monster, you gain its Modifiers for 60 seconds",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -258,10 +258,10 @@
       "+(10-20) to Strength",
       "+(3-5)% to Maximum Fire Resistance",
       "{variant:1}+(25-35)% to Fire Resistance",
-      "{variant:2,3}+(30-50)% to Fire Resistance"
+      "{variant:2,3}+(25-50)% to Fire Resistance"
     ],
     "tags": [],
-    "raw_text": "Infernoclasp\nPlate Belt\nSource: No longer obtainable\nVariant: Pre 0.1.1\nVariant: Pre 0.5.0\nVariant: Current\nImplicits: 3\n{variant:3}+(140-180) to Armour\n{variant:1,2}+(100-140) to Armour\nHas (1-3) Charm Slot\n+(100-150) to Armour\n+(10-20) to Strength\n+(3-5)% to Maximum Fire Resistance\n{variant:1}+(25-35)% to Fire Resistance\n{variant:2,3}+(30-50)% to Fire Resistance"
+    "raw_text": "Infernoclasp\nPlate Belt\nSource: No longer obtainable\nVariant: Pre 0.1.1\nVariant: Pre 0.5.0\nVariant: Current\nImplicits: 3\n{variant:3}+(140-180) to Armour\n{variant:1,2}+(100-140) to Armour\nHas (1-3) Charm Slot\n+(100-150) to Armour\n+(10-20) to Strength\n+(3-5)% to Maximum Fire Resistance\n{variant:1}+(25-35)% to Fire Resistance\n{variant:2,3}+(25-50)% to Fire Resistance"
   },
   {
     "name": "Ingenuity",
@@ -280,7 +280,7 @@
       "20% of Flask Recovery applied Instantly"
     ],
     "explicits": [
-      "{variant:2}+(1-2) Charm Slot",
+      "{variant:2}Has +(1-2) Charm Slot",
       "{variant:2,3}(-20-20)% reduced Charm Charges gained",
       "{variant:2,3}(-10-10)% reduced Charm Charges used",
       "{variant:2,3}(20-30)% increased bonuses gained from left Equipped Ring",
@@ -288,7 +288,7 @@
       "{variant:1}(40-80)% increased bonuses gained from Equipped Rings"
     ],
     "tags": [],
-    "raw_text": "Ingenuity\nUtility Belt\nSource: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}\nVariant: Pre 0.2.0\nVariant: Pre 0.2.0F\nVariant: Current\nImplicits: 2\nHas (1-3) Charm Slot\n20% of Flask Recovery applied Instantly\n{variant:2}+(1-2) Charm Slot\n{variant:2,3}(-20-20)% reduced Charm Charges gained\n{variant:2,3}(-10-10)% reduced Charm Charges used\n{variant:2,3}(20-30)% increased bonuses gained from left Equipped Ring\n{variant:2,3}(20-30)% increased bonuses gained from right Equipped Ring\n{variant:1}(40-80)% increased bonuses gained from Equipped Rings",
+    "raw_text": "Ingenuity\nUtility Belt\nSource: Drops from unique{The King in the Mists} in normal{Crux of Nothingness}\nVariant: Pre 0.2.0\nVariant: Pre 0.2.0F\nVariant: Current\nImplicits: 2\nHas (1-3) Charm Slot\n20% of Flask Recovery applied Instantly\n{variant:2}Has +(1-2) Charm Slot\n{variant:2,3}(-20-20)% reduced Charm Charges gained\n{variant:2,3}(-10-10)% reduced Charm Charges used\n{variant:2,3}(20-30)% increased bonuses gained from left Equipped Ring\n{variant:2,3}(20-30)% increased bonuses gained from right Equipped Ring\n{variant:1}(40-80)% increased bonuses gained from Equipped Rings",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -305,19 +305,19 @@
       "Current"
     ],
     "implicits": [
-      "(20-30)% increased Mana Recovery from Flasks",
-      "Has (1-3) Charm Slot"
+      "Has (1-3) Charm Slot",
+      "(30-40)% increased Mana Recovery from Flasks"
     ],
     "explicits": [
-      "(-25-25)% reduced Flask Life Recovery rate",
-      "(-25-25)% reduced Flask Mana Recovery rate",
+      "50% reduced Flask Life Recovery rate",
+      "50% reduced Flask Mana Recovery rate",
       "{variant:1}Life Flasks gain (0-0.25) charges per Second",
-      "{variant:2}Life Flasks gain 0.25 charges per Second",
+      "{variant:2}Life Flasks gain (1-2) charges per Second",
       "{variant:1}Mana Flasks gain (0-0.25) charges per Second",
-      "{variant:2}Mana Flasks gain 0.25 charges per Second"
+      "{variant:2}Mana Flasks gain (1-2) charges per Second"
     ],
     "tags": [],
-    "raw_text": "Keelhaul\nLinen Belt\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 2\n(20-30)% increased Mana Recovery from Flasks\nHas (1-3) Charm Slot\n(-25-25)% reduced Flask Life Recovery rate\n(-25-25)% reduced Flask Mana Recovery rate\n{variant:1}Life Flasks gain (0-0.25) charges per Second\n{variant:2}Life Flasks gain 0.25 charges per Second\n{variant:1}Mana Flasks gain (0-0.25) charges per Second\n{variant:2}Mana Flasks gain 0.25 charges per Second",
+    "raw_text": "Keelhaul\nLinen Belt\nVariant: Pre 0.1.1\nVariant: Current\nImplicits: 2\nHas (1-3) Charm Slot\n(30-40)% increased Mana Recovery from Flasks\n50% reduced Flask Life Recovery rate\n50% reduced Flask Mana Recovery rate\n{variant:1}Life Flasks gain (0-0.25) charges per Second\n{variant:2}Life Flasks gain (1-2) charges per Second\n{variant:1}Mana Flasks gain (0-0.25) charges per Second\n{variant:2}Mana Flasks gain (1-2) charges per Second",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -389,17 +389,17 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "(20-30)% increased Life Recovery from Flasks",
-      "Has (1-3) Charm Slot"
+      "Has (1-3) Charm Slot",
+      "(30-40)% increased Life Recovery from Flasks"
     ],
     "explicits": [
       "+(40-50) to Strength",
-      "+(10-15)% to Cold Resistance",
+      "+(30-45)% to Cold Resistance",
       "50% increased Flask Charges used",
       "100% increased Flask Charges gained"
     ],
     "tags": [],
-    "raw_text": "Meginord's Girdle\nRawhide Belt\nImplicits: 2\n(20-30)% increased Life Recovery from Flasks\nHas (1-3) Charm Slot\n+(40-50) to Strength\n+(10-15)% to Cold Resistance\n50% increased Flask Charges used\n100% increased Flask Charges gained",
+    "raw_text": "Meginord's Girdle\nRawhide Belt\nImplicits: 2\nHas (1-3) Charm Slot\n(30-40)% increased Life Recovery from Flasks\n+(40-50) to Strength\n+(30-45)% to Cold Resistance\n50% increased Flask Charges used\n100% increased Flask Charges gained",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -413,16 +413,16 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "(20-30)% increased Life Recovery from Flasks",
-      "Has (1-3) Charm Slot"
+      "Has (1-3) Charm Slot",
+      "(30-40)% increased Life Recovery from Flasks"
     ],
     "explicits": [
       "+(30-50) to maximum Mana",
-      "+(5-10)% to all Elemental Resistances",
+      "+(10-15)% to all Elemental Resistances",
       "50% of Damage taken Recouped as Mana"
     ],
     "tags": [],
-    "raw_text": "Midnight Braid\nRawhide Belt\nImplicits: 2\n(20-30)% increased Life Recovery from Flasks\nHas (1-3) Charm Slot\n+(30-50) to maximum Mana\n+(5-10)% to all Elemental Resistances\n50% of Damage taken Recouped as Mana",
+    "raw_text": "Midnight Braid\nRawhide Belt\nImplicits: 2\nHas (1-3) Charm Slot\n(30-40)% increased Life Recovery from Flasks\n+(30-50) to maximum Mana\n+(10-15)% to all Elemental Resistances\n50% of Damage taken Recouped as Mana",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -443,10 +443,10 @@
       "+(80-100) to maximum Life",
       "(30-50)% increased Flask Life Recovery rate",
       "(30-40)% more maximum Physical Attack Damage",
-      "(30-40)% less minimum Physical Attack Damage"
+      "30% less minimum Physical Attack Damage"
     ],
     "tags": [],
-    "raw_text": "Ryslatha's Coil\nOrnate Belt\nImplicits: 2\nHas (1-3) Charm Slot\n(10-15)% reduced Charm Charges used\n+(80-100) to maximum Life\n(30-50)% increased Flask Life Recovery rate\n(30-40)% more maximum Physical Attack Damage\n(30-40)% less minimum Physical Attack Damage",
+    "raw_text": "Ryslatha's Coil\nOrnate Belt\nImplicits: 2\nHas (1-3) Charm Slot\n(10-15)% reduced Charm Charges used\n+(80-100) to maximum Life\n(30-50)% increased Flask Life Recovery rate\n(30-40)% more maximum Physical Attack Damage\n30% less minimum Physical Attack Damage",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -461,7 +461,7 @@
     "variants": [],
     "implicits": [
       "Has (1-3) Charm Slot",
-      "Flasks gain 0.17 charges per Second"
+      "Flasks gain (0.25-0.33) charges per Second"
     ],
     "explicits": [
       "(20-30)% reduced Flask Life Recovery rate",
@@ -470,7 +470,7 @@
       "Life Recovery from Flasks also applies to Energy Shield"
     ],
     "tags": [],
-    "raw_text": "Shavronne's Satchel\nFine Belt\nImplicits: 2\nHas (1-3) Charm Slot\nFlasks gain 0.17 charges per Second\n(20-30)% reduced Flask Life Recovery rate\n+(20-30) to Intelligence\n(20-30)% increased Flask Charges gained\nLife Recovery from Flasks also applies to Energy Shield",
+    "raw_text": "Shavronne's Satchel\nFine Belt\nImplicits: 2\nHas (1-3) Charm Slot\nFlasks gain (0.25-0.33) charges per Second\n(20-30)% reduced Flask Life Recovery rate\n+(20-30) to Intelligence\n(20-30)% increased Flask Charges gained\nLife Recovery from Flasks also applies to Energy Shield",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -508,8 +508,8 @@
     "requires_level": 24,
     "variants": [],
     "implicits": [
-      "(20-30)% increased Mana Recovery from Flasks",
-      "Has (1-3) Charm Slot"
+      "Has (1-3) Charm Slot",
+      "(30-40)% increased Mana Recovery from Flasks"
     ],
     "explicits": [
       "(30-40)% reduced Flask Effect Duration",
@@ -520,7 +520,7 @@
       "(20-30)% increased Flask Charges gained"
     ],
     "tags": [],
-    "raw_text": "Umbilicus Immortalis\nLinen Belt\nLeague: Rise of the Abyssal\nRequires Level 24\nImplicits: 2\n(20-30)% increased Mana Recovery from Flasks\nHas (1-3) Charm Slot\n(30-40)% reduced Flask Effect Duration\n+(20-30) to Intelligence\nMinions have (20-30)% increased maximum Life\nYour Life Flask also applies to your Minions\nMinions cannot Die while affected by a Life Flask\n(20-30)% increased Flask Charges gained",
+    "raw_text": "Umbilicus Immortalis\nLinen Belt\nLeague: Rise of the Abyssal\nRequires Level 24\nImplicits: 2\nHas (1-3) Charm Slot\n(30-40)% increased Mana Recovery from Flasks\n(30-40)% reduced Flask Effect Duration\n+(20-30) to Intelligence\nMinions have (20-30)% increased maximum Life\nYour Life Flask also applies to your Minions\nMinions cannot Die while affected by a Life Flask\n(20-30)% increased Flask Charges gained",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -534,8 +534,8 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "(20-30)% increased Stun Threshold",
-      "Has (1-3) Charm Slot"
+      "Has (1-3) Charm Slot",
+      "(20-30)% increased Stun Threshold"
     ],
     "explicits": [
       "+(50-80) to maximum Life",
@@ -545,7 +545,7 @@
       "Life and Mana Flasks can be equipped in either slot"
     ],
     "tags": [],
-    "raw_text": "Waistgate\nHeavy Belt\nLeague: Dawn of the Hunt\nImplicits: 2\n(20-30)% increased Stun Threshold\nHas (1-3) Charm Slot\n+(50-80) to maximum Life\n+(50-80) to maximum Mana\n(20-30)% increased Flask Life Recovery rate\n(20-30)% increased Flask Mana Recovery rate\nLife and Mana Flasks can be equipped in either slot",
+    "raw_text": "Waistgate\nHeavy Belt\nLeague: Dawn of the Hunt\nImplicits: 2\nHas (1-3) Charm Slot\n(20-30)% increased Stun Threshold\n+(50-80) to maximum Life\n+(50-80) to maximum Mana\n(20-30)% increased Flask Life Recovery rate\n(20-30)% increased Flask Mana Recovery rate\nLife and Mana Flasks can be equipped in either slot",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1
@@ -563,21 +563,21 @@
       "Current"
     ],
     "implicits": [
-      "(20-30)% increased Stun Threshold",
-      "Has (1-3) Charm Slot"
+      "Has (1-3) Charm Slot",
+      "(20-30)% increased Stun Threshold"
     ],
     "explicits": [
       "{variant:3}(25-50)% increased Corrupted Charms effect duration",
       "50% of Charges consumed by used Charms are granted to your Life Flasks",
       "{variant:3}50% of Charges consumed by used Life Flasks are granted to your Charms",
-      "{variant:1}+(0-2) Charm Slot",
       "+(10-30) to Strength",
+      "{variant:1}Has +(0-2) Charm Slot",
       "{variant:3}Skills from Corrupted Gems have (15-25)% increased Cost Efficiency during any Flask Effect",
       "Corrupted Blood cannot be inflicted on you",
       "{variant:1,2}(10-30)% increased Charm Charges used"
     ],
     "tags": [],
-    "raw_text": "Zerphi's Genesis\nHeavy Belt\nVariant: Pre 0.2.0f\nVariant: Pre 0.5.0\nVariant: Current\nSource: Drops from unique{Trialmaster} in normal{The Trial of Chaos}\nRequires Level 56\nImplicits: 2\n(20-30)% increased Stun Threshold\nHas (1-3) Charm Slot\n{variant:3}(25-50)% increased Corrupted Charms effect duration\n50% of Charges consumed by used Charms are granted to your Life Flasks\n{variant:3}50% of Charges consumed by used Life Flasks are granted to your Charms\n{variant:1}+(0-2) Charm Slot\n+(10-30) to Strength\n{variant:3}Skills from Corrupted Gems have (15-25)% increased Cost Efficiency during any Flask Effect\nCorrupted Blood cannot be inflicted on you\n{variant:1,2}(10-30)% increased Charm Charges used",
+    "raw_text": "Zerphi's Genesis\nHeavy Belt\nVariant: Pre 0.2.0f\nVariant: Pre 0.5.0\nVariant: Current\nSource: Drops from unique{Trialmaster} in normal{The Trial of Chaos}\nRequires Level 56\nImplicits: 2\nHas (1-3) Charm Slot\n(20-30)% increased Stun Threshold\n{variant:3}(25-50)% increased Corrupted Charms effect duration\n50% of Charges consumed by used Charms are granted to your Life Flasks\n{variant:3}50% of Charges consumed by used Life Flasks are granted to your Charms\n+(10-30) to Strength\n{variant:1}Has +(0-2) Charm Slot\n{variant:3}Skills from Corrupted Gems have (15-25)% increased Cost Efficiency during any Flask Effect\nCorrupted Blood cannot be inflicted on you\n{variant:1,2}(10-30)% increased Charm Charges used",
     "item_class": "Belt",
     "inventory_width": 2,
     "inventory_height": 1

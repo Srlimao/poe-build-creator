@@ -56,18 +56,16 @@
       "level": 49,
       "str": 87
     },
-    "implicits": "Always Hits",
+    "implicits": "Generate 1 Glory when you kill an enemy",
     "implicit_mod_types": [
-      [
-        "attack"
-      ]
+      {}
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 31,
-      "PhysicalMax": 51
+      "PhysicalMin": 34,
+      "PhysicalMax": 56
     },
     "armour": null,
     "flask": null,
@@ -97,18 +95,16 @@
       "level": 78,
       "str": 163
     },
-    "implicits": "Always Hits",
+    "implicits": "Generate 1 Glory when you kill an enemy",
     "implicit_mod_types": [
-      [
-        "attack"
-      ]
+      {}
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 46,
-      "PhysicalMax": 76
+      "PhysicalMin": 50,
+      "PhysicalMax": 83
     },
     "armour": null,
     "flask": null,
@@ -131,20 +127,23 @@
       "mace",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 52,
-      "str": 92
+      "level": 54,
+      "str": 96
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Your Strikes are Holyflame Boosted once every 8 seconds",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
       "AttackRateBase": 1.45,
       "Range": 13,
-      "PhysicalMin": 36,
-      "PhysicalMax": 60
+      "PhysicalMin": 37,
+      "PhysicalMax": 62
     },
     "armour": null,
     "flask": null,
@@ -167,20 +166,23 @@
       "mace",
       "one_hand_weapon",
       "onehand",
+      "oriath_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 55,
-      "str": 97
+      "level": 57,
+      "str": 101
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Gain 1 Reckoning when Hit by an Enemy",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
       "AttackRateBase": 1.45,
       "Range": 13,
-      "PhysicalMin": 40,
-      "PhysicalMax": 60
+      "PhysicalMin": 41,
+      "PhysicalMax": 62
     },
     "armour": null,
     "flask": null,
@@ -203,11 +205,12 @@
       "mace",
       "one_hand_weapon",
       "onehand",
+      "thebeast_basetype",
       "weapon"
     ],
     "requirements": {
-      "level": 65,
-      "str": 114
+      "level": 61,
+      "str": 108
     },
     "implicits": "",
     "implicit_mod_types": [],
@@ -215,8 +218,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.45,
       "Range": 13,
-      "PhysicalMin": 44,
-      "PhysicalMax": 73
+      "PhysicalMin": 41,
+      "PhysicalMax": 69
     },
     "armour": null,
     "flask": null,
@@ -686,7 +689,7 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
       "PhysicalMin": 5,
       "FireMin": 5,
@@ -724,12 +727,12 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 22,
-      "FireMin": 22,
-      "FireMax": 37,
-      "PhysicalMax": 37
+      "PhysicalMin": 23,
+      "FireMin": 23,
+      "FireMax": 38,
+      "PhysicalMax": 38
     },
     "armour": null,
     "flask": null,
@@ -762,12 +765,12 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 35,
-      "FireMin": 35,
-      "FireMax": 59,
-      "PhysicalMax": 59
+      "PhysicalMin": 37,
+      "FireMin": 37,
+      "FireMax": 61,
+      "PhysicalMax": 61
     },
     "armour": null,
     "flask": null,
@@ -801,10 +804,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.55,
+      "AttackRateBase": 1.45,
       "Range": 13,
-      "PhysicalMin": 11,
-      "PhysicalMax": 17
+      "PhysicalMin": 12,
+      "PhysicalMax": 18
     },
     "armour": null,
     "flask": null,
@@ -837,10 +840,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.55,
+      "AttackRateBase": 1.45,
       "Range": 13,
-      "PhysicalMin": 33,
-      "PhysicalMax": 50
+      "PhysicalMin": 36,
+      "PhysicalMax": 54
     },
     "armour": null,
     "flask": null,
@@ -873,10 +876,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.55,
+      "AttackRateBase": 1.45,
       "Range": 13,
-      "PhysicalMin": 45,
-      "PhysicalMax": 67
+      "PhysicalMin": 48,
+      "PhysicalMax": 72
     },
     "armour": null,
     "flask": null,
@@ -906,14 +909,18 @@
       "level": 16,
       "str": 31
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "25% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
       "PhysicalMin": 15,
-      "PhysicalMax": 24
+      "PhysicalMax": 25
     },
     "armour": null,
     "flask": null,
@@ -953,10 +960,10 @@
     ],
     "weapon": {
       "CritChanceBase": 7,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 18,
-      "PhysicalMax": 24
+      "PhysicalMin": 19,
+      "PhysicalMax": 25
     },
     "armour": null,
     "flask": null,
@@ -995,10 +1002,10 @@
     ],
     "weapon": {
       "CritChanceBase": 7,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 35,
-      "PhysicalMax": 47
+      "PhysicalMin": 36,
+      "PhysicalMax": 48
     },
     "armour": null,
     "flask": null,
@@ -1037,10 +1044,10 @@
     ],
     "weapon": {
       "CritChanceBase": 7,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 49,
-      "PhysicalMax": 66
+      "PhysicalMin": 51,
+      "PhysicalMax": 69
     },
     "armour": null,
     "flask": null,
@@ -1070,14 +1077,16 @@
       "level": 26,
       "str": 48
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 13,
-      "PhysicalMin": 18,
-      "PhysicalMax": 38
+      "PhysicalMin": 17,
+      "PhysicalMax": 36
     },
     "armour": null,
     "flask": null,
@@ -1106,14 +1115,16 @@
       "level": 54,
       "str": 96
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 13,
-      "PhysicalMin": 33,
-      "PhysicalMax": 69
+      "PhysicalMin": 35,
+      "PhysicalMax": 73
     },
     "armour": null,
     "flask": null,
@@ -1143,14 +1154,16 @@
       "level": 65,
       "str": 114
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 7.5,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 13,
-      "PhysicalMin": 46,
-      "PhysicalMax": 96
+      "PhysicalMin": 49,
+      "PhysicalMax": 101
     },
     "armour": null,
     "flask": null,
@@ -1179,14 +1192,16 @@
       "level": 72,
       "str": 149
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "(20-25)% Surpassing chance for Empowered Slams to cause an Aftershock",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.35,
       "Range": 13,
-      "PhysicalMin": 43,
-      "PhysicalMax": 89
+      "PhysicalMin": 41,
+      "PhysicalMax": 84
     },
     "armour": null,
     "flask": null,
@@ -1216,14 +1231,16 @@
       "level": 33,
       "str": 60
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Breaks (15-25) Armour on Hit",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 28,
-      "PhysicalMax": 38
+      "PhysicalMin": 26,
+      "PhysicalMax": 35
     },
     "armour": null,
     "flask": null,
@@ -1256,10 +1273,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 45,
-      "PhysicalMax": 61
+      "PhysicalMin": 47,
+      "PhysicalMax": 64
     },
     "armour": null,
     "flask": null,
@@ -1288,14 +1305,16 @@
       "level": 77,
       "str": 163
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Breaks (150-250) Armour on Hit",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 51,
-      "PhysicalMax": 84
+      "PhysicalMin": 45,
+      "PhysicalMax": 74
     },
     "armour": null,
     "flask": null,
@@ -1325,16 +1344,16 @@
       "level": 36,
       "str": 65
     },
-    "implicits": "40% chance to Daze on Hit",
+    "implicits": "25% chance for Slam Skills to create Jagged Ground",
     "implicit_mod_types": [
       {}
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.3,
       "Range": 13,
-      "PhysicalMin": 31,
-      "PhysicalMax": 38
+      "PhysicalMin": 37,
+      "PhysicalMax": 45
     },
     "armour": null,
     "flask": null,
@@ -1369,10 +1388,10 @@
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.3,
       "Range": 13,
-      "PhysicalMin": 49,
-      "PhysicalMax": 60
+      "PhysicalMin": 55,
+      "PhysicalMax": 67
     },
     "armour": null,
     "flask": null,
@@ -1401,16 +1420,16 @@
       "level": 79,
       "str": 163
     },
-    "implicits": "40% chance to Daze on Hit",
+    "implicits": "25% chance for Slam Skills to create Jagged Ground",
     "implicit_mod_types": [
       {}
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.4,
+      "AttackRateBase": 1.3,
       "Range": 13,
-      "PhysicalMin": 60,
-      "PhysicalMax": 73
+      "PhysicalMin": 70,
+      "PhysicalMax": 86
     },
     "armour": null,
     "flask": null,
@@ -1440,14 +1459,16 @@
       "level": 45,
       "str": 80
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "(15-20)% chance to Sunder Fully Broken Armour on hit",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
       "CritChanceBase": 6.5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.35,
       "Range": 13,
-      "PhysicalMin": 33,
-      "PhysicalMax": 49
+      "PhysicalMin": 34,
+      "PhysicalMax": 51
     },
     "armour": null,
     "flask": null,
@@ -1566,12 +1587,12 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.55,
+      "AttackRateBase": 1.45,
       "Range": 13,
-      "ColdMin": 48,
-      "ColdMax": 72,
-      "PhysicalMin": 48,
-      "PhysicalMax": 72
+      "ColdMin": 51,
+      "ColdMax": 77,
+      "PhysicalMin": 51,
+      "PhysicalMax": 77
     },
     "armour": null,
     "flask": null,
@@ -1602,14 +1623,18 @@
       "level": 40,
       "str": 72
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "25% increased Melee Strike Range with this weapon",
+    "implicit_mod_types": [
+      [
+        "attack"
+      ]
+    ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.5,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 56,
-      "PhysicalMax": 93
+      "PhysicalMin": 60,
+      "PhysicalMax": 99
     },
     "armour": null,
     "flask": null,
@@ -1640,18 +1665,23 @@
       "level": 38,
       "str": 68
     },
-    "implicits": "(30-40)% increased effect of Fully Broken Armour",
+    "implicits": "+(5-10)% to Critical Damage Bonus\n(30-40)% increased effect of Fully Broken Armour",
     "implicit_mod_types": [
+      [
+        "damage",
+        "attack",
+        "critical"
+      ],
       [
         "physical"
       ]
     ],
     "weapon": {
       "CritChanceBase": 7,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.4,
       "Range": 13,
-      "PhysicalMin": 75,
-      "PhysicalMax": 102
+      "PhysicalMin": 78,
+      "PhysicalMax": 106
     },
     "armour": null,
     "flask": null,
@@ -1685,10 +1715,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 6.5,
-      "AttackRateBase": 1.45,
+      "AttackRateBase": 1.35,
       "Range": 13,
-      "FireMin": 90,
-      "FireMax": 134
+      "FireMin": 98,
+      "FireMax": 147
     },
     "armour": null,
     "flask": null,
@@ -1719,10 +1749,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.1,
+      "AttackRateBase": 1.2,
       "Range": 15,
-      "PhysicalMin": 13,
-      "PhysicalMax": 18
+      "PhysicalMin": 11,
+      "PhysicalMax": 15
     },
     "armour": null,
     "flask": null,
@@ -1762,8 +1792,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 77,
-      "PhysicalMax": 105
+      "PhysicalMin": 71,
+      "PhysicalMax": 96
     },
     "armour": null,
     "flask": null,
@@ -1803,8 +1833,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 113,
-      "PhysicalMax": 153
+      "PhysicalMin": 103,
+      "PhysicalMax": 140
     },
     "armour": null,
     "flask": null,
@@ -1825,13 +1855,14 @@
     "tags": [
       "default",
       "mace",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
     ],
     "requirements": {
-      "level": 52,
-      "str": 92
+      "level": 54,
+      "str": 96
     },
     "implicits": "",
     "implicit_mod_types": [],
@@ -1839,8 +1870,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 74,
-      "PhysicalMax": 124
+      "PhysicalMin": 70,
+      "PhysicalMax": 117
     },
     "armour": null,
     "flask": null,
@@ -1861,22 +1892,23 @@
     "tags": [
       "default",
       "mace",
+      "oriath_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
     ],
     "requirements": {
-      "level": 54,
-      "str": 96
+      "level": 58,
+      "str": 102
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "CritChanceBase": 5,
-      "AttackRateBase": 1.1,
+      "CritChanceBase": 8,
+      "AttackRateBase": 1.15,
       "Range": 15,
-      "PhysicalMin": 87,
-      "PhysicalMax": 118
+      "PhysicalMin": 74,
+      "PhysicalMax": 101
     },
     "armour": null,
     "flask": null,
@@ -1897,22 +1929,23 @@
     "tags": [
       "default",
       "mace",
+      "thebeast_basetype",
       "two_hand_weapon",
       "twohand",
       "weapon"
     ],
     "requirements": {
-      "level": 65,
-      "str": 114
+      "level": 61,
+      "str": 108
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.1,
+      "AttackRateBase": 1,
       "Range": 15,
-      "PhysicalMin": 96,
-      "PhysicalMax": 144
+      "PhysicalMin": 104,
+      "PhysicalMax": 156
     },
     "armour": null,
     "flask": null,
@@ -1947,10 +1980,10 @@
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1,
+      "AttackRateBase": 1.05,
       "Range": 15,
-      "PhysicalMin": 16,
-      "PhysicalMax": 30
+      "PhysicalMin": 14,
+      "PhysicalMax": 25
     },
     "armour": null,
     "flask": null,
@@ -1987,8 +2020,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.05,
       "Range": 15,
-      "PhysicalMin": 62,
-      "PhysicalMax": 115
+      "PhysicalMin": 57,
+      "PhysicalMax": 105
     },
     "armour": null,
     "flask": null,
@@ -2023,10 +2056,10 @@
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1,
+      "AttackRateBase": 1.05,
       "Range": 15,
-      "PhysicalMin": 105,
-      "PhysicalMax": 196
+      "PhysicalMin": 90,
+      "PhysicalMax": 168
     },
     "armour": null,
     "flask": null,
@@ -2064,10 +2097,10 @@
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.05,
+      "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 26,
-      "PhysicalMax": 35
+      "PhysicalMin": 22,
+      "PhysicalMax": 30
     },
     "armour": null,
     "flask": null,
@@ -2104,10 +2137,10 @@
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.05,
+      "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 75,
-      "PhysicalMax": 102
+      "PhysicalMin": 65,
+      "PhysicalMax": 88
     },
     "armour": null,
     "flask": null,
@@ -2144,10 +2177,10 @@
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.05,
+      "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 101,
-      "PhysicalMax": 136
+      "PhysicalMin": 86,
+      "PhysicalMax": 117
     },
     "armour": null,
     "flask": null,
@@ -2181,10 +2214,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.1,
+      "AttackRateBase": 1.15,
       "Range": 15,
-      "PhysicalMin": 32,
-      "PhysicalMax": 48
+      "PhysicalMin": 28,
+      "PhysicalMax": 42
     },
     "armour": null,
     "flask": null,
@@ -2224,8 +2257,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.05,
       "Range": 15,
-      "PhysicalMin": 36,
-      "PhysicalMax": 49
+      "PhysicalMin": 35,
+      "PhysicalMax": 48
     },
     "armour": null,
     "flask": null,
@@ -2264,8 +2297,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.05,
       "Range": 15,
-      "PhysicalMin": 70,
-      "PhysicalMax": 95
+      "PhysicalMin": 64,
+      "PhysicalMax": 87
     },
     "armour": null,
     "flask": null,
@@ -2304,8 +2337,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.05,
       "Range": 15,
-      "PhysicalMin": 101,
-      "PhysicalMax": 137
+      "PhysicalMin": 92,
+      "PhysicalMax": 125
     },
     "armour": null,
     "flask": null,
@@ -2341,8 +2374,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
       "Range": 15,
-      "PhysicalMin": 35,
-      "PhysicalMax": 72
+      "PhysicalMin": 32,
+      "PhysicalMax": 66
     },
     "armour": null,
     "flask": null,
@@ -2377,8 +2410,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
       "Range": 15,
-      "PhysicalMin": 59,
-      "PhysicalMax": 123
+      "PhysicalMin": 54,
+      "PhysicalMax": 112
     },
     "armour": null,
     "flask": null,
@@ -2413,8 +2446,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
       "Range": 15,
-      "PhysicalMin": 76,
-      "PhysicalMax": 158
+      "PhysicalMin": 69,
+      "PhysicalMax": 144
     },
     "armour": null,
     "flask": null,
@@ -2450,8 +2483,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 58,
-      "PhysicalMax": 78
+      "PhysicalMin": 53,
+      "PhysicalMax": 72
     },
     "armour": null,
     "flask": null,
@@ -2486,8 +2519,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 94,
-      "PhysicalMax": 127
+      "PhysicalMin": 86,
+      "PhysicalMax": 116
     },
     "armour": null,
     "flask": null,
@@ -2522,8 +2555,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 119,
-      "PhysicalMax": 161
+      "PhysicalMin": 109,
+      "PhysicalMax": 147
     },
     "armour": null,
     "flask": null,
@@ -2561,8 +2594,8 @@
       "CritChanceBase": 8,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 62,
-      "PhysicalMax": 75
+      "PhysicalMin": 56,
+      "PhysicalMax": 69
     },
     "armour": null,
     "flask": null,
@@ -2599,8 +2632,8 @@
       "CritChanceBase": 8,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 92,
-      "PhysicalMax": 112
+      "PhysicalMin": 84,
+      "PhysicalMax": 102
     },
     "armour": null,
     "flask": null,
@@ -2637,8 +2670,8 @@
       "CritChanceBase": 8,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 104,
-      "PhysicalMax": 127
+      "PhysicalMin": 95,
+      "PhysicalMax": 116
     },
     "armour": null,
     "flask": null,
@@ -2674,8 +2707,8 @@
       "CritChanceBase": 6.5,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 68,
-      "PhysicalMax": 102
+      "PhysicalMin": 62,
+      "PhysicalMax": 93
     },
     "armour": null,
     "flask": null,
@@ -2710,8 +2743,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
       "Range": 15,
-      "PhysicalMin": 74,
-      "PhysicalMax": 154
+      "PhysicalMin": 68,
+      "PhysicalMax": 141
     },
     "armour": null,
     "flask": null,
@@ -2747,8 +2780,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1,
       "Range": 15,
-      "PhysicalMin": 151,
-      "PhysicalMax": 315
+      "PhysicalMin": 138,
+      "PhysicalMax": 288
     },
     "armour": null,
     "flask": null,
@@ -2788,8 +2821,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
       "Range": 15,
-      "PhysicalMin": 74,
-      "PhysicalMax": 154
+      "PhysicalMin": 68,
+      "PhysicalMax": 141
     },
     "armour": null,
     "flask": null,
@@ -2834,8 +2867,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
       "Range": 15,
-      "PhysicalMin": 74,
-      "PhysicalMax": 154
+      "PhysicalMin": 68,
+      "PhysicalMax": 141
     },
     "armour": null,
     "flask": null,
@@ -2871,10 +2904,10 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
       "Range": 15,
-      "ColdMin": 118,
-      "ColdMax": 246,
-      "PhysicalMin": 29,
-      "PhysicalMax": 61
+      "ColdMin": 108,
+      "ColdMax": 225,
+      "PhysicalMin": 27,
+      "PhysicalMax": 56
     },
     "armour": null,
     "flask": null,
@@ -2909,10 +2942,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.1,
+      "AttackRateBase": 1.2,
       "Range": 15,
-      "PhysicalMin": 146,
-      "PhysicalMax": 197
+      "PhysicalMin": 118,
+      "PhysicalMax": 160
     },
     "armour": null,
     "flask": null,
@@ -2947,10 +2980,10 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.1,
+      "AttackRateBase": 1.2,
       "Range": 15,
-      "PhysicalMin": 217,
-      "PhysicalMax": 293
+      "PhysicalMin": 176,
+      "PhysicalMax": 238
     },
     "armour": null,
     "flask": null,
@@ -2987,10 +3020,10 @@
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1,
+      "AttackRateBase": 1.05,
       "Range": 15,
-      "PhysicalMin": 73,
-      "PhysicalMax": 135
+      "PhysicalMin": 62,
+      "PhysicalMax": 116
     },
     "armour": null,
     "flask": null,
@@ -3027,10 +3060,10 @@
     ],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1,
+      "AttackRateBase": 1.05,
       "Range": 15,
-      "PhysicalMin": 111,
-      "PhysicalMax": 207
+      "PhysicalMin": 96,
+      "PhysicalMax": 177
     },
     "armour": null,
     "flask": null,
@@ -3069,10 +3102,10 @@
     ],
     "weapon": {
       "CritChanceBase": 10,
-      "AttackRateBase": 1.05,
+      "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 147,
-      "PhysicalMax": 199
+      "PhysicalMin": 126,
+      "PhysicalMax": 171
     },
     "armour": null,
     "flask": null,
@@ -3107,12 +3140,12 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.1,
+      "AttackRateBase": 1.15,
       "Range": 15,
-      "LightningMin": 70,
-      "LightningMax": 186,
-      "PhysicalMin": 23,
-      "PhysicalMax": 62
+      "LightningMin": 60,
+      "LightningMax": 160,
+      "PhysicalMin": 20,
+      "PhysicalMax": 53
     },
     "armour": null,
     "flask": null,
@@ -3147,12 +3180,12 @@
     "implicit_mod_types": [],
     "weapon": {
       "CritChanceBase": 5,
-      "AttackRateBase": 1.1,
+      "AttackRateBase": 1.15,
       "Range": 15,
-      "LightningMin": 46,
-      "LightningMax": 420,
-      "PhysicalMin": 15,
-      "PhysicalMax": 140
+      "LightningMin": 40,
+      "LightningMax": 362,
+      "PhysicalMin": 13,
+      "PhysicalMax": 120
     },
     "armour": null,
     "flask": null,
@@ -3199,8 +3232,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.05,
       "Range": 15,
-      "PhysicalMin": 144,
-      "PhysicalMax": 194
+      "PhysicalMin": 131,
+      "PhysicalMax": 178
     },
     "armour": null,
     "flask": null,
@@ -3238,8 +3271,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.3,
       "Range": 15,
-      "PhysicalMin": 64,
-      "PhysicalMax": 134
+      "PhysicalMin": 59,
+      "PhysicalMax": 122
     },
     "armour": null,
     "flask": null,
@@ -3268,8 +3301,8 @@
     ],
     "requirements": {
       "level": 55,
-      "str": 60,
-      "int": 50
+      "int": 50,
+      "str": 60
     },
     "implicits": "",
     "implicit_mod_types": [],
@@ -3277,8 +3310,8 @@
       "CritChanceBase": 5,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 132,
-      "PhysicalMax": 179
+      "PhysicalMin": 121,
+      "PhysicalMax": 164
     },
     "armour": null,
     "flask": null,
@@ -3317,8 +3350,8 @@
       "CritChanceBase": 8,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 105,
-      "PhysicalMax": 128
+      "PhysicalMin": 96,
+      "PhysicalMax": 117
     },
     "armour": null,
     "flask": null,
@@ -3359,8 +3392,8 @@
       "CritChanceBase": 6.5,
       "AttackRateBase": 1.1,
       "Range": 15,
-      "PhysicalMin": 125,
-      "PhysicalMax": 188
+      "PhysicalMin": 114,
+      "PhysicalMax": 172
     },
     "armour": null,
     "flask": null,

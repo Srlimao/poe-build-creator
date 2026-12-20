@@ -41,6 +41,31 @@
     "shield": null
   },
   {
+    "name": "Golden Greaves",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDemigod",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {},
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
     "name": "Rawhide Boots",
     "base_id": "Metadata/Items/Armours/Boots/FourBootsDex1",
     "slot": "boots",
@@ -468,7 +493,7 @@
     "shield": null
   },
   {
-    "name": "Steeltoe Boots",
+    "name": "Studded Boots",
     "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4",
     "slot": "boots",
     "type": "Boots",
@@ -628,7 +653,7 @@
     "shield": null
   },
   {
-    "name": "Runeforged Steeltoe Boots",
+    "name": "Runeforged Studded Boots",
     "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4Verisium",
     "slot": "boots",
     "type": "Boots",
@@ -662,7 +687,7 @@
     "shield": null
   },
   {
-    "name": "Runemastered Steeltoe Boots",
+    "name": "Runemastered Studded Boots",
     "base_id": "Metadata/Items/Armours/Boots/FourBootsDex4VerisiumUnique1",
     "slot": "boots",
     "type": "Boots",
@@ -1070,17 +1095,18 @@
       "armour",
       "boots",
       "default",
-      "dex_armour"
+      "dex_armour",
+      "oriath_basetype"
     ],
     "requirements": {
-      "level": 52,
-      "dex": 69
+      "level": 54,
+      "dex": 72
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 180
+      "Evasion": 186
     },
     "flask": null,
     "charm": null,
@@ -1105,14 +1131,15 @@
       "runeforged"
     ],
     "requirements": {
-      "level": 52,
-      "dex": 69
+      "level": 54,
+      "dex": 72
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 175
+      "Evasion": 186,
+      "Ward": 45
     },
     "flask": null,
     "charm": null,
@@ -1133,17 +1160,18 @@
       "armour",
       "boots",
       "default",
-      "dex_armour"
+      "dex_armour",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "dex": 86
+      "level": 61,
+      "dex": 81
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 222
+      "Evasion": 209
     },
     "flask": null,
     "charm": null,
@@ -1168,14 +1196,15 @@
       "runeforged"
     ],
     "requirements": {
-      "level": 65,
-      "dex": 86
+      "level": 61,
+      "dex": 81
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 211
+      "Evasion": 188,
+      "Ward": 70
     },
     "flask": null,
     "charm": null,
@@ -1308,8 +1337,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 115,
       "EnergyShield": 35,
+      "Evasion": 115,
       "Ward": 42
     },
     "flask": null,
@@ -1344,8 +1373,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 15,
       "EnergyShield": 10,
+      "Evasion": 15,
       "Ward": 17
     },
     "flask": null,
@@ -1479,8 +1508,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 81,
       "EnergyShield": 25,
+      "Evasion": 81,
       "Ward": 116
     },
     "flask": null,
@@ -1515,8 +1544,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 35,
       "EnergyShield": 15,
+      "Evasion": 35,
       "Ward": 26
     },
     "flask": null,
@@ -1555,8 +1584,8 @@
     ],
     "weapon": null,
     "armour": {
-      "Evasion": 55,
       "EnergyShield": 19,
+      "Evasion": 55,
       "Ward": 34
     },
     "flask": null,
@@ -1657,8 +1686,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 98,
       "EnergyShield": 30,
+      "Evasion": 98,
       "Ward": 58
     },
     "flask": null,
@@ -1725,8 +1754,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 132,
       "EnergyShield": 40,
+      "Evasion": 132,
       "Ward": 32
     },
     "flask": null,
@@ -1761,8 +1790,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 65,
       "EnergyShield": 22,
+      "Evasion": 65,
       "Ward": 34
     },
     "flask": null,
@@ -1797,8 +1826,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 70,
       "EnergyShield": 23,
+      "Evasion": 70,
       "Ward": 28
     },
     "flask": null,
@@ -1901,8 +1930,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 56,
       "EnergyShield": 17,
+      "Evasion": 56,
       "Ward": 194
     },
     "flask": null,
@@ -1937,8 +1966,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 86,
       "EnergyShield": 28,
+      "Evasion": 86,
       "Ward": 39
     },
     "flask": null,
@@ -1960,19 +1989,20 @@
       "armour",
       "boots",
       "default",
-      "dex_int_armour"
+      "dex_int_armour",
+      "oriath_basetype"
     ],
     "requirements": {
-      "level": 52,
-      "dex": 38,
-      "int": 38
+      "level": 54,
+      "dex": 40,
+      "int": 40
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 99,
-      "EnergyShield": 31
+      "Evasion": 102,
+      "EnergyShield": 32
     },
     "flask": null,
     "charm": null,
@@ -1997,15 +2027,17 @@
       "runeforged"
     ],
     "requirements": {
-      "level": 52,
-      "dex": 38,
-      "int": 38
+      "level": 54,
+      "dex": 40,
+      "int": 40
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 175
+      "EnergyShield": 32,
+      "Evasion": 102,
+      "Ward": 45
     },
     "flask": null,
     "charm": null,
@@ -2038,8 +2070,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 85,
       "EnergyShield": 26,
+      "Evasion": 85,
       "Ward": 63
     },
     "flask": null,
@@ -2061,19 +2093,20 @@
       "armour",
       "boots",
       "default",
-      "dex_int_armour"
+      "dex_int_armour",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "dex": 47,
-      "int": 47
+      "level": 61,
+      "dex": 45,
+      "int": 45
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 122,
-      "EnergyShield": 37
+      "Evasion": 115,
+      "EnergyShield": 35
     },
     "flask": null,
     "charm": null,
@@ -2098,16 +2131,44 @@
       "runeforged"
     ],
     "requirements": {
-      "level": 65,
-      "dex": 47,
-      "int": 47
+      "level": 61,
+      "dex": 45,
+      "int": 45
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 211
+      "EnergyShield": 32,
+      "Evasion": 103,
+      "Ward": 70
     },
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Featherweight Boots",
+    "base_id": "Metadata/Items/Armours/Boots/FourBootsDexUnique1",
+    "slot": "boots",
+    "type": "Boots",
+    "sub_type": "Evasion",
+    "item_class": "Boots",
+    "drop_level": 1,
+    "socket_limit": 3,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "armour",
+      "boots",
+      "default",
+      "dex_armour"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": {},
     "flask": null,
     "charm": null,
     "shield": null
@@ -2165,8 +2226,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 14,
-      "Ward": 14
+      "Ward": 14,
+      "EnergyShield": 14
     },
     "flask": null,
     "charm": null,
@@ -2203,8 +2264,8 @@
     ],
     "weapon": null,
     "armour": {
-      "EnergyShield": 45,
-      "Ward": 34
+      "Ward": 34,
+      "EnergyShield": 45
     },
     "flask": null,
     "charm": null,
@@ -2330,8 +2391,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 64,
-      "Ward": 42
+      "Ward": 42,
+      "EnergyShield": 64
     },
     "flask": null,
     "charm": null,
@@ -2364,8 +2425,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 22,
-      "Ward": 21
+      "Ward": 21,
+      "EnergyShield": 22
     },
     "flask": null,
     "charm": null,
@@ -2402,8 +2463,8 @@
     ],
     "weapon": null,
     "armour": {
-      "EnergyShield": 41,
-      "Ward": 41
+      "Ward": 41,
+      "EnergyShield": 41
     },
     "flask": null,
     "charm": null,
@@ -2499,8 +2560,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 27,
-      "Ward": 26
+      "Ward": 26,
+      "EnergyShield": 27
     },
     "flask": null,
     "charm": null,
@@ -2537,8 +2598,8 @@
     ],
     "weapon": null,
     "armour": {
-      "EnergyShield": 34,
-      "Ward": 34
+      "Ward": 34,
+      "EnergyShield": 34
     },
     "flask": null,
     "charm": null,
@@ -2633,8 +2694,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 51,
-      "Ward": 54
+      "Ward": 54,
+      "EnergyShield": 51
     },
     "flask": null,
     "charm": null,
@@ -2697,8 +2758,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 45,
-      "Ward": 116
+      "Ward": 116,
+      "EnergyShield": 45
     },
     "flask": null,
     "charm": null,
@@ -2731,8 +2792,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 36,
-      "Ward": 31
+      "Ward": 31,
+      "EnergyShield": 36
     },
     "flask": null,
     "charm": null,
@@ -2765,8 +2826,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 36,
-      "Ward": 54
+      "Ward": 54,
+      "EnergyShield": 36
     },
     "flask": null,
     "charm": null,
@@ -2861,8 +2922,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 58,
-      "Ward": 49
+      "Ward": 49,
+      "EnergyShield": 58
     },
     "flask": null,
     "charm": null,
@@ -2925,8 +2986,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 69,
-      "Ward": 49
+      "Ward": 49,
+      "EnergyShield": 69
     },
     "flask": null,
     "charm": null,
@@ -2959,8 +3020,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 41,
-      "Ward": 36
+      "Ward": 36,
+      "EnergyShield": 41
     },
     "flask": null,
     "charm": null,
@@ -2993,8 +3054,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 33,
-      "Ward": 42
+      "Ward": 42,
+      "EnergyShield": 33
     },
     "flask": null,
     "charm": null,
@@ -3091,8 +3152,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 34,
-      "Ward": 184
+      "Ward": 184,
+      "EnergyShield": 34
     },
     "flask": null,
     "charm": null,
@@ -3125,8 +3186,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 51,
-      "Ward": 39
+      "Ward": 39,
+      "EnergyShield": 51
     },
     "flask": null,
     "charm": null,
@@ -3147,17 +3208,18 @@
       "armour",
       "boots",
       "default",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ],
     "requirements": {
-      "level": 52,
-      "int": 69
+      "level": 54,
+      "int": 72
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 57
+      "EnergyShield": 58
     },
     "flask": null,
     "charm": null,
@@ -3182,14 +3244,15 @@
       "runeforged"
     ],
     "requirements": {
-      "level": 52,
-      "int": 69
+      "level": 54,
+      "int": 72
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 175
+      "Ward": 45,
+      "EnergyShield": 58
     },
     "flask": null,
     "charm": null,
@@ -3210,17 +3273,18 @@
       "armour",
       "boots",
       "default",
-      "int_armour"
+      "int_armour",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "int": 86
+      "level": 61,
+      "int": 81
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 68
+      "EnergyShield": 64
     },
     "flask": null,
     "charm": null,
@@ -3245,14 +3309,15 @@
       "runeforged"
     ],
     "requirements": {
-      "level": 65,
-      "int": 86
+      "level": 61,
+      "int": 81
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 211
+      "Ward": 70,
+      "EnergyShield": 58
     },
     "flask": null,
     "charm": null,
@@ -3311,8 +3376,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 22,
-      "Ward": 14
+      "Ward": 14,
+      "Armour": 22
     },
     "flask": null,
     "charm": null,
@@ -3349,8 +3414,8 @@
     ],
     "weapon": null,
     "armour": {
-      "Armour": 150,
-      "Ward": 27
+      "Ward": 27,
+      "Armour": 150
     },
     "flask": null,
     "charm": null,
@@ -3476,8 +3541,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 229,
-      "Ward": 42
+      "Ward": 42,
+      "Armour": 229
     },
     "flask": null,
     "charm": null,
@@ -3510,8 +3575,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 57,
-      "Ward": 21
+      "Ward": 21,
+      "Armour": 57
     },
     "flask": null,
     "charm": null,
@@ -3548,8 +3613,8 @@
     ],
     "weapon": null,
     "armour": {
-      "Armour": 120,
-      "Ward": 27
+      "Ward": 27,
+      "Armour": 120
     },
     "flask": null,
     "charm": null,
@@ -3645,8 +3710,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 74,
-      "Ward": 26
+      "Ward": 26,
+      "Armour": 74
     },
     "flask": null,
     "charm": null,
@@ -3683,8 +3748,8 @@
     ],
     "weapon": null,
     "armour": {
-      "Armour": 135,
-      "Ward": 20
+      "Ward": 20,
+      "Armour": 135
     },
     "flask": null,
     "charm": null,
@@ -3779,8 +3844,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 189,
-      "Ward": 45
+      "Ward": 45,
+      "Armour": 189
     },
     "flask": null,
     "charm": null,
@@ -3843,8 +3908,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 161,
-      "Ward": 116
+      "Ward": 116,
+      "Armour": 161
     },
     "flask": null,
     "charm": null,
@@ -3877,8 +3942,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 112,
-      "Ward": 31
+      "Ward": 31,
+      "Armour": 112
     },
     "flask": null,
     "charm": null,
@@ -3915,8 +3980,8 @@
     ],
     "weapon": null,
     "armour": {
-      "Armour": 79,
-      "Ward": 71
+      "Ward": 71,
+      "Armour": 79
     },
     "flask": null,
     "charm": null,
@@ -4011,8 +4076,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 178,
-      "Ward": 78
+      "Ward": 78,
+      "Armour": 178
     },
     "flask": null,
     "charm": null,
@@ -4075,8 +4140,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 253,
-      "Ward": 42
+      "Ward": 42,
+      "Armour": 253
     },
     "flask": null,
     "charm": null,
@@ -4109,8 +4174,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 133,
-      "Ward": 36
+      "Ward": 36,
+      "Armour": 133
     },
     "flask": null,
     "charm": null,
@@ -4143,8 +4208,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 157,
-      "Ward": 46
+      "Ward": 46,
+      "Armour": 157
     },
     "flask": null,
     "charm": null,
@@ -4241,8 +4306,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 127,
-      "Ward": 180
+      "Ward": 180,
+      "Armour": 127
     },
     "flask": null,
     "charm": null,
@@ -4275,8 +4340,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 174,
-      "Ward": 39
+      "Ward": 39,
+      "Armour": 174
     },
     "flask": null,
     "charm": null,
@@ -4297,17 +4362,18 @@
       "armour",
       "boots",
       "default",
+      "oriath_basetype",
       "str_armour"
     ],
     "requirements": {
-      "level": 52,
-      "str": 69
+      "level": 54,
+      "str": 72
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 199
+      "Armour": 206
     },
     "flask": null,
     "charm": null,
@@ -4332,14 +4398,15 @@
       "str_armour"
     ],
     "requirements": {
-      "level": 52,
-      "str": 69
+      "level": 54,
+      "str": 72
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 175
+      "Ward": 45,
+      "Armour": 206
     },
     "flask": null,
     "charm": null,
@@ -4360,17 +4427,18 @@
       "armour",
       "boots",
       "default",
-      "str_armour"
+      "str_armour",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "str": 86
+      "level": 61,
+      "str": 81
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 244
+      "Armour": 230
     },
     "flask": null,
     "charm": null,
@@ -4395,14 +4463,15 @@
       "str_armour"
     ],
     "requirements": {
-      "level": 65,
-      "str": 86
+      "level": 61,
+      "str": 81
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 211
+      "Ward": 70,
+      "Armour": 207
     },
     "flask": null,
     "charm": null,
@@ -4428,15 +4497,15 @@
     ],
     "requirements": {
       "level": 6,
-      "str": 7,
-      "dex": 7
+      "dex": 7,
+      "str": 7
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 22,
-      "Evasion": 17
+      "Evasion": 17,
+      "Armour": 22
     },
     "flask": null,
     "charm": null,
@@ -4461,15 +4530,15 @@
     ],
     "requirements": {
       "level": 45,
-      "str": 34,
-      "dex": 34
+      "dex": 34,
+      "str": 34
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 96,
-      "Evasion": 86
+      "Evasion": 86,
+      "Armour": 96
     },
     "flask": null,
     "charm": null,
@@ -4494,15 +4563,15 @@
     ],
     "requirements": {
       "level": 65,
-      "str": 47,
-      "dex": 47
+      "dex": 47,
+      "str": 47
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 134,
-      "Evasion": 122
+      "Evasion": 122,
+      "Armour": 134
     },
     "flask": null,
     "charm": null,
@@ -4528,15 +4597,15 @@
     ],
     "requirements": {
       "level": 65,
-      "str": 47,
-      "dex": 47
+      "dex": 47,
+      "str": 47
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 121,
       "Armour": 133,
+      "Evasion": 121,
       "Ward": 42
     },
     "flask": null,
@@ -4564,15 +4633,15 @@
     ],
     "requirements": {
       "level": 6,
-      "str": 7,
-      "dex": 7
+      "dex": 7,
+      "str": 7
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 17,
       "Armour": 22,
+      "Evasion": 17,
       "Ward": 18
     },
     "flask": null,
@@ -4600,8 +4669,8 @@
     ],
     "requirements": {
       "level": 38,
-      "str": 29,
-      "dex": 29
+      "dex": 29,
+      "str": 29
     },
     "implicits": "5% increased Movement Speed",
     "implicit_mod_types": [
@@ -4611,8 +4680,8 @@
     ],
     "weapon": null,
     "armour": {
-      "Evasion": 44,
       "Armour": 50,
+      "Evasion": 44,
       "Ward": 54
     },
     "flask": null,
@@ -4639,15 +4708,15 @@
     ],
     "requirements": {
       "level": 16,
-      "str": 14,
-      "dex": 14
+      "dex": 14,
+      "str": 14
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 41,
-      "Evasion": 35
+      "Evasion": 35,
+      "Armour": 41
     },
     "flask": null,
     "charm": null,
@@ -4672,15 +4741,15 @@
     ],
     "requirements": {
       "level": 51,
-      "str": 38,
-      "dex": 38
+      "dex": 38,
+      "str": 38
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 107,
-      "Evasion": 97
+      "Evasion": 97,
+      "Armour": 107
     },
     "flask": null,
     "charm": null,
@@ -4705,15 +4774,15 @@
     ],
     "requirements": {
       "level": 70,
-      "str": 51,
-      "dex": 51
+      "dex": 51,
+      "str": 51
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 141,
-      "Evasion": 128
+      "Evasion": 128,
+      "Armour": 141
     },
     "flask": null,
     "charm": null,
@@ -4739,15 +4808,15 @@
     ],
     "requirements": {
       "level": 70,
-      "str": 51,
-      "dex": 51
+      "dex": 51,
+      "str": 51
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 87,
       "Armour": 95,
+      "Evasion": 87,
       "Ward": 116
     },
     "flask": null,
@@ -4775,15 +4844,15 @@
     ],
     "requirements": {
       "level": 16,
-      "str": 14,
-      "dex": 14
+      "dex": 14,
+      "str": 14
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 35,
       "Armour": 41,
+      "Evasion": 35,
       "Ward": 26
     },
     "flask": null,
@@ -4811,8 +4880,8 @@
     ],
     "requirements": {
       "level": 38,
-      "str": 29,
-      "dex": 29
+      "dex": 29,
+      "str": 29
     },
     "implicits": "5% increased Movement Speed",
     "implicit_mod_types": [
@@ -4822,8 +4891,8 @@
     ],
     "weapon": null,
     "armour": {
-      "Evasion": 59,
       "Armour": 66,
+      "Evasion": 59,
       "Ward": 34
     },
     "flask": null,
@@ -4850,15 +4919,15 @@
     ],
     "requirements": {
       "level": 33,
-      "str": 26,
-      "dex": 26
+      "dex": 26,
+      "str": 26
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 73,
-      "Evasion": 65
+      "Evasion": 65,
+      "Armour": 73
     },
     "flask": null,
     "charm": null,
@@ -4883,15 +4952,15 @@
     ],
     "requirements": {
       "level": 59,
-      "str": 44,
-      "dex": 44
+      "dex": 44,
+      "str": 44
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 123,
-      "Evasion": 111
+      "Evasion": 111,
+      "Armour": 123
     },
     "flask": null,
     "charm": null,
@@ -4917,15 +4986,15 @@
     ],
     "requirements": {
       "level": 59,
-      "str": 44,
-      "dex": 44
+      "dex": 44,
+      "str": 44
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 107,
       "Armour": 118,
+      "Evasion": 107,
       "Ward": 39
     },
     "flask": null,
@@ -4951,15 +5020,15 @@
     ],
     "requirements": {
       "level": 75,
-      "str": 56,
-      "dex": 56
+      "dex": 56,
+      "str": 56
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 147,
-      "Evasion": 134
+      "Evasion": 134,
+      "Armour": 147
     },
     "flask": null,
     "charm": null,
@@ -4985,15 +5054,15 @@
     ],
     "requirements": {
       "level": 75,
-      "str": 56,
-      "dex": 56
+      "dex": 56,
+      "str": 56
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 117,
       "Armour": 129,
+      "Evasion": 117,
       "Ward": 63
     },
     "flask": null,
@@ -5021,15 +5090,15 @@
     ],
     "requirements": {
       "level": 33,
-      "str": 26,
-      "dex": 26
+      "dex": 26,
+      "str": 26
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 65,
       "Armour": 73,
+      "Evasion": 65,
       "Ward": 34
     },
     "flask": null,
@@ -5057,8 +5126,8 @@
     ],
     "requirements": {
       "level": 40,
-      "str": 30,
-      "dex": 30
+      "dex": 30,
+      "str": 30
     },
     "implicits": "10% increased Movement Speed",
     "implicit_mod_types": [
@@ -5068,8 +5137,8 @@
     ],
     "weapon": null,
     "armour": {
-      "Evasion": 155,
       "Armour": 173,
+      "Evasion": 155,
       "Ward": 21
     },
     "flask": null,
@@ -5096,15 +5165,15 @@
     ],
     "requirements": {
       "level": 45,
-      "str": 34,
-      "dex": 34
+      "dex": 34,
+      "str": 34
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 96,
-      "Evasion": 86
+      "Evasion": 86,
+      "Armour": 96
     },
     "flask": null,
     "charm": null,
@@ -5130,15 +5199,15 @@
     ],
     "requirements": {
       "level": 80,
-      "str": 59,
-      "dex": 59
+      "dex": 59,
+      "str": 59
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 154,
-      "Evasion": 140
+      "Evasion": 140,
+      "Armour": 154
     },
     "flask": null,
     "charm": null,
@@ -5165,15 +5234,15 @@
     ],
     "requirements": {
       "level": 80,
-      "str": 59,
-      "dex": 59
+      "dex": 59,
+      "str": 59
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 59,
       "Armour": 64,
+      "Evasion": 59,
       "Ward": 190
     },
     "flask": null,
@@ -5201,15 +5270,15 @@
     ],
     "requirements": {
       "level": 45,
-      "str": 34,
-      "dex": 34
+      "dex": 34,
+      "str": 34
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 86,
       "Armour": 96,
+      "Evasion": 86,
       "Ward": 39
     },
     "flask": null,
@@ -5237,15 +5306,15 @@
     ],
     "requirements": {
       "level": 55,
-      "str": 41,
-      "dex": 41
+      "dex": 41,
+      "str": 41
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 63,
       "Armour": 69,
+      "Evasion": 63,
       "Ward": 73
     },
     "flask": null,
@@ -5267,19 +5336,20 @@
       "armour",
       "boots",
       "default",
+      "oriath_basetype",
       "str_dex_armour"
     ],
     "requirements": {
-      "level": 52,
-      "str": 38,
-      "dex": 38
+      "level": 54,
+      "dex": 40,
+      "str": 40
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 109,
-      "Evasion": 99
+      "Evasion": 102,
+      "Armour": 113
     },
     "flask": null,
     "charm": null,
@@ -5304,15 +5374,17 @@
       "str_dex_armour"
     ],
     "requirements": {
-      "level": 52,
-      "str": 38,
-      "dex": 38
+      "level": 54,
+      "dex": 40,
+      "str": 40
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 175
+      "Armour": 113,
+      "Evasion": 102,
+      "Ward": 45
     },
     "flask": null,
     "charm": null,
@@ -5333,19 +5405,20 @@
       "armour",
       "boots",
       "default",
-      "str_dex_armour"
+      "str_dex_armour",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "str": 47,
-      "dex": 47
+      "level": 61,
+      "dex": 45,
+      "str": 45
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 134,
-      "Evasion": 122
+      "Evasion": 115,
+      "Armour": 126
     },
     "flask": null,
     "charm": null,
@@ -5370,15 +5443,17 @@
       "str_dex_armour"
     ],
     "requirements": {
-      "level": 65,
-      "str": 47,
-      "dex": 47
+      "level": 61,
+      "dex": 45,
+      "str": 45
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 211
+      "Armour": 114,
+      "Evasion": 103,
+      "Ward": 70
     },
     "flask": null,
     "charm": null,
@@ -5403,16 +5478,16 @@
     ],
     "requirements": {
       "level": 65,
-      "str": 34,
       "dex": 34,
+      "str": 34,
       "int": 34
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 81,
       "Armour": 89,
+      "Evasion": 81,
       "EnergyShield": 25
     },
     "flask": null,
@@ -5439,17 +5514,17 @@
     ],
     "requirements": {
       "level": 65,
-      "str": 34,
       "dex": 34,
+      "str": 34,
       "int": 34
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 61,
       "Ward": 53,
       "Armour": 67,
+      "Evasion": 61,
       "EnergyShield": 19
     },
     "flask": null,
@@ -5476,18 +5551,18 @@
     ],
     "requirements": {
       "level": 65,
-      "str": 34,
       "dex": 34,
+      "str": 34,
       "int": 34
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Evasion": 41,
-      "Ward": 106,
-      "Armour": 45,
-      "EnergyShield": 12
+      "Ward": 148,
+      "Armour": 67,
+      "Evasion": 61,
+      "EnergyShield": 19
     },
     "flask": null,
     "charm": null,
@@ -5520,8 +5595,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 20,
-      "EnergyShield": 10
+      "EnergyShield": 10,
+      "Armour": 20
     },
     "flask": null,
     "charm": null,
@@ -5553,8 +5628,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 96,
-      "EnergyShield": 28
+      "EnergyShield": 28,
+      "Armour": 96
     },
     "flask": null,
     "charm": null,
@@ -5586,8 +5661,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 134,
-      "EnergyShield": 37
+      "EnergyShield": 37,
+      "Armour": 134
     },
     "flask": null,
     "charm": null,
@@ -5620,9 +5695,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 35,
       "Ward": 42,
-      "Armour": 126,
-      "EnergyShield": 35
+      "Armour": 126
     },
     "flask": null,
     "charm": null,
@@ -5656,9 +5731,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 10,
       "Ward": 17,
-      "Armour": 20,
-      "EnergyShield": 10
+      "Armour": 20
     },
     "flask": null,
     "charm": null,
@@ -5691,8 +5766,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 41,
-      "EnergyShield": 15
+      "EnergyShield": 15,
+      "Armour": 41
     },
     "flask": null,
     "charm": null,
@@ -5724,8 +5799,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 107,
-      "EnergyShield": 31
+      "EnergyShield": 31,
+      "Armour": 107
     },
     "flask": null,
     "charm": null,
@@ -5757,8 +5832,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 134,
-      "EnergyShield": 37
+      "EnergyShield": 37,
+      "Armour": 134
     },
     "flask": null,
     "charm": null,
@@ -5791,9 +5866,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 25,
       "Ward": 116,
-      "Armour": 88,
-      "EnergyShield": 25
+      "Armour": 88
     },
     "flask": null,
     "charm": null,
@@ -5827,9 +5902,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 15,
       "Ward": 26,
-      "Armour": 41,
-      "EnergyShield": 15
+      "Armour": 41
     },
     "flask": null,
     "charm": null,
@@ -5867,9 +5942,9 @@
     ],
     "weapon": null,
     "armour": {
+      "EnergyShield": 17,
       "Ward": 41,
-      "Armour": 58,
-      "EnergyShield": 17
+      "Armour": 58
     },
     "flask": null,
     "charm": null,
@@ -5902,8 +5977,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 73,
-      "EnergyShield": 22
+      "EnergyShield": 22,
+      "Armour": 73
     },
     "flask": null,
     "charm": null,
@@ -5935,8 +6010,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 123,
-      "EnergyShield": 34
+      "EnergyShield": 34,
+      "Armour": 123
     },
     "flask": null,
     "charm": null,
@@ -5969,9 +6044,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 32,
       "Ward": 49,
-      "Armour": 113,
-      "EnergyShield": 32
+      "Armour": 113
     },
     "flask": null,
     "charm": null,
@@ -6003,8 +6078,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 134,
-      "EnergyShield": 37
+      "EnergyShield": 37,
+      "Armour": 134
     },
     "flask": null,
     "charm": null,
@@ -6037,9 +6112,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 39,
       "Ward": 42,
-      "Armour": 139,
-      "EnergyShield": 39
+      "Armour": 139
     },
     "flask": null,
     "charm": null,
@@ -6073,9 +6148,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 22,
       "Ward": 34,
-      "Armour": 73,
-      "EnergyShield": 22
+      "Armour": 73
     },
     "flask": null,
     "charm": null,
@@ -6108,8 +6183,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 96,
-      "EnergyShield": 28
+      "EnergyShield": 28,
+      "Armour": 96
     },
     "flask": null,
     "charm": null,
@@ -6142,8 +6217,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 134,
-      "EnergyShield": 37
+      "EnergyShield": 37,
+      "Armour": 134
     },
     "flask": null,
     "charm": null,
@@ -6177,9 +6252,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 16,
       "Ward": 201,
-      "Armour": 59,
-      "EnergyShield": 16
+      "Armour": 59
     },
     "flask": null,
     "charm": null,
@@ -6213,9 +6288,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 28,
       "Ward": 39,
-      "Armour": 96,
-      "EnergyShield": 28
+      "Armour": 96
     },
     "flask": null,
     "charm": null,
@@ -6236,19 +6311,20 @@
       "armour",
       "boots",
       "default",
+      "oriath_basetype",
       "str_int_armour"
     ],
     "requirements": {
-      "level": 52,
-      "str": 38,
-      "int": 38
+      "level": 54,
+      "str": 40,
+      "int": 40
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 109,
-      "EnergyShield": 31
+      "EnergyShield": 32,
+      "Armour": 113
     },
     "flask": null,
     "charm": null,
@@ -6273,15 +6349,17 @@
       "str_int_armour"
     ],
     "requirements": {
-      "level": 52,
-      "str": 38,
-      "int": 38
+      "level": 54,
+      "str": 40,
+      "int": 40
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 175
+      "EnergyShield": 32,
+      "Ward": 45,
+      "Armour": 113
     },
     "flask": null,
     "charm": null,
@@ -6302,19 +6380,20 @@
       "armour",
       "boots",
       "default",
-      "str_int_armour"
+      "str_int_armour",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "str": 47,
-      "int": 47
+      "level": 61,
+      "str": 45,
+      "int": 45
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 134,
-      "EnergyShield": 37
+      "EnergyShield": 35,
+      "Armour": 126
     },
     "flask": null,
     "charm": null,
@@ -6339,15 +6418,17 @@
       "str_int_armour"
     ],
     "requirements": {
-      "level": 65,
-      "str": 47,
-      "int": 47
+      "level": 61,
+      "str": 45,
+      "int": 45
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 211
+      "EnergyShield": 32,
+      "Ward": 70,
+      "Armour": 114
     },
     "flask": null,
     "charm": null,
@@ -6379,8 +6460,8 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Armour": 134,
-      "EnergyShield": 37
+      "EnergyShield": 37,
+      "Armour": 134
     },
     "flask": null,
     "charm": null,
@@ -6413,9 +6494,9 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
+      "EnergyShield": 30,
       "Ward": 53,
-      "Armour": 107,
-      "EnergyShield": 30
+      "Armour": 107
     },
     "flask": null,
     "charm": null,

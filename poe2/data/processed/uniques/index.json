@@ -617,7 +617,7 @@
   },
   {
     "name": "Hyrri's Ire",
-    "base_type": "Armoured Vest",
+    "base_type": "Adorned Coat",
     "slot": "body",
     "league": "Dawn of the Hunt",
     "requires_level": 0,
@@ -761,7 +761,7 @@
   },
   {
     "name": "Vis Mortis",
-    "base_type": "Plated Raiment",
+    "base_type": "Scholar's Raiment",
     "slot": "body",
     "league": "Dawn of the Hunt",
     "requires_level": 0,
@@ -1121,7 +1121,7 @@
   },
   {
     "name": "Thunderstep",
-    "base_type": "Steeltoe Boots",
+    "base_type": "Studded Boots",
     "slot": "boots",
     "league": "",
     "requires_level": 0,
@@ -1652,7 +1652,7 @@
     "base_type": "Engraved Bracers",
     "slot": "gloves",
     "league": "Runes of Aldur",
-    "requires_level": 0,
+    "requires_level": 65,
     "tags": []
   },
   {
@@ -1945,7 +1945,7 @@
   },
   {
     "name": "Alpha's Howl",
-    "base_type": "Armoured Cap",
+    "base_type": "Plumed Cap",
     "slot": "helmet",
     "league": "",
     "requires_level": 0,
@@ -3573,7 +3573,7 @@
   },
   {
     "name": "Collapsing Horizon",
-    "base_type": "Wyrm Quarterstaff",
+    "base_type": "Aeonic Quarterstaff",
     "slot": "staff",
     "league": "",
     "requires_level": 0,

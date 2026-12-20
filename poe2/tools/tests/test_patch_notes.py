@@ -104,10 +104,10 @@ def test_1_0_added_entity_stubs_in_standard_queries() -> None:
     assert any(u["name"] == "Abyssus" and u.get("source") == "patch_1.0.0_notes" for u in abyssus)
 
     cyclone = _run_q("skill", "search", "Cyclone")
-    assert any(g["name"] == "Cyclone" and g.get("source") == "patch_1.0.0_notes" for g in cyclone)
+    assert any(g["name"] == "Cyclone" and (g.get("source") == "patch_1.0.0_notes" or g.get("patch_notes_1_0")) for g in cyclone)
 
     embrace = _run_q("passive", "search", "Embrace the Night")
-    assert any(p["name"] == "Embrace the Night" and p.get("source") == "patch_1.0.0_notes" for p in embrace)
+    assert any(p["name"] == "Embrace the Night" and (p.get("source") == "patch_1.0.0_notes" or p.get("patch_notes_1_0")) for p in embrace)
 
 
 def test_audit_build_and_python_file_size_limit() -> None:

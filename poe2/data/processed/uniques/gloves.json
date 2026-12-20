@@ -44,12 +44,12 @@
     "explicits": [
       "(60-100)% increased Armour",
       "(20-30)% increased Critical Damage Bonus",
-      "Critical Hits inflict Impale",
-      "Critical Hits cannot Extract Impale",
-      "(20-31) to (32-49) Physical Thorns damage"
+      "Critical Hits Impale",
+      "(20-31) to (32-49) Physical Thorns damage",
+      "UniqueCriticalsCannotConsumeImpale1"
     ],
     "tags": [],
-    "raw_text": "Dreadfist\nBolstered Mitts\nLeague: Dawn of the Hunt\n(60-100)% increased Armour\n(20-30)% increased Critical Damage Bonus\nCritical Hits inflict Impale\nCritical Hits cannot Extract Impale\n(20-31) to (32-49) Physical Thorns damage",
+    "raw_text": "Dreadfist\nBolstered Mitts\nLeague: Dawn of the Hunt\n(60-100)% increased Armour\n(20-30)% increased Critical Damage Bonus\nCritical Hits Impale\n(20-31) to (32-49) Physical Thorns damage\nUniqueCriticalsCannotConsumeImpale1",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2
@@ -209,7 +209,7 @@
     "slot": "gloves",
     "league": "Runes of Aldur",
     "source": "",
-    "requires_level": 0,
+    "requires_level": 65,
     "variants": [],
     "implicits": [
       "Grants Skill: Level (1-20) Crushing Fear"
@@ -223,7 +223,7 @@
       "Raven-Touched"
     ],
     "tags": [],
-    "raw_text": "Horror's Flight\nEngraved Bracers\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Crushing Fear\n(200-300)% increased Evasion Rating\n(7-17)% increased Attack Speed\n+(13-23) to Dexterity\nAdds (19-23) to (31-37) Chaos Damage to Attacks\nGain 1 Fear Incarnate when you Cull a target\nRaven-Touched",
+    "raw_text": "Horror's Flight\nEngraved Bracers\nLeague: Runes of Aldur\nRequires Level 65\nImplicits: 1\nGrants Skill: Level (1-20) Crushing Fear\n(200-300)% increased Evasion Rating\n(7-17)% increased Attack Speed\n+(13-23) to Dexterity\nAdds (19-23) to (31-37) Chaos Damage to Attacks\nGain 1 Fear Incarnate when you Cull a target\nRaven-Touched",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2
@@ -240,12 +240,12 @@
     "explicits": [
       "(40-60)% increased Evasion Rating",
       "+(60-100) to Accuracy Rating",
-      "+(5-10) to Intelligence",
+      "+(15-25) to Intelligence",
       "25% increased Attack Speed while on Full Mana",
       "You count as on Full Mana while at 90% of maximum Mana or above"
     ],
     "tags": [],
-    "raw_text": "Idle Hands\nSectioned Bracers\n(40-60)% increased Evasion Rating\n+(60-100) to Accuracy Rating\n+(5-10) to Intelligence\n25% increased Attack Speed while on Full Mana\nYou count as on Full Mana while at 90% of maximum Mana or above",
+    "raw_text": "Idle Hands\nSectioned Bracers\n(40-60)% increased Evasion Rating\n+(60-100) to Accuracy Rating\n+(15-25) to Intelligence\n25% increased Attack Speed while on Full Mana\nYou count as on Full Mana while at 90% of maximum Mana or above",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2
@@ -344,7 +344,7 @@
     "implicits": [],
     "explicits": [
       "(50-80)% increased Energy Shield",
-      "{variant:2}(20-40)% increased Fire Damage",
+      "{variant:2}(30-50)% increased Fire Damage",
       "{variant:2}(10-20)% reduced Cold Damage",
       "{variant:1}+(15-30)% to Fire Resistance",
       "{variant:2}+(20-40)% to Fire Resistance",
@@ -353,7 +353,7 @@
       "Flammability Magnitude is doubled"
     ],
     "tags": [],
-    "raw_text": "Candlemaker\nSombre Gloves\nVariant: Pre 0.1.1\nVariant: Current\n(50-80)% increased Energy Shield\n{variant:2}(20-40)% increased Fire Damage\n{variant:2}(10-20)% reduced Cold Damage\n{variant:1}+(15-30)% to Fire Resistance\n{variant:2}+(20-40)% to Fire Resistance\n{variant:1}-(30-15)% to Cold Resistance\n{variant:2}-(20-10)% to Cold Resistance\nFlammability Magnitude is doubled",
+    "raw_text": "Candlemaker\nSombre Gloves\nVariant: Pre 0.1.1\nVariant: Current\n(50-80)% increased Energy Shield\n{variant:2}(30-50)% increased Fire Damage\n{variant:2}(10-20)% reduced Cold Damage\n{variant:1}+(15-30)% to Fire Resistance\n{variant:2}+(20-40)% to Fire Resistance\n{variant:1}-(30-15)% to Cold Resistance\n{variant:2}-(20-10)% to Cold Resistance\nFlammability Magnitude is doubled",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2
@@ -479,14 +479,14 @@
     "implicits": [],
     "explicits": [
       "(60-100)% increased Energy Shield",
-      "(30-50)% increased Critical Hit Chance",
+      "(30-40)% increased Critical Hit Chance",
       "+(10-20) to Intelligence",
       "+(20-30)% to Cold Resistance",
-      "150% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently",
+      "100% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently",
       "Cannot Regenerate Mana if you haven't dealt a Critical Hit Recently"
     ],
     "tags": [],
-    "raw_text": "Nightscale\nPauascale Gloves\nLeague: Dawn of the Hunt\n(60-100)% increased Energy Shield\n(30-50)% increased Critical Hit Chance\n+(10-20) to Intelligence\n+(20-30)% to Cold Resistance\n150% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently\nCannot Regenerate Mana if you haven't dealt a Critical Hit Recently",
+    "raw_text": "Nightscale\nPauascale Gloves\nLeague: Dawn of the Hunt\n(60-100)% increased Energy Shield\n(30-40)% increased Critical Hit Chance\n+(10-20) to Intelligence\n+(20-30)% to Cold Resistance\n100% increased Mana Regeneration Rate if you've dealt a Critical Hit Recently\nCannot Regenerate Mana if you haven't dealt a Critical Hit Recently",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2
@@ -504,18 +504,18 @@
     ],
     "implicits": [],
     "explicits": [
-      "{variant:1}+(5-10)% to Fire Resistance",
-      "{variant:1}+(5-10)% to Cold Resistance",
-      "{variant:1}+(5-10)% to Lightning Resistance",
-      "{variant:2}Gain (5-10)% of Elemental Damage as Extra Cold Damage",
       "{variant:2}Gain (5-10)% of Elemental Damage as Extra Fire Damage",
       "{variant:2}Gain (5-10)% of Elemental Damage as Extra Lightning Damage",
-      "33% of Elemental Damage Converted to Cold Damage",
+      "{variant:2}Gain (5-10)% of Elemental Damage as Extra Cold Damage",
       "33% of Elemental Damage Converted to Fire Damage",
-      "33% of Elemental Damage Converted to Lightning Damage"
+      "33% of Elemental Damage Converted to Lightning Damage",
+      "33% of Elemental Damage Converted to Cold Damage",
+      "{variant:1}+(5-10)% to Fire Resistance",
+      "{variant:1}+(5-10)% to Cold Resistance",
+      "{variant:1}+(5-10)% to Lightning Resistance"
     ],
     "tags": [],
-    "raw_text": "Painter's Servant\nTorn Gloves\nVariant: Pre 0.1.1\nVariant: Current\n{variant:1}+(5-10)% to Fire Resistance\n{variant:1}+(5-10)% to Cold Resistance\n{variant:1}+(5-10)% to Lightning Resistance\n{variant:2}Gain (5-10)% of Elemental Damage as Extra Cold Damage\n{variant:2}Gain (5-10)% of Elemental Damage as Extra Fire Damage\n{variant:2}Gain (5-10)% of Elemental Damage as Extra Lightning Damage\n33% of Elemental Damage Converted to Cold Damage\n33% of Elemental Damage Converted to Fire Damage\n33% of Elemental Damage Converted to Lightning Damage",
+    "raw_text": "Painter's Servant\nTorn Gloves\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}Gain (5-10)% of Elemental Damage as Extra Fire Damage\n{variant:2}Gain (5-10)% of Elemental Damage as Extra Lightning Damage\n{variant:2}Gain (5-10)% of Elemental Damage as Extra Cold Damage\n33% of Elemental Damage Converted to Fire Damage\n33% of Elemental Damage Converted to Lightning Damage\n33% of Elemental Damage Converted to Cold Damage\n{variant:1}+(5-10)% to Fire Resistance\n{variant:1}+(5-10)% to Cold Resistance\n{variant:1}+(5-10)% to Lightning Resistance",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2
@@ -530,13 +530,13 @@
     "variants": [],
     "implicits": [],
     "explicits": [
-      "(50-70)% increased Armour and Evasion",
-      "(5-10)% increased Attack Speed",
+      "(80-120)% increased Armour and Evasion",
+      "(8-14)% increased Attack Speed",
       "+(20-30) to Intelligence",
       "Decimating Strike"
     ],
     "tags": [],
-    "raw_text": "Aerisvane's Wings\nBurnished Gauntlets\n(50-70)% increased Armour and Evasion\n(5-10)% increased Attack Speed\n+(20-30) to Intelligence\nDecimating Strike"
+    "raw_text": "Aerisvane's Wings\nBurnished Gauntlets\n(80-120)% increased Armour and Evasion\n(8-14)% increased Attack Speed\n+(20-30) to Intelligence\nDecimating Strike"
   },
   {
     "name": "Aurseize",
@@ -642,14 +642,14 @@
     "implicits": [],
     "explicits": [
       "(50-100)% increased Armour and Evasion",
+      "100% of Fire damage Converted to Lightning damage",
       "(5-10)% increased Attack Speed",
       "+(20-30) to Strength",
       "+(20-30) to Dexterity",
-      "+(30-50)% to Lightning Resistance",
-      "100% of Fire damage Converted to Lightning damage"
+      "+(30-50)% to Lightning Resistance"
     ],
     "tags": [],
-    "raw_text": "Valako's Vice\nPlate Gauntlets\nLeague: Dawn of the Hunt\n(50-100)% increased Armour and Evasion\n(5-10)% increased Attack Speed\n+(20-30) to Strength\n+(20-30) to Dexterity\n+(30-50)% to Lightning Resistance\n100% of Fire damage Converted to Lightning damage",
+    "raw_text": "Valako's Vice\nPlate Gauntlets\nLeague: Dawn of the Hunt\n(50-100)% increased Armour and Evasion\n100% of Fire damage Converted to Lightning damage\n(5-10)% increased Attack Speed\n+(20-30) to Strength\n+(20-30) to Dexterity\n+(30-50)% to Lightning Resistance",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2
@@ -668,13 +668,13 @@
     "implicits": [],
     "explicits": [
       "{variant:2}+20 to maximum Energy Shield",
+      "100% of Fire Damage Converted to Cold Damage",
       "+(10-20) to Intelligence",
-      "+(5-15)% to Fire Resistance",
-      "+(5-15)% to Cold Resistance",
-      "100% of Fire Damage Converted to Cold Damage"
+      "+(20-30)% to Fire Resistance",
+      "+(20-30)% to Cold Resistance"
     ],
     "tags": [],
-    "raw_text": "Blueflame Bracers\nGoldcast Cuffs\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}+20 to maximum Energy Shield\n+(10-20) to Intelligence\n+(5-15)% to Fire Resistance\n+(5-15)% to Cold Resistance\n100% of Fire Damage Converted to Cold Damage",
+    "raw_text": "Blueflame Bracers\nGoldcast Cuffs\nVariant: Pre 0.1.1\nVariant: Current\n{variant:2}+20 to maximum Energy Shield\n100% of Fire Damage Converted to Cold Damage\n+(10-20) to Intelligence\n+(20-30)% to Fire Resistance\n+(20-30)% to Cold Resistance",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2
@@ -815,14 +815,14 @@
     ],
     "implicits": [],
     "explicits": [
-      "(30-60)% increased Evasion and Energy Shield",
-      "+(30-50) to maximum Life",
+      "(70-100)% increased Evasion and Energy Shield",
+      "+(60-90) to maximum Life",
       "{variant:2}(20-30)% increased Critical Damage Bonus",
       "Flasks do not recover Life",
       "On-Kill Effects happen twice"
     ],
     "tags": [],
-    "raw_text": "Killjoy\nLinen Wraps\nVariant: Pre 0.1.1\nVariant: Current\n(30-60)% increased Evasion and Energy Shield\n+(30-50) to maximum Life\n{variant:2}(20-30)% increased Critical Damage Bonus\nFlasks do not recover Life\nOn-Kill Effects happen twice",
+    "raw_text": "Killjoy\nLinen Wraps\nVariant: Pre 0.1.1\nVariant: Current\n(70-100)% increased Evasion and Energy Shield\n+(60-90) to maximum Life\n{variant:2}(20-30)% increased Critical Damage Bonus\nFlasks do not recover Life\nOn-Kill Effects happen twice",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2
@@ -844,12 +844,12 @@
       "(30-50)% increased Evasion and Energy Shield",
       "(4-6)% increased Attack Speed",
       "{variant:3}Cannot inflict Elemental Ailments",
+      "All Damage from Hits Contributes to Poison Magnitude",
       "{variant:1}(5-10)% chance to Poison on Hit",
-      "{variant:2,3}(20-30)% chance to Poison on Hit",
-      "All Damage from Hits Contributes to Poison Magnitude"
+      "{variant:2,3}(20-30)% chance to Poison on Hit"
     ],
     "tags": [],
-    "raw_text": "Plaguefinger\nGauze Wraps\nVariant: Pre 0.1.1\nVariant: Pre 0.5.0\nVariant: Current\n(30-50)% increased Evasion and Energy Shield\n(4-6)% increased Attack Speed\n{variant:3}Cannot inflict Elemental Ailments\n{variant:1}(5-10)% chance to Poison on Hit\n{variant:2,3}(20-30)% chance to Poison on Hit\nAll Damage from Hits Contributes to Poison Magnitude",
+    "raw_text": "Plaguefinger\nGauze Wraps\nVariant: Pre 0.1.1\nVariant: Pre 0.5.0\nVariant: Current\n(30-50)% increased Evasion and Energy Shield\n(4-6)% increased Attack Speed\n{variant:3}Cannot inflict Elemental Ailments\nAll Damage from Hits Contributes to Poison Magnitude\n{variant:1}(5-10)% chance to Poison on Hit\n{variant:2,3}(20-30)% chance to Poison on Hit",
     "item_class": "Gloves",
     "inventory_width": 2,
     "inventory_height": 2

@@ -131,7 +131,31 @@ def test_real_knight_build_file_is_valid() -> None:
     assert report["errors"] == []
     assert report["warnings"] == []
     assert report["summary"]["ascendancy"] == "Duelist2"
-    assert report["summary"]["passive_entries"] == 127
+    assert report["summary"]["passive_entries"] == 90
+
+
+def test_real_knight_giants_blood_build_is_valid() -> None:
+    target = BUILDS_POE2_ROOT / "knight-blood-cyclone-giants-blood" / "knight-blood-cyclone-giants-blood.build"
+    assert target.is_file()
+    report = validate_build_file(target)
+    assert report["valid"] is True, f"Errors: {report['errors']}"
+    assert report["errors"] == []
+    assert report["warnings"] == []
+    assert report["summary"]["ascendancy"] == "Duelist2"
+    assert report["summary"]["passive_entries"] == 129
+    assert report["summary"]["passive_intervals"] == [[72, 100]]
+
+    xml_text, summary = convert_build_file_to_pob_xml(target)
+    assert summary["class"] == "Duelist"
+    assert summary["ascendancy"] == "Knight"
+    assert len(summary["stages"]) == 1
+    inspected = inspect_pob_xml(xml_text, name="KnightGB")
+    assert inspected["tree"]["spec_count"] == 1
+    assert len(inspected["skills"]) == 10
+    assert inspected["skills"][0]["gems"][0]["name"] == "Cyclone"
+    assert "Amulet" in inspected["items"]
+    assert "Stone of Lazhwar" in "\n".join(inspected["items"]["Amulet"]["lines"])
+    assert "Weapon 2" not in inspected["items"]
 
 
 def test_rejects_mastery_node_fake_charm_slot_and_bare_angle_bracket() -> None:
@@ -154,7 +178,7 @@ def test_convert_knight_build_to_pob_xml_multi_stage() -> None:
     xml_text, summary = convert_build_file_to_pob_xml(target)
     assert summary["class"] == "Duelist"
     assert summary["ascendancy"] == "Knight"
-    assert len(summary["stages"]) == 4
+    assert len(summary["stages"]) == 3
 
     root = ET.fromstring(xml_text)
     specs = root.findall("Tree/Spec")
@@ -163,13 +187,12 @@ def test_convert_knight_build_to_pob_xml_multi_stage() -> None:
     assert [s.attrib["title"] for s in specs] == [
         "Stage 1 (Lv 1-22)",
         "Stage 2 (Lv 23-40)",
-        "Stage 3 (Lv 41-65)",
-        "Stage 4 (Lv 66-100)",
+        "Stage 3 (Lv 41-100)",
     ]
-    assert len(skill_sets) == 4
-    assert len(item_sets) == 4
+    assert len(skill_sets) == 3
+    assert len(item_sets) == 3
 
-    # Duelist start (50986) in all stages; Knight start (39383) only in Stages 2-4
+    # Duelist start (50986) in all stages; Knight start (39383) only in Stages 2-3
     assert "50986" in specs[0].attrib["nodes"].split(",")
     assert "39383" not in specs[0].attrib["nodes"].split(",")
     for spec in specs[1:]:
@@ -178,7 +201,7 @@ def test_convert_knight_build_to_pob_xml_multi_stage() -> None:
         assert "39383" in nlist
 
     # AttributeOverride always emits strNodes, dexNodes, intNodes
-    attr_ov = specs[3].find("Overrides/AttributeOverride")
+    attr_ov = specs[2].find("Overrides/AttributeOverride")
     assert attr_ov is not None
     assert {"strNodes", "dexNodes", "intNodes"} <= set(attr_ov.attrib)
     assert attr_ov.attrib["strNodes"] != ""
@@ -207,8 +230,8 @@ def test_convert_knight_build_to_pob_xml_multi_stage() -> None:
     assert notes_text.count("- [Lv 14-100] Blade Plunge:") == 1
 
     inspected = inspect_pob_xml(xml_text, name="Knight")
-    assert inspected["tree"]["spec_count"] == 4
-    assert len(inspected["skills"]) == 11
+    assert inspected["tree"]["spec_count"] == 3
+    assert len(inspected["skills"]) == 9
     assert summary["synthesized_items"] > 0
     for iset in item_sets:
         assert len(iset.findall("Slot")) == 9
@@ -217,7 +240,7 @@ def test_convert_knight_build_to_pob_xml_multi_stage() -> None:
     amulet_lines = "\n".join(inspected["items"]["Amulet"]["lines"])
     assert "Allocates Barbed Head" in amulet_lines
     w1_lines = "\n".join(inspected["items"]["Weapon 1"]["lines"])
-    assert any(b in w1_lines for b in ("Balanced Longsword", "Flamberge", "Greatsword"))
+    assert any(b in w1_lines for b in ("Saw Blade", "Claymore", "Montante", "Dread Longsword"))
     assert "increased Physical Damage" in w1_lines
     code = encode_share_code(xml_text)
     assert len(code) > 40

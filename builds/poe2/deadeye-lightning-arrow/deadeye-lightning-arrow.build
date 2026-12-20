@@ -912,7 +912,7 @@
           "additional_text": "Triggers +25% extra Lightning on Shock/Electrocute in 1.0"
         },
         {
-          "id": "Metadata/Items/Gems/SupportGemLightningPenetration",
+          "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
           "level_interval": [
             23,
             100
@@ -972,7 +972,7 @@
           ]
         },
         {
-          "id": "Metadata/Items/Gems/SupportGemLightningPenetration",
+          "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
           "level_interval": [
             23,
             100
@@ -1048,7 +1048,7 @@
           ]
         },
         {
-          "id": "Metadata/Items/Gems/SupportGemLightningPenetration",
+          "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
           "level_interval": [
             23,
             100
@@ -1176,7 +1176,7 @@
           ]
         },
         {
-          "id": "Metadata/Items/Gems/SupportGemLightningPenetration",
+          "id": "Metadata/Items/Gems/SupportGemElementalPenetration",
           "level_interval": [
             23,
             100

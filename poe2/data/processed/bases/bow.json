@@ -23,11 +23,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 6,
       "PhysicalMax": 9,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 6
     },
     "armour": null,
     "flask": null,
@@ -58,14 +58,16 @@
       "level": 50,
       "dex": 89
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Targets can be affected by +1 of your Poisons at the same time",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "PhysicalMin": 38,
-      "PhysicalMax": 57,
+      "PhysicalMax": 55,
       "CritChanceBase": 5,
-      "AttackRateBase": 1.2,
-      "Range": 120
+      "AttackRateBase": 1.15,
+      "Range": 120,
+      "PhysicalMin": 37
     },
     "armour": null,
     "flask": null,
@@ -73,7 +75,47 @@
     "shield": null
   },
   {
-    "name": "Greatbow",
+    "name": "Chieftain Bow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow10Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 76,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "karui_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 76,
+      "dex": 163
+    },
+    "implicits": "Targets can be affected by +1 of your Poisons at the same time",
+    "implicit_mod_types": [
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 79,
+      "CritChanceBase": 5,
+      "AttackRateBase": 1.15,
+      "Range": 120,
+      "PhysicalMin": 38
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Double Limb Bow",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow11",
     "slot": "bow",
     "type": "Bow",
@@ -86,24 +128,26 @@
     "tags": [
       "bow",
       "default",
+      "oriath_basetype",
       "ranged",
       "two_hand_weapon",
       "twohand",
       "weapon"
     ],
     "requirements": {
-      "level": 52,
-      "str": 92,
-      "dex": 92
+      "level": 54,
+      "dex": 96
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Repeatable Attacks have (20-25)% chance to Repeat an additional time",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "PhysicalMin": 40,
-      "PhysicalMax": 82,
-      "CritChanceBase": 6.5,
+      "PhysicalMax": 55,
+      "CritChanceBase": 5,
       "AttackRateBase": 1.15,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 37
     },
     "armour": null,
     "flask": null,
@@ -111,7 +155,7 @@
     "shield": null
   },
   {
-    "name": "Double Limb Bow",
+    "name": "Greatbow",
     "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12",
     "slot": "bow",
     "type": "Bow",
@@ -124,23 +168,70 @@
     "tags": [
       "bow",
       "default",
+      "oriath_basetype",
       "ranged",
       "two_hand_weapon",
       "twohand",
       "weapon"
     ],
     "requirements": {
-      "level": 56,
-      "dex": 99
+      "level": 58,
+      "dex": 66,
+      "str": 66
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "+20% to Maximum Quality\n50% reduced Projectile Range",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
     "weapon": {
-      "PhysicalMin": 42,
-      "PhysicalMax": 63,
+      "PhysicalMax": 68,
+      "CritChanceBase": 6.5,
+      "AttackRateBase": 1.1,
+      "Range": 120,
+      "PhysicalMin": 33
+    },
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Warbow",
+    "base_id": "Metadata/Items/Weapons/TwoHandWeapons/Bows/FourBow12Endgame",
+    "slot": "bow",
+    "type": "Bow",
+    "sub_type": "",
+    "item_class": "Bow",
+    "drop_level": 75,
+    "socket_limit": 4,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "bow",
+      "default",
+      "oriath_basetype",
+      "ranged",
+      "two_hand_weapon",
+      "twohand",
+      "weapon"
+    ],
+    "requirements": {
+      "level": 75,
+      "dex": 153,
+      "str": 41
+    },
+    "implicits": "+20% to Maximum Quality\n50% reduced Projectile Range",
+    "implicit_mod_types": [
+      {},
+      {}
+    ],
+    "weapon": {
+      "PhysicalMax": 77,
       "CritChanceBase": 5,
-      "AttackRateBase": 1.2,
-      "Range": 120
+      "AttackRateBase": 1.1,
+      "Range": 120,
+      "PhysicalMin": 46
     },
     "armour": null,
     "flask": null,
@@ -167,17 +258,19 @@
       "weapon"
     ],
     "requirements": {
-      "level": 65,
-      "dex": 114
+      "level": 61,
+      "dex": 108
     },
-    "implicits": "",
-    "implicit_mod_types": [],
+    "implicits": "Mark Skills have +1 to Limit",
+    "implicit_mod_types": [
+      {}
+    ],
     "weapon": {
-      "PhysicalMin": 45,
       "PhysicalMax": 75,
       "CritChanceBase": 5,
-      "AttackRateBase": 1.2,
-      "Range": 120
+      "AttackRateBase": 1.15,
+      "Range": 120,
+      "PhysicalMin": 45
     },
     "armour": null,
     "flask": null,
@@ -211,11 +304,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 7,
       "PhysicalMax": 14,
       "CritChanceBase": 5,
       "AttackRateBase": 1.25,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 7
     },
     "armour": null,
     "flask": null,
@@ -248,11 +341,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 29,
       "PhysicalMax": 54,
       "CritChanceBase": 5,
       "AttackRateBase": 1.25,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 29
     },
     "armour": null,
     "flask": null,
@@ -285,11 +378,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 41,
       "PhysicalMax": 76,
       "CritChanceBase": 5,
       "AttackRateBase": 1.25,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 41
     },
     "armour": null,
     "flask": null,
@@ -320,16 +413,16 @@
       "level": 11,
       "dex": 23
     },
-    "implicits": "(25-35)% chance to Chain an additional time",
+    "implicits": "Projectile Attacks have (25-35)% chance to Chain",
     "implicit_mod_types": [
       {}
     ],
     "weapon": {
-      "PhysicalMin": 12,
       "PhysicalMax": 20,
       "CritChanceBase": 5,
       "AttackRateBase": 1.15,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 12
     },
     "armour": null,
     "flask": null,
@@ -359,16 +452,16 @@
       "level": 48,
       "dex": 86
     },
-    "implicits": "(25-35)% chance to Chain an additional time",
+    "implicits": "Projectile Attacks have (25-35)% chance to Chain",
     "implicit_mod_types": [
       {}
     ],
     "weapon": {
-      "PhysicalMin": 35,
       "PhysicalMax": 53,
       "CritChanceBase": 5,
       "AttackRateBase": 1.15,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 35
     },
     "armour": null,
     "flask": null,
@@ -398,16 +491,16 @@
       "level": 77,
       "dex": 163
     },
-    "implicits": "(25-35)% chance to Chain an additional time",
+    "implicits": "Projectile Attacks have (25-35)% chance to Chain",
     "implicit_mod_types": [
       {}
     ],
     "weapon": {
-      "PhysicalMin": 53,
       "PhysicalMax": 88,
       "CritChanceBase": 5,
       "AttackRateBase": 1.15,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 53
     },
     "armour": null,
     "flask": null,
@@ -441,11 +534,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 15,
       "PhysicalMax": 31,
       "CritChanceBase": 5,
       "AttackRateBase": 1.1,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 15
     },
     "armour": null,
     "flask": null,
@@ -479,11 +572,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 19,
       "PhysicalMax": 31,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 19
     },
     "armour": null,
     "flask": null,
@@ -516,11 +609,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 36,
       "PhysicalMax": 61,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 36
     },
     "armour": null,
     "flask": null,
@@ -553,11 +646,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 49,
       "PhysicalMax": 82,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 49
     },
     "armour": null,
     "flask": null,
@@ -588,18 +681,18 @@
       "level": 28,
       "dex": 52
     },
-    "implicits": "+50% Surpassing chance to fire an additional Arrow",
+    "implicits": "Bow Attacks have +50% Surpassing chance to fire an additional Projectile",
     "implicit_mod_types": [
       [
         "attack"
       ]
     ],
     "weapon": {
-      "PhysicalMin": 19,
       "PhysicalMax": 35,
       "CritChanceBase": 5,
       "AttackRateBase": 1.15,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 19
     },
     "armour": null,
     "flask": null,
@@ -629,18 +722,18 @@
       "level": 54,
       "dex": 96
     },
-    "implicits": "+50% Surpassing chance to fire an additional Arrow",
+    "implicits": "Bow Attacks have +50% Surpassing chance to fire an additional Projectile",
     "implicit_mod_types": [
       [
         "attack"
       ]
     ],
     "weapon": {
-      "PhysicalMin": 32,
       "PhysicalMax": 60,
       "CritChanceBase": 5,
       "AttackRateBase": 1.15,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 32
     },
     "armour": null,
     "flask": null,
@@ -670,18 +763,18 @@
       "level": 78,
       "dex": 163
     },
-    "implicits": "+50% Surpassing chance to fire an additional Arrow",
+    "implicits": "Bow Attacks have +50% Surpassing chance to fire an additional Projectile",
     "implicit_mod_types": [
       [
         "attack"
       ]
     ],
     "weapon": {
-      "PhysicalMin": 39,
       "PhysicalMax": 72,
       "CritChanceBase": 5,
       "AttackRateBase": 1.15,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 39
     },
     "armour": null,
     "flask": null,
@@ -715,13 +808,13 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
+      "PhysicalMax": 37,
+      "CritChanceBase": 6.5,
       "ChaosMin": 7,
-      "PhysicalMin": 22,
-      "PhysicalMax": 36,
-      "CritChanceBase": 5,
-      "AttackRateBase": 1.2,
+      "ChaosMax": 19,
       "Range": 120,
-      "ChaosMax": 19
+      "AttackRateBase": 1.2,
+      "PhysicalMin": 22
     },
     "armour": null,
     "flask": null,
@@ -754,13 +847,13 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "ChaosMin": 14,
-      "PhysicalMin": 35,
       "PhysicalMax": 59,
       "CritChanceBase": 5,
-      "AttackRateBase": 1.2,
+      "ChaosMin": 14,
+      "ChaosMax": 32,
       "Range": 120,
-      "ChaosMax": 32
+      "AttackRateBase": 1.2,
+      "PhysicalMin": 35
     },
     "armour": null,
     "flask": null,
@@ -793,13 +886,13 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
+      "PhysicalMax": 75,
+      "CritChanceBase": 6.5,
       "ChaosMin": 28,
-      "PhysicalMin": 47,
-      "PhysicalMax": 79,
-      "CritChanceBase": 5,
-      "AttackRateBase": 1.2,
+      "ChaosMax": 64,
       "Range": 120,
-      "ChaosMax": 64
+      "AttackRateBase": 1.2,
+      "PhysicalMin": 45
     },
     "armour": null,
     "flask": null,
@@ -833,11 +926,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 31,
       "PhysicalMax": 47,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 31
     },
     "armour": null,
     "flask": null,
@@ -870,11 +963,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 46,
       "PhysicalMax": 69,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 46
     },
     "armour": null,
     "flask": null,
@@ -907,11 +1000,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 56,
       "PhysicalMax": 84,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 56
     },
     "armour": null,
     "flask": null,
@@ -942,16 +1035,16 @@
       "level": 45,
       "dex": 80
     },
-    "implicits": "50% reduced Projectile Range",
+    "implicits": "Bow Rain Skills fire 50% increased number of Projectiles",
     "implicit_mod_types": [
       {}
     ],
     "weapon": {
-      "PhysicalMin": 39,
-      "PhysicalMax": 72,
+      "PhysicalMax": 57,
       "CritChanceBase": 5,
-      "AttackRateBase": 1.1,
-      "Range": 120
+      "AttackRateBase": 1.15,
+      "Range": 120,
+      "PhysicalMin": 31
     },
     "armour": null,
     "flask": null,
@@ -982,16 +1075,16 @@
       "level": 78,
       "dex": 163
     },
-    "implicits": "50% reduced Projectile Range",
+    "implicits": "Bow Rain Skills fire 50% increased number of Projectiles",
     "implicit_mod_types": [
       {}
     ],
     "weapon": {
-      "PhysicalMin": 62,
-      "PhysicalMax": 115,
+      "PhysicalMax": 91,
       "CritChanceBase": 5,
-      "AttackRateBase": 1.1,
-      "Range": 120
+      "AttackRateBase": 1.15,
+      "Range": 120,
+      "PhysicalMin": 49
     },
     "armour": null,
     "flask": null,
@@ -1024,11 +1117,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 41,
       "PhysicalMax": 76,
       "CritChanceBase": 5,
       "AttackRateBase": 1.25,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 41
     },
     "armour": null,
     "flask": null,
@@ -1063,11 +1156,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "ChaosMin": 42,
-      "ChaosMax": 62,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 120
+      "ChaosMax": 62,
+      "Range": 120,
+      "ChaosMin": 42
     },
     "armour": null,
     "flask": null,
@@ -1102,11 +1195,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 30,
       "PhysicalMax": 56,
       "CritChanceBase": 5,
       "AttackRateBase": 1.25,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 30
     },
     "armour": null,
     "flask": null,
@@ -1143,11 +1236,11 @@
       {}
     ],
     "weapon": {
-      "PhysicalMin": 44,
       "PhysicalMax": 81,
       "CritChanceBase": 5,
       "AttackRateBase": 1.4,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 44
     },
     "armour": null,
     "flask": null,
@@ -1170,6 +1263,7 @@
       "default",
       "ezomyte_basetype",
       "ranged",
+      "runeforged",
       "two_hand_weapon",
       "twohand",
       "weapon"
@@ -1178,16 +1272,16 @@
       "level": 40,
       "dex": 72
     },
-    "implicits": "(25-35)% chance to Chain an additional time",
+    "implicits": "Projectile Attacks have (25-35)% chance to Chain",
     "implicit_mod_types": [
       {}
     ],
     "weapon": {
-      "PhysicalMin": 38,
       "PhysicalMax": 63,
       "CritChanceBase": 5,
       "AttackRateBase": 1.15,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 38
     },
     "armour": null,
     "flask": null,
@@ -1222,11 +1316,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 41,
       "PhysicalMax": 84,
       "CritChanceBase": 5,
       "AttackRateBase": 1.1,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 41
     },
     "armour": null,
     "flask": null,
@@ -1261,11 +1355,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 53,
       "PhysicalMax": 88,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 53
     },
     "armour": null,
     "flask": null,
@@ -1297,18 +1391,18 @@
       "level": 55,
       "dex": 97
     },
-    "implicits": "+50% Surpassing chance to fire an additional Arrow",
+    "implicits": "Bow Attacks have +50% Surpassing chance to fire an additional Projectile",
     "implicit_mod_types": [
       [
         "attack"
       ]
     ],
     "weapon": {
-      "PhysicalMin": 45,
       "PhysicalMax": 83,
       "CritChanceBase": 6.5,
       "AttackRateBase": 1.15,
-      "Range": 120
+      "Range": 120,
+      "PhysicalMin": 45
     },
     "armour": null,
     "flask": null,
@@ -1343,13 +1437,13 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "ChaosMin": 7,
-      "PhysicalMin": 44,
       "PhysicalMax": 67,
       "CritChanceBase": 10,
-      "AttackRateBase": 1.2,
+      "ChaosMin": 7,
+      "ChaosMax": 19,
       "Range": 120,
-      "ChaosMax": 19
+      "AttackRateBase": 1.2,
+      "PhysicalMin": 44
     },
     "armour": null,
     "flask": null,

@@ -10,6 +10,7 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any
 
+from poe2_vault.extract.gem_obtainability import build_unobtainable_base_ids
 from poe2_vault.paths import PROCESSED_ROOT, RAW_GGG_TREE_ROOT, RAW_REPOE_ROOT
 
 ALLOWED_ROOT_KEYS = frozenset({
@@ -52,6 +53,7 @@ class BuildPlannerRefData:
     asc_id_to_class: dict[str, str]
     base_items: dict[str, dict[str, Any]]
     unique_names: frozenset[str]
+    unobtainable_gem_ids: frozenset[str] = frozenset()
 
 
 def infer_node_ascendancy(node: dict[str, Any]) -> str | None:
@@ -150,6 +152,7 @@ def load_ref_data() -> BuildPlannerRefData:
         asc_id_to_class=asc_id_to_class,
         base_items=base_items,
         unique_names=frozenset(unique_names),
+        unobtainable_gem_ids=build_unobtainable_base_ids(RAW_REPOE_ROOT, PROCESSED_ROOT),
     )
 
 

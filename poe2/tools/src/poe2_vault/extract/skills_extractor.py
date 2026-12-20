@@ -6,6 +6,11 @@ import json
 from pathlib import Path
 from typing import Any
 
+from poe2_vault.extract.gem_obtainability import (
+    enrich_gem_record,
+    load_removed_1_0_gem_names,
+    load_repoe_gem_lookup,
+)
 from poe2_vault.extract.lua_loader import create_pob_lua_runtime, eval_lua_file, lua_to_python
 from poe2_vault.extract.repoe_fallback import extract_skills_from_repoe
 from poe2_vault.paths import POB_SRC_ROOT, PROCESSED_ROOT, RAW_REPOE_ROOT
@@ -77,6 +82,8 @@ def extract_skills(
     if not isinstance(gems_py, dict):
         gems_py = {}
 
+    by_base_id, by_ge = load_repoe_gem_lookup(raw_repoe)
+    removed_names = load_removed_1_0_gem_names(out_root)
     gems_index: list[dict[str, Any]] = []
     for game_id, g in gems_py.items():
         if not isinstance(g, dict):
@@ -123,6 +130,7 @@ def extract_skills(
             "stat_sets_count": len(stat_sets),
             "constant_stats": first_set.get("constantStats") or [],
         }
+        enrich_gem_record(rec, by_base_id, by_ge, removed_names)
         gems_index.append(rec)
 
     buckets: dict[str, list[dict[str, Any]]] = {

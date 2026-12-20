@@ -161,7 +161,7 @@
     "shield": null
   },
   {
-    "name": "Elegant Focus",
+    "name": "Attuned Focus",
     "base_id": "Metadata/Items/Armours/Focii/FourFocus11",
     "slot": "focus",
     "type": "Focus",
@@ -175,17 +175,18 @@
       "armour",
       "default",
       "focus",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ],
     "requirements": {
-      "level": 52,
-      "int": 74
+      "level": 54,
+      "int": 77
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 47
+      "EnergyShield": 49
     },
     "flask": null,
     "charm": null,
@@ -210,21 +211,22 @@
       "runeforged"
     ],
     "requirements": {
-      "level": 52,
-      "int": 74
+      "level": 54,
+      "int": 77
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 146
+      "EnergyShield": 49,
+      "Ward": 42
     },
     "flask": null,
     "charm": null,
     "shield": null
   },
   {
-    "name": "Attuned Focus",
+    "name": "Radiant Focus",
     "base_id": "Metadata/Items/Armours/Focii/FourFocus12",
     "slot": "focus",
     "type": "Focus",
@@ -238,7 +240,8 @@
       "armour",
       "default",
       "focus",
-      "int_armour"
+      "int_armour",
+      "oriath_basetype"
     ],
     "requirements": {
       "level": 57,
@@ -280,14 +283,15 @@
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 157
+      "EnergyShield": 46,
+      "Ward": 63
     },
     "flask": null,
     "charm": null,
     "shield": null
   },
   {
-    "name": "Magus Focus",
+    "name": "Oracular Focus",
     "base_id": "Metadata/Items/Armours/Focii/FourFocus13",
     "slot": "focus",
     "type": "Focus",
@@ -301,17 +305,18 @@
       "armour",
       "default",
       "focus",
-      "int_armour"
+      "int_armour",
+      "thebeast_basetype"
     ],
     "requirements": {
-      "level": 65,
-      "int": 91
+      "level": 61,
+      "int": 86
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "EnergyShield": 56
+      "EnergyShield": 54
     },
     "flask": null,
     "charm": null,
@@ -336,14 +341,15 @@
       "runeforged"
     ],
     "requirements": {
-      "level": 65,
-      "int": 91
+      "level": 61,
+      "int": 86
     },
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": null,
     "armour": {
-      "Ward": 176
+      "EnergyShield": 43,
+      "Ward": 83
     },
     "flask": null,
     "charm": null,

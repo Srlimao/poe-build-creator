@@ -27,13 +27,14 @@ def sync_main(
     no_pob: bool = typer.Option(False, "--no-pob", help="Extract strictly from official GGG Tree + RePoE2 JSONs without PoB Lua."),
     tree_source: str = typer.Option("auto", "--tree-source", help="Passive tree source: auto|pob|ggg"),
     snapshot_engine: bool = typer.Option(False, "--snapshot-engine", help="Save and verify a slim preserved headless PoB2 damage engine snapshot."),
+    branch: str = typer.Option("dev", "--branch", help="PoB2 GitHub branch to check/sync (dev|master)."),
     as_json: bool = typer.Option(False, "--json", help="Emit JSON output (with --audit or --check-sources)."),
 ) -> None:
     """Run the full PoE2 data synchronization and indexing pipeline (or --audit / --check-sources)."""
     if check_sources:
         from poe2_vault.sync.source_checker import check_all_sources
 
-        check_all_sources(as_json=as_json)
+        check_all_sources(as_json=as_json, branch=branch)
         return
     if audit:
         from poe2_vault.sync.release_audit import run_release_audit
@@ -49,6 +50,7 @@ def sync_main(
         no_pob=no_pob,
         tree_source=tree_source,
         snapshot_engine=snapshot_engine,
+        branch=branch,
     )
 
 

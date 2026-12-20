@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Prospero's Coin",
+    "base_id": "Metadata/Items/AssassinCoins/AssassinCoin1",
+    "slot": "coin",
+    "type": "Prospero's Coin",
+    "sub_type": "",
+    "item_class": "AssassinCoin",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  },
+  {
+    "name": "Prospero's Coin",
+    "base_id": "Metadata/Items/AssassinCoins/AssassinCoin2",
+    "slot": "coin",
+    "type": "Prospero's Coin",
+    "sub_type": "",
+    "item_class": "AssassinCoin",
+    "drop_level": 1,
+    "socket_limit": 0,
+    "spirit": null,
+    "charm_limit": null,
+    "tags": [
+      "default"
+    ],
+    "requirements": {},
+    "implicits": "",
+    "implicit_mod_types": [],
+    "weapon": null,
+    "armour": null,
+    "flask": null,
+    "charm": null,
+    "shield": null
+  }
+]

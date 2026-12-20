@@ -73,10 +73,10 @@
       "(80-100)% increased Spell Damage",
       "(30-50)% increased Critical Hit Chance for Spells",
       "Gain (10-15) Mana per enemy killed",
-      "25% chance to not destroy Corpses when Consuming Corpses"
+      "25% chance to not destroy Corpses when Consuming them"
     ],
     "tags": [],
-    "raw_text": "Enezun's Charge\nVolatile Wand\nImplicits: 1\nGrants Skill: Level (1-20) Volatile Dead\n(80-100)% increased Spell Damage\n(30-50)% increased Critical Hit Chance for Spells\nGain (10-15) Mana per enemy killed\n25% chance to not destroy Corpses when Consuming Corpses",
+    "raw_text": "Enezun's Charge\nVolatile Wand\nImplicits: 1\nGrants Skill: Level (1-20) Volatile Dead\n(80-100)% increased Spell Damage\n(30-50)% increased Critical Hit Chance for Spells\nGain (10-15) Mana per enemy killed\n25% chance to not destroy Corpses when Consuming them",
     "item_class": "Wand",
     "inventory_width": 1,
     "inventory_height": 3
@@ -116,15 +116,15 @@
       "Grants Skill: Level (1-20) Coiling Bolts"
     ],
     "explicits": [
+      "Spell Hits Gain (23-31)% of Damage as Extra Chaos Damage per Curse on target",
+      "Spell Hits Gain (23-31)% of Damage as Extra Physical Damage per Curse on target",
       "(71-113)% increased Spell Damage",
       "(7-13)% increased Cast Speed",
       "Magnitudes of Curses you inflict are zero",
-      "Curses you inflict ignore Curse limit",
-      "Spell Hits Gain (23-31)% of Damage as Extra Chaos Damage per Curse on target",
-      "Spell Hits Gain (23-31)% of Damage as Extra Physical Damage per Curse on target"
+      "Curses you inflict ignore Curse limit"
     ],
     "tags": [],
-    "raw_text": "Liminal Coil\nTwisted Wand\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Coiling Bolts\n(71-113)% increased Spell Damage\n(7-13)% increased Cast Speed\nMagnitudes of Curses you inflict are zero\nCurses you inflict ignore Curse limit\nSpell Hits Gain (23-31)% of Damage as Extra Chaos Damage per Curse on target\nSpell Hits Gain (23-31)% of Damage as Extra Physical Damage per Curse on target",
+    "raw_text": "Liminal Coil\nTwisted Wand\nLeague: Runes of Aldur\nImplicits: 1\nGrants Skill: Level (1-20) Coiling Bolts\nSpell Hits Gain (23-31)% of Damage as Extra Chaos Damage per Curse on target\nSpell Hits Gain (23-31)% of Damage as Extra Physical Damage per Curse on target\n(71-113)% increased Spell Damage\n(7-13)% increased Cast Speed\nMagnitudes of Curses you inflict are zero\nCurses you inflict ignore Curse limit",
     "item_class": "Wand",
     "inventory_width": 1,
     "inventory_height": 3
@@ -143,10 +143,10 @@
     "explicits": [
       "Grants Skill: Level (1-20) The Stars Answer",
       "Only Runes can be Socketed in this item",
-      "200% increased effect of Socketed Runes"
+      "100% increased effect of Socketed Runes"
     ],
     "tags": [],
-    "raw_text": "Runeseeker's Call\nRunic Fork\nLeague: Runes of Aldur\nSockets: S S S S S\nImplicits: 1\nGrants Skill: Level (1-20) The Stars Answer\nOnly Runes can be Socketed in this item\n200% increased effect of Socketed Runes",
+    "raw_text": "Runeseeker's Call\nRunic Fork\nLeague: Runes of Aldur\nSockets: S S S S S\nImplicits: 1\nGrants Skill: Level (1-20) The Stars Answer\nOnly Runes can be Socketed in this item\n100% increased effect of Socketed Runes",
     "item_class": "Wand",
     "inventory_width": 1,
     "inventory_height": 3
@@ -165,11 +165,11 @@
     "explicits": [
       "(80-100)% increased Spell Damage",
       "Gain (10-15) Life per enemy killed",
-      "25% chance to inflict Bleeding on Hit",
+      "25% chance to inflict Bleeding",
       "25% of Spell Mana Cost Converted to Life Cost"
     ],
     "tags": [],
-    "raw_text": "Sanguine Diviner\nBone Wand\nImplicits: 1\nGrants Skill: Level (1-20) Bone Blast\n(80-100)% increased Spell Damage\nGain (10-15) Life per enemy killed\n25% chance to inflict Bleeding on Hit\n25% of Spell Mana Cost Converted to Life Cost",
+    "raw_text": "Sanguine Diviner\nBone Wand\nImplicits: 1\nGrants Skill: Level (1-20) Bone Blast\n(80-100)% increased Spell Damage\nGain (10-15) Life per enemy killed\n25% chance to inflict Bleeding\n25% of Spell Mana Cost Converted to Life Cost",
     "item_class": "Wand",
     "inventory_width": 1,
     "inventory_height": 3

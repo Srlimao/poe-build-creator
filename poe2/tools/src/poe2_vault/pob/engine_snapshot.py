@@ -102,13 +102,21 @@ def save_engine_snapshot(
     if rt_src.is_dir():
         shutil.copytree(rt_src, dest_rt, dirs_exist_ok=True)
 
-    tree_src_dir = src_dir / "TreeData" / tree_ver
-    tree_dest_dir = dest_src / "TreeData" / tree_ver
-    tree_dest_dir.mkdir(parents=True, exist_ok=True)
-    for fname in ("tree.lua", "tree.json"):
-        tf = tree_src_dir / fname
-        if tf.is_file():
-            shutil.copy2(tf, tree_dest_dir / fname)
+    tree_root = src_dir / "TreeData"
+    if tree_root.is_dir():
+        for sub in sorted(tree_root.iterdir()):
+            if not sub.is_dir():
+                continue
+            copied_any = False
+            for fname in ("tree.lua", "tree.json"):
+                tf = sub / fname
+                if tf.is_file():
+                    dest_sub = dest_src / "TreeData" / sub.name
+                    dest_sub.mkdir(parents=True, exist_ok=True)
+                    shutil.copy2(tf, dest_sub / fname)
+                    copied_any = True
+            if copied_any and (sub / "legion").is_dir():
+                shutil.copytree(sub / "legion", dest_src / "TreeData" / sub.name / "legion", dirs_exist_ok=True)
 
     checksums: dict[str, str] = {}
     for rel in _CORE_ENGINE_FILES:

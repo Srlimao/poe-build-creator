@@ -44,6 +44,7 @@ def search_skills(
     query: str = typer.Argument(..., help="Gem name, tag, or description keyword."),
     gem_type: str | None = typer.Option(None, "--type", help="active, support, spell, attack, buff, minion."),
     tag: str | None = typer.Option(None, "--tag", help="Filter by gem tag (e.g. fire, spell, slam, persistent)."),
+    include_unobtainable: bool = typer.Option(False, "--include-unobtainable", help="Include legacy/removed gems not obtainable in 1.0."),
     limit: int = typer.Option(25, "--limit", help="Maximum results."),
     as_json: bool = typer.Option(False, "--json", help="Emit JSON output."),
 ) -> None:
@@ -68,6 +69,8 @@ def search_skills(
         if tag:
             sql += " AND g.tags_json LIKE ?"
             params.append(f'%"{tag.lower()}"%')
+        if not include_unobtainable:
+            sql += " AND g.obtainable = 1"
         sql += " LIMIT ?"
         params.append(limit)
         gems = [json.loads(r["data_json"]) for r in conn.execute(sql, params).fetchall()]
@@ -94,9 +97,19 @@ def search_skills(
     finally:
         conn.close()
 
+    def _fmt_name(g: dict[str, Any]) -> str:
+        nm = g["name"]
+        if g.get("obtainable") is False:
+            nm += " [UNOBTAINABLE]"
+        elif g.get("is_lineage"):
+            nm += " [Lineage]"
+        if g.get("patch_notes_1_0"):
+            nm += f" [1.0 {g['patch_notes_1_0'][0]['change_type']}]"
+        return nm
+
     rows = [
         [
-            f"{g['name']} [1.0 {g['patch_notes_1_0'][0]['change_type']}]" if g.get("patch_notes_1_0") else g["name"],
+            _fmt_name(g),
             g.get("gem_type") or ("Support" if g["is_support"] else "Skill"),
             g["color"],
             g.get("tag_string", ""),
@@ -111,6 +124,7 @@ def search_skills(
 def supports_for_skill(
     active_skill: str = typer.Argument(..., help="Exact or partial active skill gem name."),
     tag: str | None = typer.Option(None, "--tag", help="Optional support tag filter."),
+    include_unobtainable: bool = typer.Option(False, "--include-unobtainable", help="Include legacy/removed supports not obtainable in 1.0."),
     limit: int = typer.Option(300, "--limit", help="Maximum supports to return."),
     as_json: bool = typer.Option(False, "--json", help="Emit JSON output."),
 ) -> None:
@@ -132,7 +146,10 @@ def supports_for_skill(
         active = json.loads(row["data_json"])
         active_types = set(active.get("skill_types", []))
 
-        support_rows = conn.execute("SELECT data_json FROM gems WHERE is_support = 1").fetchall()
+        sup_sql = "SELECT data_json FROM gems WHERE is_support = 1"
+        if not include_unobtainable:
+            sup_sql += " AND obtainable = 1"
+        support_rows = conn.execute(sup_sql).fetchall()
 
         compatible: list[dict[str, Any]] = []
         for sr in support_rows:
@@ -166,6 +183,7 @@ def supports_for_skill(
         "active_skill": active["name"],
         "active_skill_types": sorted(active_types),
         "compatible_count": len(compatible),
+        "filtered_unobtainable": not include_unobtainable,
         "supports": out_list,
         "patch_1_0_summary": {
             "changed_supports": changed_cnt,
@@ -176,9 +194,19 @@ def supports_for_skill(
     }
     if active.get("patch_notes_1_0"):
         payload["active_patch_notes_1_0"] = active["patch_notes_1_0"]
+    def _fmt_sup(g: dict[str, Any]) -> str:
+        nm = g["name"]
+        if g.get("obtainable") is False:
+            nm += " [UNOBTAINABLE]"
+        elif g.get("is_lineage"):
+            nm += " [Lineage]"
+        if g.get("patch_notes_1_0"):
+            nm += f" [1.0 {g['patch_notes_1_0'][0]['change_type']}]"
+        return nm
+
     rows = [
         [
-            f"{g['name']} [1.0 {g['patch_notes_1_0'][0]['change_type']}]" if g.get("patch_notes_1_0") else g["name"],
+            _fmt_sup(g),
             g["color"],
             g.get("tag_string", ""),
             str(g.get("mana_multiplier") or ""),

@@ -3,17 +3,19 @@
 from __future__ import annotations
 
 import json
+import re
 from typing import Any
 
 import httpx
 from rich.console import Console
 from rich.table import Table
 
-from poe2_vault.paths import POB_SRC_ROOT, RAW_GGG_TREE_ROOT, RAW_REPOE_ROOT, get_local_pob2_install
+from poe2_vault.paths import POB_SRC_ROOT, RAW_GGG_TREE_ROOT, RAW_REPOE_ROOT
 from poe2_vault.pob.engine_snapshot import list_engine_snapshots
-from poe2_vault.sync.pob_fetcher import _detect_versions
+from poe2_vault.sync.pob_fetcher import _detect_versions, detect_local_desktop_pob2
 
-_POB2_COMMIT_URL = "https://api.github.com/repos/PathOfBuildingCommunity/PathOfBuilding-PoE2/commits?per_page=1"
+_POB2_COMMIT_URL = "https://api.github.com/repos/PathOfBuildingCommunity/PathOfBuilding-PoE2/commits/{branch}"
+_POB2_MANIFEST_URL = "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/{branch}/manifest.xml"
 _GGG_TAGS_URL = "https://api.github.com/repos/grindinggear/poe2-skilltree-export/tags?per_page=1"
 _GGG_COMMIT_URL = "https://api.github.com/repos/grindinggear/poe2-skilltree-export/commits?per_page=1"
 _REPOE_VER_URL = "https://repoe-fork.github.io/poe2/version.txt"
@@ -21,20 +23,29 @@ _REPOE_COMMIT_URL = "https://api.github.com/repos/repoe-fork/repoe/commits?per_p
 _TRADE2_STATS_URL = "https://www.pathofexile.com/api/trade2/data/stats"
 
 
-def _check_pob2(client: httpx.Client) -> dict[str, Any]:
+def _check_pob2(client: httpx.Client, branch: str = "dev") -> dict[str, Any]:
     local = _detect_versions(POB_SRC_ROOT)
     local_commit = local.get("commit", "missing") if (POB_SRC_ROOT / "src" / "HeadlessWrapper.lua").is_file() else "missing"
-    local_app = get_local_pob2_install()
+    local_ver = local.get("pob_version", "?")
+    is_dirty = local.get("dirty") == "true"
+    desktop = detect_local_desktop_pob2()
+    desktop_ver = desktop.get("pob_version") if desktop else None
     remote_commit = "unreachable"
+    remote_ver = ""
     notes = f"tree={local.get('latest_tree_version', 'unknown')}"
     try:
-        r = client.get(_POB2_COMMIT_URL)
+        r = client.get(_POB2_COMMIT_URL.format(branch=branch))
         if r.status_code == 200:
             data = r.json()
-            if isinstance(data, list) and data:
-                remote_commit = str(data[0].get("sha", ""))[:7]
-                msg = str((data[0].get("commit") or {}).get("message", "")).splitlines()[0]
+            if isinstance(data, dict) and data.get("sha"):
+                remote_commit = str(data.get("sha", ""))[:7]
+                msg = str((data.get("commit") or {}).get("message", "")).splitlines()[0]
                 notes = msg[:48]
+        rm = client.get(_POB2_MANIFEST_URL.format(branch=branch))
+        if rm.status_code == 200:
+            m_ver = re.search(r'number="([^"]+)"', rm.text)
+            if m_ver:
+                remote_ver = m_ver.group(1)
     except (httpx.HTTPError, ValueError):
         pass
 
@@ -42,17 +53,27 @@ def _check_pob2(client: httpx.Client) -> dict[str, Any]:
         status = "NOT_CACHED"
     elif remote_commit == "unreachable":
         status = "UNREACHABLE"
+    elif is_dirty:
+        status = "UPDATE_AVAILABLE"
+        notes = f"dirty working tree; {notes}"
     elif local_commit.startswith(remote_commit) or remote_commit.startswith(local_commit):
         status = "UP_TO_DATE"
     else:
         status = "UPDATE_AVAILABLE"
 
+    if desktop_ver and desktop_ver != local_ver:
+        notes = f"{notes} | desktop={desktop_ver}"
+
+    remote_disp = f"{remote_commit} ({remote_ver})" if remote_ver else remote_commit
     return {
         "source": "pob2_github",
-        "local": f"{local_commit} ({local.get('pob_version', '?')})" if local_commit != "missing" else "not synced",
-        "remote": remote_commit,
+        "branch": branch,
+        "local": f"{local_commit} ({local_ver})" if local_commit != "missing" else "not synced",
+        "remote": remote_disp,
         "status": status,
-        "local_app_installed": local_app is not None,
+        "dirty": is_dirty,
+        "local_app_installed": desktop is not None,
+        "local_app_version": desktop_ver,
         "notes": notes,
     }
 
@@ -174,11 +195,11 @@ def _check_snapshot() -> dict[str, Any]:
     }
 
 
-def check_all_sources(as_json: bool = False) -> dict[str, Any]:
+def check_all_sources(as_json: bool = False, branch: str = "dev") -> dict[str, Any]:
     """Query all upstream PoE2 sources + local engine snapshot status."""
     with httpx.Client(timeout=12.0, follow_redirects=True, headers={"User-Agent": "PoeBuildCreator/0.1"}) as client:
         checks = [
-            _check_pob2(client),
+            _check_pob2(client, branch=branch),
             _check_ggg_tree(client),
             _check_repoe(client),
             _check_trade2(client),
@@ -194,7 +215,14 @@ def check_all_sources(as_json: bool = False) -> dict[str, Any]:
         elif src == "pob2_engine_snapshot" and st in {"NOT_CACHED", "UPDATE_AVAILABLE"}:
             actions.append("Run `uv run --project poe2/tools poe2-pob engine-snapshot` to save a verified PoB2 engine snapshot.")
 
-    report = {"sources": checks, "recommended_actions": actions}
+    pob2_update = checks[0]["status"] in {"NOT_CACHED", "UPDATE_AVAILABLE"}
+    has_updates = any(c["status"] in {"NOT_CACHED", "UPDATE_AVAILABLE"} for c in checks)
+    report = {
+        "sources": checks,
+        "recommended_actions": actions,
+        "has_updates": has_updates,
+        "pob2_update_available": pob2_update,
+    }
     if as_json:
         print(json.dumps(report, indent=2))
     else:

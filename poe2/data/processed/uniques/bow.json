@@ -13,7 +13,7 @@
       "Current"
     ],
     "implicits": [
-      "+50% Surpassing chance to fire an additional Arrow"
+      "Bow Attacks have +50% Surpassing chance to fire an additional Projectile"
     ],
     "explicits": [
       "{variant:1}+(50-70)% to Critical Damage Bonus",
@@ -22,10 +22,10 @@
       "{variant:1,2,3}Bow Attacks fire 3 additional Arrows",
       "Gain (20-30) Life per enemy killed",
       "Gain (12-18) Mana per enemy killed",
-      "{variant:4}+(250-330)% Surpassing chance to fire an additional Arrow"
+      "{variant:4}Bow Attacks have +(250-330)% Surpassing chance to fire an additional Projectile"
     ],
     "tags": [],
-    "raw_text": "Death's Harp\nDualstring Bow\nVariant: 0.2.0\nVariant: 0.3.0\nVariant: 0.5.0\nVariant: Current\nImplicits: 1\n+50% Surpassing chance to fire an additional Arrow\n{variant:1}+(50-70)% to Critical Damage Bonus\n{variant:2}+(30-40)% to Critical Damage Bonus\n{variant:3,4}+(20-25)% to Critical Damage Bonus\n{variant:1,2,3}Bow Attacks fire 3 additional Arrows\nGain (20-30) Life per enemy killed\nGain (12-18) Mana per enemy killed\n{variant:4}+(250-330)% Surpassing chance to fire an additional Arrow",
+    "raw_text": "Death's Harp\nDualstring Bow\nVariant: 0.2.0\nVariant: 0.3.0\nVariant: 0.5.0\nVariant: Current\nImplicits: 1\nBow Attacks have +50% Surpassing chance to fire an additional Projectile\n{variant:1}+(50-70)% to Critical Damage Bonus\n{variant:2}+(30-40)% to Critical Damage Bonus\n{variant:3,4}+(20-25)% to Critical Damage Bonus\n{variant:1,2,3}Bow Attacks fire 3 additional Arrows\nGain (20-30) Life per enemy killed\nGain (12-18) Mana per enemy killed\n{variant:4}Bow Attacks have +(250-330)% Surpassing chance to fire an additional Projectile",
     "item_class": "Bow",
     "inventory_width": 2,
     "inventory_height": 4
@@ -46,11 +46,11 @@
       "Adds (5-7) to (10-12) Physical Damage",
       "+10 to Dexterity",
       "(30-50)% increased Mana Regeneration Rate",
-      "{variant:1}Attacks with this Weapon gain 50% of Physical damage as Extra damage of each Element",
-      "{variant:2}Attacks with this Weapon gain 100% of Physical damage as Extra damage of each Element"
+      "{variant:1}Attacks with this Weapon Gain 50% of Physical damage as extra damage of each Element",
+      "{variant:2}Attacks with this Weapon Gain 100% of Physical damage as extra damage of each Element"
     ],
     "tags": [],
-    "raw_text": "Doomfletch\nComposite Bow\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nAdds (5-7) to (10-12) Physical Damage\n+10 to Dexterity\n(30-50)% increased Mana Regeneration Rate\n{variant:1}Attacks with this Weapon gain 50% of Physical damage as Extra damage of each Element\n{variant:2}Attacks with this Weapon gain 100% of Physical damage as Extra damage of each Element",
+    "raw_text": "Doomfletch\nComposite Bow\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nAdds (5-7) to (10-12) Physical Damage\n+10 to Dexterity\n(30-50)% increased Mana Regeneration Rate\n{variant:1}Attacks with this Weapon Gain 50% of Physical damage as extra damage of each Element\n{variant:2}Attacks with this Weapon Gain 100% of Physical damage as extra damage of each Element",
     "item_class": "Bow",
     "inventory_width": 2,
     "inventory_height": 4
@@ -65,18 +65,18 @@
     "variants": [],
     "implicits": [
       "Grants Skill: Level (1-20) Phantasmal Arrow",
-      "50% reduced Projectile Range"
+      "Bow Rain Skills fire 50% increased number of Projectiles"
     ],
     "explicits": [
       "Adds (76-98) to (126-193) Fire Damage",
-      "(30-50)% increased Flammability Magnitude",
-      "(10-20)% increased Ignite Magnitude",
+      "(200-300)% increased Flammability Magnitude",
+      "(75-100)% increased Ignite Magnitude",
       "30% reduced Life Recovery rate",
       "-30 Physical Damage taken from Hits",
       "Attack Hits inflict Spectral Fire for 8 seconds"
     ],
     "tags": [],
-    "raw_text": "Fairgraves' Curse\nArtillery Bow\nLeague: Rise of the Abyssal\nImplicits: 2\nGrants Skill: Level (1-20) Phantasmal Arrow\n50% reduced Projectile Range\nAdds (76-98) to (126-193) Fire Damage\n(30-50)% increased Flammability Magnitude\n(10-20)% increased Ignite Magnitude\n30% reduced Life Recovery rate\n-30 Physical Damage taken from Hits\nAttack Hits inflict Spectral Fire for 8 seconds",
+    "raw_text": "Fairgraves' Curse\nArtillery Bow\nLeague: Rise of the Abyssal\nImplicits: 2\nGrants Skill: Level (1-20) Phantasmal Arrow\nBow Rain Skills fire 50% increased number of Projectiles\nAdds (76-98) to (126-193) Fire Damage\n(200-300)% increased Flammability Magnitude\n(75-100)% increased Ignite Magnitude\n30% reduced Life Recovery rate\n-30 Physical Damage taken from Hits\nAttack Hits inflict Spectral Fire for 8 seconds",
     "item_class": "Bow",
     "inventory_width": 2,
     "inventory_height": 4
@@ -90,7 +90,7 @@
     "requires_level": 0,
     "variants": [],
     "implicits": [
-      "(25-35)% chance to Chain an additional time"
+      "Projectile Attacks have (25-35)% chance to Chain"
     ],
     "explicits": [
       "+(100-150) to Armour",
@@ -101,7 +101,7 @@
       "Arrows Return if they have Pierced a target which had Fully Broken Armour"
     ],
     "tags": [],
-    "raw_text": "Ironbound\nWarden Bow\nLeague: Runes of Aldur\nImplicits: 1\n(25-35)% chance to Chain an additional time\n+(100-150) to Armour\n(5-10)% increased Attack Speed\n+12% to Block chance\n(3-5)% increased Block chance per 100 total Item Armour on Equipped Armour Items\nHits with this weapon have (1-2) to (4-5) Added Physical Damage per 1% Block Chance\nArrows Return if they have Pierced a target which had Fully Broken Armour",
+    "raw_text": "Ironbound\nWarden Bow\nLeague: Runes of Aldur\nImplicits: 1\nProjectile Attacks have (25-35)% chance to Chain\n+(100-150) to Armour\n(5-10)% increased Attack Speed\n+12% to Block chance\n(3-5)% increased Block chance per 100 total Item Armour on Equipped Armour Items\nHits with this weapon have (1-2) to (4-5) Added Physical Damage per 1% Block Chance\nArrows Return if they have Pierced a target which had Fully Broken Armour",
     "item_class": "Bow",
     "inventory_width": 2,
     "inventory_height": 4
@@ -141,7 +141,9 @@
       "Pre 0.4.0",
       "Current"
     ],
-    "implicits": [],
+    "implicits": [
+      "Mark Skills have +1 to Limit"
+    ],
     "explicits": [
       "(150-240)% increased Physical Damage",
       "+(300-500) to Accuracy Rating",
@@ -153,7 +155,7 @@
       "{variant:2}Repeatable Attacks with this Bow Repeat +2 times if no enemies are in your Presence"
     ],
     "tags": [],
-    "raw_text": "Lioneye's Glare\nHeavy Bow\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\n(150-240)% increased Physical Damage\n+(300-500) to Accuracy Rating\n10% increased Attack Speed\n+(20-30) to Dexterity\n+2 metres to Dodge Roll distance if you haven't Dodge Rolled Recently\n-1 metre to Dodge Roll distance if you've Dodge Rolled Recently\n{variant:1}Repeatable Attacks with this Bow Repeat +1 time if no enemies are in your Presence\n{variant:2}Repeatable Attacks with this Bow Repeat +2 times if no enemies are in your Presence",
+    "raw_text": "Lioneye's Glare\nHeavy Bow\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\nImplicits: 1\nMark Skills have +1 to Limit\n(150-240)% increased Physical Damage\n+(300-500) to Accuracy Rating\n10% increased Attack Speed\n+(20-30) to Dexterity\n+2 metres to Dodge Roll distance if you haven't Dodge Rolled Recently\n-1 metre to Dodge Roll distance if you've Dodge Rolled Recently\n{variant:1}Repeatable Attacks with this Bow Repeat +1 time if no enemies are in your Presence\n{variant:2}Repeatable Attacks with this Bow Repeat +2 times if no enemies are in your Presence",
     "item_class": "Bow",
     "inventory_width": 2,
     "inventory_height": 4
@@ -242,12 +244,12 @@
     "explicits": [
       "{variant:1}Adds 1 to (200-300) Lightning Damage",
       "{variant:2}Adds 1 to (300-500) Lightning Damage",
-      "(10-15)% increased Attack Speed",
       "100% of Lightning Damage Converted to Chaos Damage",
+      "(10-15)% increased Attack Speed",
       "Chaos Damage from Hits also Contributes to Shock Chance"
     ],
     "tags": [],
-    "raw_text": "Voltaxic Rift\nFanatic Bow\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}Adds 1 to (200-300) Lightning Damage\n{variant:2}Adds 1 to (300-500) Lightning Damage\n(10-15)% increased Attack Speed\n100% of Lightning Damage Converted to Chaos Damage\nChaos Damage from Hits also Contributes to Shock Chance",
+    "raw_text": "Voltaxic Rift\nFanatic Bow\nLeague: Dawn of the Hunt\nVariant: Pre 0.4.0\nVariant: Current\n{variant:1}Adds 1 to (200-300) Lightning Damage\n{variant:2}Adds 1 to (300-500) Lightning Damage\n100% of Lightning Damage Converted to Chaos Damage\n(10-15)% increased Attack Speed\nChaos Damage from Hits also Contributes to Shock Chance",
     "item_class": "Bow",
     "inventory_width": 2,
     "inventory_height": 4

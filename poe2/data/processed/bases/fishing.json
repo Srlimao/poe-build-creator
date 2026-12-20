@@ -20,11 +20,11 @@
     "implicits": "",
     "implicit_mod_types": [],
     "weapon": {
-      "PhysicalMin": 10,
-      "PhysicalMax": 18,
+      "PhysicalMax": 17,
       "CritChanceBase": 5,
       "AttackRateBase": 1.2,
-      "Range": 13
+      "Range": 13,
+      "PhysicalMin": 9
     },
     "armour": null,
     "flask": null,

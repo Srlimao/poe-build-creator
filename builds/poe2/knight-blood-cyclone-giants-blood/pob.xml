@@ -1,0 +1,332 @@
+<PathOfBuilding2>
+  <Build level="90" targetVersion="0_1" className="Duelist" ascendClassName="Knight" mainSocketGroup="1" characterLevelAutoMode="false" />
+  <Tree activeSpec="1">
+    <Spec title="Stage 1 (Lv 72-100)" treeVersion="1_0" classId="3" ascendClassId="2" nodes="50986,39383,97,364,976,2847,3608,3731,7628,7716,7721,9085,9290,9857,10048,11786,14340,15395,15435,16168,16484,18157,18221,18308,18629,18882,18923,19129,19223,19796,21721,21755,21762,21871,23643,24912,25213,25374,26520,26786,27726,28268,28304,28370,28510,29447,29788,29941,29997,30636,31903,32314,32416,32976,34061,34202,34291,35265,35855,36170,36189,37084,37190,37258,37872,41646,42250,44419,45599,45969,46060,48006,48635,48670,49285,49657,51299,51561,52006,52125,52442,53589,53853,54232,54282,54990,55066,55231,55478,55958,56608,56910,57292,57619,58109,58815,59915,61104,62498,63526,64327,28175,48026,10835,53367,4661,20785,3446,8171,34305,40736,15606,38876,61490,8600,27439,22975,49023,49198,22967,59740,64471,33065,65523,43834,10587,665,19198,60095,30474,52121" />
+  </Tree>
+  <Skills activeSkillSet="1" sortGemsByDPS="true" defaultGemLevel="normalMaximum" defaultGemQuality="20">
+    <SkillSet id="1" title="Stage 1 (Lv 72-100)">
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 1 Main Clear and Bleed Spinner - Single 2H Sword (NO Giant's Blood or" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Cyclone" skillId="CyclonePlayer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Burgeon II" skillId="SupportBurgeonPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Pure Brutality" skillId="SupportBrutalityPlayerThree" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Momentum" skillId="SupportMomentumPlayer" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Close Combat II" skillId="SupportCloseCombatPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Open Wound II" skillId="SupportOpenWoundPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="0 Spirit Herald Granted by Atziri's Acuity - Stacks with Herald of Blood for 35%" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Herald of the Royal Queen" skillId="UniqueAtziriHeraldPlayer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Mana Leech" skillId="SupportManaLeechPlayer" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Clarity II" skillId="SupportClarityPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Precision II" skillId="SupportPrecisionPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="30 Spirit Persistent Buff - Double-pops alongside Herald of the Royal Queen (plu" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Herald of Blood" skillId="HeraldOfBloodPlayer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Pin" skillId="SupportPinPlayer" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Maim" skillId="SupportMaimPlayer" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="0 Spirit Meta Banner from Knight Bannerlord - Placed Banners periodically spawn " mainActiveSkill="1" mainActiveSkillCalcs="1" source="Tree:36189">
+        <Gem nameSpec="Vaal Standard" skillId="CulturalBannerVaalPlayer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Swift Affliction II" skillId="SupportSwiftAfflictionPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Pure Brutality" skillId="SupportBrutalityPlayerThree" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Cooldown Recovery II" skillId="SupportCooldownRecoveryPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="30 Spirit Persistent Banner - Drop at 100 Glory on bosses for Attack damage, Att" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="War Banner" skillId="WarBannerReservationPlayer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration II" skillId="ProlongedDurationSupportPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Refraction II" skillId="SupportRefractionPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 2 Hiltless Blood Ground Opener - Bind Blade Plunge to Weapon Set 2 wi" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Blade Plunge" skillId="BladePlungePlayer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Magnified Area II" skillId="SupportMagnifiedAreaPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Prolonged Duration II" skillId="ProlongedDurationSupportPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Weapon Set 1 Mobility, Blood Reave and Execute Button - Dash to refresh Blood-So" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Rending Dash" skillId="RendingDashPlayer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Blood Reave" skillId="SupportBloodCoatingPlayer" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Rapid Attacks II" skillId="SupportRapidAttacksPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Culling Strike II" skillId="SupportCullingStrikePlayerTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Socket into Summon Squire (Shared 4-5 White Socket Bar)! - Summon Squire is a Me" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Haemorrhage" skillId="HaemorrhagePlayer" level="20" quality="20" enabled="true" count="1" />
+        <Gem nameSpec="Impale" skillId="SupportImpalePlayer" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Loyalty" skillId="SupportLoyaltyPlayer" level="1" quality="0" enabled="true" count="1" />
+        <Gem nameSpec="Meat Shield II" skillId="SupportMeatShieldPlayerTwo" level="1" quality="0" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Socket into Summon Squire (Shared Bar)! - Squire Intimidates enemies (10% inc da" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Intimidate" skillId="IntimidatePlayer" level="20" quality="20" enabled="true" count="1" />
+      </Skill>
+      <Skill enabled="true" includeInFullDPS="true" label="Socket into Summon Squire (SOLO ONLY)! - Enemies can only hold 1 Mark total acro" mainActiveSkill="1" mainActiveSkillCalcs="1">
+        <Gem nameSpec="Bloodhound's Mark" skillId="BloodhoundsMarkPlayer" level="20" quality="20" enabled="true" count="1" />
+      </Skill>
+    </SkillSet>
+  </Skills>
+  <Items activeItemSet="1" useSecondWeaponSet="false">
+    <ItemSet id="1" title="Stage 1 (Lv 72-100)" useSecondWeaponSet="false">
+      <Slot name="Weapon 1" itemId="1" />
+      <Slot name="Helmet" itemId="2" />
+      <Slot name="Body Armour" itemId="3" />
+      <Slot name="Gloves" itemId="4" />
+      <Slot name="Boots" itemId="5" />
+      <Slot name="Amulet" itemId="6" />
+      <Slot name="Ring 1" itemId="7" />
+      <Slot name="Ring 2" itemId="8" />
+      <Slot name="Belt" itemId="9" />
+    </ItemSet>
+    <Item id="1">
+Rarity: RARE
+Stage 1 Greatsword
+Greatsword
+Quality: 20
+Item Level: 82
+Implicits: 1
+25% increased Melee Strike Range with this weapon
+174% increased Physical Damage
+Adds 42 to 72 Physical Damage
+27% increased Attack Speed
++5 to Level of all Melee Skills
+Leeches 8.4% of Physical Damage as Mana
+</Item>
+    <Item id="2">
+Rarity: RARE
+Stage 1 Gladiatorial Helm
+Gladiatorial Helm
+Quality: 20
+Item Level: 82
+Implicits: 0
++170 to maximum Life
++26% to Chaos Resistance
++43% to Fire Resistance
++43% to Cold Resistance
+</Item>
+    <Item id="3">
+Rarity: UNIQUE
+Couture of Crimson
+Gilded Vestments
+Variant: Pre 0.4.0
+Variant: Current
+(50-100)% increased Armour and Energy Shield
+{variant:1}25% reduced maximum Life
+{variant:2}(10-15)% increased maximum Life
+(40-60)% reduced Duration of Bleeding on You
+Life Leech can Overflow maximum Life
+</Item>
+    <Item id="4">
+Rarity: UNIQUE
+Atziri's Acuity
+Moulded Mitts
+Variant: Pre 0.1.1
+Variant: Pre 0.5.0
+Variant: Current
+Implicits: 1
+{variant:3}Grants Skill: Level (1-20) Herald of the Royal Queen
+{variant:1,2}(80-100)% increased Armour
+{variant:3}(150-200)% increased Armour
+{variant:3}+(100-150) to maximum Life
+{variant:1}(20-30)% increased Critical Hit Chance
+{variant:2}(30-50)% increased Critical Hit Chance
+{variant:1,2}+(20-30) to Intelligence
+{variant:3}Leech 10% of Physical Attack Damage as Life
+{variant:1,2}Leech from Critical Hits is instant
+{variant:3}10% of Physical damage dealt by your Hits causes Blood Loss
+{variant:3}Vaal Pact
+</Item>
+    <Item id="5">
+Rarity: RARE
+Stage 1 Blacksteel Sabatons
+Blacksteel Sabatons
+Quality: 20
+Item Level: 82
+Implicits: 0
+35% increased Movement Speed
++150 to maximum Life
++26% to Chaos Resistance
++43% to Fire Resistance
++43% to Cold Resistance
+</Item>
+    <Item id="6">
+Rarity: UNIQUE
+Stone of Lazhwar
+Lapis Amulet
+League: Dawn of the Hunt
+Implicits: 1
+{tags:attribute}+(10-15) to Intelligence
+{tags:mana}+(50-100) to maximum Mana
+{tags:caster,speed}(15-25)% increased Cast Speed
++(15-25)% to Block Chance while holding a Focus
+</Item>
+    <Item id="7">
+Rarity: RARE
+Stage 1 Prismatic Ring
+Prismatic Ring
+Quality: 0
+Item Level: 82
+Implicits: 1
++8% to all Elemental Resistances
++130 to maximum Life
+Adds 16 to 27 Physical Damage to Attacks
++43% to Fire Resistance
++43% to Cold Resistance
++43% to Lightning Resistance
+</Item>
+    <Item id="8">
+Rarity: RARE
+Stage 1 Amethyst Ring
+Amethyst Ring
+Quality: 0
+Item Level: 82
+Implicits: 1
++10% to Chaos Resistance
+Adds 16 to 27 Physical Damage to Attacks
++130 to maximum Life
++43% to Fire Resistance
++43% to Cold Resistance
++43% to Lightning Resistance
+</Item>
+    <Item id="9">
+Rarity: RARE
+Stage 1 Fine Belt
+Fine Belt
+Quality: 0
+Item Level: 82
+Implicits: 2
+Has 2 Charm Slot
+Flasks gain 0.3 charges per Second
++170 to maximum Life
++332 to Armour
++26% to Chaos Resistance
++43% to Fire Resistance
++43% to Cold Resistance
+</Item>
+  </Items>
+  <Config activeConfigSet="1">
+    <ConfigSet id="1" title="Stage 1 (Lv 72-100)" />
+  </Config>
+  <Notes>Knight Blood Cyclone - Mapping Lazhwar Block (Lv 72-100)
+PoE2 1.0 Post-Campaign Mapping &amp; Pinnacle build with a single unified Lv 72-100 endgame tree (synced to live Lv 72 WillSwords): Single 2H Sword (no Giant's Blood or Shield, since Cyclone has RequiresBothHands) + Stone of Lazhwar Block (Greater Mind Rune Mana Leech) + Couture of Crimson and Atziri's Acuity (Vaal Pact Overflow Leech + 0-Spirit Herald of the Royal Queen). Herald of the Royal Queen + Herald of Blood stack for 35% Blood-Loss double-pops chained by Atziri's Acuity, linked with AoE/utility/aura supports (Magnified Area II, Mana Leech, Clarity II, Precision II, Pin, Maim) for 80/100 Spirit total. Cyclone runs Burgeon II + Pure Brutality + Momentum + Close Combat II (+ Open Wound II on 5L); War Banner runs Refraction II; Rending Dash carries Culling Strike II; Summon Squire runs a shared 4L bar (Haemorrhage + Impale + Intimidate + Loyalty/Bloodhound's Mark) on a 2H Sword.
+
+=== Progression Milestones ===
+Stage 1 (Lv 72-100):
+  + Skill: Cyclone (Lv 72-100)
+  + Skill: Herald of the Royal Queen (Lv 72-100)
+  + Skill: Herald of Blood (Lv 72-100)
+  + Skill: Vaal Standard (Lv 72-100)
+  + Skill: War Banner (Lv 72-100)
+  + Skill: Blade Plunge (Lv 72-100)
+  + Skill: Rending Dash (Lv 72-100)
+  + Skill: Haemorrhage (Lv 72-100)
+  + Skill: Intimidate (Lv 72-100)
+  + Skill: Bloodhound's Mark (Lv 72-100)
+
+=== Skills Overview ===
+- [Lv 72-100] Cyclone: Weapon Set 1 Main Clear and Bleed Spinner - Single 2H Sword (NO Giant's Blood or Shield, since Cyclone has RequiresBothHands) + Stone of Lazhwar Block + Couture of Crimson and Atziri's Acuity (Vaal Pact instant overflow leech). On a 4L run Burgeon II + Pure Brutality + Momentum + Close Combat II; add Open Wound II as your 5th link. Gem Enthusiast stat-stick on unused Sword Slash sockets: since Heralds moved to Blue/Green utility supports, put Red fillers (Brutality I, Heft, Stun I, Prolonged Duration I) plus 1-2 Blue fillers across Set 1 and Set 2 Sword Slash to keep 10+ Red, 10+ Green, and 10+ Blue active. Spin across Set 2 Hiltless Blade Plunge or Vaal Standard Blood Ground for Blood-Enhanced waves.
+- [Lv 72-100] Herald of the Royal Queen: 0 Spirit Herald Granted by Atziri's Acuity - Stacks with Herald of Blood for 35% Blood-Loss double-pops chained by Atziri's Acuity, and destroys Normal and Magic corpses. Because the 20% Blood-Loss blast is unscalable Physical Attack damage (0 scalable flat base, cannot inflict Bleed), AoE + Mana Leech + Persistent Buffs (Clarity II 10 Spirit, Precision II 10 Spirit) beat damage supports. Chase Lineage upgrades: Her Declaration or Arbiter's Reach.
+- [Lv 72-100] Herald of Blood: 30 Spirit Persistent Buff - Double-pops alongside Herald of the Royal Queen (plus +21% Bleed Magnitude buff at Lv 15). Its 15% Blood-Loss blast is unscalable and cannot inflict Bleed, so use utility supports instead of Pure Brutality/Heft/Open Wound II. Alternative 3rd links: Breaking Pin (Armour Break on Pinned targets) or Sitting Duck (increased Phys dmg taken while Pinned - multiplies unscalable explosions!). Do NOT socket Cannibalism II or Vitality II while wearing Atziri's Acuity because Vaal Pact blocks non-leech Life recovery.
+- [Lv 72-100] Vaal Standard: 0 Spirit Meta Banner from Knight Bannerlord - Placed Banners periodically spawn Blood Ground fields for Blood-Enhanced Cyclone, Corrupted Blood Fever, and Rivers of Blood explosions.
+- [Lv 72-100] War Banner: 30 Spirit Persistent Banner - Drop at 100 Glory on bosses for Attack damage, Attack speed, Accuracy, Vaal Standard Blood Ground, Thrill of the Fight, and Refraction II (+30% Armour applies to Elemental damage + Deflection inside the Banner).
+- [Lv 72-100] Blade Plunge: Weapon Set 2 Hiltless Blood Ground Opener - Bind Blade Plunge to Weapon Set 2 with Hiltless (normal req: 33 STR / 24 DEX) for instant Blood-Soaked Blood Ground, then auto-swap back to Set 1 2H Sword. Optional 4L-5L additions: Pure Brutality and Swift Affliction II.
+- [Lv 72-100] Rending Dash: Weapon Set 1 Mobility, Blood Reave and Execute Button - Dash to refresh Blood-Soaked on Weapon Set 1 and cull Rare targets below 10% Life or Unique bosses below 5% Life via Culling Strike II. Optional 4L-5L additions: Sharpened Blades and Execute II.
+- [Lv 72-100] Haemorrhage: Socket into Summon Squire (Shared 4-5 White Socket Bar)! - Summon Squire is a Meta gem (not listed directly in .build) with a shared 4-5 white socket bar. Recommended party bar: Haemorrhage + Impale + Intimidate + Loyalty (skip Romira's Requital while wearing Atziri's Acuity because Vaal Pact blocks Life Recoup; Meat Shield II is an optional survival swap). Solo only: swap Loyalty to Bloodhound's Mark. NEVER equip a Shield or dual shortswords on Squire (AI locks up in parry/block loops) - keep a 2H Sword. Aura-Bot Squire uniques: Blood Price or Leer Cast helm; Perfidy or The Coming Calamity body armour.
+- [Lv 72-100] Intimidate: Socket into Summon Squire (Shared Bar)! - Squire Intimidates enemies (10% inc damage taken). Shares Squire's 4-5 socket bar with Haemorrhage, Impale, and Loyalty. Can be dropped once Squire wears Perfidy body armour or you socket Her Declaration on a Herald.
+- [Lv 72-100] Bloodhound's Mark: Socket into Summon Squire (SOLO ONLY)! - Enemies can only hold 1 Mark total across the party. Drop Bloodhound's Mark when playing in a party with a Lightning Arrow friend so you do not overwrite their Mark. Use solo only for Heavy Stun + Blood Explosions on Rares/Bosses.
+
+=== Gear Priorities ===
+--- Lv 72-100 ---
+[Weapon 1]
+Single 2H Sword in Main Hand (Regalia Longsword / Montante L56 / Flamberge L71 / Greatsword L73)
+
+NO Giant's Blood or Shield (Cyclone has RequiresBothHands)
+-------------------
+1. Normal STR/DEX requirements only (no 3x Giant's Blood penalty)
+2. Mods: T1 % Phys + Flat Phys + Attack Speed + (+3-5 Melee Skills)
+3. Runes: Greater Iron Rune + Greater Mind Rune (7% Phys Mana Leech to sustain Stone of Lazhwar's 10% Mana loss on Block; swap to 2x Greater Iron once Ring2 covers Mana Leech)
+[Weapon 1 Swap]
+Hiltless / Runeforged Hiltless (Weapon Set 2 - Bind Blade Plunge Here!)
+
+Normal Req: only 33 STR / 24 DEX!
+-------------------
+Tap Blade Plunge to auto-swap to Hiltless, consume Blood-Soaked, drop Blood Ground, and swap back to Set 1 2H Sword.
+[Helmet]
+STR or STR/DEX Helmet (Warmonger Greathelm / Champion Helm L75 / Gladiatorial Helm L80)
+
+Stat Priority (ilvl 82)
+-------------------
+1. Maximum Life (150+)
+2. High Armour (to scale Armour applies to Elemental Damage)
+3. Fire/Cold/Lightning + Chaos Resistances
+4. +X% of Armour also applies to Elemental Damage (if available) / Strength
+[Body Armour]
+Couture of Crimson (Gilded Vestments - Overflow Leech Core)
+
+Core Survival Engine (with Atziri's Acuity)
+-------------------
+1. 10-15% increased maximum Life + 40-60% reduced Bleeding duration on you
+2. Life Leech can Overflow maximum Life (pairs with Vaal Pact Overleech for ~2x effective HP)
+3. No Body Armour Spirit required: Herald of Blood (30) + War Banner (30) + Clarity II (10) + Precision II (10) = 80/100 Spirit
+Runes: Greater Glacial Rune + Greater Storm Rune (cap Ele Resists)
+[Gloves]
+Atziri's Acuity (Moulded Mitts - 1.0 Rework)
+
+Core Leech and Herald Enabler
+-------------------
+1. 150-200% increased Armour + 100-150 maximum Life
+2. Leech 10% of Physical Attack Damage as Life + Vaal Pact (Overleech; blocks non-leech Life recovery)
+3. 10% of Physical damage dealt by Hits causes Blood Loss
+4. Grants 0-Spirit Herald of the Royal Queen (Blood-Loss corpse explosions)
+Runes: Greater Storm Rune
+[Boots]
+High-Armour Boots (Bulwark Greaves / Fortress Sabatons L75 / Blacksteel Sabatons L80)
+
+Stat Priority (ilvl 82)
+-------------------
+1. 30-35% Movement Speed (DO NOT equip Legionstride boots - loses Life, Armour, and MS!)
+2. Maximum Life (120-160) + High Armour
+3. Elemental/Chaos Resistances + Reduced Freeze Duration
+Chase Rune (Late Endgame): Legacy of Legionstride (+10% flat Block inside rare boots, 1-3 div)
+[Amulet]
+Stone of Lazhwar (Lapis Amulet - 1.0.0 Rework)
+
+Core Shieldless Block Enabler (Budget: ~1 Regal)
+-------------------
+1. +5% chance to Block per 10% of maximum Mana (hits 50% Block cap at full Mana)
+2. 20-30% increased Mana Cost Efficiency (huge for Cyclone)
+3. Lose 10% of maximum Mana when you Block (sustain via Greater Mind Rune / Ring Mana Leech)
+4. No Spirit or Resists on Amulet - cover Spirit on Body Armour + Resists via Runes/Inspiring Leader
+Anoint: Barbed Head (12% faster Bleed), Inspiring Leader, or Tempered Defences
+[Ring 1]
+Amethyst Ring / Prismatic Ring / Ruby Ring
+
+Stat Priority (ilvl 82)
+-------------------
+1. Maximum Life (100+) + Chaos &amp; Elemental Resistances
+2. Adds Physical Damage to Attacks + Accuracy
+3. Strength / Dexterity as needed
+[Ring 2]
+Amethyst Ring / Topaz Ring / Resistance Ring
+
+Stat Priority (ilvl 82)
+-------------------
+1. Leech Physical Attack Damage as Mana (frees Weapon1 for 2x Greater Iron Rune)
+2. Maximum Life (100+) + Adds Physical Damage to Attacks
+3. Chaos &amp; Elemental Resistances
+[Belt]
+Wide Belt / Fine Belt / Utility Belt
+
+Stat Priority (ilvl 82)
+-------------------
+1. 2-3 Charm Slots (up to 6 total w/ campaign/endgame)
+2. Maximum Life (140+) + Armour
+3. Elemental &amp; Chaos Resistances + Flask Charges/Recovery
+[Flask 1]
+Mana Flask and Charms (Vaal Pact Setup)
+
+Recovery Priority
+-------------------
+1. Life Flasks do NOT recover Life under Vaal Pact - rely on Cyclone and Herald Leech to overflow HP
+2. Gargantuan/Ultimate Mana Flask: covers Stone of Lazhwar 10% Mana-on-Block bursts
+3. Charms: Amethyst (Chaos), Staunching (Bleed), Antidote/Thawing/Stone (Poison/Freeze/Stun)</Notes>
+</PathOfBuilding2>

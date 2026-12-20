@@ -11,6 +11,7 @@ from rich.console import Console
 
 from poe2_vault.pob.build_planner_validator import validate_build_file
 from poe2_vault.pob.build_to_pob import convert_build_file_to_pob_xml
+from poe2_vault.pob.build_to_pob_bundle import convert_build_bundle_to_pob_xml
 from poe2_vault.pob.share_code_codec import encode_share_code
 from poe2_vault.pob.xml_builder import DEFAULT_TREE_VERSION
 
@@ -50,9 +51,9 @@ def register_build_planner_commands(
 
     @app.command("build-to-pob")
     def cmd_build_to_pob(
-        build_file: Path = typer.Argument(..., help="Path to a PoE2 In-Game Build Planner .build JSON file."),
+        build_file: Path = typer.Argument(..., help="Path to a .build file, a .zip bundle, or a folder of .build variants."),
         output: Path | None = typer.Option(
-            None, "-o", "--output", help="Output PoB2 XML path (defaults to <build_dir>/pob.xml)."
+            None, "-o", "--output", help="Output PoB2 XML path (defaults to pob.xml / <stem>.pob.xml)."
         ),
         share_code: Path | None = typer.Option(
             None, "--share-code", help="Optional output path for PoB2/Solved Exile share-code.txt."
@@ -64,9 +65,21 @@ def register_build_planner_commands(
         ),
         as_json: bool = typer.Option(False, "--json", help="Emit JSON summary."),
     ) -> None:
-        """Convert a .build JSON file into multi-stage PoB2 XML (Specs, SkillSets, ItemSets)."""
-        out_path = output or build_file.with_name("pob.xml")
-        xml_text, summary = convert_build_file_to_pob_xml(build_file, tree_version=tree_version, synth_gear=synth_gear)
+        """Convert a .build file, .zip bundle, or directory into multi-stage PoB2 XML."""
+        is_bundle = build_file.is_dir() or build_file.suffix.lower() == ".zip"
+        if output is not None:
+            out_path = output
+        elif build_file.is_dir():
+            out_path = build_file / "pob.xml"
+        elif build_file.suffix.lower() == ".zip":
+            out_path = build_file.with_suffix(".pob.xml")
+        else:
+            out_path = build_file.with_name("pob.xml")
+
+        if is_bundle:
+            xml_text, summary = convert_build_bundle_to_pob_xml(build_file, tree_version=tree_version, synth_gear=synth_gear)
+        else:
+            xml_text, summary = convert_build_file_to_pob_xml(build_file, tree_version=tree_version, synth_gear=synth_gear)
         out_path.parent.mkdir(parents=True, exist_ok=True)
         out_path.write_text(xml_text, encoding="utf-8")
 
