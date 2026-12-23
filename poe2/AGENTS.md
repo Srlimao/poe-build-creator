@@ -4,7 +4,7 @@ tags:
   - poe2
   - agents
   - build-creator
-updated: 2026-11-26
+updated: 2026-12-23
 ---
 
 # PoE2 Build Creator Playbook (`AGENTS.md`)
@@ -17,8 +17,11 @@ Use this playbook whenever designing, auditing, optimizing, or converting a Path
 2. **Query First**: Use `uv run --project poe2/tools poe2-query ... --json` for all lookups.
    - When `poe2-query skill` lags a newly released patch, query `poe2/data/raw/repoe/{skills,skill_gems,base_items,keywords}.json` via targeted Python scripts (never read raw multi-MB JSONs directly into context).
 3. **Validate Mod Legality**: Every rare item you propose MUST pass `poe2-query mod check-item` (valid base tags, `required_level <= ilvl`, max 3P/3S on gear, 2P/2S on jewels, 1P/1S on flasks/charms, no duplicate mod groups).
+   - For **jewels**, always verify base weight tags (`strjewel` Ruby vs `dexjewel` Emerald vs `intjewel` Sapphire) in `mods.data_json` before recommending affixes (e.g., `increased Accuracy Rating` rolls on Emerald, not Ruby).
+   - For **1.0.0 Bloodmarked (`of Blood`) affixes**, also check `poe2/engine/pob-src/src/Data/ModBloodmarked.lua` when legacy `mods` searches come up empty.
 4. **Verify Support Compatibility**: Every support gem MUST be verified against the active skill via `poe2-query skill supports-for` (respecting support tiers `I`/`II`/`III` and PoE2 `SkillType` rules).
-5. **Verify Live Math & 1.0.0 Deltas**: Generate `pob.xml` (`<PathOfBuilding2>`) with `poe2-pob build-xml` and verify actual DPS/EHP/Spirit via `poe2-pob calc <file> --json` against PoB2's real Lua calculation engine. Because PoB2 `0.23.1` (`0_5`) still underpins `poe2-pob calc`, ALWAYS cross-check **1.0.0** changes via `poe2-query patch`, `poe2-query patch audit-build <file> --json`, and [1.0.0 Mechanics Delta](patch-notes/1.0.0-mechanics-delta.md).
+   - When a support grants a **secondary triggered skill** (e.g., `Sevira's Devotion` → `TriggeredBloodNovaPlayer`), verify support compatibility against **both** the parent active skill and the granted skill's `types`.
+5. **Verify Live Math & 1.0.0 Deltas**: Generate `pob.xml` (`<PathOfBuilding2>`) with `poe2-pob build-xml` and verify actual DPS/EHP/Spirit via `poe2-pob calc <file> --json` against PoB2's real Lua calculation engine (`0.27.0-1_0`). Always cross-check **1.0.0** changes via `poe2-query patch`, `poe2-query patch audit-build <file> --json`, and [1.0.0 Mechanics Delta](patch-notes/1.0.0-mechanics-delta.md), and account for **conditional combat states vs hideout tooltips** (e.g. `Surrounded` debuffs such as `Frantic Fighter`'s `-30%` Accuracy, `Stone of Lazhwar` Block, `Couture of Crimson` Overflow Life).
 6. **Validate `.build` JSON (In-Game Build Planner)**: Whenever creating or editing a PoE2 `.build` file, follow [PoE2 Build Planner Format](../docs/poe2-build-planner-format.md) and `.agents/skills/poe2-build-planner/SKILL.md`:
    - Exclude `isMastery`, `isProxy`, `isOnlyImage`, start nodes, and `"root"` from both `passives` and pathfinding adjacency.
    - Use only valid `Inventories` IDs (`Weapon1`, `Offhand1`, `Weapon2`, `Offhand2`, `Helm1`, `BodyArmour1`, `Gloves1`, `Boots1`, `Amulet1`, `Ring1`–`Ring3`, `Belt1`, `Flask1`—never `Flask2` or `Charm1`–`Charm6`).
@@ -142,6 +145,11 @@ uv run --project poe2/tools poe2-pob trade-search --league "Standard" --name "Ka
 # Local / LAN PoE2 Gear Mentor Dashboard
 uv run --project poe2/tools poe2-pob mentor
 uv run --project poe2/tools poe2-pob mentor --lan --character "WillSwords" --league "Conquerors of Wraeclast" --autostart
+
+# Ad-hoc Python & Headless PoB2 Tips (Windows PowerShell 5.1)
+# - Always pipe Python via single-quoted here-string: @' ... '@ | uv run --project poe2/tools python -
+# - Live Knight companion gear lives at character["squire"] in PoE2ApiClient.get_character(...)
+# - import_character_json(raw) returns a dict containing XML; calculate_build(xml_text) takes no main_skill kwarg
 ```
 
 ---

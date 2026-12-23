@@ -1,53 +1,11 @@
 {
   "name": "Knight Blood Cyclone - Mapping Lazhwar Block (Lv 72-100)",
   "author": "PoeBuildCreator",
-  "description": "PoE2 1.0 Post-Campaign Mapping & Pinnacle build with a single unified Lv 72-100 endgame tree (synced to live Lv 72 WillSwords): Single 2H Sword (no Giant's Blood or Shield, since Cyclone has RequiresBothHands) + Stone of Lazhwar Block (Greater Mind Rune Mana Leech) + Couture of Crimson and Atziri's Acuity (Vaal Pact Overflow Leech + 0-Spirit Herald of the Royal Queen). Herald of the Royal Queen + Herald of Blood stack for 35% Blood-Loss double-pops chained by Atziri's Acuity, linked with AoE/utility/aura supports (Magnified Area II, Mana Leech, Clarity II, Precision II, Pin, Maim) for 80/100 Spirit total. Cyclone runs Burgeon II + Pure Brutality + Momentum + Close Combat II (+ Open Wound II on 5L); War Banner runs Refraction II; Rending Dash carries Culling Strike II; Summon Squire runs a shared 4L bar (Haemorrhage + Impale + Intimidate + Loyalty/Bloodhound's Mark) on a 2H Sword.",
+  "description": "PoE2 1.0 Post-Campaign Mapping and Pinnacle build (unified Lv 72-100 reworked Surrounded tree, 100 main + 8 Knight ascendancy = 108 passives): Single 2H Sword (Sable Edge) + Stone of Lazhwar Block + Couture of Crimson and Atziri's Acuity (Vaal Pact Overflow Leech + 0-Spirit Herald of the Royal Queen). Prunes 12 low-value nodes (dangling leaves, Relentless/Sturdy Metal/Defender's Resolve, Devastation, Bleeding Out) into 2 adjacent 1-pt Jewel Sockets (jewel_slot1960, jewel_slot1980) plus both Surrounded wheels (Frantic Fighter, Favourable Odds, Thrill of Battle, Tactical Retreat, Paranoia). Cyclone runs Burgeon II + Brutality II + Momentum + Close Combat II (+ Heavy Swing on 6L); optional Constricting Command (-4) enables permanent solo-boss Surrounded uptime.",
   "ascendancy": "Duelist2",
   "passives": [
     {
-      "id": "attack_speed2_",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes107",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "vampire19",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength81",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist41",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "AscendancyDuelist2Small6",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength38",
+      "id": "armour46",
       "level_interval": [
         72,
         100
@@ -61,77 +19,7 @@
       ]
     },
     {
-      "id": "marauder_brute_notable2",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "passive_keystone_crimson_dance_",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "bleed32",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "bleed15",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist52",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "armour46",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "dexterity70",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "AscendancyDuelist2Small3",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist39",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength27",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength87",
+      "id": "armour48",
       "level_interval": [
         72,
         100
@@ -145,224 +33,7 @@
       ]
     },
     {
-      "id": "duelist97",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "bleed18",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "block7_",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "dexterity68",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "dexterity64",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "bleed47",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attack23_",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "bleed16",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "bleed23",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "dexterity13",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes85",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attack30",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist111",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "jewel_slot1995",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attack26",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength86",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "life_leech4",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "dexterity66",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "armour14",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "bleed38",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes17_",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength36",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength32",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "armour48",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "life_leech3",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "bleed36",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist93",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist74",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength76",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "vampire6",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "armour35",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes100_",
+      "id": "armour_and_evasion13",
       "level_interval": [
         72,
         100
@@ -376,34 +47,6 @@
       ]
     },
     {
-      "id": "attributes101",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "vampire13",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength79",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "life_leech13",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
       "id": "armour_and_evasion4",
       "level_interval": [
         72,
@@ -411,28 +54,14 @@
       ]
     },
     {
-      "id": "AscendancyDuelist2Notable6",
+      "id": "attack23_",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "duelist76",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "life_leech11",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes18",
+      "id": "attack26",
       "level_interval": [
         72,
         100
@@ -446,63 +75,35 @@
       ]
     },
     {
-      "id": "strength39_",
+      "id": "attack30",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "dexterity65_",
+      "id": "attack_speed1",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "life_leech5_",
+      "id": "attack_speed2_",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "shield5",
+      "id": "attributes100_",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "strength31",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "life_leech14",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "area_attacks28",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes30_",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength40_",
+      "id": "attributes101",
       "level_interval": [
         72,
         100
@@ -516,7 +117,504 @@
       ]
     },
     {
+      "id": "attributes107",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes17_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes18",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes30_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes42",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes59_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes6",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes64",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "attributes85",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded10",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded13",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded14",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded17_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded18",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded21",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded22",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded23",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded24",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded5",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded6",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "being_surrounded7",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed11__",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed15",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed21_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed23",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed32",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed34",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed36",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed38",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed47",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "bleed6",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity13",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
       "id": "dexterity30_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity64",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity65_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity66",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity68",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity69",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity70",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "dexterity79",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist105",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist111",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist39",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist41",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist52",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist74",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist76",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist77",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist93",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist97",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist98",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "duelist_mercenary_notable1",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "jewel_slot1960",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "jewel_slot1980",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "jewel_slot1995",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech11",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech13",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech14",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech3",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech4",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "life_leech5_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "passive_keystone_crimson_dance_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "projectiles18",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "shield5",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength27",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength31",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength32",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength36",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength37",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength38",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength39_",
+      "level_interval": [
+        72,
+        100
+      ]
+    },
+    {
+      "id": "strength40_",
       "level_interval": [
         72,
         100
@@ -537,42 +635,21 @@
       ]
     },
     {
-      "id": "AscendancyDuelist2Notable1",
+      "id": "strength76",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "dexterity79",
+      "id": "strength79",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "attack_speed1",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes64",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "armour_and_evasion13",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength24_",
+      "id": "strength81",
       "level_interval": [
         72,
         100
@@ -586,28 +663,21 @@
       ]
     },
     {
-      "id": "bleed6",
+      "id": "strength86",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "bleed11__",
+      "id": "strength87",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "bleed21_",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "area_attacks22",
+      "id": "vampire13",
       "level_interval": [
         72,
         100
@@ -621,259 +691,42 @@
       ]
     },
     {
-      "id": "attributes42",
+      "id": "vampire19",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "duelist_mercenary_notable1",
+      "id": "vampire6",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "duelist77",
+      "id": "AscendancyDuelist2Small6",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "duelist98",
+      "id": "AscendancyDuelist2Small3",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "dexterity69",
+      "id": "AscendancyDuelist2Notable6",
       "level_interval": [
         72,
         100
       ]
     },
     {
-      "id": "duelist105",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "projectiles18",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "bleed34",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes6",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength37",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "block15",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength85",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "banners3",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "banners14",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "banners11",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "banners10",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "jewel_slot1984",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength70",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "glory13",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "glory11",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "glory12",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "glory16",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes59_",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength75",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes82",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength73",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "attributes58",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "shield21",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "shield22",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "shield25",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "jewel_slot1980",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "strength84",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist85",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist79",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist99",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist92",
-      "level_interval": [
-        72,
-        100
-      ]
-    },
-    {
-      "id": "duelist47",
+      "id": "AscendancyDuelist2Notable1",
       "level_interval": [
         72,
         100
