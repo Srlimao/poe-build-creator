@@ -4,7 +4,7 @@ tags:
   - poe1
   - agents
   - build-creator
-updated: 2026-11-25
+updated: 2026-12-24
 ---
 
 # PoE1 Build Creator Playbook (`AGENTS.md`)
@@ -18,13 +18,17 @@ Use this playbook whenever designing, auditing, optimizing, or converting a Path
 3. **Validate Mod Legality**: Every rare item you propose MUST pass `poe-query mod check-item` (valid base tags, `required_level <= ilvl`, max 3 prefixes + 3 suffixes, no duplicate mod groups).
 4. **Verify Support Compatibility**: Every support gem MUST be verified against the active skill via `poe-query skill supports-for`.
 5. **Verify Live Math**: Generate `pob.xml` with `poe-pob build-xml` and verify actual DPS/EHP via `poe-pob calc <file> --json` against PoB's real Lua calculation engine.
+6. **Budget-First Default & Progression Structure**:
+   - **Budget-First by Default**: Unless the user explicitly specifies a higher budget or chase-item focus, builds must run fine on a budget (accessible rares, cheap/optional uniques, no mandatory chase gear). Place expensive upgrades in higher late-game budget tiers.
+   - **Single Shared Passive Tree Unless Big Respecs**: Keep one consistent passive tree across progression (growing additively with level or reusing the exact same `<Spec>` across late-game tiers). Only split into separate tree specs for **big respecs** (e.g., leveling-to-endgame pivot, CI / Low-Life / Crit / Keystone overhaul, Cluster Jewel restructuring, or build-defining unique swap).
+   - **Late-Game Progression by Budget & Level**: Progress campaign/early stages by character level, and progress late-game stages (maps → pinnacle/uber) by **both budget and level** together.
 
 ---
 
 ## 2. 8-Step Build Creation Workflow
 
 1. **Define Archetype & Targets**:
-   - Pick active skill, damage vector (Hit, Crit, Impale, Ignite, Bleed, Poison, Minion, Totem/Trap/Mine), and target content (`None`, `Boss`, `Pinnacle`, `Uber`).
+   - Pick active skill, damage vector (Hit, Crit, Impale, Ignite, Bleed, Poison, Minion, Totem/Trap/Mine), target content (`None`, `Boss`, `Pinnacle`, `Uber`), and budget tier (**default: budget / league-start viable** unless the user specifies otherwise).
    - Consult [PoB Engine Docs](engine/docs/README.md) for scaling mechanics (conversion order, ailment base damage, penetration vs exposure, reservation, triggers).
 2. **Class, Ascendancy, Bandit & Pantheon**:
    - Inspect classes/ascendancies in [classes_ascendancies.json](data/processed/passives/classes_ascendancies.json) and query bandits/pantheons via `poe-query world pantheons` / `poe-query world bandits`.
@@ -35,9 +39,11 @@ Use this playbook whenever designing, auditing, optimizing, or converting a Path
    - Find keystones/notables/masteries (`poe-query passive search "<query>" --json`).
    - Compute exact shortest travel paths (`poe-query passive path --from <id_or_name> --to <id_or_name> --json`).
    - Query cluster jewel enchants/notables (`poe-query cluster "<query>" --json`) and oil anoints (`poe-query crafting anoints "<notable>" --json`).
+   - Keep **one shared passive tree** (additive points across progression) unless a **big respec** requires a separate tree spec.
 5. **Build-Enabling Uniques & Optimal Bases**:
    - Query exact unique text & variants (`poe-query unique "<name>" --json`).
    - Pick optimal rare bases (`poe-query base "<query>" --slot <slot> --json`).
+   - For the default budget baseline, prioritize affordable uniques and rare bases; keep expensive or chase uniques in higher late-game budget tiers.
 6. **Legal Rare Affixes & Crafting Paths**:
    - Search valid mods for a base/ilvl (`poe-query mod search "<stat>" --base "<base>" --ilvl 84 --json`).
    - Validate the full mod list (`poe-query mod check-item --base "<base>" --ilvl 84 --mods "mod1;mod2;..." --json`).
@@ -48,6 +54,7 @@ Use this playbook whenever designing, auditing, optimizing, or converting a Path
 8. **Compile XML, Calculate Headlessly & Iterate**:
    - Copy `builds/poe1/_template/` to `builds/poe1/<slug>/`.
    - Write `config.json`, compile `pob.xml` (`poe-pob build-xml`), run `poe-pob calc pob.xml --json`.
+   - Structure `progression.md` and multi-stage PoB loadouts with campaign stages by **level** and late-game stages by **budget + level**, reusing the same passive tree unless a big respec occurs.
    - Iterate until offensive/defensive benchmarks pass, then export `share-code.txt` (`poe-pob encode pob.xml`).
 
 ---

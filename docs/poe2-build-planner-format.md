@@ -5,7 +5,7 @@ tags:
   - build-planner
   - json
   - guide
-updated: 2026-12-12
+updated: 2026-12-24
 ---
 
 # PoE2 In-Game Build Planner (`.build`) JSON Format Guide
@@ -94,6 +94,7 @@ Each entry in `passives` is either a `PassiveSkills` string `id` (from [poe2/dat
 > - `[34, 100]`: Stage 3 nodes (opened ~4–6 levels early for quest skill points)
 > - `[56, 100]`: Stage 4 nodes (opened ~4–6 levels early for quest skill points)
 > - Only use a closed `[min, max]` range (e.g. `[1, 35]`) for a node that you intend to **respec out of** at level `max + 1`.
+> - **Keep the passive tree shared/unified across progression**: use additive progressive intervals for campaign leveling and a single unified endgame tree across all late-game tiers unless there is a **big respec** (only then use closed `[min, max]` ranges or a separate endgame tree variant).
 > - **Always blend skill, support, and gear transitions by 2–3 levels** (e.g., outgoing `[..., 23]` overlapping incoming `[20, ...]`) so both old and new items/gems stay visible during swaps.
 
 ---
@@ -128,6 +129,8 @@ Valid `inventory_id` values (PoE2 `Inventories` table):
 - Flasks & Charms: `Flask1` (pinpoint individual flasks/charms with optional `slot_x`, or document them in `Belt1` — never use `Flask2` or `Charm1`–`Charm6`)
 
 Optional fields: `level_interval`, `unique_name` (exact name from `Words` / `uniques.json`, e.g. `"Headhunter"`), and `additional_text` (rare base + stat priority list).
+
+Default builds should target **budget-viable gear** unless a higher budget is specified, and late-game gear progression in `inventory_slots` / `additional_text` (and accompanying `progression.md`) should pair **budget tier and character level** at each endgame stage.
 
 ---
 

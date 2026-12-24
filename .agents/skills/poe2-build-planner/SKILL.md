@@ -19,7 +19,8 @@ Follow [PoE2 Build Planner Format](../../../docs/poe2-build-planner-format.md) w
 5. **Valid `Inventories` IDs Only**: Only use `Weapon1`, `Offhand1`, `Weapon2`, `Offhand2`, `Helm1`, `BodyArmour1`, `Gloves1`, `Boots1`, `Amulet1`, `Ring1`, `Ring2`, `Ring3`, `Belt1`, and `Flask1` (with optional `slot_x`, or document flasks/charms in `Belt1`). **Never** emit `Flask2` or `Charm1`–`Charm6`.
 6. **Markup Safety**: Keep `<tag>{...}` braces balanced and **never** use bare `<` or `>` (such as `->`) outside `<tag>{...}` in `additional_text`.
 7. **No Meta Gems in `skills`**: Omit `SkillGemMeta*` / `SkillGemAscendanyMeta*` and ascendancy-granted companion/meta skills (e.g. `Summon Squire`) from top-level `skills`; document their links in `additional_text` and `progression.md`.
-8. **Single Unified Endgame Tree Rule**: Separate passive tree brackets/variants **only for leveling** (campaign progression) or when there is a **major endgame change/respec** (such as a keystone or build-defining gear pivot). For a standard endgame tree with no major respec, merge all endgame passives into one unified `[start, 100]` interval.
+8. **Single Shared Passive Tree Rule**: Keep one consistent, unified passive tree across progression—use additive progressive `level_interval` brackets for campaign leveling without respecs, and a single unified `[endgame_start, 100]` tree across all late-game budget/level tiers. Only split passive tree variants or use closed `[min, max]` respec ranges when there is a **big respec** (such as a major leveling pivot, keystone overhaul, or build-defining unique swap).
+9. **Budget-First & Late-Game Budget + Level Progression**: Default builds to budget-viable gear unless the user explicitly specifies otherwise. Across late-game `inventory_slots` / `additional_text` notes and the accompanying `progression.md`, pair **budget tier and character level** at every endgame stage.
 
 ## 2. Skill & Support Verification (RePoE Fallback)
 

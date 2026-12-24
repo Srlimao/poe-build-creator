@@ -10,7 +10,7 @@ tags:
   - poe1
   - build
   - template
-updated: 2026-11-25
+updated: 2026-12-24
 ---
 
 # Build Name
@@ -27,6 +27,9 @@ updated: 2026-11-25
 
 ## Verification Checklist
 
+- [ ] Runs comfortably on a budget by default (unless a higher budget is explicitly specified)
+- [ ] Uses one shared passive tree across progression (unless a big respec requires a separate `<Spec>`)
+- [ ] Late-game progression pairs concrete **budget tier + character level** at every endgame stage
 - [ ] All rare item mods validated with `poe-query mod check-item`
 - [ ] All support gems verified with `poe-query skill supports-for`
 - [ ] Passive tree pathing verified with `poe-query passive path`

@@ -4,7 +4,7 @@ tags:
   - poe2
   - agents
   - build-creator
-updated: 2026-12-23
+updated: 2026-12-24
 ---
 
 # PoE2 Build Creator Playbook (`AGENTS.md`)
@@ -26,15 +26,19 @@ Use this playbook whenever designing, auditing, optimizing, or converting a Path
    - Exclude `isMastery`, `isProxy`, `isOnlyImage`, start nodes, and `"root"` from both `passives` and pathfinding adjacency.
    - Use only valid `Inventories` IDs (`Weapon1`, `Offhand1`, `Weapon2`, `Offhand2`, `Helm1`, `BodyArmour1`, `Gloves1`, `Boots1`, `Amulet1`, `Ring1`–`Ring3`, `Belt1`, `Flask1`—never `Flask2` or `Charm1`–`Charm6`).
    - Avoid bare `<` or `>` (like `->`) outside `<tag>{...}` markup in `additional_text`.
-   - Open passive stage brackets ~4–6 levels early (for quest passive points) and **blend every skill, support, and gear transition by 2–3 levels** (overlapping outgoing/incoming `level_interval` ranges).
+   - Open passive stage brackets ~4–6 levels early (for quest passive points), keep **one unified passive tree** across progression unless there is a **big respec**, and **blend every skill, support, and gear transition by 2–3 levels** (overlapping outgoing/incoming `level_interval` ranges).
    - Validate strictly (`0` errors, `0` warnings) with `uv run --project poe2/tools poe2-pob validate-build <file.build> --json --strict`.
+7. **Budget-First Default & Progression Structure**:
+   - **Budget-First by Default**: Unless the user explicitly specifies a higher budget or chase-item focus, builds must run fine on a budget (accessible rares, cheap/optional uniques, no mandatory chase gear; verify live affordability via `poe2-pob trade-search` / `trade-rates` when pricing league builds). Place expensive upgrades in higher late-game budget tiers.
+   - **Single Shared Passive Tree Unless Big Respecs**: Keep one consistent, unified passive tree across progression (`pob.xml` `<Spec>` trees, `progression.md`, and `.build` files)—growing additively with level or reusing the exact same tree across late-game tiers. Only split into separate tree specs or closed respec intervals for **big respecs** (e.g., leveling pivot, Giant's Blood / CI / Crit / Keystone overhaul, or build-defining unique swap).
+   - **Late-Game Progression by Budget & Level**: Progress campaign/early stages by character level, and progress late-game stages (maps → pinnacle/uber) by **both budget and level** together.
 
 ---
 
 ## 2. 8-Step Build Creation Workflow
 
 1. **Define Archetype & Targets**:
-   - Pick active skill, damage vector (Hit, Crit, Ignite, Bleed, Poison, Minion, Slam, Crossbow), and target content (`None`, `Boss`, `Pinnacle`, `Uber`).
+   - Pick active skill, damage vector (Hit, Crit, Ignite, Bleed, Poison, Minion, Slam, Crossbow), target content (`None`, `Boss`, `Pinnacle`, `Uber`), and budget tier (**default: budget-viable** unless the user explicitly specifies otherwise).
    - Consult [PoB2 Engine Docs](engine/docs/README.md) for PoE2 mechanics (single-step conversion without double-dipping, penetration floor at 0%, `ArmourRatio = 10`, Chaos 2x vs ES).
 2. **Class, Ascendancy & Campaign Quest Rewards**:
    - Inspect classes/ascendancies in `poe2/data/processed/passives/classes_ascendancies.json` and query permanent Quest Rewards via `poe2-query world quests --json`.
@@ -45,10 +49,12 @@ Use this playbook whenever designing, auditing, optimizing, or converting a Path
    - Find keystones/notables (`poe2-query passive search "<query>" --json`).
    - Compute exact shortest travel paths (`poe2-query passive path --from "<class_or_node>" --to "<node>" --json`).
    - Query Liquid Emotion anoints (`poe2-query crafting anoints "<notable>" --json` and `poe2-query crafting emotions`).
+   - Keep **one shared passive tree** across progression unless a **big respec** (e.g., leveling pivot, Giant's Blood / CI / Crit / Keystone or build-defining unique overhaul) requires a separate tree spec.
 5. **Build-Enabling Uniques, Optimal Bases & Socket Augments**:
    - Query exact unique text & variants (`poe2-query unique "<name>" --json`).
    - Pick optimal rare bases (`poe2-query base "<query>" --slot <slot> --json`).
    - Select Runes & Soul Cores for item sockets (`poe2-query crafting augments "<query>" --json`).
+   - Default to affordable uniques, runes, and rare bases (checking live prices with `poe2-pob trade-search` when applicable) and move expensive chase uniques into higher late-game budget tiers.
 6. **Legal Rare Affixes & Essence Crafting**:
    - Search valid mods for a base/ilvl (`poe2-query mod search "<stat>" --base "<base>" --ilvl 82 --json`).
    - Validate the full mod list (`poe2-query mod check-item --base "<base>" --ilvl 82 --mods "mod1;mod2;..." --json`).
@@ -59,6 +65,7 @@ Use this playbook whenever designing, auditing, optimizing, or converting a Path
 8. **Compile XML, Calculate Headlessly & Iterate**:
    - Copy `builds/poe2/_template/` to `builds/poe2/<slug>/`.
    - Write `config.json`, compile `pob.xml` (`poe2-pob build-xml`), run `poe2-pob calc pob.xml --json`.
+   - Structure `progression.md`, multi-stage PoB2 loadouts, and `.build` files with campaign stages by **level** and late-game stages by **budget + level**, keeping the passive tree unified unless there is a big respec.
    - Iterate until offensive/defensive/Spirit benchmarks pass, then export `share-code.txt` (`poe2-pob encode pob.xml`).
 
 ---
